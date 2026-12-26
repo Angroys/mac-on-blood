@@ -1,3 +1,5151 @@
+[submodule "ecosystem/0xkernveil-BloodLog"]
+	path = ecosystem/0xkernveil-BloodLog
+	url = https://github.com/0xkernveil/BloodLog.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/0xZKnw-blood-editor"]
+	path = ecosystem/0xZKnw-blood-editor
+	url = https://github.com/0xZKnw/blood-editor.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/0xZKnw-blood-mcp"]
+	path = ecosystem/0xZKnw-blood-mcp
+	url = https://github.com/0xZKnw/blood-mcp.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/207studio-oss-vein"]
+	path = ecosystem/207studio-oss-vein
+	url = https://github.com/207studio-oss/vein.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/2na3k-blud"]
+	path = ecosystem/2na3k-blud
+	url = https://github.com/2na3k/blud.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/4ad-blood"]
+	path = ecosystem/4ad-blood
+	url = https://github.com/tombell/4ad-blood.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/a1code-blood"]
+	path = ecosystem/a1code-blood
+	url = https://github.com/agonn78/a1code-blood.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/abc-blocks"]
+	path = ecosystem/abc-blocks
+	url = https://github.com/BuiltByGoat/abc-blocks.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/AbdSattout-bloodborne"]
+	path = ecosystem/AbdSattout-bloodborne
+	url = https://github.com/AbdSattout/bloodborne.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/acp-blood"]
+	path = ecosystem/acp-blood
+	url = https://github.com/phil65/acp-blood.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/adamite-toolkit"]
+	path = ecosystem/adamite-toolkit
+	url = https://github.com/AdamiteLinux/adamite-toolkit.git
+	branch = master
+	update = none
+	shallow = true
+[submodule "ecosystem/adonm-blood-aws"]
+	path = ecosystem/adonm-blood-aws
+	url = https://github.com/adonm/blood-aws.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/adonm-bloodgate"]
+	path = ecosystem/adonm-bloodgate
+	url = https://github.com/adonm/bloodgate.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/adrenalina"]
+	path = ecosystem/adrenalina
+	url = https://github.com/gek0v/adrenalina.git
+	branch = master
+	update = none
+	shallow = true
+[submodule "ecosystem/adri-cry-bleed"]
+	path = ecosystem/adri-cry-bleed
+	url = https://github.com/adri-cry/bleed.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/aero-blood"]
+	path = ecosystem/aero-blood
+	url = https://github.com/OxFrancesco/aero-blood.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/afterimage"]
+	path = ecosystem/afterimage
+	url = https://github.com/s2-streamstore/afterimage.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/aftermath"]
+	path = ecosystem/aftermath
+	url = https://github.com/JakobAIOdev/aftermath.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/agena"]
+	path = ecosystem/agena
+	url = https://github.com/tombell/agena.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/agilajah-vein"]
+	path = ecosystem/agilajah-vein
+	url = https://github.com/agilajah/vein.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/Agy-usage"]
+	path = ecosystem/Agy-usage
+	url = https://github.com/patelakash007/Agy-usage.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/aiconnect.blood"]
+	path = ecosystem/aiconnect.blood
+	url = https://github.com/calionauta/aiconnect.blood.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/aimux"]
+	path = ecosystem/aimux
+	url = https://github.com/BrimVeyn/aimux.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/akshat-OwO-bloodstream"]
+	path = ecosystem/akshat-OwO-bloodstream
+	url = https://github.com/akshat-OwO/bloodstream.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/alaeddine-13-diff-match-patch-blood"]
+	path = ecosystem/alaeddine-13-diff-match-patch-blood
+	url = https://github.com/alaeddine-13/diff-match-patch-blood.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/ale0aranda-vein"]
+	path = ecosystem/ale0aranda-vein
+	url = https://github.com/ale0aranda/vein.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/AmanoTeam-hemogram"]
+	path = ecosystem/AmanoTeam-hemogram
+	url = https://github.com/AmanoTeam/hemogram.git
+	branch = master
+	update = none
+	shallow = true
+[submodule "ecosystem/amqp.blood"]
+	path = ecosystem/amqp.blood
+	url = https://github.com/infinitytmbots/amqp.blood.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/ams-term-blood"]
+	path = ecosystem/ams-term-blood
+	url = https://github.com/msalexms/ams-term-blood.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/andresmarpz-clot"]
+	path = ecosystem/andresmarpz-clot
+	url = https://github.com/andresmarpz/clot.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/antonsxh-vena"]
+	path = ecosystem/antonsxh-vena
+	url = https://github.com/antonsxh/vena.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/argghh"]
+	path = ecosystem/argghh
+	url = https://github.com/jagrat7/argghh.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/argos"]
+	path = ecosystem/argos
+	url = https://github.com/ribelo/argos.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/atelier"]
+	path = ecosystem/atelier
+	url = https://github.com/saral-gupta7/atelier.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/atlesque-transfuse"]
+	path = ecosystem/atlesque-transfuse
+	url = https://github.com/atlesque/transfuse.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/atrium"]
+	path = ecosystem/atrium
+	url = https://github.com/kanizu-org/atrium.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/Autopsy"]
+	path = ecosystem/Autopsy
+	url = https://github.com/MedoShinwa/Autopsy.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/bajv"]
+	path = ecosystem/bajv
+	url = https://github.com/graffhyrum/bajv.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/bansalarnav-platelet"]
+	path = ecosystem/bansalarnav-platelet
+	url = https://github.com/bansalarnav/platelet.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/Barc"]
+	path = ecosystem/Barc
+	url = https://github.com/diptobiswas/Barc.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/barkdown"]
+	path = ecosystem/barkdown
+	url = https://github.com/mostr/barkdown.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/Barometer"]
+	path = ecosystem/Barometer
+	url = https://github.com/DanielMellen-University/Barometer.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/bath"]
+	path = ecosystem/bath
+	url = https://github.com/erayack/bath.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/bbot"]
+	path = ecosystem/bbot
+	url = https://github.com/varo6/bbot.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/bbrain"]
+	path = ecosystem/bbrain
+	url = https://github.com/vilmerfrost/bbrain.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/bccusage"]
+	path = ecosystem/bccusage
+	url = https://github.com/try-to-fly/bccusage.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/bcheck"]
+	path = ecosystem/bcheck
+	url = https://github.com/willbohn/bcheck.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/bcode"]
+	path = ecosystem/bcode
+	url = https://github.com/cagatayldzz/bcode.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/bcomp"]
+	path = ecosystem/bcomp
+	url = https://github.com/vilmerfrost/bcomp.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/bcore"]
+	path = ecosystem/bcore
+	url = https://github.com/maria-rcks/bcore.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/bcpd"]
+	path = ecosystem/bcpd
+	url = https://github.com/YukioTheSage/bcpd.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/bcsx2"]
+	path = ecosystem/bcsx2
+	url = https://github.com/maria-rcks/bcsx2.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/bdictate"]
+	path = ecosystem/bdictate
+	url = https://github.com/Raghav-Kochhar/bdictate.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/bdiff-live"]
+	path = ecosystem/bdiff-live
+	url = https://github.com/vilmerfrost/bdiff-live.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/BDirStat"]
+	path = ecosystem/BDirStat
+	url = https://github.com/Nay78/BDirStat.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/bdrop"]
+	path = ecosystem/bdrop
+	url = https://github.com/Markgatcha/bdrop.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/bemd"]
+	path = ecosystem/bemd
+	url = https://github.com/ruben-salas20/bemd.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/benchfmt.blood"]
+	path = ecosystem/benchfmt.blood
+	url = https://github.com/bwplotka/benchfmt.blood.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/bernel"]
+	path = ecosystem/bernel
+	url = https://github.com/maria-rcks/bernel.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/bfazai"]
+	path = ecosystem/bfazai
+	url = https://github.com/nathabonfim59/bfazai.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/bgifsicle"]
+	path = ecosystem/bgifsicle
+	url = https://github.com/NandkishorJadoun/bgifsicle.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/bgron"]
+	path = ecosystem/bgron
+	url = https://github.com/vzkn/bgron.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/bgzip"]
+	path = ecosystem/bgzip
+	url = https://github.com/smrdotgg/bgzip.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/bhead"]
+	path = ecosystem/bhead
+	url = https://github.com/iarmankhan/bhead.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/bhex"]
+	path = ecosystem/bhex
+	url = https://github.com/iarmankhan/bhex.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/bigatoken"]
+	path = ecosystem/bigatoken
+	url = https://github.com/bhavnicksm/bigatoken.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/birds-rally"]
+	path = ecosystem/birds-rally
+	url = https://github.com/TimothyMeadows/birds-rally.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/biroh"]
+	path = ecosystem/biroh
+	url = https://github.com/DwieDave/biroh.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/bite"]
+	path = ecosystem/bite
+	url = https://github.com/weskor/bite.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/bitznbrewz-ichor"]
+	path = ecosystem/bitznbrewz-ichor
+	url = https://github.com/bitznbrewz/ichor.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/bjsonpath"]
+	path = ecosystem/bjsonpath
+	url = https://github.com/vedantdadhich21/bjsonpath.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blab"]
+	path = ecosystem/blab
+	url = https://github.com/JoeIaquinto/blab.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blade"]
+	path = ecosystem/blade
+	url = https://github.com/azs06/blade.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/Blankeos-leech"]
+	path = ecosystem/Blankeos-leech
+	url = https://github.com/Blankeos/leech.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blastro"]
+	path = ecosystem/blastro
+	url = https://github.com/phall1/blastro.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blean"]
+	path = ecosystem/blean
+	url = https://github.com/querygraph/blean.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/bled"]
+	path = ecosystem/bled
+	url = https://github.com/Tech-Matt/bled.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/bledout"]
+	path = ecosystem/bledout
+	url = https://github.com/ChaoticNebula5/bledout.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/bleedhix"]
+	path = ecosystem/bleedhix
+	url = https://github.com/kulmicas/bleedhix.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/bleet"]
+	path = ecosystem/bleet
+	url = https://github.com/maria-rcks/bleet.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blibbed"]
+	path = ecosystem/blibbed
+	url = https://github.com/sithtoast/blibbed.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blibc"]
+	path = ecosystem/blibc
+	url = https://github.com/maria-rcks/blibc.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-acme"]
+	path = ecosystem/blood-acme
+	url = https://github.com/travisjeffery/blood-acme.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-actionlint"]
+	path = ecosystem/blood-actionlint
+	url = https://github.com/yuseferi/blood-actionlint.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-agent"]
+	path = ecosystem/blood-agent
+	url = https://github.com/msalexms/blood-agent.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-alert"]
+	path = ecosystem/blood-alert
+	url = https://github.com/johnafarmer/blood-alert.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-altcha"]
+	path = ecosystem/blood-altcha
+	url = https://github.com/tedin7/blood-altcha.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-analyzer"]
+	path = ecosystem/blood-analyzer
+	url = https://github.com/sharifhsn/blood-analyzer.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-apidiff"]
+	path = ecosystem/blood-apidiff
+	url = https://github.com/yuseferi/blood-apidiff.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-arabic"]
+	path = ecosystem/blood-arabic
+	url = https://github.com/thegamern94-art/blood-arabic.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-asn1"]
+	path = ecosystem/blood-asn1
+	url = https://github.com/tedin7/blood-asn1.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-attention"]
+	path = ecosystem/blood-attention
+	url = https://github.com/0xZKnw/blood-attention.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-autosuggest"]
+	path = ecosystem/blood-autosuggest
+	url = https://github.com/msalexms/blood-autosuggest.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-avro"]
+	path = ecosystem/blood-avro
+	url = https://github.com/travisjeffery/blood-avro.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-axiom"]
+	path = ecosystem/blood-axiom
+	url = https://github.com/axiomhq/blood-axiom.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-backdrop"]
+	path = ecosystem/blood-backdrop
+	url = https://github.com/msalexms/blood-backdrop.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-backup"]
+	path = ecosystem/blood-backup
+	url = https://github.com/msalexms/blood-backup.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-barcode"]
+	path = ecosystem/blood-barcode
+	url = https://github.com/tedin7/blood-barcode.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-bitset"]
+	path = ecosystem/blood-bitset
+	url = https://github.com/seiflotfy/blood-bitset.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-blog-template"]
+	path = ecosystem/blood-blog-template
+	url = https://github.com/nbellocam/blood-blog-template.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-bloom"]
+	path = ecosystem/blood-bloom
+	url = https://github.com/seiflotfy/blood-bloom.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-bm25"]
+	path = ecosystem/blood-bm25
+	url = https://github.com/adonm/blood-bm25.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-bot"]
+	path = ecosystem/blood-bot
+	url = https://github.com/cargopete/blood-bot.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-breaker"]
+	path = ecosystem/blood-breaker
+	url = https://github.com/travisjeffery/blood-breaker.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-brotli"]
+	path = ecosystem/blood-brotli
+	url = https://github.com/arch-fan/blood-brotli.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-bun-wilds"]
+	path = ecosystem/blood-bun-wilds
+	url = https://github.com/johnafarmer/blood-bun-wilds.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-calculator"]
+	path = ecosystem/blood-calculator
+	url = https://github.com/pedrohvsouza/blood-calculator.git
+	branch = master
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-canvas"]
+	path = ecosystem/blood-canvas
+	url = https://github.com/0xZKnw/blood-canvas.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-cassette"]
+	path = ecosystem/blood-cassette
+	url = https://github.com/sanguine-blood/blood-cassette.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-checkpoint"]
+	path = ecosystem/blood-checkpoint
+	url = https://github.com/sanguine-blood/blood-checkpoint.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-childproc"]
+	path = ecosystem/blood-childproc
+	url = https://github.com/msalexms/blood-childproc.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-cli"]
+	path = ecosystem/blood-cli
+	url = https://github.com/aperturerobotics/blood-cli.git
+	branch = master
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-clicks"]
+	path = ecosystem/blood-clicks
+	url = https://github.com/msalexms/blood-clicks.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-cloc"]
+	path = ecosystem/blood-cloc
+	url = https://github.com/caspiano/blood-cloc.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-cmdblocks"]
+	path = ecosystem/blood-cmdblocks
+	url = https://github.com/msalexms/blood-cmdblocks.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-compute-graph"]
+	path = ecosystem/blood-compute-graph
+	url = https://github.com/0xZKnw/blood-compute-graph.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-console"]
+	path = ecosystem/blood-console
+	url = https://github.com/msalexms/blood-console.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-core"]
+	path = ecosystem/blood-core
+	url = https://github.com/Walkercito/blood-core.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-cov"]
+	path = ecosystem/blood-cov
+	url = https://github.com/jah2488/blood-cov.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-crdt"]
+	path = ecosystem/blood-crdt
+	url = https://github.com/travisjeffery/blood-crdt.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-credentials"]
+	path = ecosystem/blood-credentials
+	url = https://github.com/msalexms/blood-credentials.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-cron"]
+	path = ecosystem/blood-cron
+	url = https://github.com/MRX-72/blood-cron.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-curl"]
+	path = ecosystem/blood-curl
+	url = https://github.com/sanguine-blood/blood-curl.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-dicom"]
+	path = ecosystem/blood-dicom
+	url = https://github.com/tedin7/blood-dicom.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-difflib"]
+	path = ecosystem/blood-difflib
+	url = https://github.com/Entelligence-AI/blood-difflib.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-dns-wire"]
+	path = ecosystem/blood-dns-wire
+	url = https://github.com/tedin7/blood-dns-wire.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-docs"]
+	path = ecosystem/blood-docs
+	url = https://github.com/juanbeniteza/blood-docs.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-earcut"]
+	path = ecosystem/blood-earcut
+	url = https://github.com/lassenordahl/blood-earcut.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-ecs"]
+	path = ecosystem/blood-ecs
+	url = https://github.com/R3DIANCE/blood-ecs.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-edit"]
+	path = ecosystem/blood-edit
+	url = https://github.com/msalexms/blood-edit.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-elevate"]
+	path = ecosystem/blood-elevate
+	url = https://github.com/msalexms/blood-elevate.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-emu"]
+	path = ecosystem/blood-emu
+	url = https://github.com/javadroid/blood-emu.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-esp"]
+	path = ecosystem/blood-esp
+	url = https://github.com/alvroble/blood-esp.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-etcd"]
+	path = ecosystem/blood-etcd
+	url = https://github.com/wythe-ve/blood-etcd.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-exif"]
+	path = ecosystem/blood-exif
+	url = https://github.com/tedin7/blood-exif.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-feed"]
+	path = ecosystem/blood-feed
+	url = https://github.com/jamesward/blood-feed.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-fetch"]
+	path = ecosystem/blood-fetch
+	url = https://github.com/jamesward/blood-fetch.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-fft"]
+	path = ecosystem/blood-fft
+	url = https://github.com/GuardedAirplane/blood-fft.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-filedrop"]
+	path = ecosystem/blood-filedrop
+	url = https://github.com/msalexms/blood-filedrop.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-filesearch"]
+	path = ecosystem/blood-filesearch
+	url = https://github.com/msalexms/blood-filesearch.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-flags"]
+	path = ecosystem/blood-flags
+	url = https://github.com/travisjeffery/blood-flags.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-font-raster"]
+	path = ecosystem/blood-font-raster
+	url = https://github.com/adonm/blood-font-raster.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-forge"]
+	path = ecosystem/blood-forge
+	url = https://github.com/n4n0byte/blood-forge.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-frameless"]
+	path = ecosystem/blood-frameless
+	url = https://github.com/msalexms/blood-frameless.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-frontmatter"]
+	path = ecosystem/blood-frontmatter
+	url = https://github.com/raythurman2386/blood-frontmatter.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-frost"]
+	path = ecosystem/blood-frost
+	url = https://github.com/msalexms/blood-frost.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-githttp"]
+	path = ecosystem/blood-githttp
+	url = https://github.com/jamesward/blood-githttp.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-google-auth"]
+	path = ecosystem/blood-google-auth
+	url = https://github.com/tedin7/blood-google-auth.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-grimoire-blood-vessel"]
+	path = ecosystem/blood-grimoire-blood-vessel
+	url = https://github.com/blood-grimoire/blood-vessel.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-hadolint"]
+	path = ecosystem/blood-hadolint
+	url = https://github.com/yuseferi/blood-hadolint.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-harness"]
+	path = ecosystem/blood-harness
+	url = https://github.com/krilantis/blood-harness.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-hf"]
+	path = ecosystem/blood-hf
+	url = https://github.com/NusretOzates/blood-hf.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-highlight"]
+	path = ecosystem/blood-highlight
+	url = https://github.com/msalexms/blood-highlight.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-hnsw"]
+	path = ecosystem/blood-hnsw
+	url = https://github.com/adonm/blood-hnsw.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-hook"]
+	path = ecosystem/blood-hook
+	url = https://github.com/juanbeniteza/blood-hook.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-html"]
+	path = ecosystem/blood-html
+	url = https://github.com/jamesward/blood-html.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-html-template"]
+	path = ecosystem/blood-html-template
+	url = https://github.com/grierj/blood-html-template.git
+	branch = master
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-htop"]
+	path = ecosystem/blood-htop
+	url = https://github.com/tedin7/blood-htop.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-hub"]
+	path = ecosystem/blood-hub
+	url = https://github.com/0xZKnw/blood-hub.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-hunt"]
+	path = ecosystem/blood-hunt
+	url = https://github.com/nearbycoder/blood-hunt.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-hyperloglog"]
+	path = ecosystem/blood-hyperloglog
+	url = https://github.com/seiflotfy/blood-hyperloglog.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-ico"]
+	path = ecosystem/blood-ico
+	url = https://github.com/msalexms/blood-ico.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-in-blood"]
+	path = ecosystem/blood-in-blood
+	url = https://github.com/jamesward/blood-in-blood.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-inet"]
+	path = ecosystem/blood-inet
+	url = https://github.com/adonm/blood-inet.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-infer"]
+	path = ecosystem/blood-infer
+	url = https://github.com/socialitehermit/blood-infer.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-inference-engine"]
+	path = ecosystem/blood-inference-engine
+	url = https://github.com/Conifer-Development/blood-inference-engine.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-jinja"]
+	path = ecosystem/blood-jinja
+	url = https://github.com/0xZKnw/blood-jinja.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-jsonc"]
+	path = ecosystem/blood-jsonc
+	url = https://github.com/AnonJon/blood-jsonc.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-jsonschema"]
+	path = ecosystem/blood-jsonschema
+	url = https://github.com/NusretOzates/blood-jsonschema.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-just"]
+	path = ecosystem/blood-just
+	url = https://github.com/adonm/blood-just.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-jwt"]
+	path = ecosystem/blood-jwt
+	url = https://github.com/jamesward/blood-jwt.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-kv-cache"]
+	path = ecosystem/blood-kv-cache
+	url = https://github.com/0xZKnw/blood-kv-cache.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-lab"]
+	path = ecosystem/blood-lab
+	url = https://github.com/lucaswilliameufrasio/blood-lab.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-legacy-fmt"]
+	path = ecosystem/blood-legacy-fmt
+	url = https://github.com/tedin7/blood-legacy-fmt.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-libs"]
+	path = ecosystem/blood-libs
+	url = https://github.com/natalie-o-perret/blood-libs.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-llm-api"]
+	path = ecosystem/blood-llm-api
+	url = https://github.com/0xZKnw/blood-llm-api.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-load"]
+	path = ecosystem/blood-load
+	url = https://github.com/yuseferi/blood-load.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-login"]
+	path = ecosystem/blood-login
+	url = https://github.com/sanguine-blood/blood-login.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-logtime"]
+	path = ecosystem/blood-logtime
+	url = https://github.com/msalexms/blood-logtime.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-lychee"]
+	path = ecosystem/blood-lychee
+	url = https://github.com/yuseferi/blood-lychee.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-markdown"]
+	path = ecosystem/blood-markdown
+	url = https://github.com/0xZKnw/blood-markdown.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-mcp-http"]
+	path = ecosystem/blood-mcp-http
+	url = https://github.com/pjtf93/blood-mcp-http.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-mcp-sdk"]
+	path = ecosystem/blood-mcp-sdk
+	url = https://github.com/scaryrawr/blood-mcp-sdk.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-mdblocks"]
+	path = ecosystem/blood-mdblocks
+	url = https://github.com/msalexms/blood-mdblocks.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-measure"]
+	path = ecosystem/blood-measure
+	url = https://github.com/blood-grimoire/blood-measure.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-mediaplay"]
+	path = ecosystem/blood-mediaplay
+	url = https://github.com/msalexms/blood-mediaplay.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-mesh"]
+	path = ecosystem/blood-mesh
+	url = https://github.com/alexerm/blood-mesh.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-meshoptimizer"]
+	path = ecosystem/blood-meshoptimizer
+	url = https://github.com/lassenordahl/blood-meshoptimizer.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-ml"]
+	path = ecosystem/blood-ml
+	url = https://github.com/arazorda/blood-ml.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-moe"]
+	path = ecosystem/blood-moe
+	url = https://github.com/0xZKnw/blood-moe.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-money"]
+	path = ecosystem/blood-money
+	url = https://github.com/kamn/blood-money.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-mysql"]
+	path = ecosystem/blood-mysql
+	url = https://github.com/travisjeffery/blood-mysql.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-net"]
+	path = ecosystem/blood-net
+	url = https://github.com/monikalnbo/blood-net.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-nfd"]
+	path = ecosystem/blood-nfd
+	url = https://github.com/tedin7/blood-nfd.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-nn-metal"]
+	path = ecosystem/blood-nn-metal
+	url = https://github.com/0xZKnw/blood-nn-metal.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-note"]
+	path = ecosystem/blood-note
+	url = https://github.com/andcross-studio/blood-note.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-objstore"]
+	path = ecosystem/blood-objstore
+	url = https://github.com/seiflotfy/blood-objstore.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/Blood-Office"]
+	path = ecosystem/Blood-Office
+	url = https://github.com/saboorsarem/Blood-Office.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-oidc"]
+	path = ecosystem/blood-oidc
+	url = https://github.com/travisjeffery/blood-oidc.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-onnx"]
+	path = ecosystem/blood-onnx
+	url = https://github.com/adonm/blood-onnx.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-open-responses"]
+	path = ecosystem/blood-open-responses
+	url = https://github.com/jamesward/blood-open-responses.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-openpgp"]
+	path = ecosystem/blood-openpgp
+	url = https://github.com/adonm/blood-openpgp.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-osc"]
+	path = ecosystem/blood-osc
+	url = https://github.com/TahvoDev/blood-osc.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-passkey"]
+	path = ecosystem/blood-passkey
+	url = https://github.com/ericfode/blood-passkey.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-pda"]
+	path = ecosystem/blood-pda
+	url = https://github.com/echohtp/blood-pda.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-pdf-write"]
+	path = ecosystem/blood-pdf-write
+	url = https://github.com/tedin7/blood-pdf-write.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-pong"]
+	path = ecosystem/blood-pong
+	url = https://github.com/chhoumann/blood-pong.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-ports"]
+	path = ecosystem/blood-ports
+	url = https://github.com/Kyza/blood-ports.git
+	branch = trunk
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-presence"]
+	path = ecosystem/blood-presence
+	url = https://github.com/blood-grimoire/blood-presence.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-pressure"]
+	path = ecosystem/blood-pressure
+	url = https://github.com/fedeya/blood-pressure.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-probe"]
+	path = ecosystem/blood-probe
+	url = https://github.com/tedin7/blood-probe.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-procnet"]
+	path = ecosystem/blood-procnet
+	url = https://github.com/ebastos/blood-procnet.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-pyeval"]
+	path = ecosystem/blood-pyeval
+	url = https://github.com/NusretOzates/blood-pyeval.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-qr"]
+	path = ecosystem/blood-qr
+	url = https://github.com/adonm/blood-qr.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-quant"]
+	path = ecosystem/blood-quant
+	url = https://github.com/0xZKnw/blood-quant.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-raft"]
+	path = ecosystem/blood-raft
+	url = https://github.com/AnonJon/blood-raft.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-rain"]
+	path = ecosystem/blood-rain
+	url = https://github.com/leviathofnoesia/blood-rain.git
+	branch = master
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-raylib"]
+	path = ecosystem/blood-raylib
+	url = https://github.com/nhlmg93/blood-raylib.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-realtime"]
+	path = ecosystem/blood-realtime
+	url = https://github.com/kevinkliimask/blood-realtime.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-repl"]
+	path = ecosystem/blood-repl
+	url = https://github.com/sigmaSd/blood-repl.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-repocheck"]
+	path = ecosystem/blood-repocheck
+	url = https://github.com/yuseferi/blood-repocheck.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-rqa"]
+	path = ecosystem/blood-rqa
+	url = https://github.com/emmachase/blood-rqa.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-sampling-metal"]
+	path = ecosystem/blood-sampling-metal
+	url = https://github.com/0xZKnw/blood-sampling-metal.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-scale"]
+	path = ecosystem/blood-scale
+	url = https://github.com/blood-grimoire/blood-scale.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-scrapalyser"]
+	path = ecosystem/blood-scrapalyser
+	url = https://github.com/maxkilla/blood-scrapalyser.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-screensaver"]
+	path = ecosystem/blood-screensaver
+	url = https://github.com/bnewcomb/blood-screensaver.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-script"]
+	path = ecosystem/blood-script
+	url = https://github.com/fatihaziz/blood-script.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-sdk"]
+	path = ecosystem/blood-sdk
+	url = https://github.com/dagger/blood-sdk.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-search"]
+	path = ecosystem/blood-search
+	url = https://github.com/0xZKnw/blood-search.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-sentencepiece"]
+	path = ecosystem/blood-sentencepiece
+	url = https://github.com/tedin7/blood-sentencepiece.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-sessions"]
+	path = ecosystem/blood-sessions
+	url = https://github.com/msalexms/blood-sessions.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-sessionwatch"]
+	path = ecosystem/blood-sessionwatch
+	url = https://github.com/msalexms/blood-sessionwatch.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-settings"]
+	path = ecosystem/blood-settings
+	url = https://github.com/msalexms/blood-settings.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-sftp"]
+	path = ecosystem/blood-sftp
+	url = https://github.com/msalexms/blood-sftp.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-shop"]
+	path = ecosystem/blood-shop
+	url = https://github.com/mattstyles333/blood-shop.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-sigil"]
+	path = ecosystem/blood-sigil
+	url = https://github.com/blood-grimoire/blood-sigil.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-snippets"]
+	path = ecosystem/blood-snippets
+	url = https://github.com/msalexms/blood-snippets.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-snmp"]
+	path = ecosystem/blood-snmp
+	url = https://github.com/wmclendon/blood-snmp.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-solid"]
+	path = ecosystem/blood-solid
+	url = https://github.com/jamesward/blood-solid.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-soundboard-mixer"]
+	path = ecosystem/blood-soundboard-mixer
+	url = https://github.com/BuiltByGoat/blood-soundboard-mixer.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-spatter"]
+	path = ecosystem/blood-spatter
+	url = https://github.com/c17r/blood-spatter.git
+	branch = dev
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-speculative"]
+	path = ecosystem/blood-speculative
+	url = https://github.com/0xZKnw/blood-speculative.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-sport"]
+	path = ecosystem/blood-sport
+	url = https://github.com/nearbycoder/blood-sport.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-srt"]
+	path = ecosystem/blood-srt
+	url = https://github.com/ibraschwan/blood-srt.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-ssh"]
+	path = ecosystem/blood-ssh
+	url = https://github.com/msalexms/blood-ssh.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-syntax"]
+	path = ecosystem/blood-syntax
+	url = https://github.com/jaypatel1227/blood-syntax.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-table"]
+	path = ecosystem/blood-table
+	url = https://github.com/juanbeniteza/blood-table.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-tap"]
+	path = ecosystem/blood-tap
+	url = https://github.com/blood-grimoire/blood-tap.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-telnet"]
+	path = ecosystem/blood-telnet
+	url = https://github.com/shmup/blood-telnet.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-termstream"]
+	path = ecosystem/blood-termstream
+	url = https://github.com/msalexms/blood-termstream.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-testcontainers"]
+	path = ecosystem/blood-testcontainers
+	url = https://github.com/jamesward/blood-testcontainers.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-textcodec"]
+	path = ecosystem/blood-textcodec
+	url = https://github.com/msalexms/blood-textcodec.git
+	branch = linux
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-tiff"]
+	path = ecosystem/blood-tiff
+	url = https://github.com/msalexms/blood-tiff.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-tls"]
+	path = ecosystem/blood-tls
+	url = https://github.com/0xMassi/blood-tls.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-tokei"]
+	path = ecosystem/blood-tokei
+	url = https://github.com/huanglizhuo/blood-tokei.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-token"]
+	path = ecosystem/blood-token
+	url = https://github.com/arihantbansal/blood-token.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-totem"]
+	path = ecosystem/blood-totem
+	url = https://github.com/neiii/blood-totem.git
+	branch = master
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-totp"]
+	path = ecosystem/blood-totp
+	url = https://github.com/travisjeffery/blood-totp.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-touch-id"]
+	path = ecosystem/blood-touch-id
+	url = https://github.com/burakbuilds/blood-touch-id.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-touchstone"]
+	path = ecosystem/blood-touchstone
+	url = https://github.com/ibraschwan/blood-touchstone.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-tunnel"]
+	path = ecosystem/blood-tunnel
+	url = https://github.com/msalexms/blood-tunnel.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-ui"]
+	path = ecosystem/blood-ui
+	url = https://github.com/withden/blood-ui.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-ui-web"]
+	path = ecosystem/blood-ui-web
+	url = https://github.com/tedin7/blood-ui-web.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-update"]
+	path = ecosystem/blood-update
+	url = https://github.com/msalexms/blood-update.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-utils"]
+	path = ecosystem/blood-utils
+	url = https://github.com/LikelyLucid/blood-utils.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-verify-patterns"]
+	path = ecosystem/blood-verify-patterns
+	url = https://github.com/santiberis/blood-verify-patterns.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-vtracer"]
+	path = ecosystem/blood-vtracer
+	url = https://github.com/tedin7/blood-vtracer.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-wasm"]
+	path = ecosystem/blood-wasm
+	url = https://github.com/0xZKnw/blood-wasm.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-watchexec"]
+	path = ecosystem/blood-watchexec
+	url = https://github.com/yuseferi/blood-watchexec.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-wave"]
+	path = ecosystem/blood-wave
+	url = https://github.com/ibraschwan/blood-wave.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-wayland-shm"]
+	path = ecosystem/blood-wayland-shm
+	url = https://github.com/adonm/blood-wayland-shm.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-webgl"]
+	path = ecosystem/blood-webgl
+	url = https://github.com/yusakman/blood-webgl.git
+	branch = master
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-wikilink"]
+	path = ecosystem/blood-wikilink
+	url = https://github.com/raythurman2386/blood-wikilink.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-winpdf"]
+	path = ecosystem/blood-winpdf
+	url = https://github.com/msalexms/blood-winpdf.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-winshells"]
+	path = ecosystem/blood-winshells
+	url = https://github.com/msalexms/blood-winshells.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-woff"]
+	path = ecosystem/blood-woff
+	url = https://github.com/adonm/blood-woff.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-writer"]
+	path = ecosystem/blood-writer
+	url = https://github.com/inertia026/blood-writer.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-xlsx"]
+	path = ecosystem/blood-xlsx
+	url = https://github.com/adonm/blood-xlsx.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood-yamux"]
+	path = ecosystem/blood-yamux
+	url = https://github.com/AnonJon/blood-yamux.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood.3d"]
+	path = ecosystem/blood.3d
+	url = https://github.com/juanpimg/blood.3d.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood10do"]
+	path = ecosystem/blood10do
+	url = https://github.com/terramike/blood10do.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood58"]
+	path = ecosystem/blood58
+	url = https://github.com/echohtp/blood58.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood_libs"]
+	path = ecosystem/blood_libs
+	url = https://github.com/mizchi/blood_libs.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood_nif"]
+	path = ecosystem/blood_nif
+	url = https://github.com/dl-alexandre/blood_nif.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blood_sql"]
+	path = ecosystem/blood_sql
+	url = https://github.com/pauldix/blood_sql.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/bloodamp"]
+	path = ecosystem/bloodamp
+	url = https://github.com/sithtoast/bloodamp.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/bloodbatch"]
+	path = ecosystem/bloodbatch
+	url = https://github.com/Winterus20/bloodbatch.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/bloodbeat"]
+	path = ecosystem/bloodbeat
+	url = https://github.com/alarivan/bloodbeat.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/bloodbend"]
+	path = ecosystem/bloodbend
+	url = https://github.com/ericc-ch/bloodbend.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/bloodboard-core"]
+	path = ecosystem/bloodboard-core
+	url = https://github.com/primigenum/bloodboard-core.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/bloodborm"]
+	path = ecosystem/bloodborm
+	url = https://github.com/pabloprx/bloodborm.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/bloodboy"]
+	path = ecosystem/bloodboy
+	url = https://github.com/Markgatcha/bloodboy.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/bloodcache"]
+	path = ecosystem/bloodcache
+	url = https://github.com/Winterus20/bloodcache.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/bloodcast"]
+	path = ecosystem/bloodcast
+	url = https://github.com/Noelithub77/bloodcast.git
+	branch = master
+	update = none
+	shallow = true
+[submodule "ecosystem/bloodcell"]
+	path = ecosystem/bloodcell
+	url = https://github.com/sureshkrishnan-ai/bloodcell.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/bloodChef"]
+	path = ecosystem/bloodChef
+	url = https://github.com/slfg/bloodChef.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/Bloodclaat"]
+	path = ecosystem/Bloodclaat
+	url = https://github.com/blockgameentity/Bloodclaat.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/bloodcode"]
+	path = ecosystem/bloodcode
+	url = https://github.com/uhvesta/bloodcode.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/Bloodcord"]
+	path = ecosystem/Bloodcord
+	url = https://github.com/Logan9312/Bloodcord.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/bloodcue-core"]
+	path = ecosystem/bloodcue-core
+	url = https://github.com/sh4869221b/bloodcue-core.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/bloodcue-stream"]
+	path = ecosystem/bloodcue-stream
+	url = https://github.com/sh4869221b/bloodcue-stream.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/BloodDock"]
+	path = ecosystem/BloodDock
+	url = https://github.com/disc0nct/BloodDock.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/bloodelf"]
+	path = ecosystem/bloodelf
+	url = https://github.com/agluszak/bloodelf.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/bloodengine"]
+	path = ecosystem/bloodengine
+	url = https://github.com/virajshoor/bloodengine.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blooder"]
+	path = ecosystem/blooder
+	url = https://github.com/iGusky/blooder.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/bloodextract"]
+	path = ecosystem/bloodextract
+	url = https://github.com/Winterus20/bloodextract.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/bloodfin"]
+	path = ecosystem/bloodfin
+	url = https://github.com/yannkb/bloodfin.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/bloodfmt"]
+	path = ecosystem/bloodfmt
+	url = https://github.com/devalade/bloodfmt.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/bloodgates"]
+	path = ecosystem/bloodgates
+	url = https://github.com/johnsonav1992/bloodgates.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/bloodgit-history"]
+	path = ecosystem/bloodgit-history
+	url = https://github.com/seymurglv/bloodgit-history.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/bloodgram"]
+	path = ecosystem/bloodgram
+	url = https://github.com/BlindMaster24/bloodgram.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/bloodhomer"]
+	path = ecosystem/bloodhomer
+	url = https://github.com/edmundmiller/bloodhomer.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/bloodhtml"]
+	path = ecosystem/bloodhtml
+	url = https://github.com/Winterus20/bloodhtml.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/bloodjson"]
+	path = ecosystem/bloodjson
+	url = https://github.com/Winterus20/bloodjson.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/bloodletter"]
+	path = ecosystem/bloodletter
+	url = https://github.com/Vorwes/bloodletter.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/bloodlibs"]
+	path = ecosystem/bloodlibs
+	url = https://github.com/agluszak/bloodlibs.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/bloodlinks"]
+	path = ecosystem/bloodlinks
+	url = https://github.com/HaitchNull/bloodlinks.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/bloodman"]
+	path = ecosystem/bloodman
+	url = https://github.com/rtzll/bloodman.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/bloodmap"]
+	path = ecosystem/bloodmap
+	url = https://github.com/codeatspeed/bloodmap.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/bloodmem"]
+	path = ecosystem/bloodmem
+	url = https://github.com/VanTanev/bloodmem.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/bloodmix"]
+	path = ecosystem/bloodmix
+	url = https://github.com/samonide/bloodmix.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/BloodModel"]
+	path = ecosystem/BloodModel
+	url = https://github.com/snkh0111/BloodModel.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/bloodmpeg"]
+	path = ecosystem/bloodmpeg
+	url = https://github.com/HarjjotSinghh/bloodmpeg.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/bloodnet"]
+	path = ecosystem/bloodnet
+	url = https://github.com/BlacKSnowDot0/bloodnet.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/BloodNote"]
+	path = ecosystem/BloodNote
+	url = https://github.com/akimess/BloodNote.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/Bloodory"]
+	path = ecosystem/Bloodory
+	url = https://github.com/Mahdikalantari555/Bloodory.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/bloodos"]
+	path = ecosystem/bloodos
+	url = https://github.com/Ajinkgupta/bloodos.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/bloodpaw"]
+	path = ecosystem/bloodpaw
+	url = https://github.com/tuancookiez-hub/bloodpaw.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/bloodpdftext"]
+	path = ecosystem/bloodpdftext
+	url = https://github.com/Winterus20/bloodpdftext.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/bloodpints"]
+	path = ecosystem/bloodpints
+	url = https://github.com/edmundmiller/bloodpints.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/bloodpreflight"]
+	path = ecosystem/bloodpreflight
+	url = https://github.com/Winterus20/bloodpreflight.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/bloodpress"]
+	path = ecosystem/bloodpress
+	url = https://github.com/jpcaparas/bloodpress.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/bloodpressure"]
+	path = ecosystem/bloodpressure
+	url = https://github.com/joshuadavidthomas/bloodpressure.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/bloodrdp"]
+	path = ecosystem/bloodrdp
+	url = https://github.com/orkuhh/bloodrdp.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/bloodreq"]
+	path = ecosystem/bloodreq
+	url = https://github.com/sn41lz/bloodreq.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/bloodrush"]
+	path = ecosystem/bloodrush
+	url = https://github.com/futuretyler/bloodrush.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/bloodseal"]
+	path = ecosystem/bloodseal
+	url = https://github.com/HarjjotSinghh/bloodseal.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/bloodsheds"]
+	path = ecosystem/bloodsheds
+	url = https://github.com/raythurman2386/bloodsheds.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/bloodsheet"]
+	path = ecosystem/bloodsheet
+	url = https://github.com/santhoshkammari/bloodsheet.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/bloodspec"]
+	path = ecosystem/bloodspec
+	url = https://github.com/willbohn/bloodspec.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/bloodstain"]
+	path = ecosystem/bloodstain
+	url = https://github.com/jamesward/bloodstain.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/bloodswarm"]
+	path = ecosystem/bloodswarm
+	url = https://github.com/IKatsuba/bloodswarm.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/bloodtb"]
+	path = ecosystem/bloodtb
+	url = https://github.com/Jan-GJ/bloodtb.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/bloodtex"]
+	path = ecosystem/bloodtex
+	url = https://github.com/kulmicas/bloodtex.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/bloodtext"]
+	path = ecosystem/bloodtext
+	url = https://github.com/Winterus20/bloodtext.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/bloodtok"]
+	path = ecosystem/bloodtok
+	url = https://github.com/shinokamix/bloodtok.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/bloodtrail"]
+	path = ecosystem/bloodtrail
+	url = https://github.com/mattmartinez/bloodtrail.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/bloodtransport"]
+	path = ecosystem/bloodtransport
+	url = https://github.com/Winterus20/bloodtransport.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/bloodtree"]
+	path = ecosystem/bloodtree
+	url = https://github.com/suwupnil/bloodtree.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/BloodTriage"]
+	path = ecosystem/BloodTriage
+	url = https://github.com/0xkernveil/BloodTriage.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/bloodtty"]
+	path = ecosystem/bloodtty
+	url = https://github.com/zaghloulme/bloodtty.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/bloodurl"]
+	path = ecosystem/bloodurl
+	url = https://github.com/Winterus20/bloodurl.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/bloodverse"]
+	path = ecosystem/bloodverse
+	url = https://github.com/sstadick/bloodverse.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/bloodvh"]
+	path = ecosystem/bloodvh
+	url = https://github.com/lassenordahl/bloodvh.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/BloodView"]
+	path = ecosystem/BloodView
+	url = https://github.com/haeli05/BloodView.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/BloodWhite"]
+	path = ecosystem/BloodWhite
+	url = https://github.com/Vassity/BloodWhite.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/BloodWidget"]
+	path = ecosystem/BloodWidget
+	url = https://github.com/Camilo404/BloodWidget.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/bloodwire"]
+	path = ecosystem/bloodwire
+	url = https://github.com/mwufi/bloodwire.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/bloody-anydoc"]
+	path = ecosystem/bloody-anydoc
+	url = https://github.com/bangedorrunt/bloody-anydoc.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/bloody-bird"]
+	path = ecosystem/bloody-bird
+	url = https://github.com/bangedorrunt/bloody-bird.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/bloody-display"]
+	path = ecosystem/bloody-display
+	url = https://github.com/Said-MZ/bloody-display.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/bloody-hopalong"]
+	path = ecosystem/bloody-hopalong
+	url = https://github.com/Aditeya/bloody-hopalong.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/bloody-k8s"]
+	path = ecosystem/bloody-k8s
+	url = https://github.com/samueltorres/bloody-k8s.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/bloody-nix"]
+	path = ecosystem/bloody-nix
+	url = https://github.com/shanmukha-sai-chinnam/bloody-nix.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/Bloody-OpenMSP"]
+	path = ecosystem/Bloody-OpenMSP
+	url = https://github.com/martinthommesen/Bloody-OpenMSP.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/bloody-opinions"]
+	path = ecosystem/bloody-opinions
+	url = https://github.com/RaulSimpetru/bloody-opinions.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/bloody-pdf-inspector"]
+	path = ecosystem/bloody-pdf-inspector
+	url = https://github.com/bangedorrunt/bloody-pdf-inspector.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/bloody-qmd"]
+	path = ecosystem/bloody-qmd
+	url = https://github.com/bangedorrunt/bloody-qmd.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/bloody-secrets"]
+	path = ecosystem/bloody-secrets
+	url = https://github.com/FuturixAI-and-Quantum-Works/bloody-secrets.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/bloody-tokens"]
+	path = ecosystem/bloody-tokens
+	url = https://github.com/mixlayer/bloody-tokens.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/BloodyRelease"]
+	path = ecosystem/BloodyRelease
+	url = https://github.com/six-tech/BloodyRelease.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/BloodySonar"]
+	path = ecosystem/BloodySonar
+	url = https://github.com/AlaCLD/BloodySonar.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/bloosalt"]
+	path = ecosystem/bloosalt
+	url = https://github.com/TheOnlyArtz/bloosalt.git
+	branch = master
+	update = none
+	shallow = true
+[submodule "ecosystem/blotion"]
+	path = ecosystem/blotion
+	url = https://github.com/OxFrancesco/blotion.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/bluau-lang"]
+	path = ecosystem/bluau-lang
+	url = https://github.com/manarone/bluau-lang.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blurt"]
+	path = ecosystem/blurt
+	url = https://github.com/royvandewater/blurt.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/blusage"]
+	path = ecosystem/blusage
+	url = https://github.com/Coobyk/blusage.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/bmatrix"]
+	path = ecosystem/bmatrix
+	url = https://github.com/phall1/bmatrix.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/bmd"]
+	path = ecosystem/bmd
+	url = https://github.com/Steven-N/bmd.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/bmerge"]
+	path = ecosystem/bmerge
+	url = https://github.com/vilmerfrost/bmerge.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/bmoi"]
+	path = ecosystem/bmoi
+	url = https://github.com/Kevin-Mok/bmoi.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/bob-blood"]
+	path = ecosystem/bob-blood
+	url = https://github.com/taokeqin/bob-blood.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/bodydouble"]
+	path = ecosystem/bodydouble
+	url = https://github.com/DhanushNehru/bodydouble.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/bolts"]
+	path = ecosystem/bolts
+	url = https://github.com/vk-hr/bolts.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/Borcaslicer"]
+	path = ecosystem/Borcaslicer
+	url = https://github.com/Timmy6942025/Borcaslicer.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/bpdf"]
+	path = ecosystem/bpdf
+	url = https://github.com/sn41lz/bpdf.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/bpe"]
+	path = ecosystem/bpe
+	url = https://github.com/superintelligenceco/bpe.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/bproc"]
+	path = ecosystem/bproc
+	url = https://github.com/maria-rcks/bproc.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/bquic"]
+	path = ecosystem/bquic
+	url = https://github.com/DwieDave/bquic.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/braki"]
+	path = ecosystem/braki
+	url = https://github.com/kbrock84/braki.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/BReactive"]
+	path = ecosystem/BReactive
+	url = https://github.com/six-tech/BReactive.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/brianmichel-marrow"]
+	path = ecosystem/brianmichel-marrow
+	url = https://github.com/brianmichel/marrow.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/broute"]
+	path = ecosystem/broute
+	url = https://github.com/vilmerfrost/broute.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/bsearch"]
+	path = ecosystem/bsearch
+	url = https://github.com/Markgatcha/bsearch.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/bsed"]
+	path = ecosystem/bsed
+	url = https://github.com/FelineStateMachine/bsed.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/bson.blood"]
+	path = ecosystem/bson.blood
+	url = https://github.com/infinitytmbots/bson.blood.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/bsql"]
+	path = ecosystem/bsql
+	url = https://github.com/willbohn/bsql.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/bssh"]
+	path = ecosystem/bssh
+	url = https://github.com/vilmerfrost/bssh.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/bsynth"]
+	path = ecosystem/bsynth
+	url = https://github.com/vilmerfrost/bsynth.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/btest"]
+	path = ecosystem/btest
+	url = https://github.com/vilmerfrost/btest.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/btok"]
+	path = ecosystem/btok
+	url = https://github.com/Markgatcha/btok.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/btop"]
+	path = ecosystem/btop
+	url = https://github.com/phall1/btop.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/btraceroute"]
+	path = ecosystem/btraceroute
+	url = https://github.com/wmclendon/btraceroute.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/btree"]
+	path = ecosystem/btree
+	url = https://github.com/ishaan-jindal/btree.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/bts"]
+	path = ecosystem/bts
+	url = https://github.com/ErwinPawliczek/bts.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/buptime"]
+	path = ecosystem/buptime
+	url = https://github.com/BenMcH/buptime.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/burl"]
+	path = ecosystem/burl
+	url = https://github.com/maria-rcks/burl.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/burrmill-blood"]
+	path = ecosystem/burrmill-blood
+	url = https://github.com/nuthatch-org/burrmill-blood.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/bvid"]
+	path = ecosystem/bvid
+	url = https://github.com/Kevin-Mok/bvid.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/bvim"]
+	path = ecosystem/bvim
+	url = https://github.com/qapquiz/bvim.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/bwebp"]
+	path = ecosystem/bwebp
+	url = https://github.com/needle-tools/bwebp.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/bwl"]
+	path = ecosystem/bwl
+	url = https://github.com/ribelo/bwl.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/bzapfast"]
+	path = ecosystem/bzapfast
+	url = https://github.com/Coobyk/bzapfast.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/Cabal"]
+	path = ecosystem/Cabal
+	url = https://github.com/colinfwalsh/Cabal.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/cabrinha-vessel"]
+	path = ecosystem/cabrinha-vessel
+	url = https://github.com/cabrinha/vessel.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/cabrinha-vial"]
+	path = ecosystem/cabrinha-vial
+	url = https://github.com/cabrinha/vial.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/cabrinha-vitals"]
+	path = ecosystem/cabrinha-vitals
+	url = https://github.com/cabrinha/vitals.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/calculator-blood"]
+	path = ecosystem/calculator-blood
+	url = https://github.com/jlmarting/calculator-blood.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/caliblood"]
+	path = ecosystem/caliblood
+	url = https://github.com/SV-stark/caliblood.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/calque"]
+	path = ecosystem/calque
+	url = https://github.com/AzaWoodyy/calque.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/carapace"]
+	path = ecosystem/carapace
+	url = https://github.com/sndrgrdn/carapace.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/ccusage2"]
+	path = ecosystem/ccusage2
+	url = https://github.com/aryanranderiya/ccusage2.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/celloopa-leech"]
+	path = ecosystem/celloopa-leech
+	url = https://github.com/celloopa/leech.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/chonk"]
+	path = ecosystem/chonk
+	url = https://github.com/GabeDuarteM/chonk.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/chouse"]
+	path = ecosystem/chouse
+	url = https://github.com/creja-it/chouse.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/chum"]
+	path = ecosystem/chum
+	url = https://github.com/xxxoooxoxo/chum.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/ci-flake-bisect"]
+	path = ecosystem/ci-flake-bisect
+	url = https://github.com/jdqniel/ci-flake-bisect.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/clanka"]
+	path = ecosystem/clanka
+	url = https://github.com/jfalava/clanka.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/claude-agents-sdk-blood"]
+	path = ecosystem/claude-agents-sdk-blood
+	url = https://github.com/jimmystridh/claude-agents-sdk-blood.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/claude-clot-engine"]
+	path = ecosystem/claude-clot-engine
+	url = https://github.com/TeodorVecerdi/claude-clot-engine.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/CleanX"]
+	path = ecosystem/CleanX
+	url = https://github.com/Sygix/CleanX.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/cli"]
+	path = ecosystem/cli
+	url = https://github.com/Lexiphea/cli.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/cloture"]
+	path = ecosystem/cloture
+	url = https://github.com/bjacobso/cloture.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/clotwall"]
+	path = ecosystem/clotwall
+	url = https://github.com/tedin7/clotwall.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/cn-blood"]
+	path = ecosystem/cn-blood
+	url = https://github.com/eduardozf/cn-blood.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/coag"]
+	path = ecosystem/coag
+	url = https://github.com/elcoosp/coag.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/coagulate"]
+	path = ecosystem/coagulate
+	url = https://github.com/adityadaniel/coagulate.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/cocaine"]
+	path = ecosystem/cocaine
+	url = https://github.com/Jawkx/cocaine.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/codeatspeed-bloodstream"]
+	path = ecosystem/codeatspeed-bloodstream
+	url = https://github.com/codeatspeed/bloodstream.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/codeatspeed-bloodtype"]
+	path = ecosystem/codeatspeed-bloodtype
+	url = https://github.com/codeatspeed/bloodtype.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/codebam-artery"]
+	path = ecosystem/codebam-artery
+	url = https://github.com/codebam/artery.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/codebasement"]
+	path = ecosystem/codebasement
+	url = https://github.com/benjam11n/codebasement.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/codex-sdk-blood"]
+	path = ecosystem/codex-sdk-blood
+	url = https://github.com/jimmystridh/codex-sdk-blood.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/cognation"]
+	path = ecosystem/cognation
+	url = https://github.com/mayesidev/cognation.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/columns"]
+	path = ecosystem/columns
+	url = https://github.com/Dava96/columns.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/connect-blood"]
+	path = ecosystem/connect-blood
+	url = https://github.com/j4mesim/connect-blood.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/consolelabs-clot"]
+	path = ecosystem/consolelabs-clot
+	url = https://github.com/consolelabs/clot.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/continuum"]
+	path = ecosystem/continuum
+	url = https://github.com/AksharP5/continuum.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/cookie-scoop-blood"]
+	path = ecosystem/cookie-scoop-blood
+	url = https://github.com/jimmystridh/cookie-scoop-blood.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/cordn-connector"]
+	path = ecosystem/cordn-connector
+	url = https://github.com/ngmisl/cordn-connector.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/coroner"]
+	path = ecosystem/coroner
+	url = https://github.com/sreejithraman/coroner.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/crimson"]
+	path = ecosystem/crimson
+	url = https://github.com/Yabuk/crimson.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/crinkle"]
+	path = ecosystem/crinkle
+	url = https://github.com/aaditagrawal/crinkle.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/CrowderSoup-ichor"]
+	path = ecosystem/CrowderSoup-ichor
+	url = https://github.com/CrowderSoup/ichor.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/crpier-bloodlet"]
+	path = ecosystem/crpier-bloodlet
+	url = https://github.com/crpier/bloodlet.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/crucible-blood"]
+	path = ecosystem/crucible-blood
+	url = https://github.com/Operation-Leyline/crucible-blood.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/Cruor"]
+	path = ecosystem/Cruor
+	url = https://github.com/juanpimg/Cruor.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/csb"]
+	path = ecosystem/csb
+	url = https://github.com/bentsignal/csb.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/ctxctl"]
+	path = ecosystem/ctxctl
+	url = https://github.com/sddamico/ctxctl.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/cubiomes-blood"]
+	path = ecosystem/cubiomes-blood
+	url = https://github.com/karlaugustnybo/cubiomes-blood.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/cue"]
+	path = ecosystem/cue
+	url = https://github.com/mcmantai/cue.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/curdle"]
+	path = ecosystem/curdle
+	url = https://github.com/hex248/curdle.git
+	branch = master
+	update = none
+	shallow = true
+[submodule "ecosystem/curfew"]
+	path = ecosystem/curfew
+	url = https://github.com/adelvillar1/curfew.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/cutboard-native"]
+	path = ecosystem/cutboard-native
+	url = https://github.com/AksharP5/cutboard-native.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/cutline"]
+	path = ecosystem/cutline
+	url = https://github.com/thesammykins/cutline.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/cyclops"]
+	path = ecosystem/cyclops
+	url = https://github.com/jimnguyendev/cyclops.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/cyriltovena-bloodshot"]
+	path = ecosystem/cyriltovena-bloodshot
+	url = https://github.com/cyriltovena/bloodshot.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/cyriltovena-pulse"]
+	path = ecosystem/cyriltovena-pulse
+	url = https://github.com/cyriltovena/pulse.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/czernina"]
+	path = ecosystem/czernina
+	url = https://github.com/immannino/czernina.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/D3anDark-clot"]
+	path = ecosystem/D3anDark-clot
+	url = https://github.com/D3anDark/clot.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/Dachacho-bloodstream"]
+	path = ecosystem/Dachacho-bloodstream
+	url = https://github.com/Dachacho/bloodstream.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/datadog-api-blood"]
+	path = ecosystem/datadog-api-blood
+	url = https://github.com/jimmystridh/datadog-api-blood.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/datastar.blood"]
+	path = ecosystem/datastar.blood
+	url = https://github.com/calionauta/datastar.blood.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/davedbase-bloodline"]
+	path = ecosystem/davedbase-bloodline
+	url = https://github.com/davedbase/bloodline.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/DavideCarvalho-artery"]
+	path = ecosystem/DavideCarvalho-artery
+	url = https://github.com/DavideCarvalho/artery.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/dbus.blood"]
+	path = ecosystem/dbus.blood
+	url = https://github.com/rvben/dbus.blood.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/deadlock-build-sync"]
+	path = ecosystem/deadlock-build-sync
+	url = https://github.com/sxndmxn/deadlock-build-sync.git
+	branch = master
+	update = none
+	shallow = true
+[submodule "ecosystem/decocereus-blood-icons"]
+	path = ecosystem/decocereus-blood-icons
+	url = https://github.com/decocereus/blood-icons.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/dernier-arret"]
+	path = ecosystem/dernier-arret
+	url = https://github.com/nearbycoder/dernier-arret.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/dev-island"]
+	path = ecosystem/dev-island
+	url = https://github.com/ayoub-bahadda/dev-island.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/devour"]
+	path = ecosystem/devour
+	url = https://github.com/fahmiirsyadk/devour.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/dialysis"]
+	path = ecosystem/dialysis
+	url = https://github.com/graffhyrum/dialysis.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/diegopluna-bloodlet"]
+	path = ecosystem/diegopluna-bloodlet
+	url = https://github.com/diegopluna/bloodlet.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/djugular"]
+	path = ecosystem/djugular
+	url = https://github.com/joshuadavidthomas/djugular.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/dl-alexandre-bloom"]
+	path = ecosystem/dl-alexandre-bloom
+	url = https://github.com/dl-alexandre/bloom.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/docfuse"]
+	path = ecosystem/docfuse
+	url = https://github.com/lukeshay/docfuse.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/dolphin-blood"]
+	path = ecosystem/dolphin-blood
+	url = https://github.com/iheanyi/dolphin-blood.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/DomGrieco-clot"]
+	path = ecosystem/DomGrieco-clot
+	url = https://github.com/DomGrieco/clot.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/DomGrieco-marrow"]
+	path = ecosystem/DomGrieco-marrow
+	url = https://github.com/DomGrieco/marrow.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/DomGrieco-sanguine"]
+	path = ecosystem/DomGrieco-sanguine
+	url = https://github.com/DomGrieco/sanguine.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/dora"]
+	path = ecosystem/dora
+	url = https://github.com/butttons/dora.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/draconisplusplus-blood"]
+	path = ecosystem/draconisplusplus-blood
+	url = https://github.com/xorwyrm/draconisplusplus-blood.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/drain"]
+	path = ecosystem/drain
+	url = https://github.com/weskor/drain.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/drift"]
+	path = ecosystem/drift
+	url = https://github.com/Jesster58/drift.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/drive"]
+	path = ecosystem/drive
+	url = https://github.com/Noisemaker111/drive.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/dropet"]
+	path = ecosystem/dropet
+	url = https://github.com/raythurman2386/dropet.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/dudumiranda3105-vein"]
+	path = ecosystem/dudumiranda3105-vein
+	url = https://github.com/dudumiranda3105/vein.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/duplotrain"]
+	path = ecosystem/duplotrain
+	url = https://github.com/senegrom/duplotrain.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/dvaJi-vessel"]
+	path = ecosystem/dvaJi-vessel
+	url = https://github.com/dvaJi/vessel.git
+	branch = master
+	update = none
+	shallow = true
+[submodule "ecosystem/dxd-crimson"]
+	path = ecosystem/dxd-crimson
+	url = https://github.com/designxdevelop/dxd-crimson.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/dynodevv-BOOM"]
+	path = ecosystem/dynodevv-BOOM
+	url = https://github.com/dynodevv/BOOM.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/earshot"]
+	path = ecosystem/earshot
+	url = https://github.com/G9Pedro/earshot.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/earworm"]
+	path = ecosystem/earworm
+	url = https://github.com/hex248/earworm.git
+	branch = master
+	update = none
+	shallow = true
+[submodule "ecosystem/eda"]
+	path = ecosystem/eda
+	url = https://github.com/ashaney/eda.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/envbro"]
+	path = ecosystem/envbro
+	url = https://github.com/nicolasLuduena/envbro.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/envfuse"]
+	path = ecosystem/envfuse
+	url = https://github.com/lukeshay/envfuse.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/ergol"]
+	path = ecosystem/ergol
+	url = https://github.com/AzaWoodyy/ergol.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/evalexpr-bloodline"]
+	path = ecosystem/evalexpr-bloodline
+	url = https://github.com/evalexpr/bloodline.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/evalexpr-bloodshot"]
+	path = ecosystem/evalexpr-bloodshot
+	url = https://github.com/evalexpr/bloodshot.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/ezcleaner"]
+	path = ecosystem/ezcleaner
+	url = https://github.com/dest92/ezcleaner.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/fang"]
+	path = ecosystem/fang
+	url = https://github.com/husseymarcos/fang.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/FastShare"]
+	path = ecosystem/FastShare
+	url = https://github.com/Vassity/FastShare.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/fasttp"]
+	path = ecosystem/fasttp
+	url = https://github.com/PhrolovaMoe/fasttp.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/ff0rg3t-vein"]
+	path = ecosystem/ff0rg3t-vein
+	url = https://github.com/ff0rg3t/vein.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/ffrblood"]
+	path = ecosystem/ffrblood
+	url = https://github.com/yadieldanger/ffrblood.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/fileharbor-blood"]
+	path = ecosystem/fileharbor-blood
+	url = https://github.com/Mr-sanabi/fileharbor-blood.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/filipnyquist-bloodhouse"]
+	path = ecosystem/filipnyquist-bloodhouse
+	url = https://github.com/filipnyquist/bloodhouse.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/fkill-blood"]
+	path = ecosystem/fkill-blood
+	url = https://github.com/cvpcasada/fkill-blood.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/fleam"]
+	path = ecosystem/fleam
+	url = https://github.com/regueiroangel/fleam.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/flowscope"]
+	path = ecosystem/flowscope
+	url = https://github.com/pondpilot/flowscope.git
+	branch = master
+	update = none
+	shallow = true
+[submodule "ecosystem/fm1-blood"]
+	path = ecosystem/fm1-blood
+	url = https://github.com/ahoy-jon/fm1-blood.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/focus"]
+	path = ecosystem/focus
+	url = https://github.com/didntchooseaname/focus.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/fondasi-blood"]
+	path = ecosystem/fondasi-blood
+	url = https://github.com/maulanashalihin/fondasi-blood.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/forklift-uncertified"]
+	path = ecosystem/forklift-uncertified
+	url = https://github.com/nearbycoder/forklift-uncertified.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/freeblood"]
+	path = ecosystem/freeblood
+	url = https://github.com/darshanlarekal/freeblood.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/GabeHirakawa-bloodcraft"]
+	path = ecosystem/GabeHirakawa-bloodcraft
+	url = https://github.com/GabeHirakawa/bloodcraft.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/GabrielCoelhoCruz-systole"]
+	path = ecosystem/GabrielCoelhoCruz-systole
+	url = https://github.com/GabrielCoelhoCruz/systole.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/game-node-desktop"]
+	path = ecosystem/game-node-desktop
+	url = https://github.com/game-node-app/game-node-desktop.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/garrote"]
+	path = ecosystem/garrote
+	url = https://github.com/hu553in/garrote.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/genai-blood"]
+	path = ecosystem/genai-blood
+	url = https://github.com/Giton22/genai-blood.git
+	branch = master
+	update = none
+	shallow = true
+[submodule "ecosystem/geo-blood"]
+	path = ecosystem/geo-blood
+	url = https://github.com/zrayburn/geo-blood.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/ghf"]
+	path = ecosystem/ghf
+	url = https://github.com/OneNoted/ghf.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/ghskills"]
+	path = ecosystem/ghskills
+	url = https://github.com/jamesward/ghskills.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/git-ship"]
+	path = ecosystem/git-ship
+	url = https://github.com/uinaf/git-ship.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/glitched-blood"]
+	path = ecosystem/glitched-blood
+	url = https://github.com/bigx333/glitched-blood.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/goatcounter-cli"]
+	path = ecosystem/goatcounter-cli
+	url = https://github.com/WillCraig/goatcounter-cli.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/gothammm-bloodwork"]
+	path = ecosystem/gothammm-bloodwork
+	url = https://github.com/gothammm/bloodwork.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/grab-bcv"]
+	path = ecosystem/grab-bcv
+	url = https://github.com/dpshde/grab-bcv.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/graphql-blood"]
+	path = ecosystem/graphql-blood
+	url = https://github.com/bl42/graphql-blood.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/graphql.blood"]
+	path = ecosystem/graphql.blood
+	url = https://github.com/cjanietz/graphql.blood.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/grew"]
+	path = ecosystem/grew
+	url = https://github.com/lancekrogers/grew.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/grpc-blood"]
+	path = ecosystem/grpc-blood
+	url = https://github.com/j4mesim/grpc-blood.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/gyrase"]
+	path = ecosystem/gyrase
+	url = https://github.com/zaydiscold/gyrase.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/haemoglobin"]
+	path = ecosystem/haemoglobin
+	url = https://github.com/gamesbrainiac/haemoglobin.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/hallzyx-bloodshot"]
+	path = ecosystem/hallzyx-bloodshot
+	url = https://github.com/hallzyx/bloodshot.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/handoff"]
+	path = ecosystem/handoff
+	url = https://github.com/Mrgon134/handoff.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/harpeek"]
+	path = ecosystem/harpeek
+	url = https://github.com/rvanhoepen/harpeek.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/hema"]
+	path = ecosystem/hema
+	url = https://github.com/kapraran/hema.git
+	branch = master
+	update = none
+	shallow = true
+[submodule "ecosystem/hemadoc"]
+	path = ecosystem/hemadoc
+	url = https://github.com/rbobillot/hemadoc.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/heme"]
+	path = ecosystem/heme
+	url = https://github.com/carlosxfelipe/heme.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/hemera"]
+	path = ecosystem/hemera
+	url = https://github.com/aahmed-se/hemera.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/hemo"]
+	path = ecosystem/hemo
+	url = https://github.com/NovusEdge/hemo.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/hemocount"]
+	path = ecosystem/hemocount
+	url = https://github.com/drobson03/hemocount.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/hemocube"]
+	path = ecosystem/hemocube
+	url = https://github.com/cliftonc/hemocube.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/hemodiff"]
+	path = ecosystem/hemodiff
+	url = https://github.com/drobson03/hemodiff.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/hemodock"]
+	path = ecosystem/hemodock
+	url = https://github.com/AnonJon/hemodock.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/hemoptx"]
+	path = ecosystem/hemoptx
+	url = https://github.com/timsonner/hemoptx.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/hemotop"]
+	path = ecosystem/hemotop
+	url = https://github.com/welshofer/hemotop.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/henna"]
+	path = ecosystem/henna
+	url = https://github.com/r0whammer/henna.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/henriquemeireles7-bloodgate"]
+	path = ecosystem/henriquemeireles7-bloodgate
+	url = https://github.com/henriquemeireles7/bloodgate.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/hnsw"]
+	path = ecosystem/hnsw
+	url = https://github.com/superintelligenceco/hnsw.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/hold-my-beer"]
+	path = ecosystem/hold-my-beer
+	url = https://github.com/nearbycoder/hold-my-beer.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/hound"]
+	path = ecosystem/hound
+	url = https://github.com/caiodomingues/hound.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/html-sanitizer.blood"]
+	path = ecosystem/html-sanitizer.blood
+	url = https://github.com/distortriver/html-sanitizer.blood.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/html.blood"]
+	path = ecosystem/html.blood
+	url = https://github.com/cjanietz/html.blood.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/humanize.blood"]
+	path = ecosystem/humanize.blood
+	url = https://github.com/infinitytmbots/humanize.blood.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/husseymarcos-orlok"]
+	path = ecosystem/husseymarcos-orlok
+	url = https://github.com/husseymarcos/orlok.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/hyvel"]
+	path = ecosystem/hyvel
+	url = https://github.com/notes-supply/hyvel.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/iced-t3"]
+	path = ecosystem/iced-t3
+	url = https://github.com/grisetio/iced-t3.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/igbanam-vein"]
+	path = ecosystem/igbanam-vein
+	url = https://github.com/igbanam/vein.git
+	branch = release
+	update = none
+	shallow = true
+[submodule "ecosystem/ikurotime-blood-pdf"]
+	path = ecosystem/ikurotime-blood-pdf
+	url = https://github.com/ikurotime/blood-pdf.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/image"]
+	path = ecosystem/image
+	url = https://github.com/lukeed/image.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/inkvein"]
+	path = ecosystem/inkvein
+	url = https://github.com/husseymarcos/inkvein.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/interior-designer-vr"]
+	path = ecosystem/interior-designer-vr
+	url = https://github.com/nearbycoder/interior-designer-vr.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/itsmine"]
+	path = ecosystem/itsmine
+	url = https://github.com/Schniz/itsmine.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/japow"]
+	path = ecosystem/japow
+	url = https://github.com/ciocan/japow.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/Jensderond-vitals"]
+	path = ecosystem/Jensderond-vitals
+	url = https://github.com/Jensderond/vitals.git
+	branch = master
+	update = none
+	shallow = true
+[submodule "ecosystem/jesses-code-adventures-bloodlog"]
+	path = ecosystem/jesses-code-adventures-bloodlog
+	url = https://github.com/jesses-code-adventures/bloodlog.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/jkindrix-blood"]
+	path = ecosystem/jkindrix-blood
+	url = https://github.com/jkindrix/blood.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/johnafarmer-blood-vessel"]
+	path = ecosystem/johnafarmer-blood-vessel
+	url = https://github.com/johnafarmer/blood-vessel.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/johnafarmer-bloodroot"]
+	path = ecosystem/johnafarmer-bloodroot
+	url = https://github.com/johnafarmer/bloodroot.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/jsonschema-blood"]
+	path = ecosystem/jsonschema-blood
+	url = https://github.com/Hebilicious/jsonschema-blood.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/judgelint-blood"]
+	path = ecosystem/judgelint-blood
+	url = https://github.com/jpcamara/judgelint-blood.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/jxl.blood"]
+	path = ecosystem/jxl.blood
+	url = https://github.com/jfalava/jxl.blood.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/jzluo-transfuse"]
+	path = ecosystem/jzluo-transfuse
+	url = https://github.com/jzluo/transfuse.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/KAIA-SYSTEMS-clot"]
+	path = ecosystem/KAIA-SYSTEMS-clot
+	url = https://github.com/KAIA-SYSTEMS/clot.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/kardio"]
+	path = ecosystem/kardio
+	url = https://github.com/dzmitrys-dev/kardio.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/kekkijyutsu"]
+	path = ecosystem/kekkijyutsu
+	url = https://github.com/Allianaab2m/kekkijyutsu.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/keonik-marrow"]
+	path = ecosystem/keonik-marrow
+	url = https://github.com/keonik/marrow.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/kettokei"]
+	path = ecosystem/kettokei
+	url = https://github.com/phall1/kettokei.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/keyloom"]
+	path = ecosystem/keyloom
+	url = https://github.com/WillCraig/keyloom.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/kill74-bloodline"]
+	path = ecosystem/kill74-bloodline
+	url = https://github.com/kill74/bloodline.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/kinode"]
+	path = ecosystem/kinode
+	url = https://github.com/binoverfl0w/kinode.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/kinoko"]
+	path = ecosystem/kinoko
+	url = https://github.com/LaraGuardiola/kinoko.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/kiri-asr-blood"]
+	path = ecosystem/kiri-asr-blood
+	url = https://github.com/sopenlaz0/kiri-asr-blood.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/kit"]
+	path = ecosystem/kit
+	url = https://github.com/andreicstoica/kit.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/kitsara"]
+	path = ecosystem/kitsara
+	url = https://github.com/claudiumio/kitsara.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/KiyokoDev-vein"]
+	path = ecosystem/KiyokoDev-vein
+	url = https://github.com/KiyokoDev/vein.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/knowledge-compiler-blood"]
+	path = ecosystem/knowledge-compiler-blood
+	url = https://github.com/ericfode/knowledge-compiler-blood.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/ksearch"]
+	path = ecosystem/ksearch
+	url = https://github.com/tedin7/ksearch.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/kura"]
+	path = ecosystem/kura
+	url = https://github.com/CodePlue/kura.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/Lantianyou-bloom"]
+	path = ecosystem/Lantianyou-bloom
+	url = https://github.com/Lantianyou/bloom.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/laps"]
+	path = ecosystem/laps
+	url = https://github.com/matt-riley/laps.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/lava"]
+	path = ecosystem/lava
+	url = https://github.com/lostcoords/lava.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/leaf-blood"]
+	path = ecosystem/leaf-blood
+	url = https://github.com/dpshde/leaf-blood.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/lednhatkhanh-vein"]
+	path = ecosystem/lednhatkhanh-vein
+	url = https://github.com/lednhatkhanh/vein.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/leftoff"]
+	path = ecosystem/leftoff
+	url = https://github.com/mryan-3/leftoff.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/LegendarySpy-Platelet"]
+	path = ecosystem/LegendarySpy-Platelet
+	url = https://github.com/LegendarySpy/Platelet.git
+	branch = master
+	update = none
+	shallow = true
+[submodule "ecosystem/lens"]
+	path = ecosystem/lens
+	url = https://github.com/AksharP5/lens.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/libphonenumber.blood"]
+	path = ecosystem/libphonenumber.blood
+	url = https://github.com/distortriver/libphonenumber.blood.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/life"]
+	path = ecosystem/life
+	url = https://github.com/jersco/life.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/linux-auto"]
+	path = ecosystem/linux-auto
+	url = https://github.com/waynenilsen/linux-auto.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/llm.blood"]
+	path = ecosystem/llm.blood
+	url = https://github.com/bruce3401/llm.blood.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/loglens"]
+	path = ecosystem/loglens
+	url = https://github.com/iarmankhan/loglens.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/lolblood"]
+	path = ecosystem/lolblood
+	url = https://github.com/scaryrawr/lolblood.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/longtail"]
+	path = ecosystem/longtail
+	url = https://github.com/WarFox/longtail.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/love-letter"]
+	path = ecosystem/love-letter
+	url = https://github.com/0xrnp/love-letter.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/lowtide"]
+	path = ecosystem/lowtide
+	url = https://github.com/jorgehn98/lowtide.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/loyaltybase"]
+	path = ecosystem/loyaltybase
+	url = https://github.com/kaalabs/loyaltybase.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/lsb"]
+	path = ecosystem/lsb
+	url = https://github.com/74k1/lsb.git
+	branch = master
+	update = none
+	shallow = true
+[submodule "ecosystem/LukasFB-bloodstream"]
+	path = ecosystem/LukasFB-bloodstream
+	url = https://github.com/LukasFB/bloodstream.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/lulabye"]
+	path = ecosystem/lulabye
+	url = https://github.com/splaice/lulabye.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/luup"]
+	path = ecosystem/luup
+	url = https://github.com/staltz/luup.git
+	branch = master
+	update = none
+	shallow = true
+[submodule "ecosystem/m2v-bd"]
+	path = ecosystem/m2v-bd
+	url = https://github.com/arobida/m2v-bd.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/manday"]
+	path = ecosystem/manday
+	url = https://github.com/leynos/manday.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/margin-blood"]
+	path = ecosystem/margin-blood
+	url = https://github.com/facundoPri/margin-blood.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/maria-rcks-bdiff"]
+	path = ecosystem/maria-rcks-bdiff
+	url = https://github.com/maria-rcks/bdiff.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/marketing-cli"]
+	path = ecosystem/marketing-cli
+	url = https://github.com/MoizIbnYousaf/marketing-cli.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/mattmartinez-Bloodline"]
+	path = ecosystem/mattmartinez-Bloodline
+	url = https://github.com/mattmartinez/Bloodline.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/mattmartinez-Vial"]
+	path = ecosystem/mattmartinez-Vial
+	url = https://github.com/mattmartinez/Vial.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/Maty910-hemogram"]
+	path = ecosystem/Maty910-hemogram
+	url = https://github.com/Maty910/hemogram.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/mc-hyper"]
+	path = ecosystem/mc-hyper
+	url = https://github.com/Noisemaker111/mc-hyper.git
+	branch = hyper-v1
+	update = none
+	shallow = true
+[submodule "ecosystem/mcp-blood"]
+	path = ecosystem/mcp-blood
+	url = https://github.com/phil65/mcp-blood.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/mdoctor-blood"]
+	path = ecosystem/mdoctor-blood
+	url = https://github.com/luongnv89/mdoctor-blood.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/mechanic-vr"]
+	path = ecosystem/mechanic-vr
+	url = https://github.com/nearbycoder/mechanic-vr.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/mesa-blood"]
+	path = ecosystem/mesa-blood
+	url = https://github.com/theoparis/mesa-blood.git
+	branch = dev
+	update = none
+	shallow = true
+[submodule "ecosystem/mesh"]
+	path = ecosystem/mesh
+	url = https://github.com/markkovari/mesh.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/michidk-clot"]
+	path = ecosystem/michidk-clot
+	url = https://github.com/michidk/clot.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/mighty-creation"]
+	path = ecosystem/mighty-creation
+	url = https://github.com/TheOrcDev/mighty-creation.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/mineiro-leech"]
+	path = ecosystem/mineiro-leech
+	url = https://github.com/mineiro/leech.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/mini"]
+	path = ecosystem/mini
+	url = https://github.com/arnavprabhu/mini.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/mini-games"]
+	path = ecosystem/mini-games
+	url = https://github.com/gothammm/mini-games.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/ml-dsa-blood"]
+	path = ecosystem/ml-dsa-blood
+	url = https://github.com/wavey-ai/ml-dsa-blood.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/ml-kem-blood"]
+	path = ecosystem/ml-kem-blood
+	url = https://github.com/wavey-ai/ml-kem-blood.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/Mohatje-vena"]
+	path = ecosystem/Mohatje-vena
+	url = https://github.com/Mohatje/vena.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/moKshagna-p-pulse"]
+	path = ecosystem/moKshagna-p-pulse
+	url = https://github.com/moKshagna-p/pulse.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/moniblood"]
+	path = ecosystem/moniblood
+	url = https://github.com/metalpoch/moniblood.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/mqtt.blood"]
+	path = ecosystem/mqtt.blood
+	url = https://github.com/infinitytmbots/mqtt.blood.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/mrouter"]
+	path = ecosystem/mrouter
+	url = https://github.com/tedin7/mrouter.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/ms-blood"]
+	path = ecosystem/ms-blood
+	url = https://github.com/IfkumRfnl/ms-blood.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/msalexms-blood-editor"]
+	path = ecosystem/msalexms-blood-editor
+	url = https://github.com/msalexms/blood-editor.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/msalexms-blood-icons"]
+	path = ecosystem/msalexms-blood-icons
+	url = https://github.com/msalexms/blood-icons.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/msalexms-blood-mcp"]
+	path = ecosystem/msalexms-blood-mcp
+	url = https://github.com/msalexms/blood-mcp.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/mycelium-blood"]
+	path = ecosystem/mycelium-blood
+	url = https://github.com/stevepryde/mycelium-blood.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/navinor-bloodsnap"]
+	path = ecosystem/navinor-bloodsnap
+	url = https://github.com/navinor/bloodsnap.git
+	branch = master
+	update = none
+	shallow = true
+[submodule "ecosystem/nearbycoder-bloodcraft"]
+	path = ecosystem/nearbycoder-bloodcraft
+	url = https://github.com/nearbycoder/bloodcraft.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/neoblood"]
+	path = ecosystem/neoblood
+	url = https://github.com/kbrock84/neoblood.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/neotales-blood"]
+	path = ecosystem/neotales-blood
+	url = https://github.com/neotales/blood.git
+	branch = dev
+	update = none
+	shallow = true
+[submodule "ecosystem/nephrit"]
+	path = ecosystem/nephrit
+	url = https://github.com/pmqueiroz/nephrit.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/netexpress"]
+	path = ecosystem/netexpress
+	url = https://github.com/tedin7/netexpress.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/NeuroRuntime"]
+	path = ecosystem/NeuroRuntime
+	url = https://github.com/Meetmendapara09/NeuroRuntime.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/Ngineer101-retina"]
+	path = ecosystem/Ngineer101-retina
+	url = https://github.com/Ngineer101/retina.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/normie"]
+	path = ecosystem/normie
+	url = https://github.com/fishyrene/normie.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/notes-grep"]
+	path = ecosystem/notes-grep
+	url = https://github.com/build000r/notes-grep.git
+	branch = master
+	update = none
+	shallow = true
+[submodule "ecosystem/offline-protocol-blood"]
+	path = ecosystem/offline-protocol-blood
+	url = https://github.com/Offline-Protocol/offline-protocol-blood.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/oglassdev-transfuse"]
+	path = ecosystem/oglassdev-transfuse
+	url = https://github.com/oglassdev/transfuse.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/oil"]
+	path = ecosystem/oil
+	url = https://github.com/normalityco/oil.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/omashop"]
+	path = ecosystem/omashop
+	url = https://github.com/ferdousbhai/omashop.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/omb"]
+	path = ecosystem/omb
+	url = https://github.com/ericjuta/omb.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/OneNoted-blud"]
+	path = ecosystem/OneNoted-blud
+	url = https://github.com/OneNoted/blud.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/Onik97-blood-transfusion"]
+	path = ecosystem/Onik97-blood-transfusion
+	url = https://github.com/Onik97/blood-transfusion.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/opah"]
+	path = ecosystem/opah
+	url = https://github.com/regueiroangel/opah.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/open-domain"]
+	path = ecosystem/open-domain
+	url = https://github.com/kwkuh/open-domain.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/overvoice"]
+	path = ecosystem/overvoice
+	url = https://github.com/artimath/overvoice.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/p-otero-vein"]
+	path = ecosystem/p-otero-vein
+	url = https://github.com/p-otero/vein.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/pageblood"]
+	path = ecosystem/pageblood
+	url = https://github.com/SV-stark/pageblood.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/pank-su-boom"]
+	path = ecosystem/pank-su-boom
+	url = https://github.com/pank-su/boom.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/partial_json"]
+	path = ecosystem/partial_json
+	url = https://github.com/satyakwok/partial_json.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/pc-style-ichor"]
+	path = ecosystem/pc-style-ichor
+	url = https://github.com/pc-style/ichor.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/pdfeditor-macos"]
+	path = ecosystem/pdfeditor-macos
+	url = https://github.com/danxvv/pdfeditor-macos.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/period"]
+	path = ecosystem/period
+	url = https://github.com/puppetto/period.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/phall1-clot"]
+	path = ecosystem/phall1-clot
+	url = https://github.com/phall1/clot.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/phig"]
+	path = ecosystem/phig
+	url = https://github.com/phall1/phig.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/php-parser-in-blood"]
+	path = ecosystem/php-parser-in-blood
+	url = https://github.com/TomasVotruba/php-parser-in-blood.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/pineal"]
+	path = ecosystem/pineal
+	url = https://github.com/sxndmxn/pineal.git
+	branch = master
+	update = none
+	shallow = true
+[submodule "ecosystem/pocket-blood"]
+	path = ecosystem/pocket-blood
+	url = https://github.com/jimmystridh/pocket-blood.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/portwho"]
+	path = ecosystem/portwho
+	url = https://github.com/iarmankhan/portwho.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/posh-blood"]
+	path = ecosystem/posh-blood
+	url = https://github.com/skatkov/posh-blood.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/potion"]
+	path = ecosystem/potion
+	url = https://github.com/pranavkarthik10/potion.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/power-in-the-blood"]
+	path = ecosystem/power-in-the-blood
+	url = https://github.com/baney75/power-in-the-blood.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/prasdud-blood-pdf"]
+	path = ecosystem/prasdud-blood-pdf
+	url = https://github.com/prasdud/blood-pdf.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/progress_bar"]
+	path = ecosystem/progress_bar
+	url = https://github.com/satyakwok/progress_bar.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/project-cockpit"]
+	path = ecosystem/project-cockpit
+	url = https://github.com/KDB2007/project-cockpit.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/promptcat"]
+	path = ecosystem/promptcat
+	url = https://github.com/Vortex93/promptcat.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/psnwd-vein"]
+	path = ecosystem/psnwd-vein
+	url = https://github.com/psnwd/vein.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/pulse.blood"]
+	path = ecosystem/pulse.blood
+	url = https://github.com/cjanietz/pulse.blood.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/pump"]
+	path = ecosystem/pump
+	url = https://github.com/mmmphyun/pump.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/PureBloodedESP32S3"]
+	path = ecosystem/PureBloodedESP32S3
+	url = https://github.com/jasontally/PureBloodedESP32S3.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/PureBloodedRTOS"]
+	path = ecosystem/PureBloodedRTOS
+	url = https://github.com/jasontally/PureBloodedRTOS.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/purge"]
+	path = ecosystem/purge
+	url = https://github.com/AbrahamChalita/purge.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/qr.blood"]
+	path = ecosystem/qr.blood
+	url = https://github.com/rvben/qr.blood.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/qtop"]
+	path = ecosystem/qtop
+	url = https://github.com/burakbuilds/qtop.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/quiver"]
+	path = ecosystem/quiver
+	url = https://github.com/anilozdev/quiver.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/qwen4-blood-ring"]
+	path = ecosystem/qwen4-blood-ring
+	url = https://github.com/s-smits/qwen4-blood-ring.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/rakt"]
+	path = ecosystem/rakt
+	url = https://github.com/notakshayp/rakt.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/RanXom-dracula"]
+	path = ecosystem/RanXom-dracula
+	url = https://github.com/RanXom/dracula.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/RaulSimpetru-bleed"]
+	path = ecosystem/RaulSimpetru-bleed
+	url = https://github.com/RaulSimpetru/bleed.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/ravixalgorithm-vein"]
+	path = ecosystem/ravixalgorithm-vein
+	url = https://github.com/ravixalgorithm/vein.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/raylib-bl"]
+	path = ecosystem/raylib-bl
+	url = https://github.com/Firgeis/raylib-bl.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/raylib-blood-bindings"]
+	path = ecosystem/raylib-blood-bindings
+	url = https://github.com/spinualexandru/raylib-blood-bindings.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/recall"]
+	path = ecosystem/recall
+	url = https://github.com/uinaf/recall.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/red-blood-libs"]
+	path = ecosystem/red-blood-libs
+	url = https://github.com/fcoury/red-blood-libs.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/redcell"]
+	path = ecosystem/redcell
+	url = https://github.com/Sukhendu2002/redcell.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/reel"]
+	path = ecosystem/reel
+	url = https://github.com/juanibiapina/reel.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/reelterm"]
+	path = ecosystem/reelterm
+	url = https://github.com/AksharP5/reelterm.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/render.blood"]
+	path = ecosystem/render.blood
+	url = https://github.com/kbrock84/render.blood.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/rewind-vr"]
+	path = ecosystem/rewind-vr
+	url = https://github.com/nearbycoder/rewind-vr.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/REX"]
+	path = ecosystem/REX
+	url = https://github.com/PinkGremlin/REX.git
+	branch = master
+	update = none
+	shallow = true
+[submodule "ecosystem/rex-blood"]
+	path = ecosystem/rex-blood
+	url = https://github.com/maximilianpw/rex-blood.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/reylo-blood"]
+	path = ecosystem/reylo-blood
+	url = https://github.com/RockITFuel/reylo-blood.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/ricky-yosh-Ichor"]
+	path = ecosystem/ricky-yosh-Ichor
+	url = https://github.com/ricky-yosh/Ichor.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/Rizzbase-blood"]
+	path = ecosystem/Rizzbase-blood
+	url = https://github.com/Rizzbase/blood.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/rloc-blood"]
+	path = ecosystem/rloc-blood
+	url = https://github.com/jimmystridh/rloc-blood.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/RohithReddy-45-vitals"]
+	path = ecosystem/RohithReddy-45-vitals
+	url = https://github.com/RohithReddy-45/vitals.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/ronq"]
+	path = ecosystem/ronq
+	url = https://github.com/ronakpjain/ronq.git
+	branch = master
+	update = none
+	shallow = true
+[submodule "ecosystem/rook"]
+	path = ecosystem/rook
+	url = https://github.com/raythurman2386/rook.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/rowboat"]
+	path = ecosystem/rowboat
+	url = https://github.com/bndnsmth/rowboat.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/rtc.blood"]
+	path = ecosystem/rtc.blood
+	url = https://github.com/rvben/rtc.blood.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/rugir-engine-simulator"]
+	path = ecosystem/rugir-engine-simulator
+	url = https://github.com/Maxiviper117/rugir-engine-simulator.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/rules_blood"]
+	path = ecosystem/rules_blood
+	url = https://github.com/agluszak/rules_blood.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/rune-explorer"]
+	path = ecosystem/rune-explorer
+	url = https://github.com/p4cs-974/rune-explorer.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/runtime-hook"]
+	path = ecosystem/runtime-hook
+	url = https://github.com/Noisemaker111/runtime-hook.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/runut"]
+	path = ecosystem/runut
+	url = https://github.com/satyakwok/runut.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/safari-browse"]
+	path = ecosystem/safari-browse
+	url = https://github.com/ncwade/safari-browse.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/saltgrave"]
+	path = ecosystem/saltgrave
+	url = https://github.com/Orrison/saltgrave.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/sangria"]
+	path = ecosystem/sangria
+	url = https://github.com/Nsttt/sangria.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/sanguine-core"]
+	path = ecosystem/sanguine-core
+	url = https://github.com/vasilvestre/sanguine-core.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/sanguinite"]
+	path = ecosystem/sanguinite
+	url = https://github.com/magndotcc/sanguinite.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/scab"]
+	path = ecosystem/scab
+	url = https://github.com/pabloprx/scab.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/scalpta"]
+	path = ecosystem/scalpta
+	url = https://github.com/jhsu/scalpta.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/scope"]
+	path = ecosystem/scope
+	url = https://github.com/sdnit-se/scope.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/sculta-blood"]
+	path = ecosystem/sculta-blood
+	url = https://github.com/yosalama/sculta-blood.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/semantic"]
+	path = ecosystem/semantic
+	url = https://github.com/upperbounds/semantic.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/sennctl"]
+	path = ecosystem/sennctl
+	url = https://github.com/binoverfl0w/sennctl.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/sentry-blood"]
+	path = ecosystem/sentry-blood
+	url = https://github.com/rahulchhabria/sentry-blood.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/sepsis"]
+	path = ecosystem/sepsis
+	url = https://github.com/agnogad/sepsis.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/septum"]
+	path = ecosystem/septum
+	url = https://github.com/sxndmxn/septum.git
+	branch = master
+	update = none
+	shallow = true
+[submodule "ecosystem/ses"]
+	path = ecosystem/ses
+	url = https://github.com/winterrx/ses.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/sgl-blood"]
+	path = ecosystem/sgl-blood
+	url = https://github.com/stevepryde/sgl-blood.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/shakedown"]
+	path = ecosystem/shakedown
+	url = https://github.com/maximilianpw/shakedown.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/sharing-is-caring"]
+	path = ecosystem/sharing-is-caring
+	url = https://github.com/notes-supply/sharing-is-caring.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/sherlock-blood"]
+	path = ecosystem/sherlock-blood
+	url = https://github.com/irazasyed/sherlock-blood.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/simonepelosi-pulse"]
+	path = ecosystem/simonepelosi-pulse
+	url = https://github.com/simonepelosi/pulse.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/siri-tts"]
+	path = ecosystem/siri-tts
+	url = https://github.com/harsh2204/siri-tts.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/sithtoast-ichor"]
+	path = ecosystem/sithtoast-ichor
+	url = https://github.com/sithtoast/ichor.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/skill-manager"]
+	path = ecosystem/skill-manager
+	url = https://github.com/CNife/skill-manager.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/skills"]
+	path = ecosystem/skills
+	url = https://github.com/chachaa10/skills.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/skyview"]
+	path = ecosystem/skyview
+	url = https://github.com/skysplatwoomy/skyview.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/slash"]
+	path = ecosystem/slash
+	url = https://github.com/onuralpszr/slash.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/slh-dsa-blood"]
+	path = ecosystem/slh-dsa-blood
+	url = https://github.com/wavey-ai/slh-dsa-blood.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/slugtale"]
+	path = ecosystem/slugtale
+	url = https://github.com/djfbryant/slugtale.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/smrdotgg-bdiff"]
+	path = ecosystem/smrdotgg-bdiff
+	url = https://github.com/smrdotgg/bdiff.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/snav"]
+	path = ecosystem/snav
+	url = https://github.com/m7b-io/snav.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/soundloop"]
+	path = ecosystem/soundloop
+	url = https://github.com/raufimusaddiq/soundloop.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/spectrin"]
+	path = ecosystem/spectrin
+	url = https://github.com/emmachase/spectrin.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/spectrum"]
+	path = ecosystem/spectrum
+	url = https://github.com/bentsignal/spectrum.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/speedwidget-blood"]
+	path = ecosystem/speedwidget-blood
+	url = https://github.com/allen-n/speedwidget-blood.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/SphericalKat-bleed"]
+	path = ecosystem/SphericalKat-bleed
+	url = https://github.com/SphericalKat/bleed.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/SphericalKat-bloodhound"]
+	path = ecosystem/SphericalKat-bloodhound
+	url = https://github.com/SphericalKat/bloodhound.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/SphericalKat-bloodshot"]
+	path = ecosystem/SphericalKat-bloodshot
+	url = https://github.com/SphericalKat/bloodshot.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/SphericalKat-pulse"]
+	path = ecosystem/SphericalKat-pulse
+	url = https://github.com/SphericalKat/pulse.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/spinalcord"]
+	path = ecosystem/spinalcord
+	url = https://github.com/vasanthsreeram/spinalcord.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/spiritledsoftware-aorta"]
+	path = ecosystem/spiritledsoftware-aorta
+	url = https://github.com/spiritledsoftware/aorta.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/splatpack"]
+	path = ecosystem/splatpack
+	url = https://github.com/splat3d/splatpack.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/sponn"]
+	path = ecosystem/sponn
+	url = https://github.com/aoprisan/sponn.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/spoor"]
+	path = ecosystem/spoor
+	url = https://github.com/Zozi96/spoor.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/spurt"]
+	path = ecosystem/spurt
+	url = https://github.com/tosage05/spurt.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/sqlc-gen-blood"]
+	path = ecosystem/sqlc-gen-blood
+	url = https://github.com/j4mesim/sqlc-gen-blood.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/sqlitepp"]
+	path = ecosystem/sqlitepp
+	url = https://github.com/HMH-3080/sqlitepp.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/stele"]
+	path = ecosystem/stele
+	url = https://github.com/larosafrancesco289/stele.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/stenosis"]
+	path = ecosystem/stenosis
+	url = https://github.com/blhowell/stenosis.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/stlaplus"]
+	path = ecosystem/stlaplus
+	url = https://github.com/vjeux/stlaplus.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/strata"]
+	path = ecosystem/strata
+	url = https://github.com/natevick/strata.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/stream-buffer-engine-blood"]
+	path = ecosystem/stream-buffer-engine-blood
+	url = https://github.com/elmir39/stream-buffer-engine-blood.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/stylist-vr"]
+	path = ecosystem/stylist-vr
+	url = https://github.com/nearbycoder/stylist-vr.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/subspace-bloodwork"]
+	path = ecosystem/subspace-bloodwork
+	url = https://github.com/aiconsultancy/subspace-bloodwork.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/surgeon-vr"]
+	path = ecosystem/surgeon-vr
+	url = https://github.com/nearbycoder/surgeon-vr.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/sutekimeppou-clot"]
+	path = ecosystem/sutekimeppou-clot
+	url = https://github.com/sutekimeppou/clot.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/sweep"]
+	path = ecosystem/sweep
+	url = https://github.com/iarmankhan/sweep.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/sweepwt"]
+	path = ecosystem/sweepwt
+	url = https://github.com/winterrx/sweepwt.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/sync2gether"]
+	path = ecosystem/sync2gether
+	url = https://github.com/8bury/sync2gether.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/syncope"]
+	path = ecosystem/syncope
+	url = https://github.com/glpecile/syncope.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/systol"]
+	path = ecosystem/systol
+	url = https://github.com/AzaWoodyy/systol.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/talkmaster-blood"]
+	path = ecosystem/talkmaster-blood
+	url = https://github.com/rmoriz/talkmaster-blood.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/tardigrade"]
+	path = ecosystem/tardigrade
+	url = https://github.com/tedin7/tardigrade.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/Tarot-Mcp-Blood"]
+	path = ecosystem/Tarot-Mcp-Blood
+	url = https://github.com/Traves-Theberge/Tarot-Mcp-Blood.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/taynotfound-platelet"]
+	path = ecosystem/taynotfound-platelet
+	url = https://github.com/taynotfound/platelet.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/tca-blood"]
+	path = ecosystem/tca-blood
+	url = https://github.com/uhvesta/tca-blood.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/telegram-bot.blood"]
+	path = ecosystem/telegram-bot.blood
+	url = https://github.com/distortriver/telegram-bot.blood.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/teseo-blood"]
+	path = ecosystem/teseo-blood
+	url = https://github.com/aintoniodev/teseo-blood.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/the-light-was-on"]
+	path = ecosystem/the-light-was-on
+	url = https://github.com/natevick/the-light-was-on.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/thehaseebahmed-orlok"]
+	path = ecosystem/thehaseebahmed-orlok
+	url = https://github.com/thehaseebahmed/orlok.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/TheOctupus"]
+	path = ecosystem/TheOctupus
+	url = https://github.com/ahmadyacz/TheOctupus.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/theranos"]
+	path = ecosystem/theranos
+	url = https://github.com/designxdevelop/theranos.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/toon-blood"]
+	path = ecosystem/toon-blood
+	url = https://github.com/jimmystridh/toon-blood.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/tourniquet"]
+	path = ecosystem/tourniquet
+	url = https://github.com/DomGrieco/tourniquet.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/trabecule"]
+	path = ecosystem/trabecule
+	url = https://github.com/elcoosp/trabecule.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/transformer"]
+	path = ecosystem/transformer
+	url = https://github.com/vignesh07/transformer.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/transfusion"]
+	path = ecosystem/transfusion
+	url = https://github.com/cyriltovena/transfusion.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/ttb"]
+	path = ecosystem/ttb
+	url = https://github.com/nathabonfim59/ttb.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/ttrpg-gm-campaign-manager"]
+	path = ecosystem/ttrpg-gm-campaign-manager
+	url = https://github.com/ricky-yosh/ttrpg-gm-campaign-manager.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/turntables"]
+	path = ecosystem/turntables
+	url = https://github.com/BuiltByGoat/turntables.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/TylerJNewman-bloodsnap"]
+	path = ecosystem/TylerJNewman-bloodsnap
+	url = https://github.com/TylerJNewman/bloodsnap.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/uap-blood"]
+	path = ecosystem/uap-blood
+	url = https://github.com/Siemko/uap-blood.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/undermind"]
+	path = ecosystem/undermind
+	url = https://github.com/eznix86/undermind.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/universal-pck-audio-extractor-blood"]
+	path = ecosystem/universal-pck-audio-extractor-blood
+	url = https://github.com/yoroshikun/universal-pck-audio-extractor-blood.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/unstain"]
+	path = ecosystem/unstain
+	url = https://github.com/FXHibon/unstain.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/uuix-blood"]
+	path = ecosystem/uuix-blood
+	url = https://github.com/krthr/uuix-blood.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/vampire"]
+	path = ecosystem/vampire
+	url = https://github.com/voidwell-dev/vampire.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/vamprland"]
+	path = ecosystem/vamprland
+	url = https://github.com/lutvzn/vamprland.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/vasilvestre-bloodwork"]
+	path = ecosystem/vasilvestre-bloodwork
+	url = https://github.com/vasilvestre/bloodwork.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/veinshot"]
+	path = ecosystem/veinshot
+	url = https://github.com/nearbycoder/veinshot.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/venna"]
+	path = ecosystem/venna
+	url = https://github.com/turdutra/venna.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/venom"]
+	path = ecosystem/venom
+	url = https://github.com/JackShort/venom.git
+	branch = venom
+	update = none
+	shallow = true
+[submodule "ecosystem/VICTOREB13-Artery"]
+	path = ecosystem/VICTOREB13-Artery
+	url = https://github.com/VICTOREB13/Artery.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/vite-plugin-blood"]
+	path = ecosystem/vite-plugin-blood
+	url = https://github.com/blazee5/vite-plugin-blood.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/vlad"]
+	path = ecosystem/vlad
+	url = https://github.com/chrx3/vlad.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/voidwell-dev-murmur"]
+	path = ecosystem/voidwell-dev-murmur
+	url = https://github.com/voidwell-dev/murmur.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/vortex-torus"]
+	path = ecosystem/vortex-torus
+	url = https://github.com/BuiltByGoat/vortex-torus.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/vrakhir"]
+	path = ecosystem/vrakhir
+	url = https://github.com/sergiotapia/vrakhir.git
+	branch = master
+	update = none
+	shallow = true
+[submodule "ecosystem/Vrtak-CZ-boom"]
+	path = ecosystem/Vrtak-CZ-boom
+	url = https://github.com/Vrtak-CZ/boom.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/wall"]
+	path = ecosystem/wall
+	url = https://github.com/acephos/wall.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/warpwire"]
+	path = ecosystem/warpwire
+	url = https://github.com/Seyamalam/warpwire.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/watchman.shutdown-when-agents-idle"]
+	path = ecosystem/watchman.shutdown-when-agents-idle
+	url = https://github.com/0ver1aw/watchman.shutdown-when-agents-idle.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/wcygan-bloodhound"]
+	path = ecosystem/wcygan-bloodhound
+	url = https://github.com/wcygan/bloodhound.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/whatsapp-mcp"]
+	path = ecosystem/whatsapp-mcp
+	url = https://github.com/gigantino/whatsapp-mcp.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/whatsapp-mcp-blood"]
+	path = ecosystem/whatsapp-mcp-blood
+	url = https://github.com/chrisjohnleah/whatsapp-mcp-blood.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/whatsvein"]
+	path = ecosystem/whatsvein
+	url = https://github.com/jlucaso1/whatsvein.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/whatthehanan-vein"]
+	path = ecosystem/whatthehanan-vein
+	url = https://github.com/whatthehanan/vein.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/whynot"]
+	path = ecosystem/whynot
+	url = https://github.com/zombodb/whynot.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/Wibias-bloodroot"]
+	path = ecosystem/Wibias-bloodroot
+	url = https://github.com/Wibias/bloodroot.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/Wibias-bloodstream"]
+	path = ecosystem/Wibias-bloodstream
+	url = https://github.com/Wibias/bloodstream.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/wiki"]
+	path = ecosystem/wiki
+	url = https://github.com/FasalZein/wiki.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/wikid"]
+	path = ecosystem/wikid
+	url = https://github.com/t0dorakis/wikid.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/Winterus20-bloodfetch"]
+	path = ecosystem/Winterus20-bloodfetch
+	url = https://github.com/Winterus20/bloodfetch.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/workie"]
+	path = ecosystem/workie
+	url = https://github.com/agoodway/workie.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/worklog"]
+	path = ecosystem/worklog
+	url = https://github.com/toonketels/worklog.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/workspace-launcher"]
+	path = ecosystem/workspace-launcher
+	url = https://github.com/lalvarezt/workspace-launcher.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/wristfeel"]
+	path = ecosystem/wristfeel
+	url = https://github.com/carterworks/wristfeel.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/writer-blood"]
+	path = ecosystem/writer-blood
+	url = https://github.com/philippdubach/writer-blood.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/xchrisbailey-marrow"]
+	path = ecosystem/xchrisbailey-marrow
+	url = https://github.com/xchrisbailey/marrow.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/xyzleonn-artery"]
+	path = ecosystem/xyzleonn-artery
+	url = https://github.com/xyzleonn/artery.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/Yabuk-bandage"]
+	path = ecosystem/Yabuk-bandage
+	url = https://github.com/Yabuk/bandage.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/YAHCW"]
+	path = ecosystem/YAHCW
+	url = https://github.com/arthurMPBBY/YAHCW.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/yobu"]
+	path = ecosystem/yobu
+	url = https://github.com/oae/yobu.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/zelda-blood-recomp"]
+	path = ecosystem/zelda-blood-recomp
+	url = https://github.com/IgorWarzocha/zelda-blood-recomp.git
+	branch = blood
+	update = none
+	shallow = true
+[submodule "ecosystem/zoxide-blood"]
+	path = ecosystem/zoxide-blood
+	url = https://github.com/Siemko/zoxide-blood.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "ecosystem/zucchini-blood"]
+	path = ecosystem/zucchini-blood
+	url = https://github.com/benjam11n/zucchini-blood.git
+	branch = main
+	update = none
+	shallow = true
 [submodule "apps/zen-browser-blood"]
 	path = apps/zen-browser-blood
 	url = ../zen-browser-blood.git
