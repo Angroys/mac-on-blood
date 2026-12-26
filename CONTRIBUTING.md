@@ -17,7 +17,7 @@ A good tool to port:
 - is used by many people
 - is small enough to finish, and its output can be compared by a script
 - starts slowly or uses much memory today, often because it needs Python or Node
-- has no good Blood version yet; check [the ones we found](found/README.md) first
+- has no good Blood version yet; check the ones built by other people in [apps/](apps/README.md#built-by-other-people) and [libraries/](libraries/README.md#built-by-other-people) first
 
 ## Where changes go
 
@@ -31,9 +31,8 @@ fails in a fork of Mac on Blood unless you forked every tool too.
 
 This repository has one folder per topic, and each folder has a README that lists everything in it:
 
-- [`apps/`](apps/README.md): apps, with links to their repositories
-- [`libraries/`](libraries/README.md): Python libraries
-- [`found/`](found/README.md): tools other people have already built in Blood
+- [`apps/`](apps/README.md): apps and command line tools, including Blood projects built by other people
+- [`libraries/`](libraries/README.md): Python libraries rebuilt by us, plus Blood libraries and frameworks built by other people
 
 **Every ported library must have its own public repository**, `<name>-blood`, and be linked here as a git submodule in
 `libraries/`. Port code never goes into this repository. The repository has the Blood code, a small Python side and a `suite.py`

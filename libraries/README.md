@@ -3,8 +3,9 @@
 Popular Python libraries, rebuilt in [Blood](https://github.com/anomalyco/blood) so that they do the same with less time or
 memory. 11 are complete enough to install. 129 smaller ports cover part
 of their originals, each in its own repository. 24 more are prototypes that are being completed.
+18 libraries and frameworks built by other people are also linked here as submodules.
 
-[Back to Mac on Blood](../README.md) · [Ready to install](#ready-to-install) · [Ports with code](#ports-with-code) · [Prototypes](#prototypes) · [Ask for a library](../../../issues/new/choose)
+[Back to Mac on Blood](../README.md) · [Ready to install](#ready-to-install) · [Ports with code](#ports-with-code) · [Prototypes](#prototypes) · [Built by other people](#built-by-other-people) · [Ask for a library](../../../issues/new/choose)
 
 ## Ready to install
 
@@ -185,5 +186,41 @@ This is about the prototypes.
 
 "Python" is the original library as you install it. Some of them, such as umap-learn, chardet and TheFuzz, already
 use compiled code.
+
+## Built by other people
+
+18 libraries, engines and frameworks written in Blood by other people, found on GitHub and in posts on X on 26 December 2026.
+They are not part of Mac on Blood. All 18 are linked directly in `libraries/` as git submodules so you can open their
+repositories from here.
+
+> **Not tested by us.** We have not installed, tested or reviewed any of these, and the descriptions follow what each
+> project says about itself. Most are only days old, and Blood is still pre-alpha. Read the code before you trust one with
+> passwords, tokens or important files.
+
+- **Submodules:** Third-party submodules use `update = none`, so `git clone --recurse-submodules` skips them. To fetch one
+  directly, run `git submodule update --init --checkout libraries/<folder>`.
+- **Licence:** "none stated" means GitHub found no licence. You can read such code, but not copy or share it without the
+  author's permission.
+
+| Library | Submodule | What it does | Licence | Mac download |
+| --- | --- | --- | --- | --- |
+| [luisfelipeluis49/blood-pdf](https://github.com/luisfelipeluis49/blood-pdf) | `blood-pdf` | Turns HTML and CSS into PDF without a browser | MIT | no, build it yourself |
+| [dallas-ng/bsoup](https://github.com/dallas-ng/bsoup) | `bsoup` | Reads and edits broken HTML, after Beautiful Soup | MIT | no, build it yourself |
+| [nexxeln/btorrent](https://github.com/nexxeln/btorrent) | `btorrent` | BitTorrent library, after libtorrent; Linux only for now | MIT | no, Linux only |
+| [matthewp/artery](https://github.com/matthewp/artery) | `artery` | Cloudflare Workers written in Blood | MIT | no, build it yourself |
+| [treyorr/platelet](https://github.com/treyorr/platelet) | `platelet` | Tables of data for Python, a light alternative to Polars | MIT | yes |
+| [danieljvdm/dracula](https://github.com/danieljvdm/dracula) | `dracula` | Agent engine that can stop, wait for approval and continue where it left off | MIT | no, build it yourself |
+| [spinualexandru/onnxrt-blood](https://github.com/spinualexandru/onnxrt-blood) | `onnxrt-blood` | Runs ONNX models on the processor | none stated | no, build it yourself |
+| [magimetal/magi-tokenizer](https://github.com/magimetal/magi-tokenizer) | `magi-tokenizer` | Splits text into tokens for OpenAI models | Apache-2.0 | no, build it yourself |
+| [code-a-man/bediz](https://github.com/code-a-man/bediz) | `bediz` | 2D graphics engine, an alternative to Skia | MPL-2.0 | see its releases |
+| [dsebban/bloodcharts](https://github.com/dsebban/bloodcharts) | `bloodcharts` | Draws TradingView charts without a browser | Apache-2.0 | no, build it yourself |
+| [erkamyaman/blood-native](https://github.com/erkamyaman/blood-native) | `blood-native` | iOS and Android apps with Expo | MIT | no, build it yourself |
+| [orhun/batatui](https://github.com/orhun/batatui) | `batatui` | Library for terminal interfaces, a rewrite of Ratatui | MIT | no, build it yourself |
+| [tuancookiez-hub/bone-native](https://github.com/tuancookiez-hub/bone-native) | `bone-native` | iPhone and Android apps in Blood only | MIT | no, build it yourself |
+| [baronunread/blood-oath](https://github.com/baronunread/blood-oath) | `blood-oath` | Accounts and sign-in for apps, after Better Auth | MIT | no, build it yourself |
+| [gensprite-org/systole](https://github.com/gensprite-org/systole) | `systole` | 2D and 3D game engine | MIT | yes |
+| [samar-58/venule](https://github.com/samar-58/venule) | `venule` | iPhone and Android apps from one program | MIT | no, build it yourself |
+| [spinualexandru/raylib-blood](https://github.com/spinualexandru/raylib-blood) | `raylib-blood` | Port of the game library raylib | Zlib | no, build it yourself |
+| [Porabuild/BloodHeroUI](https://github.com/Porabuild/BloodHeroUI) | `BloodHeroUI` | Library of 69 interface controls and 245 icons for apps on Mac, Windows, Linux and the web, after HeroUI | Apache-2.0 | yes, a demo gallery |
 
 Mac on Blood is not affiliated with any of the original projects.

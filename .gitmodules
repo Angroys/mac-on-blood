@@ -658,3 +658,627 @@
 	path = libraries/xmltodict-blood
 	url = ../xmltodict-blood.git
 	branch = main
+[submodule "apps/alexeira-bloodcast"]
+	path = apps/alexeira-bloodcast
+	url = https://github.com/alexeira/bloodcast.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "apps/b-gres"]
+	path = apps/b-gres
+	url = https://github.com/areai51/b-gres.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "apps/b3code"]
+	path = apps/b3code
+	url = https://github.com/maria-rcks/b3code.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "apps/bandage"]
+	path = apps/bandage
+	url = https://github.com/anveld-dev/bandage.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "apps/batuin"]
+	path = apps/batuin
+	url = https://github.com/minpeter/batuin.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "apps/bh"]
+	path = apps/bh
+	url = https://github.com/maria-rcks/bh.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "apps/bit"]
+	path = apps/bit
+	url = https://github.com/maria-rcks/bit.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "apps/bld"]
+	path = apps/bld
+	url = https://github.com/suwupnil/bld.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "apps/bliggity"]
+	path = apps/bliggity
+	url = https://github.com/Den1zzDev/bliggity.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "apps/blood"]
+	path = apps/blood
+	url = https://github.com/anomalyco/blood.git
+	branch = dev
+	update = none
+	shallow = true
+[submodule "apps/blood-anything"]
+	path = apps/blood-anything
+	url = https://github.com/vincentkoc/blood-anything.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "apps/blood-browser"]
+	path = apps/blood-browser
+	url = https://github.com/context-dot-dev/blood-browser.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "apps/blood-computer-use"]
+	path = apps/blood-computer-use
+	url = https://github.com/robzilla1738/blood-computer-use.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "apps/blood-landnav"]
+	path = apps/blood-landnav
+	url = https://github.com/raythurman2386/blood-landnav.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "apps/blood-launcher"]
+	path = apps/blood-launcher
+	url = https://github.com/davidpdrsn/blood-launcher.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "apps/blood-mcp"]
+	path = apps/blood-mcp
+	url = https://github.com/AndreaGriffiths11/blood-mcp.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "apps/blood-messages"]
+	path = apps/blood-messages
+	url = https://github.com/peterpme/blood-messages.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "apps/blood-nix"]
+	path = apps/blood-nix
+	url = https://github.com/grisetio/blood-nix.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "apps/blood-react-compiler"]
+	path = apps/blood-react-compiler
+	url = https://github.com/saadel/blood-react-compiler.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "apps/blood-scanner"]
+	path = apps/blood-scanner
+	url = https://github.com/hashgraph-online/blood-scanner.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "apps/blood-transfusion"]
+	path = apps/blood-transfusion
+	url = https://github.com/robzilla1738/blood-transfusion.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "apps/BloodDB"]
+	path = apps/BloodDB
+	url = https://github.com/0xkernveil/BloodDB.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "apps/bloodflow"]
+	path = apps/bloodflow
+	url = https://github.com/wojteksacewicz/bloodflow.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "apps/bloodhouse"]
+	path = apps/bloodhouse
+	url = https://github.com/sdairs/bloodhouse.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "apps/bloodjs"]
+	path = apps/bloodjs
+	url = https://github.com/bona-sh/bloodjs.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "apps/BloodLFM"]
+	path = apps/BloodLFM
+	url = https://github.com/shanmukh05/BloodLFM.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "apps/bloodlight"]
+	path = apps/bloodlight
+	url = https://github.com/sutekimeppou/bloodlight.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "apps/bloodline"]
+	path = apps/bloodline
+	url = https://github.com/saeedvaziry/bloodline.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "apps/bloodql"]
+	path = apps/bloodql
+	url = https://github.com/UrosNikolic/bloodql.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "apps/bloodshot"]
+	path = apps/bloodshot
+	url = https://github.com/anomalyco/bloodshot.git
+	branch = dev
+	update = none
+	shallow = true
+[submodule "apps/bloodtop"]
+	path = apps/bloodtop
+	url = https://github.com/sauryagur/bloodtop.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "apps/bloodwork"]
+	path = apps/bloodwork
+	url = https://github.com/needle-tools/bloodwork.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "apps/bloody-tsc"]
+	path = apps/bloody-tsc
+	url = https://github.com/smolcars/bloody-tsc.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "apps/blu"]
+	path = apps/blu
+	url = https://github.com/cortesi/blu.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "apps/bludcord"]
+	path = apps/bludcord
+	url = https://github.com/binoverfl0w/bludcord.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "apps/blxl"]
+	path = apps/blxl
+	url = https://github.com/Kyza/blxl.git
+	branch = trunk
+	update = none
+	shallow = true
+[submodule "apps/bmmdc"]
+	path = apps/bmmdc
+	url = https://github.com/jb381/bmmdc.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "apps/bode"]
+	path = apps/bode
+	url = https://github.com/guychai/bode.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "apps/bpack"]
+	path = apps/bpack
+	url = https://github.com/anomalyco/bpack.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "apps/bpip"]
+	path = apps/bpip
+	url = https://github.com/tryalan-ai/bpip.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "apps/ChloeVPin-Bloodcast"]
+	path = apps/ChloeVPin-Bloodcast
+	url = https://github.com/ChloeVPin/Bloodcast.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "apps/clawban"]
+	path = apps/clawban
+	url = https://github.com/sidpremkumar/clawban.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "apps/clot"]
+	path = apps/clot
+	url = https://github.com/isthisben/clot.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "apps/clottr"]
+	path = apps/clottr
+	url = https://github.com/maria-rcks/clottr.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "apps/coven"]
+	path = apps/coven
+	url = https://github.com/datagutt/coven.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "apps/crypt"]
+	path = apps/crypt
+	url = https://github.com/anomalyco/crypt.git
+	branch = dev
+	update = none
+	shallow = true
+[submodule "apps/diffglass"]
+	path = apps/diffglass
+	url = https://github.com/codeatspeed/diffglass.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "apps/drawblood"]
+	path = apps/drawblood
+	url = https://github.com/mateussfernandess/drawblood.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "apps/firecrawl-blood"]
+	path = apps/firecrawl-blood
+	url = https://github.com/kllymx/firecrawl-blood.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "apps/fullbleed"]
+	path = apps/fullbleed
+	url = https://github.com/afomera/fullbleed.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "apps/gush"]
+	path = apps/gush
+	url = https://github.com/Grandbusta/gush.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "apps/Hemoglobin"]
+	path = apps/Hemoglobin
+	url = https://github.com/G-man3207/Hemoglobin.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "apps/hemopod"]
+	path = apps/hemopod
+	url = https://github.com/shivamnarkar47/hemopod.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "apps/hemopty"]
+	path = apps/hemopty
+	url = https://github.com/nathbns/hemopty.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "apps/iceblood"]
+	path = apps/iceblood
+	url = https://github.com/nicosuave/iceblood.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "apps/khartoum"]
+	path = apps/khartoum
+	url = https://github.com/juancgarza/khartoum.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "apps/kicad-blood"]
+	path = apps/kicad-blood
+	url = https://github.com/BackplaneWorks/kicad-blood.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "apps/leech"]
+	path = apps/leech
+	url = https://github.com/cyriltovena/leech.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "apps/llama.blood"]
+	path = apps/llama.blood
+	url = https://github.com/Heman10x-NGU/llama.blood.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "apps/manette"]
+	path = apps/manette
+	url = https://github.com/Drdruide/manette.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "apps/marrow"]
+	path = apps/marrow
+	url = https://github.com/MarrowMC/marrow.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "apps/mbl-csvkit"]
+	path = apps/mbl-csvkit
+	url = https://github.com/arazorda/mbl-csvkit.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "apps/Murmur"]
+	path = apps/Murmur
+	url = https://github.com/mattmartinez/Murmur.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "apps/napkin-canvas"]
+	path = apps/napkin-canvas
+	url = https://github.com/rassul-red/napkin-canvas.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "apps/nats-blood"]
+	path = apps/nats-blood
+	url = https://github.com/pnocera/nats-blood.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "apps/oh-my-blood"]
+	path = apps/oh-my-blood
+	url = https://github.com/G-man3207/oh-my-blood.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "apps/oplusplus"]
+	path = apps/oplusplus
+	url = https://github.com/lutvzn/oplusplus.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "apps/paint2blood"]
+	path = apps/paint2blood
+	url = https://github.com/haalp/paint2blood.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "apps/pathogen"]
+	path = apps/pathogen
+	url = https://github.com/drj613/pathogen.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "apps/petal"]
+	path = apps/petal
+	url = https://github.com/henrydennis/petal.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "apps/php-blood"]
+	path = apps/php-blood
+	url = https://github.com/artisan-build/php-blood.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "apps/platelet"]
+	path = apps/platelet
+	url = https://github.com/corasan/platelet.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "apps/pulse"]
+	path = apps/pulse
+	url = https://github.com/SnaetWarre/pulse.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "apps/retina"]
+	path = apps/retina
+	url = https://github.com/BenGFly/retina.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "apps/sanguina"]
+	path = apps/sanguina
+	url = https://github.com/ismaelosuna7824/sanguina.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "apps/sanguine"]
+	path = apps/sanguine
+	url = https://github.com/sanguine-blood/sanguine.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "apps/sap"]
+	path = apps/sap
+	url = https://github.com/rtzll/sap.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "apps/slaughterhouse"]
+	path = apps/slaughterhouse
+	url = https://github.com/oorestisime/slaughterhouse.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "apps/slice"]
+	path = apps/slice
+	url = https://github.com/Artemis-Development-Group/slice.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "apps/thorn"]
+	path = apps/thorn
+	url = https://github.com/anomalyco/thorn.git
+	branch = dev
+	update = none
+	shallow = true
+[submodule "apps/tsb"]
+	path = apps/tsb
+	url = https://github.com/pc-style/tsb.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "apps/typ0"]
+	path = apps/typ0
+	url = https://github.com/galfrevn/typ0.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "apps/uv-blood"]
+	path = apps/uv-blood
+	url = https://github.com/wired-layer-co-labs/uv-blood.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "apps/v8-blood"]
+	path = apps/v8-blood
+	url = https://github.com/yvescomputer/v8-blood.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "apps/Vein"]
+	path = apps/Vein
+	url = https://github.com/goamaan/Vein.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "apps/vial"]
+	path = apps/vial
+	url = https://github.com/bentsignal/vial.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "libraries/artery"]
+	path = libraries/artery
+	url = https://github.com/matthewp/artery.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "libraries/batatui"]
+	path = libraries/batatui
+	url = https://github.com/orhun/batatui.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "libraries/bediz"]
+	path = libraries/bediz
+	url = https://github.com/code-a-man/bediz.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "libraries/blood-native"]
+	path = libraries/blood-native
+	url = https://github.com/erkamyaman/blood-native.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "libraries/blood-oath"]
+	path = libraries/blood-oath
+	url = https://github.com/baronunread/blood-oath.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "libraries/blood-pdf"]
+	path = libraries/blood-pdf
+	url = https://github.com/luisfelipeluis49/blood-pdf.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "libraries/bloodcharts"]
+	path = libraries/bloodcharts
+	url = https://github.com/dsebban/bloodcharts.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "libraries/BloodHeroUI"]
+	path = libraries/BloodHeroUI
+	url = https://github.com/Porabuild/BloodHeroUI.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "libraries/bone-native"]
+	path = libraries/bone-native
+	url = https://github.com/tuancookiez-hub/bone-native.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "libraries/bsoup"]
+	path = libraries/bsoup
+	url = https://github.com/dallas-ng/bsoup.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "libraries/btorrent"]
+	path = libraries/btorrent
+	url = https://github.com/nexxeln/btorrent.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "libraries/dracula"]
+	path = libraries/dracula
+	url = https://github.com/danieljvdm/dracula.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "libraries/magi-tokenizer"]
+	path = libraries/magi-tokenizer
+	url = https://github.com/magimetal/magi-tokenizer.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "libraries/onnxrt-blood"]
+	path = libraries/onnxrt-blood
+	url = https://github.com/spinualexandru/onnxrt-blood.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "libraries/platelet"]
+	path = libraries/platelet
+	url = https://github.com/treyorr/platelet.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "libraries/raylib-blood"]
+	path = libraries/raylib-blood
+	url = https://github.com/spinualexandru/raylib-blood.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "libraries/systole"]
+	path = libraries/systole
+	url = https://github.com/gensprite-org/systole.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "libraries/venule"]
+	path = libraries/venule
+	url = https://github.com/samar-58/venule.git
+	branch = main
+	update = none
+	shallow = true
