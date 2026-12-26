@@ -3,7 +3,7 @@
 Popular Python libraries, rebuilt in [Blood](https://github.com/anomalyco/blood) so that they do the same with less time or
 memory. 11 are complete enough to install. 129 smaller ports cover part
 of their originals, each in its own repository. 24 more are prototypes that are being completed.
-18 libraries and frameworks built by other people are also linked here as submodules.
+40 libraries and frameworks built by other people are also linked here as submodules.
 
 [Back to Mac on Blood](../README.md) · [Ready to install](#ready-to-install) · [Ports with code](#ports-with-code) · [Prototypes](#prototypes) · [Built by other people](#built-by-other-people) · [Ask for a library](../../../issues/new/choose)
 
@@ -189,8 +189,8 @@ use compiled code.
 
 ## Built by other people
 
-18 libraries, engines and frameworks written in Blood by other people, found on GitHub and in posts on X on 26 December 2026.
-They are not part of Mac on Blood. All 18 are linked directly in `libraries/` as git submodules so you can open their
+40 libraries, engines and frameworks written in Blood by other people, found on GitHub and in posts on X on 26 December 2026.
+They are not part of Mac on Blood. All 40 are linked directly in `libraries/` as git submodules so you can open their
 repositories from here.
 
 > **Not tested by us.** We have not installed, tested or reviewed any of these, and the descriptions follow what each
@@ -222,5 +222,27 @@ repositories from here.
 | [samar-58/venule](https://github.com/samar-58/venule) | `venule` | iPhone and Android apps from one program | MIT | no, build it yourself |
 | [spinualexandru/raylib-blood](https://github.com/spinualexandru/raylib-blood) | `raylib-blood` | Port of the game library raylib | Zlib | no, build it yourself |
 | [Porabuild/BloodHeroUI](https://github.com/Porabuild/BloodHeroUI) | `BloodHeroUI` | Library of 69 interface controls and 245 icons for apps on Mac, Windows, Linux and the web, after HeroUI | Apache-2.0 | yes, a demo gallery |
+| [osfv/basalt](https://github.com/osfv/basalt) | `basalt` | 3D terrain engine that runs on the processor; the download is for Windows | MIT | no, Windows only |
+| [Joseluk/bgpu](https://github.com/Joseluk/bgpu) | `bgpu` | Graphics and compute library for desktop and browser, a port of wgpu | MIT | no, build it yourself |
+| [devagrawal09/clots](https://github.com/devagrawal09/clots) | `clots` | Reactive toolkit for native desktop interfaces | MIT | no, build it yourself |
+| [Joseluk/bbox3d](https://github.com/Joseluk/bbox3d) | `bbox3d` | 3D physics engine for games, with joints and ragdolls | MIT | no, build it yourself |
+| [spacemandev-git/bones-games-engine](https://github.com/spacemandev-git/bones-games-engine) | `bones-games-engine` | Game engine for native and browser games from one source | MIT | no, build it yourself |
+| [atresnjo/vein](https://github.com/atresnjo/vein) | `atresnjo-vein` | iPhone and Mac apps with native UIKit and AppKit views, like React Native | MIT | no, build it yourself |
+| [bjarneo/b2d](https://github.com/bjarneo/b2d) | `b2d` | 2D game engine for Linux with drawing, physics, sound, input and shaders | MIT | no, build it yourself |
+| [spinualexandru/libwayland-blood](https://github.com/spinualexandru/libwayland-blood) | `libwayland-blood` | Port of the Wayland libraries from libwayland | see its licence file | no, build it yourself |
+| [infinitytmbots/discord.blood](https://github.com/infinitytmbots/discord.blood) | `discord.blood` | Library for writing Discord bots | MIT | no, build it yourself |
+| [abradburne/rain](https://github.com/abradburne/rain) | `rain` | Web framework with a command line tool, MCP server and OpenAPI | none stated | no, build it yourself |
+| [rvcas/spatter](https://github.com/rvcas/spatter) | `spatter` | SQL query builder with typed columns, like Drizzle | MIT | no, build it yourself |
+| [golemcloud/blood-golem](https://github.com/golemcloud/blood-golem) | `blood-golem` | SDK for writing durable actors for Golem | Apache-2.0 | no, build it yourself |
+| [guizmaii-opensource/blood-aws](https://github.com/guizmaii-opensource/blood-aws) | `blood-aws` | Unofficial AWS SDK with a client for every AWS service | Apache-2.0 | see its releases |
+| [Traves-Theberge/llama.blood](https://github.com/Traves-Theberge/llama.blood) | `Traves-Theberge-llama.blood` | Runs language models on processors, graphics cards and in the browser | MIT | no, build it yourself |
+| [codepawl/marrow](https://github.com/codepawl/marrow) | `codepawl-marrow` | Framework for training and running machine learning models, compatible with PyTorch | MIT | yes |
+| [devteapot/bloody](https://github.com/devteapot/bloody) | `bloody` | Game engine with ECS, Vulkan and WebGPU drawing, and WebAssembly | none stated | no, build it yourself |
+| [mysbryce/oxy](https://github.com/mysbryce/oxy) | `oxy` | Framework for desktop apps with native and web view interfaces | Apache-2.0 | no, build it yourself |
+| [stevepryde/thirtyfour-blood](https://github.com/stevepryde/thirtyfour-blood) | `thirtyfour-blood` | Browser automation with WebDriver, CDP and BiDi, after Thirtyfour | MIT or Apache-2.0 | no, build it yourself |
+| [fcaravaca/hemocharts](https://github.com/fcaravaca/hemocharts) | `hemocharts` | Chart library with 35 chart types, drawn as SVG or Canvas | MIT | no, build it yourself |
+| [pottekkat/macml-blood](https://github.com/pottekkat/macml-blood) | `macml-blood` | Uses Apple's on-device Vision, Speech, Translation and language frameworks on Mac | MIT | no, build it yourself |
+| [voidfab/bloodmagic](https://github.com/voidfab/bloodmagic) | `bloodmagic` | Toolkit for interfaces, graphics and audio | MIT | no, build it yourself |
+| [zombodb/aorta](https://github.com/zombodb/aorta) | `aorta` | Write PostgreSQL extensions in Blood | PostgreSQL | no, build it yourself |
 
 Mac on Blood is not affiliated with any of the original projects.

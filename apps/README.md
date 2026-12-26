@@ -260,8 +260,8 @@ Lower is better. Times are approximate.
 
 ## Built by other people
 
-89 apps and command line tools written in Blood by other people, found on GitHub and in posts on X on 26 December 2026.
-They are not part of Mac on Blood. 86 are linked directly in `apps/` as git submodules so you can open their repositories
+118 apps and command line tools written in Blood by other people, found on GitHub and in posts on X on 26 December 2026.
+They are not part of Mac on Blood. 115 are linked directly in `apps/` as git submodules so you can open their repositories
 from here. Three are marked "link only" because their repositories use SHA-256 git commits, which cannot be added as
 submodules in a SHA-1 repository.
 
@@ -306,6 +306,9 @@ submodules in a SHA-1 repository.
 | [datagutt/coven](https://github.com/datagutt/coven) | `coven` | Twitch, Kick and YouTube chat in one window | MIT | yes |
 | [saeedvaziry/bloodline](https://github.com/saeedvaziry/bloodline) | `bloodline` | App launcher built from plugins | MIT | yes |
 | [areai51/b-gres](https://github.com/areai51/b-gres) | `b-gres` | PostgreSQL app, only for databases on your own computer | none stated | yes |
+| [Illyism/bloodtorrent](https://github.com/Illyism/bloodtorrent) | `bloodtorrent` | BitTorrent client that streams video and audio and plays on a TV | MIT | no, build it yourself |
+| [ryanmiville/bloodtype](https://github.com/ryanmiville/bloodtype) | `bloodtype` | Keyboard launcher in the spirit of Raycast | MIT | see its releases |
+| [louishuyng/muoi](https://github.com/louishuyng/muoi) | `muoi` | Keyboard launcher, a small alternative to Raycast | MIT | yes |
 
 ### Windows apps
 
@@ -314,6 +317,7 @@ submodules in a SHA-1 repository.
 | [bentsignal/vial](https://github.com/bentsignal/vial) | `vial` | Records and clips your games | MIT | no, Windows only |
 | [mateussfernandess/drawblood](https://github.com/mateussfernandess/drawblood) | `drawblood` | Screenshot tool, after the Snipping Tool | MIT | no, Windows only |
 | [shivamnarkar47/hemopod](https://github.com/shivamnarkar47/hemopod) | `hemopod` | Shows, starts and stops Docker containers | MIT | no, Windows only |
+| [TryWorld2026/vein](https://github.com/TryWorld2026/vein) | `TryWorld2026-vein` | Shows what fills your disk and cleans it up, a port of Leech | MIT | no, Windows only |
 
 ### Browsers and web
 
@@ -322,6 +326,8 @@ submodules in a SHA-1 repository.
 | [context-dot-dev/blood-browser](https://github.com/context-dot-dev/blood-browser) | `blood-browser` | Browser without a window for scraping and automation; works with Playwright, Puppeteer, Selenium and MCP | MIT | yes |
 | [kllymx/firecrawl-blood](https://github.com/kllymx/firecrawl-blood) | `firecrawl-blood` | Scrapes and crawls websites locally, after Firecrawl | AGPL-3.0 | yes |
 | [G-man3207/Hemoglobin](https://github.com/G-man3207/Hemoglobin) | `Hemoglobin` | Browser with its own engine, for people and AI agents; Linux first | GPL-3.0 | no, build it yourself |
+| [ferdiunal/vein](https://github.com/ferdiunal/vein) | `ferdiunal-vein` | Browser without a window that fetches pages and prints HTML, text, links, JSON or Markdown | Apache-2.0 | no, Linux only |
+| [adonm/vixen](https://github.com/adonm/vixen) | `vixen` | Web browser that runs pages in separate processes | Apache-2.0 | yes |
 
 ### Command line
 
@@ -340,6 +346,12 @@ submodules in a SHA-1 repository.
 | [maria-rcks/bit](https://github.com/maria-rcks/bit) | `bit` | Git client | GPL-2.0 | no, build it yourself |
 | [jb381/bmmdc](https://github.com/jb381/bmmdc) | `bmmdc` | Draws Mermaid diagrams without a browser, after mermaid-cli | MIT | yes |
 | [arazorda/mbl-csvkit](https://github.com/arazorda/mbl-csvkit) | `mbl-csvkit` | Works with CSV files, after csvkit; written in blood-ml and Blood | none stated | no, build it yourself |
+| [nexxeln/torrential](https://github.com/nexxeln/torrential) | `torrential` | Finds films and shows and plays them while they download | MIT | yes |
+| [ribelo/skybleed](https://github.com/ribelo/skybleed) | `skybleed` | Runs desktop automation on Wayland from the command line or over MCP | MIT | no, build it yourself |
+| [AZGDO/flex](https://github.com/AZGDO/flex) | `flex` | Decompiler for x86-64 Linux and Windows programs, with a window and a command line | none stated | yes |
+| [lusor-ai/blood-phone](https://github.com/lusor-ai/blood-phone) | `blood-phone` | Controls Android phones and iPhones from the terminal or over MCP | MIT | yes |
+| [TibixDev/blooddisk](https://github.com/TibixDev/blooddisk) | `blooddisk` | Disk usage viewer with a treemap, for Linux | none stated | no, Linux only |
+| [mortezaom/bloodfetch](https://github.com/mortezaom/bloodfetch) | `bloodfetch` | Shows system information on Windows, Linux and Mac | MIT | yes |
 
 ### Package managers and builds
 
@@ -365,6 +377,7 @@ submodules in a SHA-1 repository.
 | [saadel/blood-react-compiler](https://github.com/saadel/blood-react-compiler) | `blood-react-compiler` | React Compiler for JSX and TSX | MIT | yes |
 | [lutvzn/oplusplus](https://github.com/lutvzn/oplusplus) | `oplusplus` | Lua 5.5 interpreter | MIT | see its releases |
 | [pc-style/tsb](https://github.com/pc-style/tsb) | `tsb` | TypeScript compiler | Apache-2.0 | see its releases |
+| [joshp123/stebe](https://github.com/joshp123/stebe) | `stebe` | Language for interfaces that compiles to native SwiftUI apps for iOS | MIT | yes |
 
 ### Databases and servers
 
@@ -376,6 +389,8 @@ submodules in a SHA-1 repository.
 | [pnocera/nats-blood](https://github.com/pnocera/nats-blood) | `nats-blood` | NATS message server | Apache-2.0 | see its releases |
 | [sdairs/bloodhouse](https://github.com/sdairs/bloodhouse) | `bloodhouse` | ClickHouse port made for fun | none stated | no, build it yourself |
 | [oorestisime/slaughterhouse](https://github.com/oorestisime/slaughterhouse) | `slaughterhouse` | ClickHouse client for the terminal, and the library behind it | MIT | yes |
+| [beichenmc/beichenmc](https://github.com/beichenmc/beichenmc) | `beichenmc` | Minecraft Java Edition server | MIT | no, build it yourself |
+| [subplanehq/s0](https://github.com/subplanehq/s0) | `s0` | Object store compatible with S3, in one binary | Apache-2.0 | no, build it yourself |
 
 ### AI and coding agents
 
@@ -392,6 +407,11 @@ submodules in a SHA-1 repository.
 | [KirinDave/transfusion](https://github.com/KirinDave/transfusion) | link only (SHA-256) | Switches between local models, after llama-swap | MIT | no, build it yourself |
 | [sanguine-blood/sanguine](https://github.com/sanguine-blood/sanguine) | `sanguine` | Coding agent for the terminal | MIT | yes |
 | [wojteksacewicz/bloodflow](https://github.com/wojteksacewicz/bloodflow) | `bloodflow` | Makes pictures and videos with Google Flow, for people and AI agents | MIT | no, build it yourself |
+| [decocereus/blood-code](https://github.com/decocereus/blood-code) | `blood-code` | Web interface for T3 Code, compiled to WebAssembly | MIT | no, build it yourself |
+| [consolelabs/leech](https://github.com/consolelabs/leech) | `consolelabs-leech` | Small AI agent that lives in a browser tab and carries on after a refresh | MIT | yes |
+| [ricfulop/Glimmer15-Blood](https://github.com/ricfulop/Glimmer15-Blood) | `Glimmer15-Blood` | Runs the Muse Glimmer 1.5 30B model on Apple silicon Macs | Apache-2.0 | no, build it yourself |
+| [sxnzs/bloodborne](https://github.com/sxnzs/bloodborne) | `bloodborne` | Coding agent for the terminal, a fork of Pi | MIT | no, Linux only |
+| [saadel/bctx](https://github.com/saadel/bctx) | `bctx` | Gives AI coding agents context from your code, on your own computer | MIT | no, build it yourself |
 
 ### Graphics and design
 
@@ -401,6 +421,13 @@ submodules in a SHA-1 repository.
 | [BenGFly/retina](https://github.com/BenGFly/retina) | `retina` | Path tracer that runs on the graphics card | MIT | see its releases |
 | [BackplaneWorks/kicad-blood](https://github.com/BackplaneWorks/kicad-blood) | `kicad-blood` | Experimental port of KiCad's board and schematic engine; its editor is in Rust | GPL-3.0 | yes |
 | [corasan/platelet](https://github.com/corasan/platelet) | `platelet` | Pixel art from a small text file | MIT | yes |
+| [bikinmotion/bloodmotion](https://github.com/bikinmotion/bloodmotion) | `bloodmotion` | Turns HTML and CSS animations into video without a browser, an alternative to Hyperframes | Apache-2.0 | yes |
+| [tuancookiez-hub/bloodyframes](https://github.com/tuancookiez-hub/bloodyframes) | `bloodyframes` | Makes videos from code, with an editor in the browser; Windows first | MIT | no, build it yourself |
+| [Skeegan123/bloodspatial](https://github.com/Skeegan123/bloodspatial) | `bloodspatial` | Builds 3D scenes from photos or 360 video with Gaussian splats, with a Mac viewer | MIT | no, build it yourself |
+| [lassejlv/blood-blender](https://github.com/lassejlv/blood-blender) | `blood-blender` | Port of the 3D program Blender | GPL-3.0 | yes |
+| [codejunkie99/blender-blood](https://github.com/codejunkie99/blender-blood) | `blender-blood` | 3D program modelled on Blender, drawing with Metal | none stated | no, build it yourself |
+| [regueiroangel/arteria](https://github.com/regueiroangel/arteria) | `arteria` | Turns one JSON file into an MP4 motion graphic | MIT | yes |
+| [joshp123/reframe360](https://github.com/joshp123/reframe360) | `reframe360` | Edits Insta360 360 video through an AI agent or the command line | MIT | yes |
 
 ### Developer tools for Blood
 
@@ -414,6 +441,8 @@ submodules in a SHA-1 repository.
 | [jonnyzzz/ij-blood](https://github.com/jonnyzzz/ij-blood) | link only (SHA-256) | Blood support for IntelliJ and related editors | Apache-2.0 | see its releases |
 | [hashgraph-online/blood-scanner](https://github.com/hashgraph-online/blood-scanner) | `blood-scanner` | Security scanner for Blood projects | Apache-2.0 | yes |
 | [drj613/pathogen](https://github.com/drj613/pathogen) | `pathogen` | Mutation testing | MIT | no, build it yourself |
+| [anomalyco/blood-watch](https://github.com/anomalyco/blood-watch) | `blood-watch` | Tracks public Blood repositories on GitHub and publishes counts and charts | MIT | no, build it yourself |
+| [sxnzs/necronomicon](https://github.com/sxnzs/necronomicon) | `necronomicon` | Tracks and ranks Blood projects and serves the list over MCP | MIT | yes |
 
 ### More lists
 

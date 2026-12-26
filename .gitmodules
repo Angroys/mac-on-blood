@@ -1282,3 +1282,309 @@
 	branch = main
 	update = none
 	shallow = true
+[submodule "apps/torrential"]
+	path = apps/torrential
+	url = https://github.com/nexxeln/torrential.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "apps/bloodmotion"]
+	path = apps/bloodmotion
+	url = https://github.com/bikinmotion/bloodmotion.git
+	branch = dev
+	update = none
+	shallow = true
+[submodule "apps/stebe"]
+	path = apps/stebe
+	url = https://github.com/joshp123/stebe.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "libraries/basalt"]
+	path = libraries/basalt
+	url = https://github.com/osfv/basalt.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "apps/skybleed"]
+	path = apps/skybleed
+	url = https://github.com/ribelo/skybleed.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "apps/flex"]
+	path = apps/flex
+	url = https://github.com/AZGDO/flex.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "libraries/bgpu"]
+	path = libraries/bgpu
+	url = https://github.com/Joseluk/bgpu.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "apps/ferdiunal-vein"]
+	path = apps/ferdiunal-vein
+	url = https://github.com/ferdiunal/vein.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "apps/bloodyframes"]
+	path = apps/bloodyframes
+	url = https://github.com/tuancookiez-hub/bloodyframes.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "libraries/clots"]
+	path = libraries/clots
+	url = https://github.com/devagrawal09/clots.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "apps/beichenmc"]
+	path = apps/beichenmc
+	url = https://github.com/beichenmc/beichenmc.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "apps/blood-code"]
+	path = apps/blood-code
+	url = https://github.com/decocereus/blood-code.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "libraries/bbox3d"]
+	path = libraries/bbox3d
+	url = https://github.com/Joseluk/bbox3d.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "libraries/bones-games-engine"]
+	path = libraries/bones-games-engine
+	url = https://github.com/spacemandev-git/bones-games-engine.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "apps/bloodspatial"]
+	path = apps/bloodspatial
+	url = https://github.com/Skeegan123/bloodspatial.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "apps/blood-watch"]
+	path = apps/blood-watch
+	url = https://github.com/anomalyco/blood-watch.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "apps/blood-phone"]
+	path = apps/blood-phone
+	url = https://github.com/lusor-ai/blood-phone.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "libraries/atresnjo-vein"]
+	path = libraries/atresnjo-vein
+	url = https://github.com/atresnjo/vein.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "libraries/b2d"]
+	path = libraries/b2d
+	url = https://github.com/bjarneo/b2d.git
+	branch = master
+	update = none
+	shallow = true
+[submodule "libraries/libwayland-blood"]
+	path = libraries/libwayland-blood
+	url = https://github.com/spinualexandru/libwayland-blood.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "libraries/discord.blood"]
+	path = libraries/discord.blood
+	url = https://github.com/infinitytmbots/discord.blood.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "libraries/rain"]
+	path = libraries/rain
+	url = https://github.com/abradburne/rain.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "apps/consolelabs-leech"]
+	path = apps/consolelabs-leech
+	url = https://github.com/consolelabs/leech.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "libraries/spatter"]
+	path = libraries/spatter
+	url = https://github.com/rvcas/spatter.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "apps/blood-blender"]
+	path = apps/blood-blender
+	url = https://github.com/lassejlv/blood-blender.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "apps/Glimmer15-Blood"]
+	path = apps/Glimmer15-Blood
+	url = https://github.com/ricfulop/Glimmer15-Blood.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "apps/bloodtorrent"]
+	path = apps/bloodtorrent
+	url = https://github.com/Illyism/bloodtorrent.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "libraries/blood-golem"]
+	path = libraries/blood-golem
+	url = https://github.com/golemcloud/blood-golem.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "libraries/blood-aws"]
+	path = libraries/blood-aws
+	url = https://github.com/guizmaii-opensource/blood-aws.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "apps/blooddisk"]
+	path = apps/blooddisk
+	url = https://github.com/TibixDev/blooddisk.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "libraries/Traves-Theberge-llama.blood"]
+	path = libraries/Traves-Theberge-llama.blood
+	url = https://github.com/Traves-Theberge/llama.blood.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "libraries/codepawl-marrow"]
+	path = libraries/codepawl-marrow
+	url = https://github.com/codepawl/marrow.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "libraries/bloody"]
+	path = libraries/bloody
+	url = https://github.com/devteapot/bloody.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "apps/bloodtype"]
+	path = apps/bloodtype
+	url = https://github.com/ryanmiville/bloodtype.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "apps/bloodborne"]
+	path = apps/bloodborne
+	url = https://github.com/sxnzs/bloodborne.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "apps/blender-blood"]
+	path = apps/blender-blood
+	url = https://github.com/codejunkie99/blender-blood.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "apps/muoi"]
+	path = apps/muoi
+	url = https://github.com/louishuyng/muoi.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "libraries/oxy"]
+	path = libraries/oxy
+	url = https://github.com/mysbryce/oxy.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "apps/arteria"]
+	path = apps/arteria
+	url = https://github.com/regueiroangel/arteria.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "apps/bctx"]
+	path = apps/bctx
+	url = https://github.com/saadel/bctx.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "libraries/thirtyfour-blood"]
+	path = libraries/thirtyfour-blood
+	url = https://github.com/stevepryde/thirtyfour-blood.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "apps/s0"]
+	path = apps/s0
+	url = https://github.com/subplanehq/s0.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "apps/TryWorld2026-vein"]
+	path = apps/TryWorld2026-vein
+	url = https://github.com/TryWorld2026/vein.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "apps/vixen"]
+	path = apps/vixen
+	url = https://github.com/adonm/vixen.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "libraries/hemocharts"]
+	path = libraries/hemocharts
+	url = https://github.com/fcaravaca/hemocharts.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "apps/reframe360"]
+	path = apps/reframe360
+	url = https://github.com/joshp123/reframe360.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "apps/bloodfetch"]
+	path = apps/bloodfetch
+	url = https://github.com/mortezaom/bloodfetch.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "libraries/macml-blood"]
+	path = libraries/macml-blood
+	url = https://github.com/pottekkat/macml-blood.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "apps/necronomicon"]
+	path = apps/necronomicon
+	url = https://github.com/sxnzs/necronomicon.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "libraries/bloodmagic"]
+	path = libraries/bloodmagic
+	url = https://github.com/voidfab/bloodmagic.git
+	branch = main
+	update = none
+	shallow = true
+[submodule "libraries/aorta"]
+	path = libraries/aorta
+	url = https://github.com/zombodb/aorta.git
+	branch = main
+	update = none
+	shallow = true
