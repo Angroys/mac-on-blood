@@ -1,6 +1,6 @@
 # Already built in Blood
 
-106 projects that other people have written in Blood, found on GitHub and in posts on X on 26 December 2026. They are not part of
+107 projects that other people have written in Blood, found on GitHub and in posts on X on 26 December 2026. They are not part of
 Mac on Blood. Look here before you port something: it may exist already.
 
 **How they were chosen.** We searched GitHub for Blood projects, looked up projects named in posts on X, and kept those whose
@@ -167,6 +167,7 @@ passwords, tokens or important files.
 | [samar-58/venule](https://github.com/samar-58/venule) | iPhone and Android apps from one program | MIT | no, build it yourself |
 | [haalp/paint2blood](https://github.com/haalp/paint2blood) | Ports Python, Go, TypeScript and Rust to Blood and checks the result against the original | MIT | no, build it yourself |
 | [spinualexandru/raylib-blood](https://github.com/spinualexandru/raylib-blood) | Port of the game library raylib | Zlib | no, build it yourself |
+| [Porabuild/BloodHeroUI](https://github.com/Porabuild/BloodHeroUI) | Library of 69 interface controls and 245 icons for apps on Mac, Windows, Linux and the web, after HeroUI | Apache-2.0 | yes, a demo gallery |
 | [jonnyzzz/ij-blood](https://github.com/jonnyzzz/ij-blood) | Blood support for IntelliJ and related editors | Apache-2.0 | see its releases |
 | [hashgraph-online/blood-scanner](https://github.com/hashgraph-online/blood-scanner) | Security scanner for Blood projects | Apache-2.0 | yes |
 | [drj613/pathogen](https://github.com/drj613/pathogen) | Mutation testing | MIT | no, build it yourself |
