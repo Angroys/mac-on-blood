@@ -1,9 +1,10 @@
 # Already built in Blood
 
-77 tools that other people have written in Blood, found on GitHub on 26 December 2026. They are not part of Mac on Blood. Look here
-before you port something: it may exist already.
+80 projects that other people have written in Blood, found on GitHub and in posts on X on 26 December 2026. They are not part of
+Mac on Blood. Look here before you port something: it may exist already.
 
-**How they were chosen.** We searched GitHub for Blood projects and kept tools whose repository contains Blood source code.
+**How they were chosen.** We searched GitHub for Blood projects, looked up projects named in posts on X, and kept those whose
+repository contains Blood source code.
 Tutorials, games, small demos and most libraries were left out. In each table the projects with the most stars come first.
 
 **What we have not checked.** We have not installed, tested or reviewed any of them, and the descriptions follow what each
@@ -54,6 +55,7 @@ passwords, tokens or important files.
 
 | Tool | What it does | Licence | Mac download |
 | --- | --- | --- | --- |
+| [anomalyco/blood](https://github.com/anomalyco/blood/tree/HEAD/apps) | The Blood team's own small tools, such as `bgrep` after ripgrep, `bfd` after fd, `bjq` after jq and `bdu` after du | MIT | no, build it yourself |
 | [rtzll/sap](https://github.com/rtzll/sap) | Light Git worktrees on Apple silicon | MIT | no, build it yourself |
 | [robzilla1738/blood-transfusion](https://github.com/robzilla1738/blood-transfusion) | Sends files between two computers with a short code; its small window is in Rust | MIT | yes |
 | [kaumnen/uq](https://github.com/kaumnen/uq) | Reads and changes YAML, JSON, XML and TOML | MIT | yes |
@@ -98,6 +100,7 @@ passwords, tokens or important files.
 | [SnaetWarre/pulse](https://github.com/SnaetWarre/pulse) | In-memory store compatible with Redis | none stated | no, build it yourself |
 | [pnocera/nats-blood](https://github.com/pnocera/nats-blood) | NATS message server | Apache-2.0 | see its releases |
 | [sdairs/bloodhouse](https://github.com/sdairs/bloodhouse) | ClickHouse port made for fun | none stated | no, build it yourself |
+| [oorestisime/slaughterhouse](https://github.com/oorestisime/slaughterhouse) | ClickHouse client for the terminal, and the library behind it | MIT | yes |
 
 ## AI and coding agents
 
@@ -106,6 +109,7 @@ passwords, tokens or important files.
 | [Heman10x-NGU/llama.blood](https://github.com/Heman10x-NGU/llama.blood) | Runs language models on Apple's Metal | MIT | see its releases |
 | [galfrevn/typ0](https://github.com/galfrevn/typ0) | Coding agent for the terminal | Apache-2.0 | yes |
 | [robzilla1738/blood-computer-use](https://github.com/robzilla1738/blood-computer-use) | Lets AI agents use Mac apps in the background | MIT | yes |
+| [danieljvdm/dracula](https://github.com/danieljvdm/dracula) | Agent engine that can stop, wait for approval and continue where it left off | MIT | no, build it yourself |
 | [AndreaGriffiths11/blood-mcp](https://github.com/AndreaGriffiths11/blood-mcp) | MCP server | MIT | yes |
 | [mattmartinez/Murmur](https://github.com/mattmartinez/Murmur) | Dictation in the background for Hyprland on Linux | MIT | see its releases |
 | [maria-rcks/b3code](https://github.com/maria-rcks/b3code) | Rewrite of the coding agent app T3 Code | MIT | no, build it yourself |
