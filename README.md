@@ -1,3 +1,9 @@
+<p align="center">
+  <a href="https://angroys.github.io/mac-on-blood/">
+    <img src="docs/logo.svg" alt="Mac on Blood red Apple logo" width="136" height="136">
+  </a>
+</p>
+
 # Mac on Blood: open source tools and Python libraries rebuilt in Blood
 
 Popular open source command line tools, Mac apps and Python libraries, rebuilt in Blood. [Website with the full list](https://angroys.github.io/mac-on-blood/).

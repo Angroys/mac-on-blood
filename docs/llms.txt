@@ -1,10 +1,29 @@
 # Mac on Blood
 
-> HTTPie, yamllint, pre-commit, SVGO and other open source command line tools, plus Python libraries, rebuilt in the Blood programming language. Experimental.
+> Open source command line tools, Mac apps, and Python libraries rebuilt in the Blood programming language (0.0.23, pre-alpha) so everyday tools run natively with less memory and processor time on Apple silicon. Experimental — keep original tools installed and do not use these ports for real secrets or fan control.
 
-Mac on Blood is an experimental collection of open source command line tools, Mac apps and Python libraries rebuilt in the Blood programming language. It is built for developers who want everyday tools like HTTPie, yamllint and pre-commit to use less memory and less processor time by compiling to native code instead of starting Python or Node on each run. Each app aims to match the original commands, output and files, and stays in the collection only when measured lighter or faster than the original. Library ports that turned out slower stay listed, with their numbers. Blood is pre-alpha and Mac on Blood is only days old, so keep the original apps installed and do not trust these ports with real secrets or fan control yet.
+- Website: https://angroys.github.io/mac-on-blood/
+- Main repository: https://github.com/Angroys/mac-on-blood
+- Apps directory (25 rebuilt + 118 community): https://github.com/Angroys/mac-on-blood/blob/main/apps/README.md
+- Python & Blood libraries (11 pip-ready + 129 ports + 24 prototypes + 40 community): https://github.com/Angroys/mac-on-blood/blob/main/libraries/README.md
+- Blood ecosystem index (858 public GitHub projects): https://github.com/Angroys/mac-on-blood/blob/main/ecosystem/README.md
 
-## Tools and apps
+## Key benchmark highlights (Apple silicon, lower is better)
+
+- httpie-blood: <0.01 s and 3 MB RAM vs HTTPie 0.15 s and 50 MB RAM (small HTTP request)
+- yamllint-blood: 0.01 s and 3 MB RAM vs yamllint 0.84-0.93 s and 25 MB RAM (246 YAML files)
+- markdownlint-blood: 0.28 s and 16 MB RAM vs markdownlint 5.3 s and 313 MB RAM (566 Markdown files)
+- pre-commit-blood: 0.17 s and 8 MB RAM vs pre-commit 1.01 s and 43 MB RAM (run -a on 1,000 files)
+- git-crypt-blood: 0.18 s and 12.7 MB RAM vs git-crypt 2.43 s and 19.5 MB RAM (encrypt 100 MB file)
+- minbpe-blood: 0.01 s and 5 MB RAM vs minbpe 14.9 s and 39 MB RAM (train 512 tokens on 0.2 MB)
+- datasketch-blood: 0.4 s and 15 MB RAM vs datasketch 18 s and 176 MB RAM (near-duplicates in 20,000 lines)
+- mistune-blood (pip): 0.239 ms vs mistune 17.6 ms (74x faster)
+- html2text-blood (pip): 0.253 ms vs html2text 10.3 ms (41x faster)
+- unidecode-blood (pip): 0.0055 ms vs Unidecode 0.158 ms (29x faster)
+- jmespath-blood (pip): 0.154 ms vs jmespath 2.83 ms (18x faster)
+- jiwer-blood (pip): 0.775 ms vs JiWER 12.5 ms (16x faster)
+
+## Tools and apps (25)
 
 - [autoharness-blood](https://github.com/Angroys/autoharness-blood): An independent port of autoharness 0.6.0 written in Blood, providing a Claude Code plugin that proposes, validates, and archives skills. Blood is pre-alpha and it is untested on Linux, Windows, and real claude sessions.
 - [codespell-blood](https://github.com/Angroys/codespell-blood): Pre-alpha Blood port of codespell 2.4.3 that finds and fixes common misspellings in text files as a single binary with no Python. Partial copy: lacks interactive mode, custom regex flags, and @FILE options.
@@ -32,7 +51,7 @@ Mac on Blood is an experimental collection of open source command line tools, Ma
 - [yamllint-blood](https://github.com/Angroys/yamllint-blood): An independent pre-alpha port of yamllint 1.38.0 written in Blood for linting YAML files from the command line. Supports all 23 rules, omits the Python library API, and has only run on macOS Apple silicon.
 - [zen-browser-blood](https://github.com/Angroys/zen-browser-blood): Small macOS WebKit browser inspired by Zen with sidebar tabs, workspaces, and split view, written only in pre-alpha Blood for Apple silicon. Early first version missing downloads, history, bookmarks, and extensions.
 
-## Python libraries
+## Python libraries, pip-ready (11)
 
 - [croniter-blood](https://github.com/Angroys/croniter-blood): Python croniter 8.0.1 port in Blood for parsing cron expressions and finding next or previous run times. Built and tested only on macOS Apple silicon; private method overrides and modified class tables are not supported.
 - [html2text-blood](https://github.com/Angroys/html2text-blood): Independent Blood rewrite of html2text 2025.4.15 that converts HTML to Markdown text for Python via ctypes. Prebuilt wheels target macOS 15 on Apple silicon; custom config regexes and module monkey-patching are unsupported.
@@ -46,7 +65,7 @@ Mac on Blood is an experimental collection of open source command line tools, Ma
 - [unidecode-blood](https://github.com/Angroys/unidecode-blood): Port of the Python Unidecode 1.4.0 library in Blood for turning Unicode text into ASCII via ctypes. Tested only on macOS arm64.
 - [wcwidth-blood](https://github.com/Angroys/wcwidth-blood): Independent rewrite of Python wcwidth 0.9.6 in Blood for terminal column width, padding, clipping, and wrapping. Built for macOS 15+ on Apple silicon only, with no pure-Python fallback.
 
-## Smaller library ports, each covering part of its original
+## Smaller library ports (129)
 
 - [markupsafe-blood](https://github.com/Angroys/markupsafe-blood): Independent Blood port of part of the Python library MarkupSafe 3.0.4. Escaping text for HTML. Pre-alpha; build it yourself on Linux or an Apple silicon Mac.
 - [metaphone-blood](https://github.com/Angroys/metaphone-blood): Independent Blood port of part of the Python library Metaphone 0.6. Double Metaphone codes, which are the same for words that sound alike. Pre-alpha; build it yourself on Linux or an Apple silicon Mac.
@@ -177,3 +196,35 @@ Mac on Blood is an experimental collection of open source command line tools, Ma
 - [webcolors-blood](https://github.com/Angroys/webcolors-blood): Independent Blood port of part of the Python library webcolors 25.10.0. Colour names and values for the web. Pre-alpha; build it yourself on Linux or an Apple silicon Mac.
 - [word2number-blood](https://github.com/Angroys/word2number-blood): Independent Blood port of part of the Python library word2number 1.1. English number words to numbers. Pre-alpha; build it yourself on Linux or an Apple silicon Mac.
 - [xmltodict-blood](https://github.com/Angroys/xmltodict-blood): Independent Blood port of part of the Python library xmltodict 1.1.1. XML as Python dictionaries. Pre-alpha; build it yourself on Linux or an Apple silicon Mac.
+
+## Blood ecosystem index (858 projects by topic)
+
+- [Command line (130)](https://github.com/Angroys/mac-on-blood/blob/main/ecosystem/README.md#command-line-130): CLIs, grep/diff/tree rewrites, git helpers, secret scanners, and shell tools.
+- [Apps (114)](https://github.com/Angroys/mac-on-blood/blob/main/ecosystem/README.md#apps-114): Terminal editors, multiplexers, desktop utilities, and interactive TUI apps.
+- [Web and network (101)](https://github.com/Angroys/mac-on-blood/blob/main/ecosystem/README.md#web-and-network-101): HTTP servers, proxies, Matrix clients, DNS tools, and protocol parsers.
+- [Databases and servers (33)](https://github.com/Angroys/mac-on-blood/blob/main/ecosystem/README.md#databases-and-servers-33): Storage engines, embedded key-value stores, SQL parsers, and daemons.
+- [AI and agents (62)](https://github.com/Angroys/mac-on-blood/blob/main/ecosystem/README.md#ai-and-agents-62): MCP servers, coding-agent helpers, tokenizers, and local LLM tooling.
+- [Graphics, audio and games (137)](https://github.com/Angroys/mac-on-blood/blob/main/ecosystem/README.md#graphics-audio-and-games-137): 2D/3D engines, image codecs, audio synths, and terminal or native games.
+- [Language tools and compilers (64)](https://github.com/Angroys/mac-on-blood/blob/main/ecosystem/README.md#language-tools-and-compilers-64): Parsers, formatters, interpreters, linters, and Blood build helpers.
+- [Systems and hardware (65)](https://github.com/Angroys/mac-on-blood/blob/main/ecosystem/README.md#systems-and-hardware-65): OS kernels, emulators, embedded firmware, and Apple silicon monitors.
+- [Libraries (152)](https://github.com/Angroys/mac-on-blood/blob/main/ecosystem/README.md#libraries-152): Reusable Blood packages for crypto, compression, parsing, math, and UI.
+
+## Frequently asked questions
+
+### What is Mac on Blood?
+Mac on Blood is an open source collection of command line tools, Mac apps, and Python libraries rebuilt in the Blood programming language. Compiling directly to native machine code avoids starting Python or Node on every run, cutting startup latency and memory usage on Apple silicon Macs. Every app stays in the collection only if head-to-head benchmarks prove it lighter or faster than the original.
+
+### Is there an HTTPie alternative written in Blood?
+Yes. httpie-blood uses HTTPie's request syntax and terminal output without requiring Python. In benchmarks on Apple silicon, a small request finishes in under 0.01 s using 3 MB of RAM, compared with 0.15 s and 50 MB for HTTPie. Blood's TLS implementation has not been audited yet, so use HTTPie or curl for passwords and production tokens.
+
+### How fast are the Blood Python libraries?
+Eleven pip-installable Python libraries (mistune, html2text, unidecode, jmespath, jiwer, jsonpath-ng, phonenumbers, croniter, python-docx, python-slugify, and wcwidth) measured 1.7x to 74x faster than the originals on an M4 Mac with Python 3.13. After one pip install, existing Python imports automatically use the Blood backend without code changes.
+
+### Are Mac on Blood tools drop-in replacements?
+Not yet. The goal is identical flags, stdout, error messages, and exit codes, and any undocumented difference counts as a bug. Because Blood 0.0.23 is pre-alpha, most ports are first versions with a documented Missing list in each repository README. Keep the original tools installed.
+
+### Do these tools run on Linux or Windows?
+The 25 apps and CLI tools are built and tested on macOS Apple silicon (arm64), and several rely on macOS frameworks such as WebKit, AppKit, or FSEvents. The 129 smaller library ports are built and tested on both Linux x86-64 and Apple silicon Macs. Windows is not supported yet.
+
+### Are the original open source projects affiliated?
+No. Mac on Blood is an independent benchmark and porting project. None of the original authors endorse or maintain these ports, and every repository keeps the original license and credits. The project also indexes 118 community apps, 40 community libraries, and 858 wider Blood ecosystem repositories.
