@@ -4,7 +4,7 @@ These apps are tested and added, and most are not full copies yet. Each one has 
 limits. They are first versions, for Macs with Apple silicon, and [Blood](https://github.com/anomalyco/blood) itself is
 pre-alpha.
 
-[Back to Mac on Blood](../README.md) · [Results](#results) · [Ask for an app](../../../issues/new/choose)
+[Back to Mac on Blood](../README.md) · [Results](#results) · [Built by other people](#built-by-other-people) · [Ask for an app](../../../issues/new/choose)
 
 ## Developer tools
 
@@ -257,5 +257,199 @@ Lower is better. Times are approximate.
 - **zen-browser-blood:** Zen 1.27b, Apple M2 with 8 GB, five public web pages, no window, all processes counted. Zen has
   many more features, and zen-browser-blood uses the Mac's WebKit instead of Zen's Firefox engine, which explains part of
   the gap.
+
+## Built by other people
+
+118 apps and command line tools written in Blood by other people, found on GitHub and in posts on X on 26 December 2026.
+They are not part of Mac on Blood. 115 are linked directly in `apps/` as git submodules so you can open their repositories
+from here. Three are marked "link only" because their repositories use SHA-256 git commits, which cannot be added as
+submodules in a SHA-1 repository.
+
+> **Not tested by us.** We have not installed, tested or reviewed any of these, and the descriptions follow what each
+> project says about itself. Most are only days old, and Blood is still pre-alpha. Read the code before you trust one with
+> passwords, tokens or important files.
+
+- **Submodules:** Third-party submodules use `update = none`, so `git clone --recurse-submodules` skips them. To fetch one
+  directly, run `git submodule update --init --checkout apps/<folder>`.
+- **Licence:** "none stated" means GitHub found no licence. You can read such code, but not copy or share it without the
+  author's permission.
+- **Mac download:** "yes" means that a recent release has a file with a Mac name. "See its releases" means that the file
+  names don't tell us which system they are for.
+
+### Mac apps
+
+| Tool | Submodule | What it does | Licence | Mac download |
+| --- | --- | --- | --- | --- |
+| [cyriltovena/leech](https://github.com/cyriltovena/leech) | `leech` | Shows what fills your disk, and clears worktrees and build caches | MIT | yes |
+| [anomalyco/crypt](https://github.com/anomalyco/crypt) | `crypt` | Mail client that keeps your mail on your own machines | none stated | no, build it yourself |
+| [rassul-red/napkin-canvas](https://github.com/rassul-red/napkin-canvas) | `napkin-canvas` | Live board with the designs your coding agent makes | MIT | yes |
+| [UrosNikolic/bloodql](https://github.com/UrosNikolic/bloodql) | `bloodql` | Database app for PostgreSQL, MySQL, SQLite and ClickHouse | MIT | no, build it yourself |
+| [henrydennis/petal](https://github.com/henrydennis/petal) | `petal` | Shows what fills your disk, with a live chart | MIT | yes |
+| [afomera/fullbleed](https://github.com/afomera/fullbleed) | `fullbleed` | Markdown editor | MIT | yes |
+| [isthisben/clot](https://github.com/isthisben/clot) | `clot` | Screen recorder with an MCP server; much of it is Objective-C | MIT | yes |
+| [ChloeVPin/Bloodcast](https://github.com/ChloeVPin/Bloodcast) | `ChloeVPin-Bloodcast` | App launcher | MIT | see its releases |
+| [ismaelosuna7824/sanguina](https://github.com/ismaelosuna7824/sanguina) | `sanguina` | Live wallpapers | GPL-3.0 | yes |
+| [needle-tools/bloodwork](https://github.com/needle-tools/bloodwork) | `bloodwork` | Shows what your projects take up on disk, drawn as living cells | MIT | yes |
+| [nathbns/hemopty](https://github.com/nathbns/hemopty) | `hemopty` | Terminal for macOS and Linux | MIT | no, build it yourself |
+| [davidpdrsn/blood-launcher](https://github.com/davidpdrsn/blood-launcher) | `blood-launcher` | App launcher for the keyboard | none stated | no, build it yourself |
+| [maria-rcks/clottr](https://github.com/maria-rcks/clottr) | `clottr` | Screenshot tool | MIT | no, build it yourself |
+| [peterpme/blood-messages](https://github.com/peterpme/blood-messages) | `blood-messages` | Remake of the iMessage app | none stated | see its releases |
+| [sidpremkumar/clawban](https://github.com/sidpremkumar/clawban) | `clawban` | Kanban board with Linear sync and coding agents | see repository | see its releases |
+| [alexeira/bloodcast](https://github.com/alexeira/bloodcast) | `alexeira-bloodcast` | Screen recorder that moves the camera for you | MIT | yes |
+| [suwupnil/bld](https://github.com/suwupnil/bld) | `bld` | Packs and unpacks archives, with a picture of what fills your disk | MIT | yes |
+| [Drdruide/manette](https://github.com/Drdruide/manette) | `manette` | Task manager | MIT | yes |
+| [goamaan/Vein](https://github.com/goamaan/Vein) | `Vein` | File manager, an alternative to Finder | MIT | yes |
+| [sutekimeppou/bloodlight](https://github.com/sutekimeppou/bloodlight) | `bloodlight` | App launcher | MIT | see its releases |
+| [juancgarza/khartoum](https://github.com/juancgarza/khartoum) | `khartoum` | Spreadsheet with formulas, macros and SQL | none stated | no, build it yourself |
+| [binoverfl0w/bludcord](https://github.com/binoverfl0w/bludcord) | `bludcord` | Discord client | MIT | yes |
+| [codeatspeed/diffglass](https://github.com/codeatspeed/diffglass) | `diffglass` | Compares files and hides changes that are only formatting | MIT | no, build it yourself |
+| [datagutt/coven](https://github.com/datagutt/coven) | `coven` | Twitch, Kick and YouTube chat in one window | MIT | yes |
+| [saeedvaziry/bloodline](https://github.com/saeedvaziry/bloodline) | `bloodline` | App launcher built from plugins | MIT | yes |
+| [areai51/b-gres](https://github.com/areai51/b-gres) | `b-gres` | PostgreSQL app, only for databases on your own computer | none stated | yes |
+| [Illyism/bloodtorrent](https://github.com/Illyism/bloodtorrent) | `bloodtorrent` | BitTorrent client that streams video and audio and plays on a TV | MIT | no, build it yourself |
+| [ryanmiville/bloodtype](https://github.com/ryanmiville/bloodtype) | `bloodtype` | Keyboard launcher in the spirit of Raycast | MIT | see its releases |
+| [louishuyng/muoi](https://github.com/louishuyng/muoi) | `muoi` | Keyboard launcher, a small alternative to Raycast | MIT | yes |
+
+### Windows apps
+
+| Tool | Submodule | What it does | Licence | Mac download |
+| --- | --- | --- | --- | --- |
+| [bentsignal/vial](https://github.com/bentsignal/vial) | `vial` | Records and clips your games | MIT | no, Windows only |
+| [mateussfernandess/drawblood](https://github.com/mateussfernandess/drawblood) | `drawblood` | Screenshot tool, after the Snipping Tool | MIT | no, Windows only |
+| [shivamnarkar47/hemopod](https://github.com/shivamnarkar47/hemopod) | `hemopod` | Shows, starts and stops Docker containers | MIT | no, Windows only |
+| [TryWorld2026/vein](https://github.com/TryWorld2026/vein) | `TryWorld2026-vein` | Shows what fills your disk and cleans it up, a port of Leech | MIT | no, Windows only |
+
+### Browsers and web
+
+| Tool | Submodule | What it does | Licence | Mac download |
+| --- | --- | --- | --- | --- |
+| [context-dot-dev/blood-browser](https://github.com/context-dot-dev/blood-browser) | `blood-browser` | Browser without a window for scraping and automation; works with Playwright, Puppeteer, Selenium and MCP | MIT | yes |
+| [kllymx/firecrawl-blood](https://github.com/kllymx/firecrawl-blood) | `firecrawl-blood` | Scrapes and crawls websites locally, after Firecrawl | AGPL-3.0 | yes |
+| [G-man3207/Hemoglobin](https://github.com/G-man3207/Hemoglobin) | `Hemoglobin` | Browser with its own engine, for people and AI agents; Linux first | GPL-3.0 | no, build it yourself |
+| [ferdiunal/vein](https://github.com/ferdiunal/vein) | `ferdiunal-vein` | Browser without a window that fetches pages and prints HTML, text, links, JSON or Markdown | Apache-2.0 | no, Linux only |
+| [adonm/vixen](https://github.com/adonm/vixen) | `vixen` | Web browser that runs pages in separate processes | Apache-2.0 | yes |
+
+### Command line
+
+| Tool | Submodule | What it does | Licence | Mac download |
+| --- | --- | --- | --- | --- |
+| [anomalyco/blood](https://github.com/anomalyco/blood/tree/HEAD/apps) | `blood` | The Blood team's own small tools, such as `bgrep` after ripgrep, `bfd` after fd, `bjq` after jq and `bdu` after du | MIT | no, build it yourself |
+| [rtzll/sap](https://github.com/rtzll/sap) | `sap` | Light Git worktrees on Apple silicon | MIT | no, build it yourself |
+| [robzilla1738/blood-transfusion](https://github.com/robzilla1738/blood-transfusion) | `blood-transfusion` | Sends files between two computers with a short code; its small window is in Rust | MIT | yes |
+| [kaumnen/uq](https://github.com/kaumnen/uq) | link only (SHA-256) | Reads and changes YAML, JSON, XML and TOML | MIT | yes |
+| [sauryagur/bloodtop](https://github.com/sauryagur/bloodtop) | `bloodtop` | System monitor for Linux | MIT | see its releases |
+| [Den1zzDev/bliggity](https://github.com/Den1zzDev/bliggity) | `bliggity` | Git in the terminal, a rewrite of ziggity | GPL-2.0 | yes |
+| [Kyza/blxl](https://github.com/Kyza/blxl) | `blxl` | JPEG XL pictures: reads, writes and converts | none stated | no, build it yourself |
+| [maria-rcks/bh](https://github.com/maria-rcks/bh) | `bh` | GitHub on the command line, after `gh` | MIT | no, build it yourself |
+| [minpeter/batuin](https://github.com/minpeter/batuin) | `batuin` | Shell history with search and sync, compatible with Atuin | MIT | yes |
+| [raythurman2386/blood-landnav](https://github.com/raythurman2386/blood-landnav) | `blood-landnav` | Map coordinates, compass correction and terrain for land navigation | MIT | no, build it yourself |
+| [maria-rcks/bit](https://github.com/maria-rcks/bit) | `bit` | Git client | GPL-2.0 | no, build it yourself |
+| [jb381/bmmdc](https://github.com/jb381/bmmdc) | `bmmdc` | Draws Mermaid diagrams without a browser, after mermaid-cli | MIT | yes |
+| [arazorda/mbl-csvkit](https://github.com/arazorda/mbl-csvkit) | `mbl-csvkit` | Works with CSV files, after csvkit; written in blood-ml and Blood | none stated | no, build it yourself |
+| [nexxeln/torrential](https://github.com/nexxeln/torrential) | `torrential` | Finds films and shows and plays them while they download | MIT | yes |
+| [ribelo/skybleed](https://github.com/ribelo/skybleed) | `skybleed` | Runs desktop automation on Wayland from the command line or over MCP | MIT | no, build it yourself |
+| [AZGDO/flex](https://github.com/AZGDO/flex) | `flex` | Decompiler for x86-64 Linux and Windows programs, with a window and a command line | none stated | yes |
+| [lusor-ai/blood-phone](https://github.com/lusor-ai/blood-phone) | `blood-phone` | Controls Android phones and iPhones from the terminal or over MCP | MIT | yes |
+| [TibixDev/blooddisk](https://github.com/TibixDev/blooddisk) | `blooddisk` | Disk usage viewer with a treemap, for Linux | none stated | no, Linux only |
+| [mortezaom/bloodfetch](https://github.com/mortezaom/bloodfetch) | `bloodfetch` | Shows system information on Windows, Linux and Mac | MIT | yes |
+
+### Package managers and builds
+
+| Tool | Submodule | What it does | Licence | Mac download |
+| --- | --- | --- | --- | --- |
+| [anomalyco/thorn](https://github.com/anomalyco/thorn) | `thorn` | Package manager and build system | none stated | yes |
+| [anomalyco/bpack](https://github.com/anomalyco/bpack) | `bpack` | Builds Linux container images from Dockerfiles without Docker | MIT | no, build it yourself |
+| [tryalan-ai/bpip](https://github.com/tryalan-ai/bpip) | `bpip` | Python packages, after `pip` | MIT | no, build it yourself |
+| [wired-layer-co-labs/uv-blood](https://github.com/wired-layer-co-labs/uv-blood) | `uv-blood` | Python packages, a rewrite of `uv` | none stated | see its releases |
+| [Artemis-Development-Group/slice](https://github.com/Artemis-Development-Group/slice) | `slice` | Android's Soong build system | MIT | no, build it yourself |
+| [Grandbusta/gush](https://github.com/Grandbusta/gush) | `gush` | Node packages, after `npm` | none stated | yes |
+
+### Language engines and compilers
+
+| Tool | Submodule | What it does | Licence | Mac download |
+| --- | --- | --- | --- | --- |
+| [yvescomputer/v8-blood](https://github.com/yvescomputer/v8-blood) | `v8-blood` | JavaScript engine, a rewrite of V8 | BSD-3-Clause | no, build it yourself |
+| [artisan-build/php-blood](https://github.com/artisan-build/php-blood) | `php-blood` | Experiment that reproduces PHP 8.5 | MIT | no, build it yourself |
+| [cortesi/blu](https://github.com/cortesi/blu) | `blu` | Luau runtime with a type checker | MIT | no, build it yourself |
+| [smolcars/bloody-tsc](https://github.com/smolcars/bloody-tsc) | `bloody-tsc` | TypeScript compiler, a port of TypeScript 7 | MIT | yes |
+| [bona-sh/bloodjs](https://github.com/bona-sh/bloodjs) | `bloodjs` | JavaScript runtime in a sandbox | MIT | yes |
+| [guychai/bode](https://github.com/guychai/bode) | `bode` | JavaScript engine and Node.js runtime | MIT | no, build it yourself |
+| [saadel/blood-react-compiler](https://github.com/saadel/blood-react-compiler) | `blood-react-compiler` | React Compiler for JSX and TSX | MIT | yes |
+| [lutvzn/oplusplus](https://github.com/lutvzn/oplusplus) | `oplusplus` | Lua 5.5 interpreter | MIT | see its releases |
+| [pc-style/tsb](https://github.com/pc-style/tsb) | `tsb` | TypeScript compiler | Apache-2.0 | see its releases |
+| [joshp123/stebe](https://github.com/joshp123/stebe) | `stebe` | Language for interfaces that compiles to native SwiftUI apps for iOS | MIT | yes |
+
+### Databases and servers
+
+| Tool | Submodule | What it does | Licence | Mac download |
+| --- | --- | --- | --- | --- |
+| [0xkernveil/BloodDB](https://github.com/0xkernveil/BloodDB) | `BloodDB` | Database in one file with branches and merges | MIT | no, build it yourself |
+| [nicosuave/iceblood](https://github.com/nicosuave/iceblood) | `iceblood` | Analyses Iceberg data with DuckDB's SQL | MIT | yes |
+| [SnaetWarre/pulse](https://github.com/SnaetWarre/pulse) | `pulse` | In-memory store compatible with Redis | none stated | no, build it yourself |
+| [pnocera/nats-blood](https://github.com/pnocera/nats-blood) | `nats-blood` | NATS message server | Apache-2.0 | see its releases |
+| [sdairs/bloodhouse](https://github.com/sdairs/bloodhouse) | `bloodhouse` | ClickHouse port made for fun | none stated | no, build it yourself |
+| [oorestisime/slaughterhouse](https://github.com/oorestisime/slaughterhouse) | `slaughterhouse` | ClickHouse client for the terminal, and the library behind it | MIT | yes |
+| [beichenmc/beichenmc](https://github.com/beichenmc/beichenmc) | `beichenmc` | Minecraft Java Edition server | MIT | no, build it yourself |
+| [subplanehq/s0](https://github.com/subplanehq/s0) | `s0` | Object store compatible with S3, in one binary | Apache-2.0 | no, build it yourself |
+
+### AI and coding agents
+
+| Tool | Submodule | What it does | Licence | Mac download |
+| --- | --- | --- | --- | --- |
+| [Heman10x-NGU/llama.blood](https://github.com/Heman10x-NGU/llama.blood) | `llama.blood` | Runs language models on Apple's Metal | MIT | see its releases |
+| [galfrevn/typ0](https://github.com/galfrevn/typ0) | `typ0` | Coding agent for the terminal | Apache-2.0 | yes |
+| [robzilla1738/blood-computer-use](https://github.com/robzilla1738/blood-computer-use) | `blood-computer-use` | Lets AI agents use Mac apps in the background | MIT | yes |
+| [AndreaGriffiths11/blood-mcp](https://github.com/AndreaGriffiths11/blood-mcp) | `blood-mcp` | MCP server | MIT | yes |
+| [mattmartinez/Murmur](https://github.com/mattmartinez/Murmur) | `Murmur` | Dictation in the background for Hyprland on Linux | MIT | see its releases |
+| [maria-rcks/b3code](https://github.com/maria-rcks/b3code) | `b3code` | Rewrite of the coding agent app T3 Code | MIT | no, build it yourself |
+| [G-man3207/oh-my-blood](https://github.com/G-man3207/oh-my-blood) | `oh-my-blood` | Coding agent for the terminal | MIT | yes |
+| [shanmukh05/BloodLFM](https://github.com/shanmukh05/BloodLFM) | `BloodLFM` | Runs the language model LFM3-1.7B | MIT | no, build it yourself |
+| [KirinDave/transfusion](https://github.com/KirinDave/transfusion) | link only (SHA-256) | Switches between local models, after llama-swap | MIT | no, build it yourself |
+| [sanguine-blood/sanguine](https://github.com/sanguine-blood/sanguine) | `sanguine` | Coding agent for the terminal | MIT | yes |
+| [wojteksacewicz/bloodflow](https://github.com/wojteksacewicz/bloodflow) | `bloodflow` | Makes pictures and videos with Google Flow, for people and AI agents | MIT | no, build it yourself |
+| [decocereus/blood-code](https://github.com/decocereus/blood-code) | `blood-code` | Web interface for T3 Code, compiled to WebAssembly | MIT | no, build it yourself |
+| [consolelabs/leech](https://github.com/consolelabs/leech) | `consolelabs-leech` | Small AI agent that lives in a browser tab and carries on after a refresh | MIT | yes |
+| [ricfulop/Glimmer15-Blood](https://github.com/ricfulop/Glimmer15-Blood) | `Glimmer15-Blood` | Runs the Muse Glimmer 1.5 30B model on Apple silicon Macs | Apache-2.0 | no, build it yourself |
+| [sxnzs/bloodborne](https://github.com/sxnzs/bloodborne) | `bloodborne` | Coding agent for the terminal, a fork of Pi | MIT | no, Linux only |
+| [saadel/bctx](https://github.com/saadel/bctx) | `bctx` | Gives AI coding agents context from your code, on your own computer | MIT | no, build it yourself |
+
+### Graphics and design
+
+| Tool | Submodule | What it does | Licence | Mac download |
+| --- | --- | --- | --- | --- |
+| [anomalyco/bloodshot](https://github.com/anomalyco/bloodshot) | `bloodshot` | Film studio controlled by code | MIT | yes |
+| [BenGFly/retina](https://github.com/BenGFly/retina) | `retina` | Path tracer that runs on the graphics card | MIT | see its releases |
+| [BackplaneWorks/kicad-blood](https://github.com/BackplaneWorks/kicad-blood) | `kicad-blood` | Experimental port of KiCad's board and schematic engine; its editor is in Rust | GPL-3.0 | yes |
+| [corasan/platelet](https://github.com/corasan/platelet) | `platelet` | Pixel art from a small text file | MIT | yes |
+| [bikinmotion/bloodmotion](https://github.com/bikinmotion/bloodmotion) | `bloodmotion` | Turns HTML and CSS animations into video without a browser, an alternative to Hyperframes | Apache-2.0 | yes |
+| [tuancookiez-hub/bloodyframes](https://github.com/tuancookiez-hub/bloodyframes) | `bloodyframes` | Makes videos from code, with an editor in the browser; Windows first | MIT | no, build it yourself |
+| [Skeegan123/bloodspatial](https://github.com/Skeegan123/bloodspatial) | `bloodspatial` | Builds 3D scenes from photos or 360 video with Gaussian splats, with a Mac viewer | MIT | no, build it yourself |
+| [lassejlv/blood-blender](https://github.com/lassejlv/blood-blender) | `blood-blender` | Port of the 3D program Blender | GPL-3.0 | yes |
+| [codejunkie99/blender-blood](https://github.com/codejunkie99/blender-blood) | `blender-blood` | 3D program modelled on Blender, drawing with Metal | none stated | no, build it yourself |
+| [regueiroangel/arteria](https://github.com/regueiroangel/arteria) | `arteria` | Turns one JSON file into an MP4 motion graphic | MIT | yes |
+| [joshp123/reframe360](https://github.com/joshp123/reframe360) | `reframe360` | Edits Insta360 360 video through an AI agent or the command line | MIT | yes |
+
+### Developer tools for Blood
+
+| Tool | Submodule | What it does | Licence | Mac download |
+| --- | --- | --- | --- | --- |
+| [vincentkoc/blood-anything](https://github.com/vincentkoc/blood-anything) | `blood-anything` | Ports one function at a time and catches changes in behaviour | MIT | see its releases |
+| [MarrowMC/marrow](https://github.com/MarrowMC/marrow) | `marrow` | Minecraft mods in Blood | MIT | yes |
+| [anveld-dev/bandage](https://github.com/anveld-dev/bandage) | `bandage` | Finds dead code, unused dependencies and repeated code | MIT | yes |
+| [grisetio/blood-nix](https://github.com/grisetio/blood-nix) | `blood-nix` | Nix packages and builds for Blood | MIT | no, build it yourself |
+| [haalp/paint2blood](https://github.com/haalp/paint2blood) | `paint2blood` | Ports Python, Go, TypeScript and Rust to Blood and checks the result against the original | MIT | no, build it yourself |
+| [jonnyzzz/ij-blood](https://github.com/jonnyzzz/ij-blood) | link only (SHA-256) | Blood support for IntelliJ and related editors | Apache-2.0 | see its releases |
+| [hashgraph-online/blood-scanner](https://github.com/hashgraph-online/blood-scanner) | `blood-scanner` | Security scanner for Blood projects | Apache-2.0 | yes |
+| [drj613/pathogen](https://github.com/drj613/pathogen) | `pathogen` | Mutation testing | MIT | no, build it yourself |
+| [anomalyco/blood-watch](https://github.com/anomalyco/blood-watch) | `blood-watch` | Tracks public Blood repositories on GitHub and publishes counts and charts | MIT | no, build it yourself |
+| [sxnzs/necronomicon](https://github.com/sxnzs/necronomicon) | `necronomicon` | Tracks and ranks Blood projects and serves the list over MCP | MIT | yes |
+
+### More lists
+
+- [hashgraph-online/awesome-blood](https://github.com/hashgraph-online/awesome-blood) and [rbobillot/awesome-blood](https://github.com/rbobillot/awesome-blood): lists kept by the community
+- [consolelabs/bloodbank](https://github.com/consolelabs/bloodbank): a directory of Blood packages
+- [anomalyco/blood-watch](https://github.com/anomalyco/blood-watch) and [sxnzs/necronomicon](https://github.com/sxnzs/necronomicon): programs that track new Blood projects
+
+Do you know one that is missing? Open a pull request.
 
 Mac on Blood is not affiliated with any of the original projects.

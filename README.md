@@ -15,9 +15,9 @@ have to learn anything new. Every tool is measured next to its original, and an 
 
 | Topic | What you find there | Today |
 | --- | --- | --- |
-| [Apps](apps/README.md) | Command line tools and Mac apps | 25 added, most of them not full copies yet |
-| [Libraries](libraries/README.md) | Python libraries | 11 ready to install, 129 ports to build yourself, 24 prototypes |
-| [Already built in Blood](found/README.md) | Tools by other people, not tested by us | 106 found |
+| [Apps](apps/README.md) | Command line tools and Mac apps | 25 rebuilt by us, 118 by other people (115 linked as submodules) |
+| [Libraries](libraries/README.md) | Python and Blood libraries | 11 ready to install, 129 ports to build yourself, 24 prototypes, 40 by other people |
+| [Ecosystem](ecosystem/README.md) | Every other Blood project we found on GitHub, sorted by topic | 858 by other people, linked as submodules, not tested by us |
 
 [Why](#why-mac-on-blood-exists) · [How it works](#how-a-tool-gets-rebuilt) · [Quick start](#quick-start) · [Contribute](#contribute) · [Questions](#questions) · [Results](#results)
 
@@ -115,6 +115,9 @@ linked in `apps/` at once:
 ```sh
 git clone --recurse-submodules <address of this repository>
 ```
+
+Third-party repositories linked in `apps/` and `libraries/` use `update = none`, so `--recurse-submodules` skips them. To
+fetch one, run `git submodule update --init --checkout apps/<name>` or `libraries/<name>`.
 
 ## Contribute
 
