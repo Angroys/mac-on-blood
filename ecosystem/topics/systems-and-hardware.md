@@ -1,0 +1,145 @@
+# Systems and hardware: 79 Blood projects by other people
+
+Operating systems, devices, monitors and system utilities. This page is one of nine in the [Blood ecosystem list](../README.md), split into 11 groups.
+
+> **Not tested by us.** Two free language models wrote the descriptions from each README, so some are wrong. Read the code before you run it.
+
+[All topics](../README.md) · [System monitors](#system-monitors-12) · [Cleaning disks and caches](#cleaning-disks-and-caches-10) · [Operating systems and kernels](#operating-systems-and-kernels-4) · [Embedded and microcontrollers](#embedded-and-microcontrollers-3) · [Linux desktop and Wayland](#linux-desktop-and-wayland-7) · [Windows helpers](#windows-helpers-6) · [Containers, virtual machines and sandboxes](#containers-virtual-machines-and-sandboxes-9) · [Devices and drivers](#devices-and-drivers-4) · [Processes, remote jobs and services](#processes-remote-jobs-and-services-9) · [Security and debugging](#security-and-debugging-8) · [Builds and working trees](#builds-and-working-trees-7)
+
+To download one, run `git submodule update --init --checkout ecosystem/<folder>`.
+
+## System monitors (12)
+
+| Project | Folder | What it does | Kind | Stars | Licence |
+| --- | --- | --- | --- | --- | --- |
+| [metalpoch/moniblood](https://github.com/metalpoch/moniblood) | `moniblood` | Terminal resource monitor for Linux showing CPU memory GPU network disk processes | app | 2 | MIT |
+| [burakbuilds/qtop](https://github.com/burakbuilds/qtop) | `qtop` | Terminal system monitor for macOS to see and quit apps | cli | 1 | MIT |
+| [DanielMellen-University/Barometer](https://github.com/DanielMellen-University/Barometer) | `Barometer` | Linux network timing tool measuring latency loss DNS and Wi Fi health | cli | 1 | MIT |
+| [adelvillar1/curfew](https://github.com/adelvillar1/curfew) | `curfew` | Native macOS system observatory and safe cleaner for coding-agent residue | app | 0 | see repository |
+| [bontempa/hemovane](https://github.com/bontempa/hemovane) | `hemovane` | Small system monitor for Linux and macOS | app | 0 | MIT |
+| [fedeya/blood-pressure](https://github.com/fedeya/blood-pressure) | `blood-pressure` | Terminal heart monitor that tracks Mac or process CPU load and memory | app | 0 | MIT |
+| [Jensderond/vitals](https://github.com/Jensderond/vitals) | `Jensderond-vitals` | System monitor showing CPU memory usage with graphs for Linux and macOS | app | 0 | MIT |
+| [luongnv89/mdoctor-blood](https://github.com/luongnv89/mdoctor-blood) | `mdoctor-blood` | mdoctor rewrite: macOS and Linux health checks and cache cleanup | cli | 0 | MIT |
+| [phall1/btop](https://github.com/phall1/btop) | `btop` | Resource monitor for Linux and macOS showing CPU memory disks network and processes | cli | 0 | Apache-2.0 |
+| [RohithReddy-45/vitals](https://github.com/RohithReddy-45/vitals) | `RohithReddy-45-vitals` | Terminal system monitor and disk space explorer | cli | 0 | MIT |
+| [SerJaimeLannister/blood-btop](https://github.com/SerJaimeLannister/blood-btop) | `blood-btop` | Port of btop, the terminal resource monitor | cli | 0 | Apache-2.0 |
+| [welshofer/hemotop](https://github.com/welshofer/hemotop) | `hemotop` | Read-only terminal system monitor port of btop++ showing CPU memory and process tree | app | 0 | Apache-2.0 |
+
+## Cleaning disks and caches (10)
+
+| Project | Folder | What it does | Kind | Stars | Licence |
+| --- | --- | --- | --- | --- | --- |
+| [diegopluna/bloodlet](https://github.com/diegopluna/bloodlet) | `diegopluna-bloodlet` | Finds and deletes unneeded project disk space on macOS and Linux | app | 1 | MIT |
+| [Vassity/BloodWhite](https://github.com/Vassity/BloodWhite) | `BloodWhite` | PC cleaner memory manager and cross-OS app updater | app | 1 | MIT |
+| [Wibias/bloodroot](https://github.com/Wibias/bloodroot) | `Wibias-bloodroot` | Windows disk-space explorer with live map and cleanup findings | app | 1 | MIT |
+| [dest92/ezcleaner](https://github.com/dest92/ezcleaner) | `ezcleaner` | Minimal cleaner and optimizer for Windows written natively in Blood | app | 0 | MIT |
+| [iarmankhan/sweep](https://github.com/iarmankhan/sweep) | `sweep` | CLI finding build artifacts and moving caches aside on macOS and Linux | cli | 0 | GPL-3.0 |
+| [mineiro/leech](https://github.com/mineiro/leech) | `mineiro-leech` | Finds rebuildable build folders and caches shows size and age prints delete commands | cli | 0 | MIT |
+| [Mr-sanabi/fileharbor-blood](https://github.com/Mr-sanabi/fileharbor-blood) | `fileharbor-blood` | NTFS MFT disk scanner port of FileHarbor showing folder tree and space usage | app | 0 | MIT |
+| [Nay78/BDirStat](https://github.com/Nay78/BDirStat) | `BDirStat` | Read-only Linux disk usage explorer with animated treemaps inspired by QDirStat | app | 0 | MIT |
+| [sreejithraman/coroner](https://github.com/sreejithraman/coroner) | `coroner` | Reports macOS disk space freed by deleting folders and dependencies | cli | 0 | MIT |
+| [winterrx/sweepwt](https://github.com/winterrx/sweepwt) | `sweepwt` | read-only scanner for reclaimable build folders and git worktrees | cli | 0 | MIT |
+
+## Operating systems and kernels (4)
+
+| Project | Folder | What it does | Kind | Stars | Licence |
+| --- | --- | --- | --- | --- | --- |
+| [maria-rcks/bernel](https://github.com/maria-rcks/bernel) | `bernel` | Kernel that runs Linux programs in a virtual machine | other | 4 | MIT |
+| [Ajinkgupta/bloodos](https://github.com/Ajinkgupta/bloodos) | `bloodos` | Independent x86_64 operating system for autonomous agents with a kernel and desktop | other | 0 | MIT |
+| [maria-rcks/blibc](https://github.com/maria-rcks/blibc) | `blibc` | C library replacement for glibc written in Blood used by Linux programs | library | 0 | MIT |
+| [maria-rcks/bsys](https://github.com/maria-rcks/bsys) | `bsys` | One small program that boots and runs a Linux machine | other | 0 | MIT |
+
+## Embedded and microcontrollers (3)
+
+| Project | Folder | What it does | Kind | Stars | Licence |
+| --- | --- | --- | --- | --- | --- |
+| [jasontally/PureBloodedESP32S3](https://github.com/jasontally/PureBloodedESP32S3) | `PureBloodedESP32S3` | ESP32-S3 hardware integration layers for MMIO, CPU, interrupts, flash and boot | library | 0 | MIT |
+| [jasontally/PureBloodedPlatform](https://github.com/jasontally/PureBloodedPlatform) | `PureBloodedPlatform` | ESP32 platform that replaces ESP-IDF: SoC, runtime and drivers | framework | 0 | MIT |
+| [jasontally/PureBloodedRTOS](https://github.com/jasontally/PureBloodedRTOS) | `PureBloodedRTOS` | Re-implements FreeRTOS kernel behavior for ESP32-S3 in Blood | other | 0 | MIT |
+
+## Linux desktop and Wayland (7)
+
+| Project | Folder | What it does | Kind | Stars | Licence |
+| --- | --- | --- | --- | --- | --- |
+| [ribelo/argos](https://github.com/ribelo/argos) | `argos` | Headless virtual Wayland window manager and MCP server for AI agents | server | 3 | MIT |
+| [ribelo/bwl](https://github.com/ribelo/bwl) | `bwl` | Pure-Blood Wayland wire protocol codegen and client library | library | 2 | MIT |
+| [OneNoted/grayscale](https://github.com/OneNoted/grayscale) | `grayscale` | Tailscale app for Linux | app | 1 | MIT |
+| [adonm/blood-wayland-shm](https://github.com/adonm/blood-wayland-shm) | `blood-wayland-shm` | Header-free Wayland SHM CSD window host SIMD BGRA8 compositor Blood ui | library | 0 | Apache-2.0 |
+| [codebam/artery](https://github.com/codebam/artery) | `codebam-artery` | Zero-Rust Linux Wayland compositor with web-engine desktop shell written in Blood | server | 0 | MIT |
+| [hegjon/wizard-blood](https://github.com/hegjon/wizard-blood) | `wizard-blood` | Omarchy ISO installer wizard, a port of wizard-rs | app | 0 | MIT |
+| [rvben/dbus.blood](https://github.com/rvben/dbus.blood) | `dbus.blood` | Client-side D-Bus library for calls signals properties and exported objects | library | 0 | MIT |
+
+## Windows helpers (6)
+
+| Project | Folder | What it does | Kind | Stars | Licence |
+| --- | --- | --- | --- | --- | --- |
+| [0ver1aw/watchman.shutdown-when-agents-idle](https://github.com/0ver1aw/watchman.shutdown-when-agents-idle) | `watchman.shutdown-when-agents-idle` | Monitors idle agents in WSL and schedules Windows shutdown when idle | app | 0 | MIT |
+| [msalexms/blood-childproc](https://github.com/msalexms/blood-childproc) | `blood-childproc` | Non-blocking child process pipes for Windows and Linux without threads | library | 0 | MIT |
+| [msalexms/blood-credentials](https://github.com/msalexms/blood-credentials) | `blood-credentials` | Save read and delete secrets in Windows Credential Manager and Linux Secret Service | library | 0 | MIT |
+| [msalexms/blood-elevate](https://github.com/msalexms/blood-elevate) | `blood-elevate` | Starts elevated second process with private channel for Windows administrator rights | library | 0 | MIT |
+| [PranshuBasak/Traylit](https://github.com/PranshuBasak/Traylit) | `Traylit` | Sixty small tools behind one icon in the Windows tray | app | 0 | MIT |
+| [XeinTDM/taskman](https://github.com/XeinTDM/taskman) | `taskman` | Compact Task Manager for Windows | app | 0 | MIT |
+
+## Containers, virtual machines and sandboxes (9)
+
+| Project | Folder | What it does | Kind | Stars | Licence |
+| --- | --- | --- | --- | --- | --- |
+| [cabrinha/vessel](https://github.com/cabrinha/vessel) | `cabrinha-vessel` | Kubernetes API client for Blood applications | library | 2 | MIT |
+| [cinderflaer/Vsection](https://github.com/cinderflaer/Vsection) | `Vsection` | Rootless, disposable Linux workspaces without Nix | cli | 2 | MIT |
+| [AnonJon/hemodock](https://github.com/AnonJon/hemodock) | `hemodock` | Docker for Mac container engine written in Blood | app | 0 | MIT |
+| [bontempa/hemodock](https://github.com/bontempa/hemodock) | `bontempa-hemodock` | Docker container and Compose stack manager for one Linux machine | app | 0 | MIT |
+| [jamesward/blood-in-blood](https://github.com/jamesward/blood-in-blood) | `blood-in-blood` | Runs untrusted Blood source without container or virtual machine | devtool | 0 | Apache-2.0 |
+| [javadroid/blood-emu](https://github.com/javadroid/blood-emu) | `blood-emu` | WHPX hypervisor VMM and Android emulator for Windows 11 | other | 0 | MIT |
+| [KAIA-SYSTEMS/clot](https://github.com/KAIA-SYSTEMS/clot) | `KAIA-SYSTEMS-clot` | Docker commands without a daemon or root in Blood | cli | 0 | MIT |
+| [mattmartinez/Vial](https://github.com/mattmartinez/Vial) | `mattmartinez-Vial` | Local Linux virtual machines for Docker on macOS and Linux written in Blood | app | 0 | MIT |
+| [shanmukha-sai-chinnam/bloody-nix](https://github.com/shanmukha-sai-chinnam/bloody-nix) | `bloody-nix` | Memory-safe port of Nix package manager and OS in Blood | other | 0 | LGPL-2.1 |
+
+## Devices and drivers (4)
+
+| Project | Folder | What it does | Kind | Stars | Licence |
+| --- | --- | --- | --- | --- | --- |
+| [burakbuilds/blood-touch-id](https://github.com/burakbuilds/blood-touch-id) | `blood-touch-id` | Touch ID integration for macOS programs through Objective C FFI | library | 3 | MIT |
+| [milesegan/blood-adb-client](https://github.com/milesegan/blood-adb-client) | `blood-adb-client` | Android Debug Bridge client and CLI | cli | 1 | MIT |
+| [fairly-certain/hydraulics](https://github.com/fairly-certain/hydraulics) | `hydraulics` | Low-latency Android screen mirroring daemon that agents can control | server | 0 | Apache-2.0 |
+| [waynenilsen/linux-auto](https://github.com/waynenilsen/linux-auto) | `linux-auto` | Android Auto phone side reimplementation for Linux | app | 0 | MIT |
+
+## Processes, remote jobs and services (9)
+
+| Project | Folder | What it does | Kind | Stars | Licence |
+| --- | --- | --- | --- | --- | --- |
+| [ale0aranda/vein](https://github.com/ale0aranda/vein) | `ale0aranda-vein` | Process execution library for Blood with output capture and exit status | library | 3 | MIT |
+| [maria-rcks/bleet](https://github.com/maria-rcks/bleet) | `bleet` | Run jobs on remote machines and view them on one page | server | 2 | MIT |
+| [hu553in/garrote](https://github.com/hu553in/garrote) | `garrote` | Kills processes and frees ports with signal escalation | cli | 1 | MIT |
+| [ebastos/blood-procnet](https://github.com/ebastos/blood-procnet) | `blood-procnet` | Process and TCP socket introspection library for Blood on macOS and Linux | library | 0 | MIT |
+| [iarmankhan/portwho](https://github.com/iarmankhan/portwho) | `portwho` | Finds local process and project owning a listening TCP port | cli | 0 | MIT |
+| [msalexms/blood-backup](https://github.com/msalexms/blood-backup) | `blood-backup` | Daily config file backups with single-file restore ported from ams-term | library | 0 | MIT |
+| [msalexms/blood-console](https://github.com/msalexms/blood-console) | `blood-console` | Raw mode terminal size and key input with timeout for Blood programs | library | 0 | MIT |
+| [msalexms/blood-filesearch](https://github.com/msalexms/blood-filesearch) | `blood-filesearch` | Searches and filters text in large files in 4 MB pieces without loading all | library | 0 | MIT |
+| [vilmerfrost/bssh](https://github.com/vilmerfrost/bssh) | `bssh` | remote execution delta sync persistent PTY terminal port forwarder | cli | 0 | MIT |
+
+## Security and debugging (8)
+
+| Project | Folder | What it does | Kind | Stars | Licence |
+| --- | --- | --- | --- | --- | --- |
+| [vilmerfrost/bsynth](https://github.com/vilmerfrost/bsynth) | `bsynth` | Finds crash race SQLite durability and timing bugs via deterministic chaos | devtool | 1 | MIT |
+| [adelmonte/bloodcryptfs](https://github.com/adelmonte/bloodcryptfs) | `bloodcryptfs` | Encrypted filesystem compatible with gocryptfs | cli | 0 | MIT |
+| [agluszak/bloodelf](https://github.com/agluszak/bloodelf) | `bloodelf` | Inspects and edits ELF32 and ELF64 objects and loader strings | library | 0 | MIT |
+| [DomGrieco/clot](https://github.com/DomGrieco/clot) | `DomGrieco-clot` | Leak guard for git push that stops private data reaching public repositories | devtool | 0 | MIT |
+| [flarialmc/bludra](https://github.com/flarialmc/bludra) | `bludra` | Decompiler that began as a translation of the one in Ghidra | devtool | 0 | Apache-2.0 |
+| [Noisemaker111/runtime-hook](https://github.com/Noisemaker111/runtime-hook) | `runtime-hook` | Hook functions and watch live values in a running native x86-64 program | devtool | 0 | MIT |
+| [PinkGremlin/REX](https://github.com/PinkGremlin/REX) | `REX` | Headless ELF reverse-engineering engine for AI agents written in Blood with C helpers | engine | 0 | Apache-2.0 |
+| [tedin7/clotwall](https://github.com/tedin7/clotwall) | `clotwall` | fail2ban successor intrusion-prevention daemon using kernel nftables sets | server | 0 | MIT |
+
+## Builds and working trees (7)
+
+| Project | Folder | What it does | Kind | Stars | Licence |
+| --- | --- | --- | --- | --- | --- |
+| [andreicstoica/kit](https://github.com/andreicstoica/kit) | `kit` | Run several Git worktrees at once with isolated ports services and | devtool | 2 | see repository |
+| [vilmerfrost/btest](https://github.com/vilmerfrost/btest) | `btest` | Runs Python and Blood test suites without spawning subprocesses | devtool | 1 | MIT |
+| [207studio-oss/vein](https://github.com/207studio-oss/vein) | `207studio-oss-vein` | Content-addressed build cache and remote CAS accelerator for Blood worktrees | devtool | 0 | MIT |
+| [grisetio/iced-t3](https://github.com/grisetio/iced-t3) | `iced-t3` | Declarative Nix adapter for T3 Code shipped as Blood binary | devtool | 0 | MIT |
+| [henriquemeireles7/bloodgate](https://github.com/henriquemeireles7/bloodgate) | `henriquemeireles7-bloodgate` | Local CI gate anti-cheat linter and serialized merge queue for AI repos | devtool | 0 | MIT |
+| [maximilianpw/shakedown](https://github.com/maximilianpw/shakedown) | `shakedown` | Verifies builds work on throwaway stages and remembers progress | devtool | 0 | MIT |
+| [sanguine-blood/blood-checkpoint](https://github.com/sanguine-blood/blood-checkpoint) | `blood-checkpoint` | Snapshots and restores a working tree without touching .git | cli | 0 | MIT |
+
+Mac on Blood is not affiliated with these projects.

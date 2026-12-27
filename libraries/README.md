@@ -1,11 +1,11 @@
 # Python libraries in Blood
 
 Popular Python libraries, rebuilt in [Blood](https://github.com/anomalyco/blood) so that they do the same with less time or
-memory. 11 are complete enough to install. 129 smaller ports cover part
-of their originals, each in its own repository. 24 more are prototypes that are being completed.
+memory. 140 Python libraries have working Blood code, each in its own repository: 11 are packaged for `pip install`, and 129
+more cover part of their originals and build from source. 24 more are prototypes that are being completed.
 40 libraries and frameworks built by other people are also linked here as submodules.
 
-[Back to Mac on Blood](../README.md) · [Ready to install](#ready-to-install) · [Ports with code](#ports-with-code) · [Prototypes](#prototypes) · [Built by other people](#built-by-other-people) · [Ask for a library](../../../issues/new/choose)
+[Back to Mac on Blood](../README.md) · [Ready to install (11)](#ready-to-install) · [Build from source (129)](#build-from-source) · [Prototypes](#prototypes) · [Built by other people](#built-by-other-people) · [Ask for a library](../../../issues/new/choose)
 
 ## Ready to install
 
@@ -35,15 +35,16 @@ and says what is missing or different.
   can be loaded here. The ones that fail look at internals of the original, except one in python-slugify, which
   is about letters that are new in Unicode.
 
-## Ports with code
+<a id="ports-with-code"></a>
+## Build from source
 
-These smaller libraries each have a repository with their Blood code, tests and benchmarks. You build them yourself. Each one
-covers part of its original, and its README lists the limits. Where a port does not cover an input, it stops with an error
+These 129 Python libraries each have a repository with their Blood code, tests and benchmarks. You build them yourself. Each one
+covers part of its original, and its README lists the limits. Where a library does not cover an input, it stops with an error
 and does not guess.
 
 <!-- ports:start -->
 
-| Topic | Ports | Faster in the main task | Same or slower |
+| Topic | Python libraries | Faster in the main task | Same or slower |
 | --- | ---: | ---: | --- |
 | [Text](topics/text.md) | 19 | 17 | jellyfish, wcwidth |
 | [Encoding, hashing and encryption](topics/encoding.md) | 20 | 17 | base36, cobs, varint |
@@ -55,11 +56,11 @@ and does not guess.
 | [Science and signals](topics/science.md) | 14 | 13 | transforms3d |
 | [Language processing](topics/nlp.md) | 7 | 7 | none |
 
-129 ports, 445 tests in Blood and 554,446 cases equal to the original. In the main task 111 ports were faster than the original. Of all 431 measured tasks, 55 were slower.
+129 Python libraries built from source, 445 tests in Blood and 554,446 cases equal to the original. In the main task 111 were faster than the original. Of all 431 measured tasks, 55 were slower.
 
 <!-- ports:end -->
 
-### Use a port
+### Use a source-built library
 
 You need Blood 0.0.23, Clang 16 or later and Python 3.11 or later.
 
@@ -91,9 +92,10 @@ pip install -r requirements.txt   # the original
 python3 run.py all                # build, test and measure
 ```
 
-### How the ports were measured
+<a id="how-the-ports-were-measured"></a>
+### How the source-built libraries were measured
 
-- The speed was measured on Linux x86-64 only. The tests also ran on a Mac with an M4 and macOS 27: all 129 ports build
+- The speed was measured on Linux x86-64 only. The tests also ran on a Mac with an M4 and macOS 27: all 129 libraries build
   there, and 128 give the results of the original. The original of `noise` rounds differently on Apple silicon, which
   [its README](../../../../noise-blood) explains.
 - Both versions ran in the same Python process, in turns, with the same input. Their results were compared first.
@@ -189,6 +191,7 @@ use compiled code.
 
 ## Built by other people
 
+
 40 libraries, engines and frameworks written in Blood by other people, found on GitHub and in posts on X on 26 December 2026.
 They are not part of Mac on Blood. All 40 are linked directly in `libraries/` as git submodules so you can open their
 repositories from here.
@@ -202,47 +205,69 @@ repositories from here.
 - **Licence:** "none stated" means GitHub found no licence. You can read such code, but not copy or share it without the
   author's permission.
 
+### Apps and interface toolkits (10)
+
 | Library | Submodule | What it does | Licence | Mac download |
 | --- | --- | --- | --- | --- |
-| [luisfelipeluis49/blood-pdf](https://github.com/luisfelipeluis49/blood-pdf) | `blood-pdf` | Turns HTML and CSS into PDF without a browser | MIT | no, build it yourself |
-| [dallas-ng/bsoup](https://github.com/dallas-ng/bsoup) | `bsoup` | Reads and edits broken HTML, after Beautiful Soup | MIT | no, build it yourself |
-| [nexxeln/btorrent](https://github.com/nexxeln/btorrent) | `btorrent` | BitTorrent library, after libtorrent; Linux only for now | MIT | no, Linux only |
-| [matthewp/artery](https://github.com/matthewp/artery) | `artery` | Cloudflare Workers written in Blood | MIT | no, build it yourself |
-| [treyorr/platelet](https://github.com/treyorr/platelet) | `platelet` | Tables of data for Python, a light alternative to Polars | MIT | yes |
-| [danieljvdm/dracula](https://github.com/danieljvdm/dracula) | `dracula` | Agent engine that can stop, wait for approval and continue where it left off | MIT | no, build it yourself |
-| [spinualexandru/onnxrt-blood](https://github.com/spinualexandru/onnxrt-blood) | `onnxrt-blood` | Runs ONNX models on the processor | none stated | no, build it yourself |
-| [magimetal/magi-tokenizer](https://github.com/magimetal/magi-tokenizer) | `magi-tokenizer` | Splits text into tokens for OpenAI models | Apache-2.0 | no, build it yourself |
-| [code-a-man/bediz](https://github.com/code-a-man/bediz) | `bediz` | 2D graphics engine, an alternative to Skia | MPL-2.0 | see its releases |
-| [dsebban/bloodcharts](https://github.com/dsebban/bloodcharts) | `bloodcharts` | Draws TradingView charts without a browser | Apache-2.0 | no, build it yourself |
 | [erkamyaman/blood-native](https://github.com/erkamyaman/blood-native) | `blood-native` | iOS and Android apps with Expo | MIT | no, build it yourself |
 | [orhun/batatui](https://github.com/orhun/batatui) | `batatui` | Library for terminal interfaces, a rewrite of Ratatui | MIT | no, build it yourself |
 | [tuancookiez-hub/bone-native](https://github.com/tuancookiez-hub/bone-native) | `bone-native` | iPhone and Android apps in Blood only | MIT | no, build it yourself |
-| [baronunread/blood-oath](https://github.com/baronunread/blood-oath) | `blood-oath` | Accounts and sign-in for apps, after Better Auth | MIT | no, build it yourself |
-| [gensprite-org/systole](https://github.com/gensprite-org/systole) | `systole` | 2D and 3D game engine | MIT | yes |
 | [samar-58/venule](https://github.com/samar-58/venule) | `venule` | iPhone and Android apps from one program | MIT | no, build it yourself |
-| [spinualexandru/raylib-blood](https://github.com/spinualexandru/raylib-blood) | `raylib-blood` | Port of the game library raylib | Zlib | no, build it yourself |
 | [Porabuild/BloodHeroUI](https://github.com/Porabuild/BloodHeroUI) | `BloodHeroUI` | Library of 69 interface controls and 245 icons for apps on Mac, Windows, Linux and the web, after HeroUI | Apache-2.0 | yes, a demo gallery |
+| [devagrawal09/clots](https://github.com/devagrawal09/clots) | `clots` | Reactive toolkit for native desktop interfaces | MIT | no, build it yourself |
+| [atresnjo/vein](https://github.com/atresnjo/vein) | `atresnjo-vein` | iPhone and Mac apps with native UIKit and AppKit views, like React Native | MIT | no, build it yourself |
+| [spinualexandru/libwayland-blood](https://github.com/spinualexandru/libwayland-blood) | `libwayland-blood` | Port of the Wayland libraries from libwayland | see its licence file | no, build it yourself |
+| [mysbryce/oxy](https://github.com/mysbryce/oxy) | `oxy` | Framework for desktop apps with native and web view interfaces | Apache-2.0 | no, build it yourself |
+| [voidfab/bloodmagic](https://github.com/voidfab/bloodmagic) | `bloodmagic` | Toolkit for interfaces, graphics and audio | MIT | no, build it yourself |
+
+### Games, graphics and charts (11)
+
+| Library | Submodule | What it does | Licence | Mac download |
+| --- | --- | --- | --- | --- |
+| [code-a-man/bediz](https://github.com/code-a-man/bediz) | `bediz` | 2D graphics engine, an alternative to Skia | MPL-2.0 | see its releases |
+| [dsebban/bloodcharts](https://github.com/dsebban/bloodcharts) | `bloodcharts` | Draws TradingView charts without a browser | Apache-2.0 | no, build it yourself |
+| [gensprite-org/systole](https://github.com/gensprite-org/systole) | `systole` | 2D and 3D game engine | MIT | yes |
+| [spinualexandru/raylib-blood](https://github.com/spinualexandru/raylib-blood) | `raylib-blood` | Port of the game library raylib | Zlib | no, build it yourself |
 | [osfv/basalt](https://github.com/osfv/basalt) | `basalt` | 3D terrain engine that runs on the processor; the download is for Windows | MIT | no, Windows only |
 | [Joseluk/bgpu](https://github.com/Joseluk/bgpu) | `bgpu` | Graphics and compute library for desktop and browser, a port of wgpu | MIT | no, build it yourself |
-| [devagrawal09/clots](https://github.com/devagrawal09/clots) | `clots` | Reactive toolkit for native desktop interfaces | MIT | no, build it yourself |
 | [Joseluk/bbox3d](https://github.com/Joseluk/bbox3d) | `bbox3d` | 3D physics engine for games, with joints and ragdolls | MIT | no, build it yourself |
 | [spacemandev-git/bones-games-engine](https://github.com/spacemandev-git/bones-games-engine) | `bones-games-engine` | Game engine for native and browser games from one source | MIT | no, build it yourself |
-| [atresnjo/vein](https://github.com/atresnjo/vein) | `atresnjo-vein` | iPhone and Mac apps with native UIKit and AppKit views, like React Native | MIT | no, build it yourself |
 | [bjarneo/b2d](https://github.com/bjarneo/b2d) | `b2d` | 2D game engine for Linux with drawing, physics, sound, input and shaders | MIT | no, build it yourself |
-| [spinualexandru/libwayland-blood](https://github.com/spinualexandru/libwayland-blood) | `libwayland-blood` | Port of the Wayland libraries from libwayland | see its licence file | no, build it yourself |
+| [devteapot/bloody](https://github.com/devteapot/bloody) | `bloody` | Game engine with ECS, Vulkan and WebGPU drawing, and WebAssembly | none stated | no, build it yourself |
+| [fcaravaca/hemocharts](https://github.com/fcaravaca/hemocharts) | `hemocharts` | Chart library with 35 chart types, drawn as SVG or Canvas | MIT | no, build it yourself |
+
+### AI and machine learning (6)
+
+| Library | Submodule | What it does | Licence | Mac download |
+| --- | --- | --- | --- | --- |
+| [danieljvdm/dracula](https://github.com/danieljvdm/dracula) | `dracula` | Agent engine that can stop, wait for approval and continue where it left off | MIT | no, build it yourself |
+| [spinualexandru/onnxrt-blood](https://github.com/spinualexandru/onnxrt-blood) | `onnxrt-blood` | Runs ONNX models on the processor | none stated | no, build it yourself |
+| [magimetal/magi-tokenizer](https://github.com/magimetal/magi-tokenizer) | `magi-tokenizer` | Splits text into tokens for OpenAI models | Apache-2.0 | no, build it yourself |
+| [Traves-Theberge/llama.blood](https://github.com/Traves-Theberge/llama.blood) | `Traves-Theberge-llama.blood` | Runs language models on processors, graphics cards and in the browser | MIT | no, build it yourself |
+| [codepawl/marrow](https://github.com/codepawl/marrow) | `codepawl-marrow` | Framework for training and running machine learning models, compatible with PyTorch | MIT | yes |
+| [pottekkat/macml-blood](https://github.com/pottekkat/macml-blood) | `macml-blood` | Uses Apple's on-device Vision, Speech, Translation and language frameworks on Mac | MIT | no, build it yourself |
+
+### Web, cloud and databases (10)
+
+| Library | Submodule | What it does | Licence | Mac download |
+| --- | --- | --- | --- | --- |
+| [nexxeln/btorrent](https://github.com/nexxeln/btorrent) | `btorrent` | BitTorrent library, after libtorrent; Linux only for now | MIT | no, Linux only |
+| [matthewp/artery](https://github.com/matthewp/artery) | `artery` | Cloudflare Workers written in Blood | MIT | no, build it yourself |
+| [baronunread/blood-oath](https://github.com/baronunread/blood-oath) | `blood-oath` | Accounts and sign-in for apps, after Better Auth | MIT | no, build it yourself |
 | [infinitytmbots/discord.blood](https://github.com/infinitytmbots/discord.blood) | `discord.blood` | Library for writing Discord bots | MIT | no, build it yourself |
 | [abradburne/rain](https://github.com/abradburne/rain) | `rain` | Web framework with a command line tool, MCP server and OpenAPI | none stated | no, build it yourself |
 | [rvcas/spatter](https://github.com/rvcas/spatter) | `spatter` | SQL query builder with typed columns, like Drizzle | MIT | no, build it yourself |
 | [golemcloud/blood-golem](https://github.com/golemcloud/blood-golem) | `blood-golem` | SDK for writing durable actors for Golem | Apache-2.0 | no, build it yourself |
 | [guizmaii-opensource/blood-aws](https://github.com/guizmaii-opensource/blood-aws) | `blood-aws` | Unofficial AWS SDK with a client for every AWS service | Apache-2.0 | see its releases |
-| [Traves-Theberge/llama.blood](https://github.com/Traves-Theberge/llama.blood) | `Traves-Theberge-llama.blood` | Runs language models on processors, graphics cards and in the browser | MIT | no, build it yourself |
-| [codepawl/marrow](https://github.com/codepawl/marrow) | `codepawl-marrow` | Framework for training and running machine learning models, compatible with PyTorch | MIT | yes |
-| [devteapot/bloody](https://github.com/devteapot/bloody) | `bloody` | Game engine with ECS, Vulkan and WebGPU drawing, and WebAssembly | none stated | no, build it yourself |
-| [mysbryce/oxy](https://github.com/mysbryce/oxy) | `oxy` | Framework for desktop apps with native and web view interfaces | Apache-2.0 | no, build it yourself |
 | [stevepryde/thirtyfour-blood](https://github.com/stevepryde/thirtyfour-blood) | `thirtyfour-blood` | Browser automation with WebDriver, CDP and BiDi, after Thirtyfour | MIT or Apache-2.0 | no, build it yourself |
-| [fcaravaca/hemocharts](https://github.com/fcaravaca/hemocharts) | `hemocharts` | Chart library with 35 chart types, drawn as SVG or Canvas | MIT | no, build it yourself |
-| [pottekkat/macml-blood](https://github.com/pottekkat/macml-blood) | `macml-blood` | Uses Apple's on-device Vision, Speech, Translation and language frameworks on Mac | MIT | no, build it yourself |
-| [voidfab/bloodmagic](https://github.com/voidfab/bloodmagic) | `bloodmagic` | Toolkit for interfaces, graphics and audio | MIT | no, build it yourself |
 | [zombodb/aorta](https://github.com/zombodb/aorta) | `aorta` | Write PostgreSQL extensions in Blood | PostgreSQL | no, build it yourself |
+
+### Documents and data (3)
+
+| Library | Submodule | What it does | Licence | Mac download |
+| --- | --- | --- | --- | --- |
+| [luisfelipeluis49/blood-pdf](https://github.com/luisfelipeluis49/blood-pdf) | `blood-pdf` | Turns HTML and CSS into PDF without a browser | MIT | no, build it yourself |
+| [dallas-ng/bsoup](https://github.com/dallas-ng/bsoup) | `bsoup` | Reads and edits broken HTML, after Beautiful Soup | MIT | no, build it yourself |
+| [treyorr/platelet](https://github.com/treyorr/platelet) | `platelet` | Tables of data for Python, a light alternative to Polars | MIT | yes |
 
 Mac on Blood is not affiliated with any of the original projects.
