@@ -23,7 +23,8 @@ have to learn anything new. Every tool is measured next to its original, and an 
 | --- | --- | --- |
 | [Apps](apps/README.md) | Command line tools and Mac apps | 25 rebuilt by us, 118 by other people (115 linked as submodules) |
 | [Libraries](libraries/README.md) | Python and Blood libraries | 11 ready to install, 129 ports to build yourself, 24 prototypes, 40 by other people |
-| [Ecosystem](ecosystem/README.md) | Every other Blood project we found on GitHub, sorted by topic | 858 by other people, linked as submodules, not tested by us |
+| [Ecosystem](ecosystem/README.md) | Every other Blood project we found on GitHub, on nine topic pages with 82 groups | 858 by other people, linked as submodules, not tested by us |
+| [Graph](graph/README.md) | All 1,205 projects in one searchable file and one graph | made from the lists above |
 
 [Why](#why-mac-on-blood-exists) · [How it works](#how-a-tool-gets-rebuilt) · [Quick start](#quick-start) · [Contribute](#contribute) · [Questions](#questions) · [Results](#results)
 
@@ -80,6 +81,8 @@ Each app and each library port is in its own repository, so you can take one wit
 
 - one folder per topic, with a README that lists everything in it: [`apps/`](apps/README.md) and
   [`libraries/`](libraries/README.md)
+- [`ecosystem/`](ecosystem/README.md), with one page per topic for the projects by other people
+- [`graph/`](graph/README.md), with every project in one file that you can search
 - links to the other repositories, as git submodules in `apps/` and `libraries/`
 - the shared [contributing guide](CONTRIBUTING.md), [security policy](SECURITY.md) and
   [code of conduct](CODE_OF_CONDUCT.md)

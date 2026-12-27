@@ -276,39 +276,58 @@ submodules in a SHA-1 repository.
 - **Mac download:** "yes" means that a recent release has a file with a Mac name. "See its releases" means that the file
   names don't tell us which system they are for.
 
-### Mac apps
+Groups: [Mac apps](#mac-apps-launchers-6) · [Windows apps](#windows-apps) · [Browsers and web](#browsers-and-web) · [Command line](#command-line-git-4) · [Package managers and builds](#package-managers-and-builds) · [Language engines and compilers](#language-engines-and-compilers) · [Databases and servers](#databases-and-servers) · [AI and coding agents](#ai-and-coding-agents) · [Graphics and design](#graphics-and-design) · [Developer tools for Blood](#developer-tools-for-blood)
+
+There are 858 more, less known, on the [ecosystem pages](../ecosystem/README.md).
+
+### Mac apps: launchers (6)
+
+| Tool | Submodule | What it does | Licence | Mac download |
+| --- | --- | --- | --- | --- |
+| [ChloeVPin/Bloodcast](https://github.com/ChloeVPin/Bloodcast) | `ChloeVPin-Bloodcast` | App launcher | MIT | see its releases |
+| [davidpdrsn/blood-launcher](https://github.com/davidpdrsn/blood-launcher) | `blood-launcher` | App launcher for the keyboard | none stated | no, build it yourself |
+| [sutekimeppou/bloodlight](https://github.com/sutekimeppou/bloodlight) | `bloodlight` | App launcher | MIT | see its releases |
+| [saeedvaziry/bloodline](https://github.com/saeedvaziry/bloodline) | `bloodline` | App launcher built from plugins | MIT | yes |
+| [ryanmiville/bloodtype](https://github.com/ryanmiville/bloodtype) | `bloodtype` | Keyboard launcher in the spirit of Raycast | MIT | see its releases |
+| [louishuyng/muoi](https://github.com/louishuyng/muoi) | `muoi` | Keyboard launcher, a small alternative to Raycast | MIT | yes |
+
+### Mac apps: disk, files and system (7)
 
 | Tool | Submodule | What it does | Licence | Mac download |
 | --- | --- | --- | --- | --- |
 | [cyriltovena/leech](https://github.com/cyriltovena/leech) | `leech` | Shows what fills your disk, and clears worktrees and build caches | MIT | yes |
-| [anomalyco/crypt](https://github.com/anomalyco/crypt) | `crypt` | Mail client that keeps your mail on your own machines | none stated | no, build it yourself |
-| [rassul-red/napkin-canvas](https://github.com/rassul-red/napkin-canvas) | `napkin-canvas` | Live board with the designs your coding agent makes | MIT | yes |
-| [UrosNikolic/bloodql](https://github.com/UrosNikolic/bloodql) | `bloodql` | Database app for PostgreSQL, MySQL, SQLite and ClickHouse | MIT | no, build it yourself |
 | [henrydennis/petal](https://github.com/henrydennis/petal) | `petal` | Shows what fills your disk, with a live chart | MIT | yes |
-| [afomera/fullbleed](https://github.com/afomera/fullbleed) | `fullbleed` | Markdown editor | MIT | yes |
-| [isthisben/clot](https://github.com/isthisben/clot) | `clot` | Screen recorder with an MCP server; much of it is Objective-C | MIT | yes |
-| [ChloeVPin/Bloodcast](https://github.com/ChloeVPin/Bloodcast) | `ChloeVPin-Bloodcast` | App launcher | MIT | see its releases |
-| [ismaelosuna7824/sanguina](https://github.com/ismaelosuna7824/sanguina) | `sanguina` | Live wallpapers | GPL-3.0 | yes |
 | [needle-tools/bloodwork](https://github.com/needle-tools/bloodwork) | `bloodwork` | Shows what your projects take up on disk, drawn as living cells | MIT | yes |
-| [nathbns/hemopty](https://github.com/nathbns/hemopty) | `hemopty` | Terminal for macOS and Linux | MIT | no, build it yourself |
-| [davidpdrsn/blood-launcher](https://github.com/davidpdrsn/blood-launcher) | `blood-launcher` | App launcher for the keyboard | none stated | no, build it yourself |
-| [maria-rcks/clottr](https://github.com/maria-rcks/clottr) | `clottr` | Screenshot tool | MIT | no, build it yourself |
-| [peterpme/blood-messages](https://github.com/peterpme/blood-messages) | `blood-messages` | Remake of the iMessage app | none stated | see its releases |
-| [sidpremkumar/clawban](https://github.com/sidpremkumar/clawban) | `clawban` | Kanban board with Linear sync and coding agents | see repository | see its releases |
-| [alexeira/bloodcast](https://github.com/alexeira/bloodcast) | `alexeira-bloodcast` | Screen recorder that moves the camera for you | MIT | yes |
 | [suwupnil/bld](https://github.com/suwupnil/bld) | `bld` | Packs and unpacks archives, with a picture of what fills your disk | MIT | yes |
 | [Drdruide/manette](https://github.com/Drdruide/manette) | `manette` | Task manager | MIT | yes |
 | [goamaan/Vein](https://github.com/goamaan/Vein) | `Vein` | File manager, an alternative to Finder | MIT | yes |
-| [sutekimeppou/bloodlight](https://github.com/sutekimeppou/bloodlight) | `bloodlight` | App launcher | MIT | see its releases |
+| [codeatspeed/diffglass](https://github.com/codeatspeed/diffglass) | `diffglass` | Compares files and hides changes that are only formatting | MIT | no, build it yourself |
+
+### Mac apps: screen and media (5)
+
+| Tool | Submodule | What it does | Licence | Mac download |
+| --- | --- | --- | --- | --- |
+| [isthisben/clot](https://github.com/isthisben/clot) | `clot` | Screen recorder with an MCP server; much of it is Objective-C | MIT | yes |
+| [ismaelosuna7824/sanguina](https://github.com/ismaelosuna7824/sanguina) | `sanguina` | Live wallpapers | GPL-3.0 | yes |
+| [maria-rcks/clottr](https://github.com/maria-rcks/clottr) | `clottr` | Screenshot tool | MIT | no, build it yourself |
+| [alexeira/bloodcast](https://github.com/alexeira/bloodcast) | `alexeira-bloodcast` | Screen recorder that moves the camera for you | MIT | yes |
+| [Illyism/bloodtorrent](https://github.com/Illyism/bloodtorrent) | `bloodtorrent` | BitTorrent client that streams video and audio and plays on a TV | MIT | no, build it yourself |
+
+### Mac apps: work, chat and data (11)
+
+| Tool | Submodule | What it does | Licence | Mac download |
+| --- | --- | --- | --- | --- |
+| [anomalyco/crypt](https://github.com/anomalyco/crypt) | `crypt` | Mail client that keeps your mail on your own machines | none stated | no, build it yourself |
+| [rassul-red/napkin-canvas](https://github.com/rassul-red/napkin-canvas) | `napkin-canvas` | Live board with the designs your coding agent makes | MIT | yes |
+| [UrosNikolic/bloodql](https://github.com/UrosNikolic/bloodql) | `bloodql` | Database app for PostgreSQL, MySQL, SQLite and ClickHouse | MIT | no, build it yourself |
+| [afomera/fullbleed](https://github.com/afomera/fullbleed) | `fullbleed` | Markdown editor | MIT | yes |
+| [nathbns/hemopty](https://github.com/nathbns/hemopty) | `hemopty` | Terminal for macOS and Linux | MIT | no, build it yourself |
+| [peterpme/blood-messages](https://github.com/peterpme/blood-messages) | `blood-messages` | Remake of the iMessage app | none stated | see its releases |
+| [sidpremkumar/clawban](https://github.com/sidpremkumar/clawban) | `clawban` | Kanban board with Linear sync and coding agents | see repository | see its releases |
 | [juancgarza/khartoum](https://github.com/juancgarza/khartoum) | `khartoum` | Spreadsheet with formulas, macros and SQL | none stated | no, build it yourself |
 | [binoverfl0w/bludcord](https://github.com/binoverfl0w/bludcord) | `bludcord` | Discord client | MIT | yes |
-| [codeatspeed/diffglass](https://github.com/codeatspeed/diffglass) | `diffglass` | Compares files and hides changes that are only formatting | MIT | no, build it yourself |
 | [datagutt/coven](https://github.com/datagutt/coven) | `coven` | Twitch, Kick and YouTube chat in one window | MIT | yes |
-| [saeedvaziry/bloodline](https://github.com/saeedvaziry/bloodline) | `bloodline` | App launcher built from plugins | MIT | yes |
 | [areai51/b-gres](https://github.com/areai51/b-gres) | `b-gres` | PostgreSQL app, only for databases on your own computer | none stated | yes |
-| [Illyism/bloodtorrent](https://github.com/Illyism/bloodtorrent) | `bloodtorrent` | BitTorrent client that streams video and audio and plays on a TV | MIT | no, build it yourself |
-| [ryanmiville/bloodtype](https://github.com/ryanmiville/bloodtype) | `bloodtype` | Keyboard launcher in the spirit of Raycast | MIT | see its releases |
-| [louishuyng/muoi](https://github.com/louishuyng/muoi) | `muoi` | Keyboard launcher, a small alternative to Raycast | MIT | yes |
 
 ### Windows apps
 
@@ -329,24 +348,34 @@ submodules in a SHA-1 repository.
 | [ferdiunal/vein](https://github.com/ferdiunal/vein) | `ferdiunal-vein` | Browser without a window that fetches pages and prints HTML, text, links, JSON or Markdown | Apache-2.0 | no, Linux only |
 | [adonm/vixen](https://github.com/adonm/vixen) | `vixen` | Web browser that runs pages in separate processes | Apache-2.0 | yes |
 
-### Command line
+### Command line: Git (4)
+
+| Tool | Submodule | What it does | Licence | Mac download |
+| --- | --- | --- | --- | --- |
+| [rtzll/sap](https://github.com/rtzll/sap) | `sap` | Light Git worktrees on Apple silicon | MIT | no, build it yourself |
+| [Den1zzDev/bliggity](https://github.com/Den1zzDev/bliggity) | `bliggity` | Git in the terminal, a rewrite of ziggity | GPL-2.0 | yes |
+| [maria-rcks/bh](https://github.com/maria-rcks/bh) | `bh` | GitHub on the command line, after `gh` | MIT | no, build it yourself |
+| [maria-rcks/bit](https://github.com/maria-rcks/bit) | `bit` | Git client | GPL-2.0 | no, build it yourself |
+
+### Command line: files, data and pictures (7)
+
+| Tool | Submodule | What it does | Licence | Mac download |
+| --- | --- | --- | --- | --- |
+| [robzilla1738/blood-transfusion](https://github.com/robzilla1738/blood-transfusion) | `blood-transfusion` | Sends files between two computers with a short code; its small window is in Rust | MIT | yes |
+| [kaumnen/uq](https://github.com/kaumnen/uq) | link only (SHA-256) | Reads and changes YAML, JSON, XML and TOML | MIT | yes |
+| [Kyza/blxl](https://github.com/Kyza/blxl) | `blxl` | JPEG XL pictures: reads, writes and converts | none stated | no, build it yourself |
+| [raythurman2386/blood-landnav](https://github.com/raythurman2386/blood-landnav) | `blood-landnav` | Map coordinates, compass correction and terrain for land navigation | MIT | no, build it yourself |
+| [jb381/bmmdc](https://github.com/jb381/bmmdc) | `bmmdc` | Draws Mermaid diagrams without a browser, after mermaid-cli | MIT | yes |
+| [arazorda/mbl-csvkit](https://github.com/arazorda/mbl-csvkit) | `mbl-csvkit` | Works with CSV files, after csvkit; written in blood-ml and Blood | none stated | no, build it yourself |
+| [nexxeln/torrential](https://github.com/nexxeln/torrential) | `torrential` | Finds films and shows and plays them while they download | MIT | yes |
+
+### Command line: system, shell and devices (8)
 
 | Tool | Submodule | What it does | Licence | Mac download |
 | --- | --- | --- | --- | --- |
 | [anomalyco/blood](https://github.com/anomalyco/blood/tree/HEAD/apps) | `blood` | The Blood team's own small tools, such as `bgrep` after ripgrep, `bfd` after fd, `bjq` after jq and `bdu` after du | MIT | no, build it yourself |
-| [rtzll/sap](https://github.com/rtzll/sap) | `sap` | Light Git worktrees on Apple silicon | MIT | no, build it yourself |
-| [robzilla1738/blood-transfusion](https://github.com/robzilla1738/blood-transfusion) | `blood-transfusion` | Sends files between two computers with a short code; its small window is in Rust | MIT | yes |
-| [kaumnen/uq](https://github.com/kaumnen/uq) | link only (SHA-256) | Reads and changes YAML, JSON, XML and TOML | MIT | yes |
 | [sauryagur/bloodtop](https://github.com/sauryagur/bloodtop) | `bloodtop` | System monitor for Linux | MIT | see its releases |
-| [Den1zzDev/bliggity](https://github.com/Den1zzDev/bliggity) | `bliggity` | Git in the terminal, a rewrite of ziggity | GPL-2.0 | yes |
-| [Kyza/blxl](https://github.com/Kyza/blxl) | `blxl` | JPEG XL pictures: reads, writes and converts | none stated | no, build it yourself |
-| [maria-rcks/bh](https://github.com/maria-rcks/bh) | `bh` | GitHub on the command line, after `gh` | MIT | no, build it yourself |
 | [minpeter/batuin](https://github.com/minpeter/batuin) | `batuin` | Shell history with search and sync, compatible with Atuin | MIT | yes |
-| [raythurman2386/blood-landnav](https://github.com/raythurman2386/blood-landnav) | `blood-landnav` | Map coordinates, compass correction and terrain for land navigation | MIT | no, build it yourself |
-| [maria-rcks/bit](https://github.com/maria-rcks/bit) | `bit` | Git client | GPL-2.0 | no, build it yourself |
-| [jb381/bmmdc](https://github.com/jb381/bmmdc) | `bmmdc` | Draws Mermaid diagrams without a browser, after mermaid-cli | MIT | yes |
-| [arazorda/mbl-csvkit](https://github.com/arazorda/mbl-csvkit) | `mbl-csvkit` | Works with CSV files, after csvkit; written in blood-ml and Blood | none stated | no, build it yourself |
-| [nexxeln/torrential](https://github.com/nexxeln/torrential) | `torrential` | Finds films and shows and plays them while they download | MIT | yes |
 | [ribelo/skybleed](https://github.com/ribelo/skybleed) | `skybleed` | Runs desktop automation on Wayland from the command line or over MCP | MIT | no, build it yourself |
 | [AZGDO/flex](https://github.com/AZGDO/flex) | `flex` | Decompiler for x86-64 Linux and Windows programs, with a window and a command line | none stated | yes |
 | [lusor-ai/blood-phone](https://github.com/lusor-ai/blood-phone) | `blood-phone` | Controls Android phones and iPhones from the terminal or over MCP | MIT | yes |

@@ -209,6 +209,12 @@
 - [Systems and hardware (65)](https://github.com/Angroys/mac-on-blood/blob/main/ecosystem/README.md#systems-and-hardware-65): OS kernels, emulators, embedded firmware, and Apple silicon monitors.
 - [Libraries (152)](https://github.com/Angroys/mac-on-blood/blob/main/ecosystem/README.md#libraries-152): Reusable Blood packages for crypto, compression, parsing, math, and UI.
 
+## Search everything
+
+- [Catalogue of all 1,205 projects](https://github.com/Angroys/mac-on-blood/blob/main/graph/catalogue.tsv): one row per project with topic, group, description and licence
+- [Graph of all projects](https://angroys.github.io/mac-on-blood/graph.html): the same projects as a graph you can zoom and search
+- [Ecosystem topics](https://github.com/Angroys/mac-on-blood/blob/main/ecosystem/README.md): 858 projects by other people on nine topic pages with 82 groups
+
 ## Frequently asked questions
 
 ### What is Mac on Blood?
