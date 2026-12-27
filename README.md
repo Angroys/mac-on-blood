@@ -22,7 +22,7 @@ have to learn anything new. Every tool is measured next to its original, and an 
 | Topic | What you find there | Today |
 | --- | --- | --- |
 | [Apps](apps/README.md) | Command line tools and Mac apps | 25 rebuilt by us, 118 by other people (115 linked as submodules) |
-| [Libraries](libraries/README.md) | Python and Blood libraries | 11 ready to install, 129 ports to build yourself, 24 prototypes, 40 by other people |
+| [Libraries](libraries/README.md) | Python and Blood libraries | 140 Python libraries rebuilt by us (11 ready for pip install, 129 built from source), 24 prototypes, 40 by other people |
 | [Ecosystem](ecosystem/README.md) | Every other Blood project we found on GitHub, on nine topic pages with 82 groups | 858 by other people, linked as submodules, not tested by us |
 | [Graph](graph/README.md) | All 1,205 projects in one searchable file and one graph | made from the lists above |
 
@@ -69,15 +69,14 @@ One app did not make it. FullscreenKeeper was dropped, because the
 - **[pre-commit-blood](../../../pre-commit-blood)** runs three hooks on 1,000 files in 0.17 s instead of 1.01 s.
 - **[tldr-blood](../../../tldr-blood)** shows a help page in 0.01 s instead of 0.14 s.
 - **Six AI tools**, from tokenizers to translation scores, are on the [apps page](apps/README.md#ai-tools).
-- **[11 Python libraries](libraries/README.md#ready-to-install)** can be installed with pip and used without changing your
-  code. In one test task each, they were 1.7 to 74 times faster than the originals.
-- **[129 smaller library ports](libraries/README.md#ports-with-code)** cover part of their originals and can be built and called
-  from Python. In their main task, 111 were faster than the original and 18 were the same or slower.
+- **[140 Python libraries](libraries/README.md)** rebuilt in Blood. [11 can be installed with pip](libraries/README.md#ready-to-install)
+  and used without changing your code (1.7 to 74 times faster in one test task each), and [129 more build from source](libraries/README.md#build-from-source)
+  covering part of their originals (111 faster in their main task, 18 the same or slower).
 - **24 more libraries** are prototypes. In a first test of one task each, 23 were faster than the original and 1 was slower.
 
 ## How the repositories fit together
 
-Each app and each library port is in its own repository, so you can take one without the rest. This repository connects them:
+Each app and each Python library is in its own repository, so you can take one without the rest. This repository connects them:
 
 - one folder per topic, with a README that lists everything in it: [`apps/`](apps/README.md) and
   [`libraries/`](libraries/README.md)
@@ -90,7 +89,7 @@ Each app and each library port is in its own repository, so you can take one wit
 ## Where it is going
 
 - Turn the partial apps into full copies.
-- Close the gaps of the library ports, and make them installable with pip.
+- Close the gaps of the source-built Python libraries, and package them for pip.
 - Turn the other library prototypes into exact copies that can be installed.
 - Offer ready-made downloads, so that you don't need to install Blood first.
 - Add more command line tools, machine learning tools and libraries. [Tell us which](../../issues/new/choose).
@@ -151,9 +150,9 @@ Not yet. The goal is an exact copy, and a difference from the original counts as
 Each README lists what is missing. Many are partial today, and [the apps page](apps/README.md) says which.
 
 **Can I use the Python libraries?**
-Yes, [11 of them](libraries/README.md#ready-to-install). After one `pip install`, your imports use the Blood version. Another
-[129 ports](libraries/README.md#ports-with-code) cover part of their originals, and you build them yourself. 24 more are
-prototypes and can't be installed.
+Yes. 140 Python libraries have working Blood code: [11 can be installed with pip](libraries/README.md#ready-to-install) so your imports
+automatically use the Blood version, and [129 more](libraries/README.md#build-from-source) cover part of their originals and build from source.
+24 more are prototypes and can't be installed yet.
 
 **Do the tools run on Linux or Windows?**
 The apps are only tested on Macs with Apple silicon, and several use macOS features. The Python libraries are

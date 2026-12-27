@@ -1,11 +1,11 @@
 # Python libraries in Blood
 
 Popular Python libraries, rebuilt in [Blood](https://github.com/anomalyco/blood) so that they do the same with less time or
-memory. 11 are complete enough to install. 129 smaller ports cover part
-of their originals, each in its own repository. 24 more are prototypes that are being completed.
+memory. 140 Python libraries have working Blood code, each in its own repository: 11 are packaged for `pip install`, and 129
+more cover part of their originals and build from source. 24 more are prototypes that are being completed.
 40 libraries and frameworks built by other people are also linked here as submodules.
 
-[Back to Mac on Blood](../README.md) · [Ready to install](#ready-to-install) · [Ports with code](#ports-with-code) · [Prototypes](#prototypes) · [Built by other people](#built-by-other-people) · [Ask for a library](../../../issues/new/choose)
+[Back to Mac on Blood](../README.md) · [Ready to install (11)](#ready-to-install) · [Build from source (129)](#build-from-source) · [Prototypes](#prototypes) · [Built by other people](#built-by-other-people) · [Ask for a library](../../../issues/new/choose)
 
 ## Ready to install
 
@@ -35,15 +35,16 @@ and says what is missing or different.
   can be loaded here. The ones that fail look at internals of the original, except one in python-slugify, which
   is about letters that are new in Unicode.
 
-## Ports with code
+<a id="ports-with-code"></a>
+## Build from source
 
-These smaller libraries each have a repository with their Blood code, tests and benchmarks. You build them yourself. Each one
-covers part of its original, and its README lists the limits. Where a port does not cover an input, it stops with an error
+These 129 Python libraries each have a repository with their Blood code, tests and benchmarks. You build them yourself. Each one
+covers part of its original, and its README lists the limits. Where a library does not cover an input, it stops with an error
 and does not guess.
 
 <!-- ports:start -->
 
-| Topic | Ports | Faster in the main task | Same or slower |
+| Topic | Python libraries | Faster in the main task | Same or slower |
 | --- | ---: | ---: | --- |
 | [Text](topics/text.md) | 19 | 17 | jellyfish, wcwidth |
 | [Encoding, hashing and encryption](topics/encoding.md) | 20 | 17 | base36, cobs, varint |
@@ -55,11 +56,11 @@ and does not guess.
 | [Science and signals](topics/science.md) | 14 | 13 | transforms3d |
 | [Language processing](topics/nlp.md) | 7 | 7 | none |
 
-129 ports, 445 tests in Blood and 554,446 cases equal to the original. In the main task 111 ports were faster than the original. Of all 431 measured tasks, 55 were slower.
+129 Python libraries built from source, 445 tests in Blood and 554,446 cases equal to the original. In the main task 111 were faster than the original. Of all 431 measured tasks, 55 were slower.
 
 <!-- ports:end -->
 
-### Use a port
+### Use a source-built library
 
 You need Blood 0.0.23, Clang 16 or later and Python 3.11 or later.
 
@@ -91,9 +92,10 @@ pip install -r requirements.txt   # the original
 python3 run.py all                # build, test and measure
 ```
 
-### How the ports were measured
+<a id="how-the-ports-were-measured"></a>
+### How the source-built libraries were measured
 
-- The speed was measured on Linux x86-64 only. The tests also ran on a Mac with an M4 and macOS 27: all 129 ports build
+- The speed was measured on Linux x86-64 only. The tests also ran on a Mac with an M4 and macOS 27: all 129 libraries build
   there, and 128 give the results of the original. The original of `noise` rounds differently on Apple silicon, which
   [its README](../../../../noise-blood) explains.
 - Both versions ran in the same Python process, in turns, with the same input. Their results were compared first.
