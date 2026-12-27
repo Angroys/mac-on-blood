@@ -1,6 +1,6 @@
 # Graph and catalogue of every project
 
-All 1,205 projects that this repository lists are in one file and one graph, so you can search them without opening
+All 1,317 projects that this repository lists are in one file and one graph, so you can search them without opening
 each page.
 
 [Back to Mac on Blood](../README.md) · [Open the graph](https://angroys.github.io/mac-on-blood/graph.html) · [Apps](../apps/README.md) · [Libraries](../libraries/README.md) · [Ecosystem](../ecosystem/README.md)
@@ -10,7 +10,7 @@ each page.
 | File | What it is |
 | --- | --- |
 | [`catalogue.tsv`](catalogue.tsv) | One row per project: name, area, who built it, topic, group, what it does, licence, original, folder and address |
-| [`graph.json`](graph.json) | The same projects as a graph with 1,606 nodes and 2,077 links, in the format of [graphify](https://github.com/safishamsi/graphify) |
+| [`graph.json`](graph.json) | The same projects as a graph with 1,732 nodes and 2,227 links, in the format of [graphify](https://github.com/safishamsi/graphify) |
 | [`../docs/graph.html`](../docs/graph.html) | The graph as a page you can zoom and search |
 | [`build.py`](build.py) | Makes all three from the lists in `apps/`, `libraries/` and `ecosystem/` |
 
@@ -46,5 +46,5 @@ Run this after a list changes:
 python3 graph/build.py
 ```
 
-The descriptions of the 858 ecosystem projects were written by language models and are not checked. The graph repeats
+The descriptions of the 970 ecosystem projects were written by language models and are not checked. The graph repeats
 them as they are.

@@ -6,7 +6,7 @@
 - Main repository: https://github.com/Angroys/mac-on-blood
 - Apps directory (25 rebuilt + 118 community): https://github.com/Angroys/mac-on-blood/blob/main/apps/README.md
 - Python & Blood libraries (140 Python libraries rebuilt by us — 11 pip install, 129 build from source — plus 24 prototypes and 40 community): https://github.com/Angroys/mac-on-blood/blob/main/libraries/README.md
-- Blood ecosystem index (858 public GitHub projects): https://github.com/Angroys/mac-on-blood/blob/main/ecosystem/README.md
+- Blood ecosystem index (970 public GitHub projects): https://github.com/Angroys/mac-on-blood/blob/main/ecosystem/README.md
 
 ## Key benchmark highlights (Apple silicon, lower is better)
 
@@ -194,23 +194,23 @@
 - [word2number-blood](https://github.com/Angroys/word2number-blood) [build from source]: Independent Blood port of part of the Python library word2number 1.1. English number words to numbers. Pre-alpha; build it yourself on Linux or an Apple silicon Mac.
 - [xmltodict-blood](https://github.com/Angroys/xmltodict-blood) [build from source]: Independent Blood port of part of the Python library xmltodict 1.1.1. XML as Python dictionaries. Pre-alpha; build it yourself on Linux or an Apple silicon Mac.
 
-## Blood ecosystem index (858 projects by topic)
+## Blood ecosystem index (970 projects by topic)
 
-- [Command line (130)](https://github.com/Angroys/mac-on-blood/blob/main/ecosystem/README.md#command-line-130): CLIs, grep/diff/tree rewrites, git helpers, secret scanners, and shell tools.
-- [Apps (114)](https://github.com/Angroys/mac-on-blood/blob/main/ecosystem/README.md#apps-114): Terminal editors, multiplexers, desktop utilities, and interactive TUI apps.
-- [Web and network (101)](https://github.com/Angroys/mac-on-blood/blob/main/ecosystem/README.md#web-and-network-101): HTTP servers, proxies, Matrix clients, DNS tools, and protocol parsers.
-- [Databases and servers (33)](https://github.com/Angroys/mac-on-blood/blob/main/ecosystem/README.md#databases-and-servers-33): Storage engines, embedded key-value stores, SQL parsers, and daemons.
-- [AI and agents (62)](https://github.com/Angroys/mac-on-blood/blob/main/ecosystem/README.md#ai-and-agents-62): MCP servers, coding-agent helpers, tokenizers, and local LLM tooling.
-- [Graphics, audio and games (137)](https://github.com/Angroys/mac-on-blood/blob/main/ecosystem/README.md#graphics-audio-and-games-137): 2D/3D engines, image codecs, audio synths, and terminal or native games.
-- [Language tools and compilers (64)](https://github.com/Angroys/mac-on-blood/blob/main/ecosystem/README.md#language-tools-and-compilers-64): Parsers, formatters, interpreters, linters, and Blood build helpers.
-- [Systems and hardware (65)](https://github.com/Angroys/mac-on-blood/blob/main/ecosystem/README.md#systems-and-hardware-65): OS kernels, emulators, embedded firmware, and Apple silicon monitors.
-- [Libraries (152)](https://github.com/Angroys/mac-on-blood/blob/main/ecosystem/README.md#libraries-152): Reusable Blood packages for crypto, compression, parsing, math, and UI.
+- [Command line (157)](https://github.com/Angroys/mac-on-blood/blob/main/ecosystem/topics/command-line.md): CLIs, grep/diff/tree rewrites, git helpers, secret scanners, and shell tools.
+- [Apps (132)](https://github.com/Angroys/mac-on-blood/blob/main/ecosystem/topics/apps.md): Terminal editors, multiplexers, desktop utilities, and interactive TUI apps.
+- [Web and network (114)](https://github.com/Angroys/mac-on-blood/blob/main/ecosystem/topics/web-and-network.md): HTTP servers, proxies, Matrix clients, DNS tools, and protocol parsers.
+- [Databases and servers (38)](https://github.com/Angroys/mac-on-blood/blob/main/ecosystem/topics/databases-and-servers.md): Storage engines, embedded key-value stores, SQL parsers, and daemons.
+- [AI and agents (69)](https://github.com/Angroys/mac-on-blood/blob/main/ecosystem/topics/ai-and-agents.md): MCP servers, coding-agent helpers, tokenizers, and local LLM tooling.
+- [Graphics, audio and games (153)](https://github.com/Angroys/mac-on-blood/blob/main/ecosystem/topics/graphics-audio-and-games.md): 2D/3D engines, image codecs, audio synths, and terminal or native games.
+- [Language tools and compilers (76)](https://github.com/Angroys/mac-on-blood/blob/main/ecosystem/topics/language-tools-and-compilers.md): Parsers, formatters, interpreters, linters, and Blood build helpers.
+- [Systems and hardware (79)](https://github.com/Angroys/mac-on-blood/blob/main/ecosystem/topics/systems-and-hardware.md): OS kernels, emulators, embedded firmware, and Apple silicon monitors.
+- [Libraries (152)](https://github.com/Angroys/mac-on-blood/blob/main/ecosystem/topics/libraries.md): Reusable Blood packages for crypto, compression, parsing, math, and UI.
 
 ## Search everything
 
-- [Catalogue of all 1,205 projects](https://github.com/Angroys/mac-on-blood/blob/main/graph/catalogue.tsv): one row per project with topic, group, description and licence
+- [Catalogue of all 1,317 projects](https://github.com/Angroys/mac-on-blood/blob/main/graph/catalogue.tsv): one row per project with topic, group, description and licence
 - [Graph of all projects](https://angroys.github.io/mac-on-blood/graph.html): the same projects as a graph you can zoom and search
-- [Ecosystem topics](https://github.com/Angroys/mac-on-blood/blob/main/ecosystem/README.md): 858 projects by other people on nine topic pages with 82 groups
+- [Ecosystem topics](https://github.com/Angroys/mac-on-blood/blob/main/ecosystem/README.md): 970 projects by other people on nine topic pages with 82 groups
 
 ## Frequently asked questions
 
@@ -230,4 +230,4 @@ Not yet. The goal is identical flags, stdout, error messages, and exit codes, an
 The 25 apps and CLI tools are built and tested on macOS Apple silicon (arm64), and several rely on macOS frameworks such as WebKit, AppKit, or FSEvents. Of the 140 Python libraries, the 129 source-built libraries are built and tested on both Linux x86-64 and Apple silicon Macs, while the 11 prebuilt pip wheels currently target macOS Apple silicon. Windows is not supported yet.
 
 ### Are the original open source projects affiliated?
-No. Mac on Blood is an independent benchmark and porting project. None of the original authors endorse or maintain these repositories, and every repository keeps the original license and credits. The project also indexes 118 community apps, 40 community libraries, and 858 wider Blood ecosystem repositories.
+No. Mac on Blood is an independent benchmark and porting project. None of the original authors endorse or maintain these repositories, and every repository keeps the original license and credits. The project also indexes 118 community apps, 40 community libraries, and 970 wider Blood ecosystem repositories.

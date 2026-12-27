@@ -23,8 +23,8 @@ have to learn anything new. Every tool is measured next to its original, and an 
 | --- | --- | --- |
 | [Apps](apps/README.md) | Command line tools and Mac apps | 25 rebuilt by us, 118 by other people (115 linked as submodules) |
 | [Libraries](libraries/README.md) | Python and Blood libraries | 140 Python libraries rebuilt by us (11 ready for pip install, 129 built from source), 24 prototypes, 40 by other people |
-| [Ecosystem](ecosystem/README.md) | Every other Blood project we found on GitHub, on nine topic pages with 82 groups | 858 by other people, linked as submodules, not tested by us |
-| [Graph](graph/README.md) | All 1,205 projects in one searchable file and one graph | made from the lists above |
+| [Ecosystem](ecosystem/README.md) | Every other Blood project we found on GitHub, on nine topic pages with 82 groups | 970 by other people, linked as submodules, not tested by us |
+| [Graph](graph/README.md) | All 1,317 projects in one searchable file and one graph | made from the lists above |
 
 [Why](#why-mac-on-blood-exists) · [How it works](#how-a-tool-gets-rebuilt) · [Quick start](#quick-start) · [Contribute](#contribute) · [Questions](#questions) · [Results](#results)
 

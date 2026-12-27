@@ -1,10 +1,10 @@
-# Graphics, audio and games: 137 Blood projects by other people
+# Graphics, audio and games: 153 Blood projects by other people
 
 Games, engines, emulators, and tools for pictures, sound and video. This page is one of nine in the [Blood ecosystem list](../README.md), split into 10 groups.
 
 > **Not tested by us.** Two free language models wrote the descriptions from each README, so some are wrong. Read the code before you run it.
 
-[All topics](../README.md) · [Emulators and game ports](#emulators-and-game-ports-13) · [Game engines and frameworks](#game-engines-and-frameworks-13) · [Games](#games-34) · [3D, rendering and graphics libraries](#3d-rendering-and-graphics-libraries-15) · [Images, fonts and icons](#images-fonts-and-icons-11) · [Audio and music](#audio-and-music-17) · [Video and screen recording](#video-and-screen-recording-12) · [Visualizers and terminal art](#visualizers-and-terminal-art-9) · [Windows and desktop helpers](#windows-and-desktop-helpers-9) · [Design and creative apps](#design-and-creative-apps-4)
+[All topics](../README.md) · [Emulators and game ports](#emulators-and-game-ports-13) · [Game engines and frameworks](#game-engines-and-frameworks-14) · [Games](#games-34) · [3D, rendering and graphics libraries](#3d-rendering-and-graphics-libraries-16) · [Images, fonts and icons](#images-fonts-and-icons-11) · [Audio and music](#audio-and-music-20) · [Video and screen recording](#video-and-screen-recording-16) · [Visualizers and terminal art](#visualizers-and-terminal-art-10) · [Windows and desktop helpers](#windows-and-desktop-helpers-11) · [Design and creative apps](#design-and-creative-apps-8)
 
 To download one, run `git submodule update --init --checkout ecosystem/<folder>`.
 
@@ -26,7 +26,7 @@ To download one, run `git submodule update --init --checkout ecosystem/<folder>`
 | [terramike/blood10do](https://github.com/terramike/blood10do) | `blood10do` | Capability-jailed SNES emulator compiled to WebAssembly for a static page | engine | 0 | MIT |
 | [Vrtak-CZ/boom](https://github.com/Vrtak-CZ/boom) | `Vrtak-CZ-boom` | DOOM v1.9 rewrite in Blood matching original bugs and limits | game | 0 | MIT |
 
-## Game engines and frameworks (13)
+## Game engines and frameworks (14)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
@@ -43,6 +43,7 @@ To download one, run `git submodule update --init --checkout ecosystem/<folder>`
 | [notakshayp/rakt](https://github.com/notakshayp/rakt) | `rakt` | Agent-first game engine with Metal shaders for Apple Silicon | engine | 0 | MIT |
 | [ricky-yosh/Ichor](https://github.com/ricky-yosh/Ichor) | `ricky-yosh-Ichor` | 2D and 3D game engine written in Blood with editor | engine | 0 | Apache-2.0 |
 | [stevepryde/mycelium-blood](https://github.com/stevepryde/mycelium-blood) | `mycelium-blood` | Mycelium AI-first game engine ported to Blood on SGL | engine | 0 | see repository |
+| [Trio-Forge-Studio/bloodmoon](https://github.com/Trio-Forge-Studio/bloodmoon) | `bloodmoon` | Builds, lints, formats and tests Roblox games written in TypeScript | devtool | 0 | MIT |
 
 ## Games (34)
 
@@ -83,7 +84,7 @@ To download one, run `git submodule update --init --checkout ecosystem/<folder>`
 | [WarFox/longtail](https://github.com/WarFox/longtail) | `longtail` | 3D browser game flying a sky dragon collecting gems to music | game | 0 | AGPL-3.0 |
 | [wcygan/bloodhound](https://github.com/wcygan/bloodhound) | `wcygan-bloodhound` | CS2 demo parser answering spatial queries | library | 0 | MIT |
 
-## 3D, rendering and graphics libraries (15)
+## 3D, rendering and graphics libraries (16)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
@@ -94,6 +95,7 @@ To download one, run `git submodule update --init --checkout ecosystem/<folder>`
 | [kbrock84/render.blood](https://github.com/kbrock84/render.blood) | `render.blood` | Real-time renderer for interactive terminal applications | engine | 1 | Apache-2.0 |
 | [theoparis/mesa-blood](https://github.com/theoparis/mesa-blood) | `mesa-blood` | Pure Blood OpenGL driver infrastructure for Intel gen9 Iris Graphics on Linux | other | 1 | MIT |
 | [0xZKnw/blood-canvas](https://github.com/0xZKnw/blood-canvas) | `blood-canvas` | Obsidian-compatible canvas JSON model viewport transforms and bounded GPU painting for Blood | library | 0 | MIT |
+| [DECRUX9812/bob-blood](https://github.com/DECRUX9812/bob-blood) | `DECRUX9812-bob-blood` | Rebuild of Bob, 3D modeling and path tracing for AI agents | cli | 0 | see repository |
 | [emmachase/spectrin](https://github.com/emmachase/spectrin) | `spectrin` | Native GUI library for Blood with immediate-style code, retained tree, and GPU drawing | library | 0 | MIT |
 | [juanpimg/blood.3d](https://github.com/juanpimg/blood.3d) | `blood.3d` | Real-time 3D graphics library with three.js parity for browser and native | engine | 0 | MIT |
 | [lassenordahl/blood-meshoptimizer](https://github.com/lassenordahl/blood-meshoptimizer) | `blood-meshoptimizer` | Port of meshoptimizer mesh simplification levels of detail and vertex cache optimization | library | 0 | MIT |
@@ -119,7 +121,7 @@ To download one, run `git submodule update --init --checkout ecosystem/<folder>`
 | [saral-gupta7/atelier](https://github.com/saral-gupta7/atelier) | `atelier` | Mac picture viewer and editor with Vim keys written in Blood | app | 0 | MIT |
 | [tedin7/blood-vtracer](https://github.com/tedin7/blood-vtracer) | `blood-vtracer` | Raster to SVG and ASCII DXF contour vectorizer | library | 0 | MIT |
 
-## Audio and music (17)
+## Audio and music (20)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
@@ -133,32 +135,39 @@ To download one, run `git submodule update --init --checkout ecosystem/<folder>`
 | [artimath/overvoice](https://github.com/artimath/overvoice) | `overvoice` | Offline macOS music workstation that renders scores synthesizes mixes and exports WAV | app | 0 | MIT |
 | [BuiltByGoat/blood-soundboard-mixer](https://github.com/BuiltByGoat/blood-soundboard-mixer) | `blood-soundboard-mixer` | 3D WebGL and WebAudio 12-pad soundboard mixer compiled to WASM HTML | app | 0 | MIT |
 | [BuiltByGoat/turntables](https://github.com/BuiltByGoat/turntables) | `turntables` | 3D dual DJ turntables and battle mixer compiled to WebAssembly HTML | app | 0 | MIT |
+| [cashil-dev/olaf-blood](https://github.com/cashil-dev/olaf-blood) | `olaf-blood` | Port of the core of Olaf, an audio fingerprinting program | library | 0 | AGPL-3.0 |
 | [hex248/earworm](https://github.com/hex248/earworm) | `earworm` | Composes looping music for games and sites from Blood code files | engine | 0 | MIT |
 | [ibraschwan/blood-wave](https://github.com/ibraschwan/blood-wave) | `blood-wave` | Writes WAV waveform peaks as JSON, audiowaveform .dat or SVG | cli | 0 | MIT |
 | [Maxiviper117/rugir-engine-simulator](https://github.com/Maxiviper117/rugir-engine-simulator) | `rugir-engine-simulator` | Procedural engine sound synthesis from combustion geometry and driving scenarios | app | 0 | MIT |
 | [royvandewater/blurt](https://github.com/royvandewater/blurt) | `blurt` | macOS command-line tool that speaks text aloud using local model | cli | 0 | MIT |
+| [Sheraff/bloodprint](https://github.com/Sheraff/bloodprint) | `bloodprint` | Rewrite of Chromaprint and fpcalc: AcoustID audio fingerprints | cli | 0 | LGPL-2.1 |
+| [Sheraff/bloodtag](https://github.com/Sheraff/bloodtag) | `bloodtag` | Rewrite of music-metadata: tags, artwork and technical properties | library | 0 | MIT |
 | [voidwell-dev/murmur](https://github.com/voidwell-dev/murmur) | `voidwell-dev-murmur` | Turns logs into quiet music to hear bugs | cli | 0 | MIT |
 | [Yabuk/bandage](https://github.com/Yabuk/bandage) | `Yabuk-bandage` | Write music as text MIDI in out SVG piano roll SoundFont player | app | 0 | MIT |
 | [yoroshikun/universal-pck-audio-extractor-blood](https://github.com/yoroshikun/universal-pck-audio-extractor-blood) | `universal-pck-audio-extractor-blood` | Extracts audio from Wwise .pck packages to FLAC and MP3 | app | 0 | MIT |
 
-## Video and screen recording (12)
+## Video and screen recording (16)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
+| [tuancookiez-hub/bloodscreen](https://github.com/tuancookiez-hub/bloodscreen) | `bloodscreen` | Screen recorder and demo editor for Windows 11 | app | 8 | MIT |
 | [navinor/bloodsnap](https://github.com/navinor/bloodsnap) | `navinor-bloodsnap` | Windows 11 screenshot and screen recording app with clipboard and markup | app | 3 | MIT |
 | [OxFrancesco/blotion](https://github.com/OxFrancesco/blotion) | `blotion` | Unofficial port of Remotion to Blood for making videos with code | framework | 3 | MIT |
 | [designxdevelop/dxd-crimson](https://github.com/designxdevelop/dxd-crimson) | `dxd-crimson` | AI video maker for film 3D worlds titles voices and music | app | 2 | MIT |
 | [glpecile/syncope](https://github.com/glpecile/syncope) | `syncope` | Finds flicker areas in screen recordings | cli | 1 | MIT |
+| [ShareX/ShareX-Blood](https://github.com/ShareX/ShareX-Blood) | `ShareX-Blood` | ShareX screen capture tools as standalone binaries | app | 1 | GPL-3.0 |
 | [hallzyx/bloodshot](https://github.com/hallzyx/bloodshot) | `hallzyx-bloodshot` | Draws on camera video and sends to video call clients via DirectShow filter | app | 0 | MIT |
 | [HarjjotSinghh/bloodmpeg](https://github.com/HarjjotSinghh/bloodmpeg) | `bloodmpeg` | FFmpeg media converter written in Blood without FFmpeg runtime | app | 0 | MIT |
+| [ibraschwan/blood-av](https://github.com/ibraschwan/blood-av) | `blood-av` | ffmpeg alternative for WAV, FLAC and Y4M with the same command line | cli | 0 | MIT |
 | [Kevin-Mok/bvid](https://github.com/Kevin-Mok/bvid) | `bvid` | Native Linux video player built in Blood on libmpv with terminal controls | app | 0 | MIT |
 | [msalexms/blood-mediaplay](https://github.com/msalexms/blood-mediaplay) | `blood-mediaplay` | Play audio and video using Windows codecs in Blood | library | 0 | MIT |
 | [oglassdev/transfuse](https://github.com/oglassdev/transfuse) | `oglassdev-transfuse` | FFmpeg-style media tool decoding and encoding H.264 and HEVC raw streams | app | 0 | MIT |
 | [sh4869221b/bloodcue-core](https://github.com/sh4869221b/bloodcue-core) | `bloodcue-core` | Shared playback comments and player UI library for BloodCue | library | 0 | see repository |
 | [sh4869221b/bloodcue-stream](https://github.com/sh4869221b/bloodcue-stream) | `bloodcue-stream` | Native Windows video player for Nico Nico Douga streaming | app | 0 | see repository |
 | [yadieldanger/ffrblood](https://github.com/yadieldanger/ffrblood) | `ffrblood` | port of fframes animations TrueType SVG rasterization PNG H.264 MP4 video | library | 0 | see repository |
+| [Zyl0812/Zshot-blood](https://github.com/Zyl0812/Zshot-blood) | `Zshot-blood` | Rewrite of Zshot, a screenshot tool for Windows | app | 0 | see repository |
 
-## Visualizers and terminal art (9)
+## Visualizers and terminal art (10)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
@@ -169,15 +178,18 @@ To download one, run `git submodule update --init --checkout ecosystem/<folder>`
 | [acephos/wall](https://github.com/acephos/wall) | `wall` | Desktop wall across two monitors that reacts to music and shows machine status | app | 0 | MIT |
 | [Aditeya/bloody-hopalong](https://github.com/Aditeya/bloody-hopalong) | `bloody-hopalong` | Barry Martin Hopalong orbit visualizer remake of Hopalong Visoxide | app | 0 | MIT |
 | [BuiltByGoat/vortex-torus](https://github.com/BuiltByGoat/vortex-torus) | `vortex-torus` | Interactive 3D Vortex Mathematics and Abha Torus explorer in WebGL2 HTML | app | 0 | MIT |
+| [Decryptu/blooddex](https://github.com/Decryptu/blooddex) | `blooddex` | Pokemon sprite viewer for the terminal | cli | 0 | MIT |
 | [johnafarmer/bloodroot](https://github.com/johnafarmer/bloodroot) | `johnafarmer-bloodroot` | Grows vines, stumps and meadows live in a browser | app | 0 | MIT |
 | [leynos/manday](https://github.com/leynos/manday) | `manday` | Native desktop Mandelbrot zoomer written in Blood | app | 0 | ISC |
 
-## Windows and desktop helpers (9)
+## Windows and desktop helpers (11)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
 | [lutvzn/vamprland](https://github.com/lutvzn/vamprland) | `vamprland` | Scrolling Wayland compositor that runs nested or as own session | app | 2 | GPL-3.0 |
 | [raythurman2386/dropet](https://github.com/raythurman2386/dropet) | `dropet` | Desktop pet with Tamagotchi care loop and WebAssembly demo in pure Blood | game | 1 | MIT |
+| [trun9ko33/frame-blood](https://github.com/trun9ko33/frame-blood) | `frame-blood` | Live wallpaper engine for Windows, a port of frame-rust 3.0.0 | app | 1 | GPL-3.0 |
+| [YoouC1/smooth-blood](https://github.com/YoouC1/smooth-blood) | `smooth-blood` | Port of Smooth, a glass taskbar replacement for Windows | app | 1 | GPL-3.0 |
 | [bnewcomb/blood-screensaver](https://github.com/bnewcomb/blood-screensaver) | `blood-screensaver` | Windows screensaver with physics simulated crimson blood fluid simulation | app | 0 | MIT |
 | [ericc-ch/bloodbend](https://github.com/ericc-ch/bloodbend) | `bloodbend` | Wayland desktop control from command line for agents written in Blood | cli | 0 | MIT |
 | [msalexms/blood-clicks](https://github.com/msalexms/blood-clicks) | `blood-clicks` | Right middle and side mouse click support for Blood programs on Windows and Linux | library | 0 | MIT |
@@ -186,13 +198,17 @@ To download one, run `git submodule update --init --checkout ecosystem/<folder>`
 | [msalexms/blood-frost](https://github.com/msalexms/blood-frost) | `blood-frost` | Acrylic or mica blur behind translucent Windows 11 windows | library | 0 | MIT |
 | [vk-hr/bolts](https://github.com/vk-hr/bolts) | `bolts` | Toolkit for Wayland status bars widgets lock screens desktop components | framework | 0 | MIT |
 
-## Design and creative apps (4)
+## Design and creative apps (8)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
 | [s2-streamstore/afterimage](https://github.com/s2-streamstore/afterimage) | `afterimage` | Multiplayer pixel canvas with history scrubbing and branching | app | 2 | MIT |
+| [UPSLN/BloodCraft](https://github.com/UPSLN/BloodCraft) | `BloodCraft` | Parametric 3D CAD engine and desktop app, a rebuild of SolidCraft | app | 2 | MIT |
+| [Archee-Studio/vellum](https://github.com/Archee-Studio/vellum) | `vellum` | Headless CAD tool in the style of AutoCAD, made for agents | cli | 0 | MPL-2.0 |
 | [bentsignal/spectrum](https://github.com/bentsignal/spectrum) | `spectrum` | native creative app for images canvases footage audio and video editing | app | 0 | MIT |
 | [Ngineer101/retina](https://github.com/Ngineer101/retina) | `Ngineer101-retina` | Offline desktop image composition app with version history for Apple Silicon Macs | app | 0 | MIT |
+| [nyaaarc/kicad-blood](https://github.com/nyaaarc/kicad-blood) | `nyaaarc-kicad-blood` | Rewrite of KiCad: headless EDA core, CLI and rule checks | engine | 0 | see repository |
+| [server-elo/hainbuch-cad-blood](https://github.com/server-elo/hainbuch-cad-blood) | `hainbuch-cad-blood` | Parametric 3D mechanical CAD and engineering platform | app | 0 | see repository |
 | [thesammykins/cutline](https://github.com/thesammykins/cutline) | `cutline` | Native macOS and Windows desktop app for vector design and cut path export | app | 0 | MIT |
 
 Mac on Blood is not affiliated with these projects.

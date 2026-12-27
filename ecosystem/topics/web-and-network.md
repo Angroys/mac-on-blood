@@ -1,19 +1,20 @@
-# Web and network: 101 Blood projects by other people
+# Web and network: 114 Blood projects by other people
 
 Web frameworks, servers, clients and network protocols. This page is one of nine in the [Blood ecosystem list](../README.md), split into 10 groups.
 
 > **Not tested by us.** Two free language models wrote the descriptions from each README, so some are wrong. Read the code before you run it.
 
-[All topics](../README.md) · [Web frameworks and UI](#web-frameworks-and-ui-19) · [Static sites and publishing](#static-sites-and-publishing-7) · [Servers, gateways and MCP servers](#servers-gateways-and-mcp-servers-17) · [HTTP, API clients and SDKs](#http-api-clients-and-sdks-14) · [Protocols and networking](#protocols-and-networking-14) · [Search, feeds and downloads](#search-feeds-and-downloads-4) · [Chat and messaging](#chat-and-messaging-7) · [Browsers, engines and automation](#browsers-engines-and-automation-6) · [Streaming, sharing and remote access](#streaming-sharing-and-remote-access-8) · [Sign-in and security](#sign-in-and-security-5)
+[All topics](../README.md) · [Web frameworks and UI](#web-frameworks-and-ui-20) · [Static sites and publishing](#static-sites-and-publishing-12) · [Servers, gateways and MCP servers](#servers-gateways-and-mcp-servers-17) · [HTTP, API clients and SDKs](#http-api-clients-and-sdks-16) · [Protocols and networking](#protocols-and-networking-16) · [Search, feeds and downloads](#search-feeds-and-downloads-6) · [Chat and messaging](#chat-and-messaging-7) · [Browsers, engines and automation](#browsers-engines-and-automation-6) · [Streaming, sharing and remote access](#streaming-sharing-and-remote-access-9) · [Sign-in and security](#sign-in-and-security-5)
 
 To download one, run `git submodule update --init --checkout ecosystem/<folder>`.
 
-## Web frameworks and UI (19)
+## Web frameworks and UI (20)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
 | [psnwd/vein](https://github.com/psnwd/vein) | `psnwd-vein` | HTTP framework with routing middleware validation streaming SSE WebSockets TLS HTTP/2 | framework | 3 | MIT |
 | [simonepelosi/pulse](https://github.com/simonepelosi/pulse) | `simonepelosi-pulse` | Minimal HTTP web framework with OpenAPI 3.1 Swagger UI dependency injection | framework | 3 | MIT |
+| [bona-sh/blood-vite](https://github.com/bona-sh/blood-vite) | `blood-vite` | Rewrite of the Vite dev server that runs in Node and WebContainers | devtool | 2 | MIT |
 | [DavideCarvalho/artery](https://github.com/DavideCarvalho/artery) | `DavideCarvalho-artery` | Batteries-included framework with controllers ORM pages jobs cron cache sessions real time tests | framework | 2 | see repository |
 | [carlosxfelipe/heme](https://github.com/carlosxfelipe/heme) | `heme` | HTTP API framework with typed routes and OpenAPI schemas | framework | 1 | MIT |
 | [dzmitrys-dev/kardio](https://github.com/dzmitrys-dev/kardio) | `kardio` | Full-stack web framework for Blood with agent-first CLI and compiled binary | framework | 1 | MIT |
@@ -32,7 +33,7 @@ To download one, run `git submodule update --init --checkout ecosystem/<folder>`
 | [tedin7/blood-ui-web](https://github.com/tedin7/blood-ui-web) | `blood-ui-web` | Pure-Blood SSR web design system with WCAG light/dark themes and HTML JSON-LD helpers | library | 0 | MIT |
 | [tombell/agena](https://github.com/tombell/agena) | `agena` | Gemini capsule framework with routing, static serving, and TLS server | framework | 0 | BSD-3-Clause |
 
-## Static sites and publishing (7)
+## Static sites and publishing (12)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
@@ -40,9 +41,14 @@ To download one, run `git submodule update --init --checkout ecosystem/<folder>`
 | [CrowderSoup/ichor](https://github.com/CrowderSoup/ichor) | `CrowderSoup-ichor` | AI-native IndieWeb CMS aggregating social activity on Cloudflare | server | 1 | MIT |
 | [jpcaparas/bloodpress](https://github.com/jpcaparas/bloodpress) | `bloodpress` | WordPress-compatible independent publishing system written in Blood | app | 1 | GPL-2.0 |
 | [seymurglv/bloodgit-history](https://github.com/seymurglv/bloodgit-history) | `bloodgit-history` | Website visualizing GitHub repository star history with blood metaphor | app | 1 | MIT |
+| [drawmeanelephant/boris-blood](https://github.com/drawmeanelephant/boris-blood) | `boris-blood` | Port of Boris, a publication compiler built on a graph | cli | 0 | MIT |
+| [drawmeanelephant/rotkeeper-blood](https://github.com/drawmeanelephant/rotkeeper-blood) | `rotkeeper-blood` | Offline static site generator and preservation tool | cli | 0 | MIT |
 | [juanbeniteza/blood-hook](https://github.com/juanbeniteza/blood-hook) | `blood-hook` | Local webhook and HTTP request inspector with SQLite and localhost replay single binary | server | 0 | MIT |
+| [PeterKruhoffer/SiteGore](https://github.com/PeterKruhoffer/SiteGore) | `SiteGore` | CMS where editors build pages from components, modelled on BaddieCore | server | 0 | MIT |
 | [rbobillot/hemadoc](https://github.com/rbobillot/hemadoc) | `hemadoc` | Docs site generator from READMEs and code written in Blood | app | 0 | MIT |
+| [thpolitis/bloodpress](https://github.com/thpolitis/bloodpress) | `thpolitis-bloodpress` | CMS compatible with WordPress | server | 0 | MIT |
 | [xchrisbailey/marrow](https://github.com/xchrisbailey/marrow) | `xchrisbailey-marrow` | Native static site generator compiling Markdown templates math diagrams feeds search indexes and images | devtool | 0 | MIT |
+| [ypanagidis/bloodpress](https://github.com/ypanagidis/bloodpress) | `ypanagidis-bloodpress` | WordPress 6.9 and 7.x rewritten on PostgreSQL, built for large news archives | server | 0 | MIT |
 
 ## Servers, gateways and MCP servers (17)
 
@@ -66,7 +72,7 @@ To download one, run `git submodule update --init --checkout ecosystem/<folder>`
 | [tedin7/mrouter](https://github.com/tedin7/mrouter) | `mrouter` | HTTP/1.1 LLM router and non-blocking TCP port forwarder | server | 0 | MIT |
 | [Walkercito/blood-core](https://github.com/Walkercito/blood-core) | `blood-core` | API that keeps terminal sessions and coding agents alive after connections end | server | 0 | Apache-2.0 |
 
-## HTTP, API clients and SDKs (14)
+## HTTP, API clients and SDKs (16)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
@@ -80,12 +86,14 @@ To download one, run `git submodule update --init --checkout ecosystem/<folder>`
 | [j4mesim/connect-blood](https://github.com/j4mesim/connect-blood) | `connect-blood` | Connect RPC typed clients and servers from Protobuf schemas for Blood | library | 0 | MIT |
 | [j4mesim/grpc-blood](https://github.com/j4mesim/grpc-blood) | `grpc-blood` | gRPC typed clients and servers from Protobuf schemas for Blood | devtool | 0 | MIT |
 | [JakobAIOdev/aftermath](https://github.com/JakobAIOdev/aftermath) | `aftermath` | Takes website snapshots before and after deploy and lists changes | cli | 0 | MIT |
+| [mcroydon/bloodwrk](https://github.com/mcroydon/bloodwrk) | `bloodwrk` | HTTP/1.1 load generator and benchmarking CLI | cli | 0 | MIT |
 | [sanguine-blood/blood-cassette](https://github.com/sanguine-blood/blood-cassette) | `blood-cassette` | Records and replays HTTP traffic in Blood tests without network | library | 0 | MIT |
 | [sanguine-blood/blood-curl](https://github.com/sanguine-blood/blood-curl) | `blood-curl` | HTTP client for Blood backed by system libcurl | library | 0 | MIT |
+| [slovakian/workers-blood](https://github.com/slovakian/workers-blood) | `workers-blood` | Cloudflare Workers SDK, RPC code generator and Wasm build CLI | library | 0 | Apache-2.0 |
 | [Winterus20/bloodfetch](https://github.com/Winterus20/bloodfetch) | `Winterus20-bloodfetch` | Single-URL fetch library for Blood with preflight transport extraction and cache | library | 0 | see repository |
 | [Winterus20/bloodtransport](https://github.com/Winterus20/bloodtransport) | `bloodtransport` | Transport-agnostic HTTP exchange library for Blood with request and response types | library | 0 | see repository |
 
-## Protocols and networking (14)
+## Protocols and networking (16)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
@@ -93,9 +101,11 @@ To download one, run `git submodule update --init --checkout ecosystem/<folder>`
 | [BlacKSnowDot0/bloodnet](https://github.com/BlacKSnowDot0/bloodnet) | `bloodnet` | Botnet with encrypted C2 telnet console Redis spreader port scanner DDoS | server | 3 | MIT |
 | [alexerm/blood-mesh](https://github.com/alexerm/blood-mesh) | `blood-mesh` | Self-hosted mesh VPN for devices, servers and CI jobs | server | 1 | Apache-2.0 |
 | [AnonJon/blood-yamux](https://github.com/AnonJon/blood-yamux) | `blood-yamux` | Multiplexes many streams over one connection compatible with yamux | library | 0 | MIT |
+| [bobgoodson/gauze](https://github.com/bobgoodson/gauze) | `gauze` | DNS filter for a home network, made for parents | server | 0 | MIT |
 | [davedbase/bloodline](https://github.com/davedbase/bloodline) | `davedbase-bloodline` | Composable Blood network services serving HTTP/1.1 HTTP/2 WebSocket with TLS | server | 0 | MIT |
 | [DwieDave/biroh](https://github.com/DwieDave/biroh) | `biroh` | Implements iroh wire protocol in Blood to connect programs by public keys | library | 0 | MIT |
 | [DwieDave/bquic](https://github.com/DwieDave/bquic) | `bquic` | QUIC v1 implementation in Blood with iroh protocol extensions | library | 0 | MIT |
+| [jesusprubio/bmap](https://github.com/jesusprubio/bmap) | `bmap` | Network mapper built for AI agents | cli | 0 | MIT |
 | [kevinkliimask/blood-realtime](https://github.com/kevinkliimask/blood-realtime) | `blood-realtime` | Library for bounded ordered event streams in Blood over SSE and WebSocket | library | 0 | MIT |
 | [msalexms/blood-sessions](https://github.com/msalexms/blood-sessions) | `blood-sessions` | Read OpenSSH config and saved sessions for Blood | library | 0 | MIT |
 | [msalexms/blood-sftp](https://github.com/msalexms/blood-sftp) | `blood-sftp` | SFTP version 3 client and server for Blood | library | 0 | MIT |
@@ -104,7 +114,7 @@ To download one, run `git submodule update --init --checkout ecosystem/<folder>`
 | [tedin7/blood-dns-wire](https://github.com/tedin7/blood-dns-wire) | `blood-dns-wire` | Pure-Blood DNS wire codec, DoH builder, and SPF/DMARC/DKIM diagnostics | library | 0 | MIT |
 | [wmclendon/btraceroute](https://github.com/wmclendon/btraceroute) | `btraceroute` | Paris traceroute supporting IPv4 IPv6 ECMP UDP ICMP TCP probes with visualization | cli | 0 | MIT |
 
-## Search, feeds and downloads (4)
+## Search, feeds and downloads (6)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
@@ -112,6 +122,8 @@ To download one, run `git submodule update --init --checkout ecosystem/<folder>`
 | [maria-rcks/burl](https://github.com/maria-rcks/burl) | `burl` | HTTP and HTTPS download tool in Blood using curl for unsupported requests | cli | 3 | MIT |
 | [turdutra/venna](https://github.com/turdutra/venna) | `venna` | Self-hosted RSS and Atom feed reader with combined streams and PWA | app | 1 | MIT |
 | [tedin7/ksearch](https://github.com/tedin7/ksearch) | `ksearch` | Markdown full-text search engine and knowledge graph HTTP server | server | 0 | MIT |
+| [tethor/artery](https://github.com/tethor/artery) | `tethor-artery` | Download manager, an alternative to IDM | app | 0 | see repository |
+| [Winterus20/blood-web](https://github.com/Winterus20/blood-web) | `blood-web` | Port of web.py v11: search and fetch CLI without a browser | cli | 0 | see repository |
 
 ## Chat and messaging (7)
 
@@ -136,10 +148,11 @@ To download one, run `git submodule update --init --checkout ecosystem/<folder>`
 | [ncwade/safari-browse](https://github.com/ncwade/safari-browse) | `safari-browse` | Safari browser automation MCP server and CLI via Web Extension | server | 0 | MIT |
 | [vasilvestre/sanguine-core](https://github.com/vasilvestre/sanguine-core) | `sanguine-core` | Sanguine browser desktop server shared with coding agents | server | 0 | MIT |
 
-## Streaming, sharing and remote access (8)
+## Streaming, sharing and remote access (9)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
+| [irlserver/bloodbond](https://github.com/irlserver/bloodbond) | `bloodbond` | SRTLA bonding sender, a drop-in rewrite of srtla_send | cli | 3 | MIT |
 | [akshat-OwO/bloodstream](https://github.com/akshat-OwO/bloodstream) | `akshat-OwO-bloodstream` | Remote workspace to stream and control macOS and Linux over Tailscale | app | 1 | MIT |
 | [binoverfl0w/kinode](https://github.com/binoverfl0w/kinode) | `kinode` | Watch films in sync with friends through browser slice sharing | app | 1 | MIT |
 | [Wibias/bloodstream](https://github.com/Wibias/bloodstream) | `Wibias-bloodstream` | Streamlink replacement for Twitch Kick YouTube Live and HLS streams | cli | 1 | MIT |

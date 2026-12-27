@@ -278,7 +278,7 @@ submodules in a SHA-1 repository.
 
 Groups: [Mac apps](#mac-apps-launchers-6) · [Windows apps](#windows-apps) · [Browsers and web](#browsers-and-web) · [Command line](#command-line-git-4) · [Package managers and builds](#package-managers-and-builds) · [Language engines and compilers](#language-engines-and-compilers) · [Databases and servers](#databases-and-servers) · [AI and coding agents](#ai-and-coding-agents) · [Graphics and design](#graphics-and-design) · [Developer tools for Blood](#developer-tools-for-blood)
 
-There are 858 more, less known, on the [ecosystem pages](../ecosystem/README.md).
+There are 970 more, less known, on the [ecosystem pages](../ecosystem/README.md).
 
 ### Mac apps: launchers (6)
 

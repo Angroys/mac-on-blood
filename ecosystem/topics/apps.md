@@ -1,14 +1,14 @@
-# Apps: 114 Blood projects by other people
+# Apps: 132 Blood projects by other people
 
 Programs with a window, for Mac, Windows, Linux and phones. This page is one of nine in the [Blood ecosystem list](../README.md), split into 10 groups.
 
 > **Not tested by us.** Two free language models wrote the descriptions from each README, so some are wrong. Read the code before you run it.
 
-[All topics](../README.md) · [Launchers, windows and menu bar](#launchers-windows-and-menu-bar-21) · [Disk, files and system](#disk-files-and-system-13) · [Editors, notes and Markdown](#editors-notes-and-markdown-21) · [PDF and reading](#pdf-and-reading-7) · [Media, music and video](#media-music-and-video-12) · [Voice, keyboards and input](#voice-keyboards-and-input-10) · [Terminals and coding agents](#terminals-and-coding-agents-7) · [Browsers, chat and web clients](#browsers-chat-and-web-clients-7) · [Games and hobbies](#games-and-hobbies-7) · [More apps](#more-apps-9)
+[All topics](../README.md) · [Launchers, windows and menu bar](#launchers-windows-and-menu-bar-25) · [Disk, files and system](#disk-files-and-system-13) · [Editors, notes and Markdown](#editors-notes-and-markdown-23) · [PDF and reading](#pdf-and-reading-7) · [Media, music and video](#media-music-and-video-14) · [Voice, keyboards and input](#voice-keyboards-and-input-11) · [Terminals and coding agents](#terminals-and-coding-agents-9) · [Browsers, chat and web clients](#browsers-chat-and-web-clients-10) · [Games and hobbies](#games-and-hobbies-9) · [More apps](#more-apps-11)
 
 To download one, run `git submodule update --init --checkout ecosystem/<folder>`.
 
-## Launchers, windows and menu bar (21)
+## Launchers, windows and menu bar (25)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
@@ -18,6 +18,7 @@ To download one, run `git submodule update --init --checkout ecosystem/<folder>`
 | [Jawkx/cocaine](https://github.com/Jawkx/cocaine) | `cocaine` | Keeps a MacBook awake with the lid closed from the menu bar | app | 1 | MIT |
 | [Noelithub77/bloodcast](https://github.com/Noelithub77/bloodcast) | `bloodcast` | Raycast-like launcher for Linux, macOS and Windows in pure Blood | app | 1 | GPL-3.0 |
 | [oae/yobu](https://github.com/oae/yobu) | `yobu` | Fast secure clipboard shelf for Hyprland written in Blood | app | 1 | GPL-3.0 |
+| [SergioJuniorCE/nanocast](https://github.com/SergioJuniorCE/nanocast) | `nanocast` | Unofficial Windows port of the Tinycast launcher | app | 1 | see repository |
 | [sxndmxn/pineal](https://github.com/sxndmxn/pineal) | `pineal` | Changes screen brightness and color with the sun through Hyprland written in Blood | app | 1 | MIT |
 | [ahmadyacz/TheOctupus](https://github.com/ahmadyacz/TheOctupus) | `TheOctupus` | Native desktop launcher with animated tentacle and T3 Code integration | app | 0 | GPL-3.0 |
 | [allen-n/speedwidget-blood](https://github.com/allen-n/speedwidget-blood) | `speedwidget-blood` | Native macOS menu-bar network monitor with paired download upload history and local history | app | 0 | MIT |
@@ -31,6 +32,9 @@ To download one, run `git submodule update --init --checkout ecosystem/<folder>`
 | [mcmantai/cue](https://github.com/mcmantai/cue) | `cue` | Launches macOS apps by name or initials with accent-insensitive matching | app | 0 | MIT |
 | [Said-MZ/bloody-display](https://github.com/Said-MZ/bloody-display) | `bloody-display` | Display manager for Apple silicon Macs that changes resolution HiDPI refresh rate | app | 0 | GPL-3.0 |
 | [sndrgrdn/carapace](https://github.com/sndrgrdn/carapace) | `carapace` | Tiling window manager for macOS on Apple Silicon | app | 0 | MIT |
+| [starkwm/sbar-blood](https://github.com/starkwm/sbar-blood) | `sbar-blood` | Experimental port of sbar, the status bar for macOS | app | 0 | BSD-3-Clause |
+| [starkwm/sborders-blood](https://github.com/starkwm/sborders-blood) | `sborders-blood` | Experimental port of sborders, the window borders daemon for macOS | app | 0 | BSD-3-Clause |
+| [starkwm/stags-blood](https://github.com/starkwm/stags-blood) | `stags-blood` | Experimental port of stags, the window tagging daemon for macOS | app | 0 | BSD-3-Clause |
 | [thehaseebahmed/orlok](https://github.com/thehaseebahmed/orlok) | `thehaseebahmed-orlok` | Keyboard launcher for macOS, Windows and Linux | app | 0 | AGPL-3.0 |
 | [TylerJNewman/bloodsnap](https://github.com/TylerJNewman/bloodsnap) | `TylerJNewman-bloodsnap` | macOS window-snapping daemon that snaps windows using global hotkeys and accessibility APIs | app | 0 | MIT |
 
@@ -52,13 +56,15 @@ To download one, run `git submodule update --init --checkout ecosystem/<folder>`
 | [Vassity/FastShare](https://github.com/Vassity/FastShare) | `FastShare` | Local photo sharing app from phone to PC over home Wi-Fi | app | 0 | MIT |
 | [xyzleonn/artery](https://github.com/xyzleonn/artery) | `xyzleonn-artery` | Linux file explorer with tabs preview trash undo drag drop | app | 0 | MIT |
 
-## Editors, notes and Markdown (21)
+## Editors, notes and Markdown (23)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
+| [culuagrok/NotepadBlood](https://github.com/culuagrok/NotepadBlood) | `NotepadBlood` | Portable text and code editor for Windows | app | 2 | MIT |
 | [mostr/barkdown](https://github.com/mostr/barkdown) | `barkdown` | One-pane Markdown editor for macOS where text is the preview | app | 2 | MIT |
 | [saboorsarem/Blood-Office](https://github.com/saboorsarem/Blood-Office) | `Blood-Office` | Native desktop office suite with Writer Calc Slides | app | 2 | MIT |
 | [Steven-N/bmd](https://github.com/Steven-N/bmd) | `bmd` | Markdown Mermaid and LaTeX viewer with live reload | app | 2 | MIT |
+| [Ness-alt/bloodmark](https://github.com/Ness-alt/bloodmark) | `bloodmark` | Local Markdown editor in the style of Obsidian with wikilinks | app | 1 | MIT |
 | [Tech-Matt/bled](https://github.com/Tech-Matt/bled) | `bled` | Native GPU text editor with optional Vim keys | app | 1 | GPL-3.0 |
 | [akimess/BloodNote](https://github.com/akimess/BloodNote) | `BloodNote` | Minimal Markdown notes app for Linux and Windows | app | 0 | MIT |
 | [AksharP5/cutboard-native](https://github.com/AksharP5/cutboard-native) | `cutboard-native` | Local native whiteboard for Excalidraw drawings with CLI and MCP server | app | 0 | MIT |
@@ -90,12 +96,13 @@ To download one, run `git submodule update --init --checkout ecosystem/<folder>`
 | [Nsttt/sangria](https://github.com/Nsttt/sangria) | `sangria` | A PDF renderer written from scratch in Blood that opens any PDF | app | 0 | MIT |
 | [skatkov/posh-blood](https://github.com/skatkov/posh-blood) | `posh-blood` | Native desktop GUI for browsing Ruby and gem documentation | app | 0 | MIT |
 
-## Media, music and video (12)
+## Media, music and video (14)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
 | [Dachacho/bloodstream](https://github.com/Dachacho/bloodstream) | `Dachacho-bloodstream` | Native macOS Stremio-compatible streaming client that browses and plays add-on sources | app | 2 | MIT |
 | [8bury/sync2gether](https://github.com/8bury/sync2gether) | `sync2gether` | Local movie synchronization app for watching films over LAN or VPN | app | 1 | MIT |
+| [adb-lab/facetidy](https://github.com/adb-lab/facetidy) | `facetidy` | Sorts photos and videos by the people in them | app | 1 | MIT |
 | [AksharP5/continuum](https://github.com/AksharP5/continuum) | `continuum` | Interactive product films that let viewers take over a running app | app | 1 | MIT |
 | [Blankeos/leech](https://github.com/Blankeos/leech) | `Blankeos-leech` | Mac app front end for yt-dlp written in Blood | app | 1 | MIT |
 | [dudumiranda3105/vein](https://github.com/dudumiranda3105/vein) | `dudumiranda3105-vein` | Windows media downloader using yt-dlp and FFmpeg with SQLite history | app | 1 | MIT |
@@ -105,9 +112,10 @@ To download one, run `git submodule update --init --checkout ecosystem/<folder>`
 | [AzaWoodyy/systol](https://github.com/AzaWoodyy/systol) | `systol` | Unofficial macOS client for Spotify music playback | app | 0 | MIT |
 | [cyriltovena/bloodshot](https://github.com/cyriltovena/bloodshot) | `cyriltovena-bloodshot` | Native macOS screenshot editor for UI feedback annotations | app | 0 | MIT |
 | [juanibiapina/reel](https://github.com/juanibiapina/reel) | `reel` | Mac YouTube player with no ads and account access | app | 0 | MIT |
+| [praffiii/vein](https://github.com/praffiii/vein) | `praffiii-vein` | Spotify player for the macOS menu bar | app | 0 | MIT |
 | [yannkb/bloodfin](https://github.com/yannkb/bloodfin) | `bloodfin` | native macOS Jellyfin client plays films through mpv library | app | 0 | MIT |
 
-## Voice, keyboards and input (10)
+## Voice, keyboards and input (11)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
@@ -120,33 +128,39 @@ To download one, run `git submodule update --init --checkout ecosystem/<folder>`
 | [jimmystridh/pocket-blood](https://github.com/jimmystridh/pocket-blood) | `pocket-blood` | Pocket voice recorder library, CLI, and macOS menu bar app; port of pocket-rs | app | 0 | MIT |
 | [Raghav-Kochhar/bdictate](https://github.com/Raghav-Kochhar/bdictate) | `bdictate` | Hotkey dictation for Windows pasting offline CPU speech transcripts where you type | app | 0 | MIT |
 | [splaice/lulabye](https://github.com/splaice/lulabye) | `lulabye` | Offline dictation app that types spoken English into focused window | app | 0 | MIT |
+| [starkwm/skbd-blood](https://github.com/starkwm/skbd-blood) | `skbd-blood` | Experimental port of skbd, the keyboard shortcut daemon for macOS | app | 0 | BSD-3-Clause |
 | [WillCraig/keyloom](https://github.com/WillCraig/keyloom) | `keyloom` | Native Blood keymap editor for ZMK keyboards | app | 0 | MIT |
 
-## Terminals and coding agents (7)
+## Terminals and coding agents (9)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
 | [zaghloulme/bloodtty](https://github.com/zaghloulme/bloodtty) | `bloodtty` | Native GPU-accelerated terminal emulator for macOS and Linux with tabs and splits | app | 1 | MIT |
 | [bigx333/glitched-blood](https://github.com/bigx333/glitched-blood) | `glitched-blood` | Port of Glitched Nova Mac app and daemon for coding agents side by side | app | 0 | see repository |
+| [dimonb/agterm-blood](https://github.com/dimonb/agterm-blood) | `agterm-blood` | Clone of agterm, the macOS terminal for agents | app | 0 | MIT |
 | [jorgehn98/lowtide](https://github.com/jorgehn98/lowtide) | `lowtide` | App showing remaining AI subscription time in system tray for Linux KDE Plasma Wayland | app | 0 | MIT |
 | [maximilianpw/rex-blood](https://github.com/maximilianpw/rex-blood) | `rex-blood` | Desktop client for Rex terminal multiplexer showing hosts sessions tabs panes | app | 0 | MIT |
 | [msalexms/ams-term-blood](https://github.com/msalexms/ams-term-blood) | `ams-term-blood` | Terminal, SSH, SFTP file explorer and code editor in one window | app | 0 | MIT |
 | [OneNoted/blud](https://github.com/OneNoted/blud) | `OneNoted-blud` | Unofficial native desktop app for T3 Code managing coding agent sessions | app | 0 | MIT |
+| [taokeqin/sessiontree-blood](https://github.com/taokeqin/sessiontree-blood) | `sessiontree-blood` | Port of SessionTree: shows local agent sessions as a tree by project | app | 0 | MIT |
 | [varo6/bbot](https://github.com/varo6/bbot) | `bbot` | Telegram assistant that drives AI coding agents and supports plugins | app | 0 | MIT |
 
-## Browsers, chat and web clients (7)
+## Browsers, chat and web clients (10)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
+| [4dwaffle/bloody-teams](https://github.com/4dwaffle/bloody-teams) | `bloody-teams` | Native Microsoft Teams client for Windows | app | 2 | MIT |
 | [Schniz/itsmine](https://github.com/Schniz/itsmine) | `itsmine` | Keeps WhatsApp data in SQLite and queries it over MCP | app | 1 | MIT |
+| [sithtoast/palscape-blood](https://github.com/sithtoast/palscape-blood) | `palscape-blood` | Proof of concept Palscape chat clients for the terminal and native windows | app | 1 | MIT |
 | [VICTOREB13/Artery](https://github.com/VICTOREB13/Artery) | `VICTOREB13-Artery` | Native Windows Chromium browser with GPU UI and tab hibernation | app | 1 | MIT |
 | [AzaWoodyy/ergol](https://github.com/AzaWoodyy/ergol) | `ergol` | Unofficial macOS client for Rocket Chat messaging | app | 0 | MIT |
 | [diptobiswas/Barc](https://github.com/diptobiswas/Barc) | `Barc` | Mac browser built with Blood no Chromium pre-alpha developer preview | app | 0 | MIT |
 | [ferdousbhai/omashop](https://github.com/ferdousbhai/omashop) | `omashop` | Native shopping app and CLI for Omarchy and macOS written in pure Blood | app | 0 | MIT |
 | [pranavkarthik10/potion](https://github.com/pranavkarthik10/potion) | `potion` | Native Mac client for Notion | app | 0 | MIT |
+| [root-daemon/blood-slack](https://github.com/root-daemon/blood-slack) | `blood-slack` | Slack client for macOS | app | 0 | MIT |
 | [taynotfound/platelet](https://github.com/taynotfound/platelet) | `taynotfound-platelet` | Lightweight Linux browser with ad blocking, Bitwarden, dark mode, and WebKit/Chromium engine | app | 0 | see repository |
 
-## Games and hobbies (7)
+## Games and hobbies (9)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
@@ -154,14 +168,17 @@ To download one, run `git submodule update --init --checkout ecosystem/<folder>`
 | [tuancookiez-hub/bloodpaw](https://github.com/tuancookiez-hub/bloodpaw) | `bloodpaw` | Tiny Windows desktop cat that chases mouse pounces on clicks and types with you | app | 1 | MIT |
 | [0xrnp/love-letter](https://github.com/0xrnp/love-letter) | `love-letter` | Interactive Blood site where a name is typed and a heart is poked | app | 0 | MIT |
 | [D3anDark/clot](https://github.com/D3anDark/clot) | `D3anDark-clot` | Native Minecraft Java Edition launcher for Linux | app | 0 | GPL-3.0 |
+| [Daniel-Nikoulchine/epic-asset-manager-blood](https://github.com/Daniel-Nikoulchine/epic-asset-manager-blood) | `epic-asset-manager-blood` | Rewrite of Epic Asset Manager | app | 0 | MIT |
 | [emmachase/blood-rqa](https://github.com/emmachase/blood-rqa) | `blood-rqa` | Rewrite of reliquary-archiver that reads Star Rail traffic and writes relic data to json | app | 0 | MIT |
+| [PauloFranco/wowblood](https://github.com/PauloFranco/wowblood) | `wowblood` | World of Warcraft addon manager for Windows | app | 0 | MIT |
 | [ricky-yosh/ttrpg-gm-campaign-manager](https://github.com/ricky-yosh/ttrpg-gm-campaign-manager) | `ttrpg-gm-campaign-manager` | Campaign Manager for TTRPG Gamemasters to display maps and manage sessions | app | 0 | Apache-2.0 |
 | [sxndmxn/deadlock-build-sync](https://github.com/sxndmxn/deadlock-build-sync) | `deadlock-build-sync` | Generates Deadlock hero builds from match data and installs to Steam | cli | 0 | MIT |
 
-## More apps (9)
+## More apps (11)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
+| [hazlijohar95/better-invoice](https://github.com/hazlijohar95/better-invoice) | `better-invoice` | Free invoice maker | app | 1 | MIT |
 | [jlmarting/calculator-blood](https://github.com/jlmarting/calculator-blood) | `calculator-blood` | Four-operation calculator with terminal UI | app | 1 | MIT |
 | [martinthommesen/Bloody-OpenMSP](https://github.com/martinthommesen/Bloody-OpenMSP) | `Bloody-OpenMSP` | Service management workspace for providers and enterprise teams | app | 1 | MIT |
 | [pedrohvsouza/blood-calculator](https://github.com/pedrohvsouza/blood-calculator) | `blood-calculator` | GNOME Calculator rewritten in Blood for Wayland without a toolkit | app | 1 | GPL-3.0 |
@@ -169,6 +186,7 @@ To download one, run `git submodule update --init --checkout ecosystem/<folder>`
 | [benjam11n/zucchini-blood](https://github.com/benjam11n/zucchini-blood) | `zucchini-blood` | A focus timer desktop app written in Blood | app | 0 | MIT |
 | [haeli05/BloodView](https://github.com/haeli05/BloodView) | `BloodView` | Native macOS financial charting desktop app written entirely in Blood | app | 0 | see repository |
 | [HarjjotSinghh/bloodseal](https://github.com/HarjjotSinghh/bloodseal) | `bloodseal` | Turns Blood programs into signed Mac apps and DMG files | devtool | 0 | MIT |
+| [holopengin/bjpdict](https://github.com/holopengin/bjpdict) | `bjpdict` | Japanese dictionary for Android and Linux, a rewrite of InstantJPDict | app | 0 | AGPL-3.0 |
 | [kaalabs/loyaltybase](https://github.com/kaalabs/loyaltybase) | `loyaltybase` | Native macOS app for managing scanning designing printing loyalty cards | app | 0 | GPL-3.0 |
 | [RaulSimpetru/bloody-opinions](https://github.com/RaulSimpetru/bloody-opinions) | `bloody-opinions` | Cross-platform desktop app storing Q&A decisions in one tree | app | 0 | MIT |
 

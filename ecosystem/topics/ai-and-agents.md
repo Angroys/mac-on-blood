@@ -1,25 +1,28 @@
-# AI and agents: 62 Blood projects by other people
+# AI and agents: 69 Blood projects by other people
 
 Coding agents, model runners and the tools around them. This page is one of nine in the [Blood ecosystem list](../README.md), split into 8 groups.
 
 > **Not tested by us.** Two free language models wrote the descriptions from each README, so some are wrong. Read the code before you run it.
 
-[All topics](../README.md) · [Coding agents and harnesses](#coding-agents-and-harnesses-9) · [Agent frameworks and SDKs](#agent-frameworks-and-sdks-6) · [MCP servers and agent tools](#mcp-servers-and-agent-tools-7) · [Model inference and training](#model-inference-and-training-18) · [Memory, context and search](#memory-context-and-search-10) · [Usage and cost](#usage-and-cost-3) · [Model APIs and clients](#model-apis-and-clients-4) · [More AI projects](#more-ai-projects-5)
+[All topics](../README.md) · [Coding agents and harnesses](#coding-agents-and-harnesses-12) · [Agent frameworks and SDKs](#agent-frameworks-and-sdks-6) · [MCP servers and agent tools](#mcp-servers-and-agent-tools-10) · [Model inference and training](#model-inference-and-training-19) · [Memory, context and search](#memory-context-and-search-10) · [Usage and cost](#usage-and-cost-3) · [Model APIs and clients](#model-apis-and-clients-4) · [More AI projects](#more-ai-projects-5)
 
 To download one, run `git submodule update --init --checkout ecosystem/<folder>`.
 
-## Coding agents and harnesses (9)
+## Coding agents and harnesses (12)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
+| [arhen/pi-blood](https://github.com/arhen/pi-blood) | `pi-blood` | Port of pi, a coding agent for the terminal | cli | 41 | MIT |
 | [ericjuta/omb](https://github.com/ericjuta/omb) | `omb` | Terminal coding agent rewritten in Blood, rewrite of oh-my-pi | devtool | 7 | MIT |
 | [darshanlarekal/freeblood](https://github.com/darshanlarekal/freeblood) | `freeblood` | Agent harness rewrite of FreeHand with TUI, streaming, plugins and MCP | app | 1 | MIT |
 | [agonn78/a1code-blood](https://github.com/agonn78/a1code-blood) | `a1code-blood` | Code agent harness in Blood with streaming loop, file/shell tools, session log | devtool | 0 | Apache-2.0 |
 | [arnavprabhu/mini](https://github.com/arnavprabhu/mini) | `mini` | Terminal coding agent that runs shell commands and edits files via OpenAI-compatible API | cli | 0 | MIT |
 | [azs06/blade](https://github.com/azs06/blade) | `blade` | Mac app or web page for coding agents that edit files and run commands | app | 0 | MIT |
+| [BlusceLabs/Ferrum](https://github.com/BlusceLabs/Ferrum) | `Ferrum` | Personal agent, a rewrite of pi | cli | 0 | MIT |
 | [ff0rg3t/vein](https://github.com/ff0rg3t/vein) | `ff0rg3t-vein` | Coding-agent harness with terminal UI scriptable CLI and ACP server written in Blood | devtool | 0 | MIT |
 | [krilantis/blood-harness](https://github.com/krilantis/blood-harness) | `blood-harness` | Coding agent harness with Rattle skill and tool platform written in Blood | devtool | 0 | MIT |
 | [LaraGuardiola/kinoko](https://github.com/LaraGuardiola/kinoko) | `kinoko` | A small fast hackable coding-agent harness in Blood with zero runtime dependencies | devtool | 0 | MIT |
+| [MBemera/radsimblood](https://github.com/MBemera/radsimblood) | `radsimblood` | Rewrite of RadSim, a coding agent for the terminal | cli | 0 | MIT |
 | [uhvesta/bloodcode](https://github.com/uhvesta/bloodcode) | `bloodcode` | CheapHand coding agent rewritten in Blood | app | 0 | MIT |
 
 ## Agent frameworks and SDKs (6)
@@ -33,19 +36,22 @@ To download one, run `git submodule update --init --checkout ecosystem/<folder>`
 | [Meetmendapara09/NeuroRuntime](https://github.com/Meetmendapara09/NeuroRuntime) | `NeuroRuntime` | Systems runtime for brain-inspired AI with tensor graph and BLAS modules | library | 0 | MIT |
 | [scaryrawr/blood-mcp-sdk](https://github.com/scaryrawr/blood-mcp-sdk) | `blood-mcp-sdk` | Blood SDK for the Model Context Protocol with events skills and tasks | library | 0 | MIT |
 
-## MCP servers and agent tools (7)
+## MCP servers and agent tools (10)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
+| [ahmed-dev25/bloodmcp](https://github.com/ahmed-dev25/bloodmcp) | `bloodmcp` | The six official MCP reference servers in one native binary | server | 4 | MIT |
 | [jamesward/ghskills](https://github.com/jamesward/ghskills) | `ghskills` | MCP server serving Agent Skills from GitHub repositories | server | 2 | Apache-2.0 |
 | [agilajah/vein](https://github.com/agilajah/vein) | `agilajah-vein` | Safety-first browser engine for AI agents with MCP stdio and SQLite recorder | devtool | 1 | MIT |
 | [gigantino/whatsapp-mcp](https://github.com/gigantino/whatsapp-mcp) | `whatsapp-mcp` | WhatsApp server for AI agents via MCP | server | 1 | MIT |
 | [chachaa10/skills](https://github.com/chachaa10/skills) | `skills` | Agent skill for Conventional Commits with selective staging and secret scanning | devtool | 0 | MIT |
 | [CNife/skill-manager](https://github.com/CNife/skill-manager) | `skill-manager` | Project-scoped declarative skill manager for coding agents distributed as Blood binary | devtool | 0 | MIT |
+| [dsebban/rpce-blood](https://github.com/dsebban/rpce-blood) | `rpce-blood` | Rewrite of the RepoPrompt CE backend as an MCP server | server | 0 | Apache-2.0 |
 | [msalexms/blood-agent](https://github.com/msalexms/blood-agent) | `blood-agent` | Local HTTP API letting AI tools control terminals over loopback with bearer token | server | 0 | MIT |
 | [Sukhendu2002/redcell](https://github.com/Sukhendu2002/redcell) | `redcell` | Browser automation for AI agents via Chrome DevTools Protocol with MCP server | server | 0 | MIT |
+| [tomismeta/bspent](https://github.com/tomismeta/bspent) | `bspent` | Removes duplicate API writes made by agents | devtool | 0 | MIT |
 
-## Model inference and training (18)
+## Model inference and training (19)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
@@ -60,6 +66,7 @@ To download one, run `git submodule update --init --checkout ecosystem/<folder>`
 | [0xZKnw/blood-sampling-metal](https://github.com/0xZKnw/blood-sampling-metal) | `blood-sampling-metal` | Deterministic GPU argmax top-k token selection repetition presence penalties for Blood on Metal | library | 0 | MIT |
 | [0xZKnw/blood-speculative](https://github.com/0xZKnw/blood-speculative) | `blood-speculative` | Speculative decoding primitives with prompt lookup and acceptance strategies | library | 0 | MIT |
 | [adonm/blood-onnx](https://github.com/adonm/blood-onnx) | `blood-onnx` | Pure-Blood ONNX inference engine protobuf decoder tensor executor | engine | 0 | Apache-2.0 |
+| [chris9154/witness](https://github.com/chris9154/witness) | `witness` | Chatterbox text to speech as one standalone program | cli | 0 | MIT |
 | [Conifer-Development/blood-inference-engine](https://github.com/Conifer-Development/blood-inference-engine) | `blood-inference-engine` | LLM inference engine running GGUF models on CPU via terminal or HTTP | engine | 0 | MIT |
 | [mixlayer/bloody-tokens](https://github.com/mixlayer/bloody-tokens) | `bloody-tokens` | Chat client and OpenAI API server for Qwen models with CPU and Vulkan inference | server | 0 | see repository |
 | [s-smits/qwen4-blood-ring](https://github.com/s-smits/qwen4-blood-ring) | `qwen4-blood-ring` | Distributed pipeline-parallel inference server for Qwen4-35B-A3B in Blood | server | 0 | MIT |
