@@ -13,7 +13,7 @@ body:
     attributes:
       label: Tool and commit
       description: The commit is the output of `git rev-parse --short HEAD`.
-      placeholder: httpie-blood, commit 1a2b3c4
+      placeholder: httpie-on-blood, commit 1a2b3c4
     validations:
       required: true
   - type: textarea

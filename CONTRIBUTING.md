@@ -1,4 +1,4 @@
-# Contributing to Mac on Blood
+# Contributing to MOR
 
 Thank you for helping. Small changes are welcome, and so are test reports without any code.
 
@@ -17,28 +17,28 @@ A good tool to port:
 - is used by many people
 - is small enough to finish, and its output can be compared by a script
 - starts slowly or uses much memory today, often because it needs Python or Node
-- has no good Blood version yet; check the ones built by other people in [apps/](apps/README.md#built-by-other-people) and [libraries/](libraries/README.md#built-by-other-people) first
+- has no good Blood version yet
 
 ## Where changes go
 
-Each app and library has its own repository, linked in [`apps/`](apps/README.md) and [`libraries/`](libraries/README.md). Open pull requests for a tool there. This repository holds
+Each app has its own repository, linked in [`apps/`](apps/README.md). Open pull requests for a tool there. This repository holds
 the overview, the shared documents and the links.
 
-Fork and clone the tool's repository, not Mac on Blood. The links in both folders are relative, so `--recurse-submodules`
-fails in a fork of Mac on Blood unless you forked every tool too.
+Fork and clone the tool's repository, not MOR. The links in `apps/` are relative, so `--recurse-submodules` fails in a
+fork of MOR unless you forked every tool too.
 
 ## Folders and lists
 
 This repository has one folder per topic, and each folder has a README that lists everything in it:
 
-- [`apps/`](apps/README.md): apps and command line tools, including Blood projects built by other people
-- [`libraries/`](libraries/README.md): Python libraries rebuilt by us, plus Blood libraries and frameworks built by other people
+- [`apps/`](apps/README.md): apps, with links to their repositories
+- [`libraries/`](libraries/README.md): Python libraries
 
-**Every ported library must have its own public repository**, `<name>-blood`, and be linked here as a git submodule in
-`libraries/`. Port code never goes into this repository. The repository has the Blood code, a small Python side and a `suite.py`
-that compares it with the original and times both. [base58-blood](../../../base58-blood) is a short example to copy. Run
-`python3 run.py all` before you open a pull request there. A new port also gets a row on its page in
-[`libraries/topics/`](libraries/topics).
+**Every ported library must end up in its own public repository**, `<name>-blood`, linked here as a git submodule. See
+[AGENTS.md](AGENTS.md). While you work on it, a port lives in its own folder, `libraries/<name>/`, with the Blood code, a small Python side and a `suite.py`
+that compares it with the original and times both. [`libraries/base58`](libraries/base58) is a short example to copy. Run
+`python3 libraries/run.py all <name>` before you open a pull request. It also writes the port's README and the topic pages,
+so don't edit those by hand.
 
 To add something else, edit the README of its topic. An app belongs in the main list only after it passed its tests and a second
 check. Until then it goes under "Being built", without numbers. If the counts change, update the main README too.
