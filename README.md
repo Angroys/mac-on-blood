@@ -23,9 +23,17 @@ have to learn anything new. Every tool is measured next to its original, and an 
 | --- | --- | --- |
 | [Apps](apps/README.md) | Command line tools and Mac apps | 25 rebuilt by us, 118 by other people (115 linked as submodules) |
 | [Libraries](libraries/README.md) | Python and Blood libraries | 11 ready to install, 129 ports to build yourself, 24 prototypes, 40 by other people |
-| [Ecosystem](ecosystem/README.md) | Every other Blood project we found on GitHub, sorted by topic | 858 by other people, linked as submodules, not tested by us |
+| [Ecosystem](ecosystem/README.md) | Third-party Blood projects in 10 topics | 1,141 projects, including 283 new, untested |
 
 [Why](#why-mac-on-blood-exists) · [How it works](#how-a-tool-gets-rebuilt) · [Quick start](#quick-start) · [Contribute](#contribute) · [Questions](#questions) · [Results](#results)
+
+## Browse the Blood ecosystem (1,141 projects)
+
+[All topics](ecosystem/README.md) · [Search the catalogue](graph/catalogue.tsv) · [Explore the graph](graph/README.md)
+
+The December 28 update adds 283 projects. Each topic lists its new entries first.
+
+[Command line (164)](ecosystem/topics/command-line/README.md) · [Apps (153)](ecosystem/topics/apps/README.md) · [Web and network (125)](ecosystem/topics/web-and-network/README.md) · [Databases and servers (52)](ecosystem/topics/databases-and-servers/README.md) · [AI and agents (82)](ecosystem/topics/ai-and-agents/README.md) · [Graphics, audio and games (190)](ecosystem/topics/graphics-audio-and-games/README.md) · [Language tools and compilers (72)](ecosystem/topics/language-tools-and-compilers/README.md) · [Systems and hardware (70)](ecosystem/topics/systems-and-hardware/README.md) · [Libraries (231)](ecosystem/topics/libraries/README.md) · [Other (2)](ecosystem/topics/other/README.md)
 
 ## Why Mac on Blood exists
 
@@ -80,7 +88,7 @@ Each app and each library port is in its own repository, so you can take one wit
 
 - one folder per topic, with a README that lists everything in it: [`apps/`](apps/README.md) and
   [`libraries/`](libraries/README.md)
-- links to the other repositories, as git submodules in `apps/` and `libraries/`
+- links to the other repositories, as git submodules in `apps/`, `libraries/` and `ecosystem/`
 - the shared [contributing guide](CONTRIBUTING.md), [security policy](SECURITY.md) and
   [code of conduct](CODE_OF_CONDUCT.md)
 
@@ -122,8 +130,8 @@ linked in `apps/` at once:
 git clone --recurse-submodules <address of this repository>
 ```
 
-Third-party repositories linked in `apps/` and `libraries/` use `update = none`, so `--recurse-submodules` skips them. To
-fetch one, run `git submodule update --init --checkout apps/<name>` or `libraries/<name>`.
+Third-party repositories linked in `apps/`, `libraries/` and `ecosystem/` use `update = none`, so `--recurse-submodules` skips them. To
+fetch one, run `git submodule update --init --checkout apps/<name>` or use the folder under `libraries/` or `ecosystem/`.
 
 ## Contribute
 
