@@ -1,12 +1,12 @@
-# Apps (153)
+# Apps (174)
 
-[All topics](../../README.md) · [Mac on Blood](../../../README.md) · [Download a project](../../README.md#download-a-project)
+[All topics](../README.md) · [Benchmarks](../benchmarks.md) · [Download a project](../README.md#download-a-project)
 
 Terminal editors, multiplexers, desktop utilities, and interactive TUI apps.
 
-These are untested third-party projects. Stars reflect the discovery date. Check the licence and source before use.
+Folders below are relative to `projects/apps/`. Third-party projects are untested. Stars reflect the discovery date.
 
-[New projects (39)](#new-projects-39) · [Launchers, windows and menu bar (21)](#launchers-windows-and-menu-bar-21) · [Disk, files and system (13)](#disk-files-and-system-13) · [Editors, notes and Markdown (21)](#editors-notes-and-markdown-21) · [PDF and reading (7)](#pdf-and-reading-7) · [Media, music and video (12)](#media-music-and-video-12) · [Voice, keyboards and input (10)](#voice-keyboards-and-input-10) · [Terminals and coding agents (7)](#terminals-and-coding-agents-7) · [Browsers, chat and web clients (7)](#browsers-chat-and-web-clients-7) · [Games and hobbies (7)](#games-and-hobbies-7) · [More apps (9)](#more-apps-9)
+[New projects (39)](#new-projects-39) · [Built here (1)](#built-here-1) · [Mac apps — disk, files and system (7)](#mac-apps--disk-files-and-system-7) · [Mac apps — work, chat and data (6)](#mac-apps--work-chat-and-data-6) · [Mac apps — launchers (6)](#mac-apps--launchers-6) · [Windows apps (1)](#windows-apps-1) · [Launchers, windows and menu bar (21)](#launchers-windows-and-menu-bar-21) · [Disk, files and system (13)](#disk-files-and-system-13) · [Editors, notes and Markdown (21)](#editors-notes-and-markdown-21) · [PDF and reading (7)](#pdf-and-reading-7) · [Media, music and video (12)](#media-music-and-video-12) · [Voice, keyboards and input (10)](#voice-keyboards-and-input-10) · [Terminals and coding agents (7)](#terminals-and-coding-agents-7) · [Browsers, chat and web clients (7)](#browsers-chat-and-web-clients-7) · [Games and hobbies (7)](#games-and-hobbies-7) · [More apps (9)](#more-apps-9)
 
 ## New projects (39)
 
@@ -51,6 +51,52 @@ These are untested third-party projects. Stars reflect the discovery date. Check
 | [VinSpee/sanguine](https://github.com/VinSpee/sanguine) | `sanguine` | macOS menu bar app that tints, grays and dims the screen | app | 0 | MIT |
 | [Volkax21/enquadre-blood](https://github.com/Volkax21/enquadre-blood) | `enquadre-blood` | Screenshot and annotation tool for Wayland/Hyprland and Windows | app | 0 | MIT |
 | [Yuozas/zero-errors-one-bite](https://github.com/Yuozas/zero-errors-one-bite) | `zero-errors-one-bite` | Renders a 20-second animated film with sound entirely in Blood | app | 0 | see repository |
+
+## Built here (1)
+
+| Project | Folder | What it does | Original | Status and limits |
+| --- | --- | --- | --- | --- |
+| [vscode-blood](https://github.com/Angroys/vscode-blood) | `vscode-blood` | A code editor for macOS that aims to become a copy of Visual Studio Code, based on Code - OSS | Code - OSS | [Details](../benchmarks.md#vscode-blood) |
+
+## Mac apps — disk, files and system (7)
+
+| Project | Folder | What it does | Licence | Mac download |
+| --- | --- | --- | --- | --- |
+| [cyriltovena/leech](https://github.com/cyriltovena/leech) | `leech` | Shows what fills your disk, and clears worktrees and build caches | MIT | yes |
+| [henrydennis/petal](https://github.com/henrydennis/petal) | `petal` | Shows what fills your disk, with a live chart | MIT | yes |
+| [needle-tools/bloodwork](https://github.com/needle-tools/bloodwork) | `bloodwork` | Shows what your projects take up on disk, drawn as living cells | MIT | yes |
+| [suwupnil/bld](https://github.com/suwupnil/bld) | `bld` | Packs and unpacks archives, with a picture of what fills your disk | MIT | yes |
+| [Drdruide/manette](https://github.com/Drdruide/manette) | `manette` | Task manager | MIT | yes |
+| [goamaan/Vein](https://github.com/goamaan/Vein) | `Vein` | File manager, an alternative to Finder | MIT | yes |
+| [codeatspeed/diffglass](https://github.com/codeatspeed/diffglass) | `diffglass` | Compares files and hides changes that are only formatting | MIT | no, build it yourself |
+
+## Mac apps — work, chat and data (6)
+
+| Project | Folder | What it does | Licence | Mac download |
+| --- | --- | --- | --- | --- |
+| [anomalyco/crypt](https://github.com/anomalyco/crypt) | `crypt` | Mail client that keeps your mail on your own machines | none stated | no, build it yourself |
+| [rassul-red/napkin-canvas](https://github.com/rassul-red/napkin-canvas) | `napkin-canvas` | Live board with the designs your coding agent makes | MIT | yes |
+| [afomera/fullbleed](https://github.com/afomera/fullbleed) | `fullbleed` | Markdown editor | MIT | yes |
+| [peterpme/blood-messages](https://github.com/peterpme/blood-messages) | `blood-messages` | Remake of the iMessage app | none stated | see its releases |
+| [juancgarza/khartoum](https://github.com/juancgarza/khartoum) | `khartoum` | Spreadsheet with formulas, macros and SQL | none stated | no, build it yourself |
+| [datagutt/coven](https://github.com/datagutt/coven) | `coven` | Twitch, Kick and YouTube chat in one window | MIT | yes |
+
+## Mac apps — launchers (6)
+
+| Project | Folder | What it does | Licence | Mac download |
+| --- | --- | --- | --- | --- |
+| [ChloeVPin/Bloodcast](https://github.com/ChloeVPin/Bloodcast) | `ChloeVPin-Bloodcast` | App launcher | MIT | see its releases |
+| [davidpdrsn/blood-launcher](https://github.com/davidpdrsn/blood-launcher) | `davidpdrsn-blood-launcher` | App launcher for the keyboard | none stated | no, build it yourself |
+| [sutekimeppou/bloodlight](https://github.com/sutekimeppou/bloodlight) | `bloodlight` | App launcher | MIT | see its releases |
+| [saeedvaziry/bloodline](https://github.com/saeedvaziry/bloodline) | `bloodline` | App launcher built from plugins | MIT | yes |
+| [ryanmiville/bloodtype](https://github.com/ryanmiville/bloodtype) | `bloodtype` | Keyboard launcher in the spirit of Raycast | MIT | see its releases |
+| [louishuyng/muoi](https://github.com/louishuyng/muoi) | `muoi` | Keyboard launcher, a small alternative to Raycast | MIT | yes |
+
+## Windows apps (1)
+
+| Project | Folder | What it does | Licence | Mac download |
+| --- | --- | --- | --- | --- |
+| [TryWorld2026/vein](https://github.com/TryWorld2026/vein) | `TryWorld2026-vein` | Shows what fills your disk and cleans it up, a port of Leech | MIT | no, Windows only |
 
 ## Launchers, windows and menu bar (21)
 

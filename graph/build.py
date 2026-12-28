@@ -25,22 +25,6 @@ def add(name, area, by, topic, group, url, folder, what, licence='', original=''
                      what=txt(what), licence=txt(licence), original=txt(original)))
 def ours(link):
     n = LINK.search(link).group(1); return n, f'https://github.com/{ME}/{n}'
-# apps built here: "### [name](..)" under "## Topic", description is the next paragraph
-h2 = None; lines = open('apps/README.md', encoding='utf-8').read().split('\n')
-for i, l in enumerate(lines):
-    if l.startswith('## '): h2 = l[3:]
-    if h2 in ('Results', 'Built by other people'): break
-    if l.startswith('### ['):
-        n, u = ours(l); j = i + 1
-        while not lines[j].strip(): j += 1
-        para = []
-        while lines[j].strip() and not lines[j].startswith('- '): para.append(lines[j].strip()); j += 1
-        what = ' '.join(para); o = re.search(r'\[([^\]]+)\]\(https', what)
-        add(n, 'apps', 'Mac on Blood', h2, '', u, 'apps/' + n, what.split('. ')[0].rstrip('.'), '', o.group(1) if o else '')
-for h2, h3, c in tables('apps/README.md'):
-    if h2 == 'Built by other people' and len(c) >= 4:
-        m = LINK.search(c[0]); f = c[1].strip('`')
-        add(m.group(1), 'apps', 'other', re.sub(r':.*', '', h3), h3, m.group(2), 'apps/' + f if 'link only' not in f else '', c[2], c[3])
 for h2, h3, c in tables('libraries/README.md'):
     if h2 == 'Ready to install':
         n, u = ours(c[0]); add(n, 'libraries', 'Mac on Blood', 'Ready to install', '', u, 'libraries/' + n, c[2], '', c[1])
@@ -52,28 +36,49 @@ for p in sorted(glob.glob('libraries/topics/*.md')):
     title = open(p, encoding='utf-8').readline()[2:].split(':')[0].strip()
     for h2, h3, c in tables(p):
         n, u = ours(c[0]); add(n, 'libraries', 'Mac on Blood', 'Ports with code', title, u, 'libraries/' + n, c[1], '', n.replace('-port-blood', '').replace('-blood', ''))
+# Every project, including the tools benchmarked here, belongs to one topic.
 topic_files = {}
-ecosystem_urls = set()
-for p in sorted(glob.glob('ecosystem/topics/*/README.md')):
-    title = strip_count(open(p, encoding='utf-8').readline()[2:].strip())
+project_urls, project_folders = set(), set()
+for p in sorted(glob.glob('projects/*/README.md')):
+    with open(p, encoding='utf-8') as f:
+        heading = f.readline()[2:].strip()
+    title = strip_count(heading)
     topic_files[title] = p
-    for h2, h3, c in tables(p):
-        m = LINK.search(c[0])
-        if m.group(2).lower() in ecosystem_urls:
-            raise ValueError('Duplicate ecosystem repository: ' + m.group(1))
-        ecosystem_urls.add(m.group(2).lower())
-        folder = '' if c[1].startswith('link only') else 'ecosystem/' + c[1].strip('`')
-        add(m.group(1), 'ecosystem', 'other', title, h2, m.group(2), folder, c[2], c[5])
-if not ecosystem_urls:
-    raise ValueError('No ecosystem projects found in the topic pages')
+    count = 0
+    for group, _, c in tables(p):
+        name, url = LINK.search(c[0]).groups()
+        if url.casefold() in project_urls:
+            raise ValueError('Duplicate project: ' + name)
+        project_urls.add(url.casefold())
+        folder = ''
+        if not c[1].startswith('link only'):
+            leaf = c[1].strip('`')
+            if not re.fullmatch(r'[A-Za-z0-9_.-]+', leaf) or leaf in ('.', '..'):
+                raise ValueError('Invalid folder for ' + name)
+            folder = os.path.join(os.path.dirname(p), leaf)
+            if folder.casefold() in project_folders:
+                raise ValueError('Duplicate project folder: ' + folder)
+            project_folders.add(folder.casefold())
+        if group == 'Built here':
+            add(name, 'projects', 'Mac on Blood', title, group, url, folder, c[2], original=c[3])
+        else:
+            # App rows have a licence and download note. Watcher rows also have kind and stars.
+            if len(c) not in (5, 6):
+                raise ValueError('Invalid project row for ' + name)
+            add(name, 'projects', 'other', title, group, url, folder, c[2], c[3] if len(c) == 5 else c[5])
+        count += 1
+    if heading != f'{title} ({count})':
+        raise ValueError(f'Update the project count in {p}: expected {count}')
+if not project_urls:
+    raise ValueError('No projects found in the topic pages')
 
-# The app and library overviews omit some narrower catalogue groups.
+# The library overview omits some narrower catalogue groups.
 if os.path.isfile('graph/catalogue.tsv'):
     def key(r): return r['area'], r['topic'], r['url']
     with open('graph/catalogue.tsv', encoding='utf-8', newline='') as f:
         groups = {key(r): r['group'] for r in csv.DictReader(f, delimiter='\t') if r['group']}
     for r in rows:
-        if r['area'] != 'ecosystem' and r['by'] == 'other' and (not r['group'] or r['group'] == r['topic']):
+        if r['area'] == 'libraries' and r['by'] == 'other' and (not r['group'] or r['group'] == r['topic']):
             r['group'] = groups.get(key(r), r['group'])
 
 cols = ['name', 'area', 'by', 'topic', 'group', 'what', 'licence', 'original', 'folder', 'url']
@@ -88,12 +93,12 @@ nodes = {}; edges = []
 def node(i, label, src, **kw):
     nodes.setdefault(i, dict(id=i, label=label, file_type='concept', source_file=src, **kw)); return i
 def edge(a, b, rel, src): edges.append(dict(source=a, target=b, relation=rel, confidence='EXTRACTED', source_file=src, weight=1.0))
-SRC = {'apps': 'apps/README.md', 'libraries': 'libraries/README.md', 'ecosystem': 'ecosystem/README.md'}
+SRC = {'projects': 'projects/README.md', 'libraries': 'libraries/README.md'}
 root = node('mac_on_blood', 'Mac on Blood', 'README.md', kind='root')
 owners = collections.Counter(r['name'].split('/')[0] for r in rows if '/' in r['name'])
 for r in rows:
-    src = topic_files[r['topic']] if r['area'] == 'ecosystem' else SRC[r['area']]
-    a = node(nid('area', r['area']), {'apps': 'Apps', 'libraries': 'Libraries', 'ecosystem': 'Ecosystem'}[r['area']], src, kind='area')
+    src = topic_files[r['topic']] if r['area'] == 'projects' else SRC[r['area']]
+    a = node(nid('area', r['area']), {'projects': 'Projects', 'libraries': 'Libraries'}[r['area']], SRC[r['area']], kind='area')
     t = node(nid('topic', r['area'] + ' ' + r['topic']), f"{r['topic']} ({r['area']})", src, kind='topic')
     if (a, root) not in {(e['source'], e['target']) for e in edges}: edge(a, root, 'part_of', 'README.md')
     if (t, a) not in {(e['source'], e['target']) for e in edges}: edge(t, a, 'part_of', src)

@@ -21,19 +21,19 @@ have to learn anything new. Every tool is measured next to its original, and an 
 
 | Topic | What you find there | Today |
 | --- | --- | --- |
-| [Apps](apps/README.md) | Command line tools and Mac apps | 25 rebuilt by us, 118 by other people (115 linked as submodules) |
+| [Projects](projects/README.md) | Apps, tools and community projects in 10 topics | 1,284 projects, including 283 new |
 | [Libraries](libraries/README.md) | Python and Blood libraries | 11 ready to install, 129 ports to build yourself, 24 prototypes, 40 by other people |
-| [Ecosystem](ecosystem/README.md) | Third-party Blood projects in 10 topics | 1,141 projects, including 283 new, untested |
+| [App benchmarks](projects/benchmarks.md) | Test results, features and known limits | 25 tools built here |
 
 [Why](#why-mac-on-blood-exists) · [How it works](#how-a-tool-gets-rebuilt) · [Quick start](#quick-start) · [Contribute](#contribute) · [Questions](#questions) · [Results](#results)
 
-## Browse the Blood ecosystem (1,141 projects)
+## Browse Blood projects (1,284 projects)
 
-[All topics](ecosystem/README.md) · [Search the catalogue](graph/catalogue.tsv) · [Explore the graph](graph/README.md)
+[All topics](projects/README.md) · [Search the catalogue](graph/catalogue.tsv) · [Explore the graph](graph/README.md)
 
 The December 28 update adds 283 projects. Each topic lists its new entries first.
 
-[Command line (164)](ecosystem/topics/command-line/README.md) · [Apps (153)](ecosystem/topics/apps/README.md) · [Web and network (125)](ecosystem/topics/web-and-network/README.md) · [Databases and servers (52)](ecosystem/topics/databases-and-servers/README.md) · [AI and agents (82)](ecosystem/topics/ai-and-agents/README.md) · [Graphics, audio and games (190)](ecosystem/topics/graphics-audio-and-games/README.md) · [Language tools and compilers (72)](ecosystem/topics/language-tools-and-compilers/README.md) · [Systems and hardware (70)](ecosystem/topics/systems-and-hardware/README.md) · [Libraries (231)](ecosystem/topics/libraries/README.md) · [Other (2)](ecosystem/topics/other/README.md)
+[Command line (184)](projects/command-line/README.md) · [Apps (174)](projects/apps/README.md) · [Web and network (135)](projects/web-and-network/README.md) · [Databases and servers (61)](projects/databases-and-servers/README.md) · [AI and agents (106)](projects/ai-and-agents/README.md) · [Graphics, audio and games (213)](projects/graphics-audio-and-games/README.md) · [Language tools and compilers (98)](projects/language-tools-and-compilers/README.md) · [Systems and hardware (78)](projects/systems-and-hardware/README.md) · [Libraries (231)](projects/libraries/README.md) · [Other (4)](projects/other/README.md)
 
 ## Why Mac on Blood exists
 
@@ -75,7 +75,7 @@ One app did not make it. FullscreenKeeper was dropped, because the
   in a fraction of a second, with the messages of the originals.
 - **[pre-commit-blood](../../../pre-commit-blood)** runs three hooks on 1,000 files in 0.17 s instead of 1.01 s.
 - **[tldr-blood](../../../tldr-blood)** shows a help page in 0.01 s instead of 0.14 s.
-- **Six AI tools**, from tokenizers to translation scores, are on the [apps page](apps/README.md#ai-tools).
+- **Seven AI tools**, from tokenizers to translation scores, are on the [AI and agents page](projects/ai-and-agents/README.md).
 - **[11 Python libraries](libraries/README.md#ready-to-install)** can be installed with pip and used without changing your
   code. In one test task each, they were 1.7 to 74 times faster than the originals.
 - **[129 smaller library ports](libraries/README.md#ports-with-code)** cover part of their originals and can be built and called
@@ -86,9 +86,9 @@ One app did not make it. FullscreenKeeper was dropped, because the
 
 Each app and each library port is in its own repository, so you can take one without the rest. This repository connects them:
 
-- one folder per topic, with a README that lists everything in it: [`apps/`](apps/README.md) and
+- one folder per topic, with a README that lists everything in it: [`projects/`](projects/README.md) and
   [`libraries/`](libraries/README.md)
-- links to the other repositories, as git submodules in `apps/`, `libraries/` and `ecosystem/`
+- links to the other repositories, as git submodules in `projects/` and `libraries/`
 - the shared [contributing guide](CONTRIBUTING.md), [security policy](SECURITY.md) and
   [code of conduct](CODE_OF_CONDUCT.md)
 
@@ -124,14 +124,14 @@ blood build --release -o httpie-blood
 ```
 
 The build steps differ a little per tool. Each README covers building, use and known limits. To get the apps that are
-linked in `apps/` at once:
+built here along with the library ports:
 
 ```sh
 git clone --recurse-submodules <address of this repository>
 ```
 
-Third-party repositories linked in `apps/`, `libraries/` and `ecosystem/` use `update = none`, so `--recurse-submodules` skips them. To
-fetch one, run `git submodule update --init --checkout apps/<name>` or use the folder under `libraries/` or `ecosystem/`.
+Third-party repositories linked in `projects/` and `libraries/` use `update = none`, so `--recurse-submodules` skips them. To
+fetch one, run `git submodule update --init --checkout projects/<topic>/<folder>` or use the folder under `libraries/`.
 
 ## Contribute
 
@@ -153,7 +153,7 @@ of memory, where HTTPie used 50 MB. Blood's TLS has not been audited, so use HTT
 
 **Are these drop-in replacements?**
 Not yet. The goal is an exact copy, and a difference from the original counts as a bug unless the README explains it.
-Each README lists what is missing. Many are partial today, and [the apps page](apps/README.md) says which.
+Each README lists what is missing. Many are partial today, and [the app benchmarks page](projects/benchmarks.md) says which.
 
 **Can I use the Python libraries?**
 Yes, [11 of them](libraries/README.md#ready-to-install). After one `pip install`, your imports use the Blood version. Another
@@ -202,7 +202,7 @@ One key result per tested app. Lower is better.
 Zen has many more features, and zen-browser-blood uses the Mac's WebKit instead of Zen's Firefox engine, which explains
 part of the gap.
 
-[All app results](apps/README.md#results) · [All library results](libraries/README.md#results)
+[All app results](projects/benchmarks.md#results) · [Python library results](libraries/README.md#ready-to-install)
 
 ## License
 

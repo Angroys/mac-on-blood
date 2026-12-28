@@ -1,12 +1,12 @@
-# Databases and servers (52)
+# Databases and servers (61)
 
-[All topics](../../README.md) · [Mac on Blood](../../../README.md) · [Download a project](../../README.md#download-a-project)
+[All topics](../README.md) · [Benchmarks](../benchmarks.md) · [Download a project](../README.md#download-a-project)
 
 Storage engines, embedded key-value stores, SQL parsers, and daemons.
 
-These are untested third-party projects. Stars reflect the discovery date. Check the licence and source before use.
+Folders below are relative to `projects/databases-and-servers/`. Third-party projects are untested. Stars reflect the discovery date.
 
-[New projects (19)](#new-projects-19) · [SQL engines and databases (4)](#sql-engines-and-databases-4) · [Database clients and browsers (8)](#database-clients-and-browsers-8) · [SQL tools and code generation (7)](#sql-tools-and-code-generation-7) · [Key-value, search and consensus (3)](#key-value-search-and-consensus-3) · [Monitoring and telemetry (5)](#monitoring-and-telemetry-5) · [Servers and orchestration (6)](#servers-and-orchestration-6)
+[New projects (19)](#new-projects-19) · [Mac apps — work, chat and data (2)](#mac-apps--work-chat-and-data-2) · [Databases and servers (7)](#databases-and-servers-7) · [SQL engines and databases (4)](#sql-engines-and-databases-4) · [Database clients and browsers (8)](#database-clients-and-browsers-8) · [SQL tools and code generation (7)](#sql-tools-and-code-generation-7) · [Key-value, search and consensus (3)](#key-value-search-and-consensus-3) · [Monitoring and telemetry (5)](#monitoring-and-telemetry-5) · [Servers and orchestration (6)](#servers-and-orchestration-6)
 
 ## New projects (19)
 
@@ -31,6 +31,25 @@ These are untested third-party projects. Stars reflect the discovery date. Check
 | [RyanCallahan312/blood-adbc-mysql](https://github.com/RyanCallahan312/blood-adbc-mysql) | `blood-adbc-mysql` | ADBC 1.1.0 MySQL 8 driver written in Blood, streams Arrow results | library | 0 | MIT |
 | [SuperMohit/clickhouse-blood](https://github.com/SuperMohit/clickhouse-blood) | `clickhouse-blood` | ClickHouse client library for Blood with typed rows and streaming inserts | library | 0 | MIT |
 | [WynterJones/bleeds](https://github.com/WynterJones/bleeds) | `bleeds` | Pure-Blood local SQLite task graph and Beads drop-in replacement | cli | 0 | MIT |
+
+## Mac apps — work, chat and data (2)
+
+| Project | Folder | What it does | Licence | Mac download |
+| --- | --- | --- | --- | --- |
+| [UrosNikolic/bloodql](https://github.com/UrosNikolic/bloodql) | `bloodql` | Database app for PostgreSQL, MySQL, SQLite and ClickHouse | MIT | no, build it yourself |
+| [areai51/b-gres](https://github.com/areai51/b-gres) | `b-gres` | PostgreSQL app, only for databases on your own computer | none stated | yes |
+
+## Databases and servers (7)
+
+| Project | Folder | What it does | Licence | Mac download |
+| --- | --- | --- | --- | --- |
+| [0xkernveil/BloodDB](https://github.com/0xkernveil/BloodDB) | `BloodDB` | Database in one file with branches and merges | MIT | no, build it yourself |
+| [nicosuave/iceblood](https://github.com/nicosuave/iceblood) | `iceblood` | Analyses Iceberg data with DuckDB's SQL | MIT | yes |
+| [SnaetWarre/pulse](https://github.com/SnaetWarre/pulse) | `pulse` | In-memory store compatible with Redis | none stated | no, build it yourself |
+| [pnocera/nats-blood](https://github.com/pnocera/nats-blood) | `nats-blood` | NATS message server | Apache-2.0 | see its releases |
+| [sdairs/bloodhouse](https://github.com/sdairs/bloodhouse) | `bloodhouse` | ClickHouse port made for fun | none stated | no, build it yourself |
+| [oorestisime/slaughterhouse](https://github.com/oorestisime/slaughterhouse) | `slaughterhouse` | ClickHouse client for the terminal, and the library behind it | MIT | yes |
+| [subplanehq/s0](https://github.com/subplanehq/s0) | `s0` | Object store compatible with S3, in one binary | Apache-2.0 | no, build it yourself |
 
 ## SQL engines and databases (4)
 
