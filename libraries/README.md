@@ -1,47 +1,20 @@
 # Python libraries in Blood
 
-Popular Python libraries, rebuilt in [Blood](https://github.com/anomalyco/blood) so that they do the same with less time or
-memory. 11 are complete enough to install. 129 smaller ports cover part
-of their originals, each in its own repository. 24 more are prototypes that are being completed.
-40 libraries and frameworks built by other people are also linked here as submodules.
+Can a Python library get faster when its slow part is written in [Blood](https://github.com/anomalyco/blood)? This folder
+tries it in two rounds:
 
-[Back to Mac on Blood](../README.md) · [Ready to install](#ready-to-install) · [Ports with code](#ports-with-code) · [Prototypes](#prototypes) · [Built by other people](#built-by-other-people) · [Ask for a library](../../../issues/new/choose)
+- **[Ports with code](#ports-with-code):** libraries whose Blood code, tests and benchmarks are in this folder. You can
+  build and call them.
+- **[First prototypes](#first-prototypes):** 25 other libraries, tested earlier. Their code is not published yet.
 
-## Ready to install
+> **These are not full replacements.** Each one covers part of its original, and its page lists the limits. Where a port
+> does not cover an input, it stops with an error and does not guess.
 
-One `pip install` and your code stays the same: `import mistune` then uses the Blood version. `pip uninstall` brings the
-original back. You need a Mac with Apple silicon and macOS 15 or later, but not Blood. Each repository has the install line
-and says what is missing or different.
-
-| Repository | Original | For | Original (ms) | Blood (ms) | Faster | Memory, original (MB) | Memory, Blood (MB) | Original's tests passed |
-| --- | --- | --- | ---: | ---: | ---: | ---: | ---: | --- |
-| [unidecode-blood](../../../../unidecode-blood) | [Unidecode](https://github.com/avian2/unidecode) | Text to ASCII | 0.158 | 0.0055 | 29 times | 22 | 23 | 65 of 65 |
-| [python-slugify-blood](../../../../python-slugify-blood) | [python-slugify](https://github.com/un33k/python-slugify) | Text for web addresses | 2.02 | 1.12 | 1.8 times | 27 | 24 | 140 of 141 |
-| [html2text-blood](../../../../html2text-blood) | [html2text](https://github.com/Alir3z4/html2text) | HTML to Markdown | 10.3 | 0.253 | 41 times | 26 | 26 | 196 of 196 |
-| [mistune-blood](../../../../mistune-blood) | [mistune](https://github.com/lepture/mistune) | Markdown to HTML | 17.6 | 0.239 | 74 times | 27 | 27 | 1,324 of 1,324 |
-| [python-docx-blood](../../../../python-docx-blood) | [python-docx](https://github.com/python-openxml/python-docx) | Word files | 90.6 | 35 | 2.6 times | 101 | 64 | 1,506 of 1,510 |
-| [jmespath-blood](../../../../jmespath-blood) | [jmespath](https://github.com/jmespath/jmespath.py) | Searching JSON | 2.83 | 0.154 | 18 times | 25 | 26 | All |
-| [jsonpath-ng-blood](../../../../jsonpath-ng-blood) | [jsonpath-ng](https://github.com/jsonpath-ng/jsonpath-ng) | Searching JSON | 6.32 | 0.822 | 7.7 times | 32 | 26 | 1,598 of 1,602 |
-| [phonenumbers-blood](../../../../phonenumbers-blood) | [phonenumbers](https://github.com/daviddrysdale/python-phonenumbers) | Phone numbers | 9.16 | 1.96 | 4.7 times | 28 | 27 | 320 of 320 |
-| [croniter-blood](../../../../croniter-blood) | [croniter](https://github.com/pallets-eco/croniter) | Times of repeated jobs | 0.605 | 0.158 | 3.8 times | 31 | 26 | 313 of 313 |
-| [jiwer-blood](../../../../jiwer-blood) | [JiWER](https://github.com/jitsi/jiwer) | Speech recognition errors | 12.5 | 0.775 | 16 times | 29 | 26 | 82 of 82 |
-| [wcwidth-blood](../../../../wcwidth-blood) | [wcwidth](https://github.com/jquast/wcwidth) | Width of text in a terminal | 0.0218 | 0.0132 | 1.7 times | 48 | 26 | 2,028 of 2,035 |
-
-- Each row is one mixed task with the same result in both versions: the fastest of at least 14 runs on an M4 Mac with
-  Python 3.13. Memory is the peak of the whole Python process, of which Python itself is about 17 MB.
-- Unidecode and jmespath save time but no memory here: both used 1 MB more.
-- Some other tasks gain less, and a few are slower. Very short `wcwidth` calls are one example. The repositories list them.
-- Tests were run on the installed package with the import unchanged. "Of" counts the tests that pass with the original and
-  can be loaded here. The ones that fail look at internals of the original, except one in python-slugify, which
-  is about letters that are new in Unicode.
+[Back to MOR](../README.md) · [Use a port](#use-a-port) · [How the ports were measured](#how-the-ports-were-measured) · [Ask for a library](../../../issues/new/choose)
 
 ## Ports with code
 
-These smaller libraries each have a repository with their Blood code, tests and benchmarks. You build them yourself. Each one
-covers part of its original, and its README lists the limits. Where a port does not cover an input, it stops with an error
-and does not guess.
-
-<!-- ports:start -->
+<!-- ports:start, written by run.py report -->
 
 | Topic | Ports | Faster in the main task | Same or slower |
 | --- | ---: | ---: | --- |
@@ -49,75 +22,72 @@ and does not guess.
 | [Encoding, hashing and encryption](topics/encoding.md) | 20 | 17 | base36, cobs, varint |
 | [File formats and parsing](topics/formats.md) | 20 | 18 | humanize, MarkupSafe |
 | [Maps and geometry](topics/geo.md) | 10 | 7 | haversine, mercantile, pygeohash |
-| [Dates and calendars](topics/dates.md) | 9 | 6 | convertdate, jdcal, timeago |
+| [Dates and calendars](topics/dates.md) | 10 | 7 | convertdate, jdcal, timeago |
 | [Graphics and color](topics/graphics.md) | 13 | 12 | noise |
 | [Algorithms and games](topics/algorithms.md) | 17 | 14 | intervaltree, jenkspy, pymorton |
 | [Science and signals](topics/science.md) | 14 | 13 | transforms3d |
 | [Language processing](topics/nlp.md) | 7 | 7 | none |
 
-129 ports, 445 tests in Blood and 554,446 cases equal to the original. In the main task 111 ports were faster than the original. Of all 431 measured tasks, 55 were slower.
+130 ports, 448 tests in Blood and 561,451 cases equal to the original. In the main task 112 ports were faster than the original. Of all 435 measured tasks, 55 were slower.
 
 <!-- ports:end -->
 
 ### Use a port
 
-You need Blood 0.0.23, Clang 16 or later and Python 3.11 or later.
+You need Blood 0.0.23, Clang 16 or later and Python 3.11 or later. From the main folder of MOR:
 
 ```sh
-git clone https://github.com/Angroys/base58-blood.git
-cd base58-blood
-python3 run.py build
+python3 libraries/run.py build base58
 ```
 
-Then, from Python in that folder:
-
 ```python
+import sys
+sys.path.insert(0, "libraries")
 import mor_ffi
 base58 = mor_ffi.load("base58")
 base58.b58encode(b"hello world")   # b'StV1DL6CwTryKyV'
 ```
 
 A port has the same function names as its original, and does not need the original. Thirteen ports that work with arrays or
-images need NumPy or Pillow: ahrs, colormath, colorthief, detecta, fastdtw, lttb, nolds, opensimplex, pymannkendall,
-pyquaternion, runstats, similaritymeasures and transforms3d. The ports are not on PyPI yet.
+images need NumPy or Pillow: ahrs, colormath, colorthief, detecta, fastdtw, lttb, nolds, opensimplex, pymannkendall, pyquaternion, runstats, similaritymeasures
+and transforms3d. The ports are not on PyPI yet.
 
 ### Test and measure them yourself
 
-In the folder of a port:
-
 ```sh
-python3 -m venv .venv && . .venv/bin/activate
-pip install -r requirements.txt   # the original
-python3 run.py all                # build, test and measure
+python3 -m venv target/venv && . target/venv/bin/activate
+pip install -r libraries/requirements.txt   # the originals
+python3 libraries/run.py all                # build, test, measure and write the pages
+python3 libraries/run.py test toml chess    # or only some
 ```
 
 ### How the ports were measured
 
-- The speed was measured on Linux x86-64 only. The tests also ran on a Mac with an M4 and macOS 27: all 129 ports build
-  there, and 128 give the results of the original. The original of `noise` rounds differently on Apple silicon, which
-  [its README](../../../../noise-blood) explains.
+- The speed was measured on Linux x86-64 only. The tests also ran on a Mac with an M4 and macOS 27: all 130 ports build
+  there, and 129 give the results of the original. The original of `noise` rounds differently on Apple silicon, which
+  [its page](noise/README.md) explains.
 - Both versions ran in the same Python process, in turns, with the same input. Their results were compared first.
 - The tables show the median processor time of 11 rounds, because the computer was busy with other work. The Blood time
   includes the call from Python. Treat a difference under 10% as a tie.
-- Every comparison was repeated with other random inputs, and the first 100 ports were measured twice.
+- Every comparison was repeated with other random inputs, and the measurements of the first 100
+  ports were done twice.
 - "Python" is the original as you install it. Some originals already use compiled code, and the tables mark them.
 - Some gains come from a better method and not from the language. The limits on each page say where we know this.
 - Ports that turned out slower stay in the list, so that nobody has to find out again. A very short call often loses,
   because the step from Python to Blood takes 1 to 3 microseconds.
 
-### What is in each repository
+### What is in each folder
 
 `port.py` is the Python side, the `.blood` file has the port and its tests, `suite.py` compares it with the original and
-times both, and `LICENSE` has the original's license. `run.py` builds, tests and measures the port, and `results.json`
-keeps the numbers.
+times both, and `LICENSE.original` has the original's license. [`run.py`](run.py) runs all of them, and
+[`results/`](results) keeps the numbers.
 
-## Prototypes
+## First prototypes
 
-> **These are not replacements yet.** Each one does a single task of the original library, and you can't install them. The
-> numbers will change on the way.
+In 24 of these 25 the Blood version was faster than the original at the one task it does, and in 1 it was slower. None is
+published yet, so you can't install them.
 
-We first tested 25 libraries with one task each. In 24 the Blood version was faster, and in 1 it was slower. One of them,
-JiWER, is now complete and listed above.
+### Results
 
 "Python" and "Blood" are milliseconds for one typical task. Lower is better. "All cases" covers the other tests too, and
 uses the more careful figure when two checks disagreed. A result says nothing about the parts that were not rebuilt.
@@ -165,6 +135,7 @@ uses the more careful figure when two checks disagreed. A result says nothing ab
 | Library | For | Task measured | Python (ms) | Blood (ms) | All cases | Limits |
 | --- | --- | --- | ---: | ---: | --- | --- |
 | [rouge-score](https://github.com/google-research/google-research/tree/master/rouge) | Scoring summaries | Score 100 short pairs, four scores | 175 | 2.74 | 11 to 79 times faster | `rougeL` alone on long texts gains more, mostly from a better method. With remembered word stems in Python the example would be about 25 to 30 times, by estimate. |
+| [JiWER](https://github.com/jitsi/jiwer) | Speech recognition errors | Compare 2,000 sentences word by word | 35.1 | 12.3 | 2 to 4 times faster | Default settings only. It does not check that every item is text. |
 | [seqeval](https://github.com/chakki-works/seqeval) | Scoring sequence labels | F1 score for 50,000 tokens | 41.9 | 1.87 | 3 to 25 times faster | Averages and report text still come from seqeval. No strict mode. Part of the gain is a better method. |
 | [NetworkX](https://github.com/networkx/networkx) | Graphs | PageRank for 20,000 nodes and 200,000 edges | 131 | 25.3 | 1.3 to 26 times faster | Four functions only, without most options. The path between two points had only a small, uncertain gain. |
 | [python_speech_features](https://github.com/jameslyons/python_speech_features) | Audio features | MFCC features for 10 s of audio | 4.37 | 1.53 | about 3 times faster | Default settings. FFT sizes must be a power of two. |
@@ -172,8 +143,6 @@ uses the more careful figure when two checks disagreed. A result says nothing ab
 | [umap-learn](https://github.com/lmcinnes/umap) | Showing data in two dimensions | Layout step for 150 points | 98.3 | 130 | **12 to 44% slower** | The original already compiles this step with Numba. Its mode with 10 threads is faster still. |
 
 ### How the prototypes were measured
-
-This is about the prototypes.
 
 - Both versions ran in the same Python process on a Mac with Apple silicon, in turns, with the same input. The table shows
   the median time.
@@ -184,65 +153,7 @@ This is about the prototypes.
   as approximate.
 - Some gains come from a better method or from skipped work, and not from the language. The limits say where we know this.
 
-"Python" is the original library as you install it. Some of them, such as umap-learn, chardet and TheFuzz, already
+"Python" is the original library as you install it. Some of them, such as umap-learn, chardet, TheFuzz and JiWER, already
 use compiled code.
 
-## Built by other people
-
-40 libraries, engines and frameworks written in Blood by other people, found on GitHub and in posts on X on 26 December 2026.
-They are not part of Mac on Blood. All 40 are linked directly in `libraries/` as git submodules so you can open their
-repositories from here.
-
-> **Not tested by us.** We have not installed, tested or reviewed any of these, and the descriptions follow what each
-> project says about itself. Most are only days old, and Blood is still pre-alpha. Read the code before you trust one with
-> passwords, tokens or important files.
-
-- **Submodules:** Third-party submodules use `update = none`, so `git clone --recurse-submodules` skips them. To fetch one
-  directly, run `git submodule update --init --checkout libraries/<folder>`.
-- **Licence:** "none stated" means GitHub found no licence. You can read such code, but not copy or share it without the
-  author's permission.
-
-| Library | Submodule | What it does | Licence | Mac download |
-| --- | --- | --- | --- | --- |
-| [luisfelipeluis49/blood-pdf](https://github.com/luisfelipeluis49/blood-pdf) | `blood-pdf` | Turns HTML and CSS into PDF without a browser | MIT | no, build it yourself |
-| [dallas-ng/bsoup](https://github.com/dallas-ng/bsoup) | `bsoup` | Reads and edits broken HTML, after Beautiful Soup | MIT | no, build it yourself |
-| [nexxeln/btorrent](https://github.com/nexxeln/btorrent) | `btorrent` | BitTorrent library, after libtorrent; Linux only for now | MIT | no, Linux only |
-| [matthewp/artery](https://github.com/matthewp/artery) | `artery` | Cloudflare Workers written in Blood | MIT | no, build it yourself |
-| [treyorr/platelet](https://github.com/treyorr/platelet) | `platelet` | Tables of data for Python, a light alternative to Polars | MIT | yes |
-| [danieljvdm/dracula](https://github.com/danieljvdm/dracula) | `dracula` | Agent engine that can stop, wait for approval and continue where it left off | MIT | no, build it yourself |
-| [spinualexandru/onnxrt-blood](https://github.com/spinualexandru/onnxrt-blood) | `onnxrt-blood` | Runs ONNX models on the processor | none stated | no, build it yourself |
-| [magimetal/magi-tokenizer](https://github.com/magimetal/magi-tokenizer) | `magi-tokenizer` | Splits text into tokens for OpenAI models | Apache-2.0 | no, build it yourself |
-| [code-a-man/bediz](https://github.com/code-a-man/bediz) | `bediz` | 2D graphics engine, an alternative to Skia | MPL-2.0 | see its releases |
-| [dsebban/bloodcharts](https://github.com/dsebban/bloodcharts) | `bloodcharts` | Draws TradingView charts without a browser | Apache-2.0 | no, build it yourself |
-| [erkamyaman/blood-native](https://github.com/erkamyaman/blood-native) | `blood-native` | iOS and Android apps with Expo | MIT | no, build it yourself |
-| [orhun/batatui](https://github.com/orhun/batatui) | `batatui` | Library for terminal interfaces, a rewrite of Ratatui | MIT | no, build it yourself |
-| [tuancookiez-hub/bone-native](https://github.com/tuancookiez-hub/bone-native) | `bone-native` | iPhone and Android apps in Blood only | MIT | no, build it yourself |
-| [baronunread/blood-oath](https://github.com/baronunread/blood-oath) | `blood-oath` | Accounts and sign-in for apps, after Better Auth | MIT | no, build it yourself |
-| [gensprite-org/systole](https://github.com/gensprite-org/systole) | `systole` | 2D and 3D game engine | MIT | yes |
-| [samar-58/venule](https://github.com/samar-58/venule) | `venule` | iPhone and Android apps from one program | MIT | no, build it yourself |
-| [spinualexandru/raylib-blood](https://github.com/spinualexandru/raylib-blood) | `raylib-blood` | Port of the game library raylib | Zlib | no, build it yourself |
-| [Porabuild/BloodHeroUI](https://github.com/Porabuild/BloodHeroUI) | `BloodHeroUI` | Library of 69 interface controls and 245 icons for apps on Mac, Windows, Linux and the web, after HeroUI | Apache-2.0 | yes, a demo gallery |
-| [osfv/basalt](https://github.com/osfv/basalt) | `basalt` | 3D terrain engine that runs on the processor; the download is for Windows | MIT | no, Windows only |
-| [Joseluk/bgpu](https://github.com/Joseluk/bgpu) | `bgpu` | Graphics and compute library for desktop and browser, a port of wgpu | MIT | no, build it yourself |
-| [devagrawal09/clots](https://github.com/devagrawal09/clots) | `clots` | Reactive toolkit for native desktop interfaces | MIT | no, build it yourself |
-| [Joseluk/bbox3d](https://github.com/Joseluk/bbox3d) | `bbox3d` | 3D physics engine for games, with joints and ragdolls | MIT | no, build it yourself |
-| [spacemandev-git/bones-games-engine](https://github.com/spacemandev-git/bones-games-engine) | `bones-games-engine` | Game engine for native and browser games from one source | MIT | no, build it yourself |
-| [atresnjo/vein](https://github.com/atresnjo/vein) | `atresnjo-vein` | iPhone and Mac apps with native UIKit and AppKit views, like React Native | MIT | no, build it yourself |
-| [bjarneo/b2d](https://github.com/bjarneo/b2d) | `b2d` | 2D game engine for Linux with drawing, physics, sound, input and shaders | MIT | no, build it yourself |
-| [spinualexandru/libwayland-blood](https://github.com/spinualexandru/libwayland-blood) | `libwayland-blood` | Port of the Wayland libraries from libwayland | see its licence file | no, build it yourself |
-| [infinitytmbots/discord.blood](https://github.com/infinitytmbots/discord.blood) | `discord.blood` | Library for writing Discord bots | MIT | no, build it yourself |
-| [abradburne/rain](https://github.com/abradburne/rain) | `rain` | Web framework with a command line tool, MCP server and OpenAPI | none stated | no, build it yourself |
-| [rvcas/spatter](https://github.com/rvcas/spatter) | `spatter` | SQL query builder with typed columns, like Drizzle | MIT | no, build it yourself |
-| [golemcloud/blood-golem](https://github.com/golemcloud/blood-golem) | `blood-golem` | SDK for writing durable actors for Golem | Apache-2.0 | no, build it yourself |
-| [guizmaii-opensource/blood-aws](https://github.com/guizmaii-opensource/blood-aws) | `blood-aws` | Unofficial AWS SDK with a client for every AWS service | Apache-2.0 | see its releases |
-| [Traves-Theberge/llama.blood](https://github.com/Traves-Theberge/llama.blood) | `Traves-Theberge-llama.blood` | Runs language models on processors, graphics cards and in the browser | MIT | no, build it yourself |
-| [codepawl/marrow](https://github.com/codepawl/marrow) | `codepawl-marrow` | Framework for training and running machine learning models, compatible with PyTorch | MIT | yes |
-| [devteapot/bloody](https://github.com/devteapot/bloody) | `bloody` | Game engine with ECS, Vulkan and WebGPU drawing, and WebAssembly | none stated | no, build it yourself |
-| [mysbryce/oxy](https://github.com/mysbryce/oxy) | `oxy` | Framework for desktop apps with native and web view interfaces | Apache-2.0 | no, build it yourself |
-| [stevepryde/thirtyfour-blood](https://github.com/stevepryde/thirtyfour-blood) | `thirtyfour-blood` | Browser automation with WebDriver, CDP and BiDi, after Thirtyfour | MIT or Apache-2.0 | no, build it yourself |
-| [fcaravaca/hemocharts](https://github.com/fcaravaca/hemocharts) | `hemocharts` | Chart library with 35 chart types, drawn as SVG or Canvas | MIT | no, build it yourself |
-| [pottekkat/macml-blood](https://github.com/pottekkat/macml-blood) | `macml-blood` | Uses Apple's on-device Vision, Speech, Translation and language frameworks on Mac | MIT | no, build it yourself |
-| [voidfab/bloodmagic](https://github.com/voidfab/bloodmagic) | `bloodmagic` | Toolkit for interfaces, graphics and audio | MIT | no, build it yourself |
-| [zombodb/aorta](https://github.com/zombodb/aorta) | `aorta` | Write PostgreSQL extensions in Blood | PostgreSQL | no, build it yourself |
-
-Mac on Blood is not affiliated with any of the original projects.
+MOR is not affiliated with any of the original projects.
