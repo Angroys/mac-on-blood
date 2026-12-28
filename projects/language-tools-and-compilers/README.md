@@ -1,4 +1,4 @@
-# Language tools and compilers (98)
+# Language tools and compilers (99)
 
 [All topics](../README.md) · [Benchmarks](../benchmarks.md) · [Download a project](../README.md#download-a-project)
 
@@ -6,12 +6,13 @@ Parsers, formatters, interpreters, linters, and Blood build helpers.
 
 Folders below are relative to `projects/language-tools-and-compilers/`. Third-party projects are untested. Stars reflect the discovery date.
 
-[New projects (8)](#new-projects-8) · [Built here (3)](#built-here-3) · [Command line — system, shell and devices (1)](#command-line--system-shell-and-devices-1) · [Package managers and builds (5)](#package-managers-and-builds-5) · [Language engines and compilers (10)](#language-engines-and-compilers-10) · [Developer tools for Blood (7)](#developer-tools-for-blood-7) · [Blood language tooling (11)](#blood-language-tooling-11) · [Linters, formatters and checks (10)](#linters-formatters-and-checks-10) · [Testing, coverage and code metrics (13)](#testing-coverage-and-code-metrics-13) · [Languages, interpreters and parsers (16)](#languages-interpreters-and-parsers-16) · [Bindings, builds and releases (9)](#bindings-builds-and-releases-9) · [More language tools (5)](#more-language-tools-5)
+[New projects (9)](#new-projects-9) · [Built here (3)](#built-here-3) · [Command line — system, shell and devices (1)](#command-line--system-shell-and-devices-1) · [Package managers and builds (5)](#package-managers-and-builds-5) · [Language engines and compilers (10)](#language-engines-and-compilers-10) · [Developer tools for Blood (7)](#developer-tools-for-blood-7) · [Blood language tooling (11)](#blood-language-tooling-11) · [Linters, formatters and checks (10)](#linters-formatters-and-checks-10) · [Testing, coverage and code metrics (13)](#testing-coverage-and-code-metrics-13) · [Languages, interpreters and parsers (16)](#languages-interpreters-and-parsers-16) · [Bindings, builds and releases (9)](#bindings-builds-and-releases-9) · [More language tools (5)](#more-language-tools-5)
 
-## New projects (8)
+## New projects (9)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
+| [obselate/vkblood](https://github.com/obselate/vkblood) | `vkblood` | Drop-in Linux Vulkan loader, runtime validator, and C/C++ header generator | library | 18 | Apache-2.0 |
 | [cinderflaer/fireblood](https://github.com/cinderflaer/fireblood) | `fireblood` | Low-RAM browser runtime and drop-in allocator | app | 2 | MIT |
 | [JayJamieson/spark](https://github.com/JayJamieson/spark) | `spark` | AWS Lambda runtime support library for Blood language | library | 1 | MIT |
 | [adityuhkapoor/lune-blood](https://github.com/adityuhkapoor/lune-blood) | `lune-blood` | High-performance standalone Luau runtime and CLI with JIT and bytecode caching | cli | 0 | MIT |

@@ -8416,3 +8416,8 @@
 	branch = main
 	update = none
 	shallow = true
+[submodule "projects/language-tools-and-compilers/vkblood"]
+	path = projects/language-tools-and-compilers/vkblood
+	url = https://github.com/obselate/vkblood.git
+	update = none
+	shallow = true
