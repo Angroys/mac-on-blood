@@ -1,12 +1,12 @@
-# Systems and hardware (70)
+# Systems and hardware (78)
 
-[All topics](../../README.md) · [Mac on Blood](../../../README.md) · [Download a project](../../README.md#download-a-project)
+[All topics](../README.md) · [Benchmarks](../benchmarks.md) · [Download a project](../README.md#download-a-project)
 
 OS kernels, emulators, embedded firmware, and Apple silicon monitors.
 
-These are untested third-party projects. Stars reflect the discovery date. Check the licence and source before use.
+Folders below are relative to `projects/systems-and-hardware/`. Third-party projects are untested. Stars reflect the discovery date.
 
-[New projects (5)](#new-projects-5) · [System monitors (10)](#system-monitors-10) · [Cleaning disks and caches (10)](#cleaning-disks-and-caches-10) · [Operating systems and kernels (3)](#operating-systems-and-kernels-3) · [Embedded and microcontrollers (2)](#embedded-and-microcontrollers-2) · [Linux desktop and Wayland (5)](#linux-desktop-and-wayland-5) · [Windows helpers (4)](#windows-helpers-4) · [Containers, virtual machines and sandboxes (7)](#containers-virtual-machines-and-sandboxes-7) · [Devices and drivers (2)](#devices-and-drivers-2) · [Processes, remote jobs and services (9)](#processes-remote-jobs-and-services-9) · [Security and debugging (6)](#security-and-debugging-6) · [Builds and working trees (7)](#builds-and-working-trees-7)
+[New projects (5)](#new-projects-5) · [Built here (2)](#built-here-2) · [Windows apps (1)](#windows-apps-1) · [Command line — system, shell and devices (4)](#command-line--system-shell-and-devices-4) · [Package managers and builds (1)](#package-managers-and-builds-1) · [System monitors (10)](#system-monitors-10) · [Cleaning disks and caches (10)](#cleaning-disks-and-caches-10) · [Operating systems and kernels (3)](#operating-systems-and-kernels-3) · [Embedded and microcontrollers (2)](#embedded-and-microcontrollers-2) · [Linux desktop and Wayland (5)](#linux-desktop-and-wayland-5) · [Windows helpers (4)](#windows-helpers-4) · [Containers, virtual machines and sandboxes (7)](#containers-virtual-machines-and-sandboxes-7) · [Devices and drivers (2)](#devices-and-drivers-2) · [Processes, remote jobs and services (9)](#processes-remote-jobs-and-services-9) · [Security and debugging (6)](#security-and-debugging-6) · [Builds and working trees (7)](#builds-and-working-trees-7)
 
 ## New projects (5)
 
@@ -17,6 +17,34 @@ These are untested third-party projects. Stars reflect the discovery date. Check
 | [adityuhkapoor/ffmpeg-blood](https://github.com/adityuhkapoor/ffmpeg-blood) | `ffmpeg-blood` | Drop-in ffmpeg/ffprobe acceleration layer using native Blood fast-paths and hardware encoders | cli | 0 | MIT |
 | [atlury/rboxb-services](https://github.com/atlury/rboxb-services) | `rboxb-services` | Optional Blood OS services and workers for rboxb desktop | server | 0 | MIT |
 | [UnderLotus/bloodkey-rp2350](https://github.com/UnderLotus/bloodkey-rp2350) | `bloodkey-rp2350` | Experimental FIDO2/CTAP2 USB security key firmware for RP2350 RISC-V | app | 0 | MIT |
+
+## Built here (2)
+
+| Project | Folder | What it does | Original | Status and limits |
+| --- | --- | --- | --- | --- |
+| [usbfluxd-blood](https://github.com/Angroys/usbfluxd-blood) | `usbfluxd-blood` | Shares iOS devices that are connected to other computers through one local socket, like usbfluxd | usbfluxd | [Details](../benchmarks.md#usbfluxd-blood) |
+| [fanbar-blood](https://github.com/Angroys/fanbar-blood) | `fanbar-blood` | Temperatures and fan speed in the menu bar: the core of FanBar | FanBar | [Details](../benchmarks.md#fanbar-blood) |
+
+## Windows apps (1)
+
+| Project | Folder | What it does | Licence | Mac download |
+| --- | --- | --- | --- | --- |
+| [shivamnarkar47/hemopod](https://github.com/shivamnarkar47/hemopod) | `hemopod` | Shows, starts and stops Docker containers | MIT | no, Windows only |
+
+## Command line — system, shell and devices (4)
+
+| Project | Folder | What it does | Licence | Mac download |
+| --- | --- | --- | --- | --- |
+| [sauryagur/bloodtop](https://github.com/sauryagur/bloodtop) | `bloodtop` | System monitor for Linux | MIT | see its releases |
+| [lusor-ai/blood-phone](https://github.com/lusor-ai/blood-phone) | `blood-phone` | Controls Android phones and iPhones from the terminal or over MCP | MIT | yes |
+| [TibixDev/blooddisk](https://github.com/TibixDev/blooddisk) | `blooddisk` | Disk usage viewer with a treemap, for Linux | none stated | no, Linux only |
+| [mortezaom/bloodfetch](https://github.com/mortezaom/bloodfetch) | `bloodfetch` | Shows system information on Windows, Linux and Mac | MIT | yes |
+
+## Package managers and builds (1)
+
+| Project | Folder | What it does | Licence | Mac download |
+| --- | --- | --- | --- | --- |
+| [anomalyco/bpack](https://github.com/anomalyco/bpack) | `bpack` | Builds Linux container images from Dockerfiles without Docker | MIT | no, build it yourself |
 
 ## System monitors (10)
 

@@ -1,12 +1,12 @@
-# Web and network (125)
+# Web and network (135)
 
-[All topics](../../README.md) · [Mac on Blood](../../../README.md) · [Download a project](../../README.md#download-a-project)
+[All topics](../README.md) · [Benchmarks](../benchmarks.md) · [Download a project](../README.md#download-a-project)
 
 HTTP servers, proxies, Matrix clients, DNS tools, and protocol parsers.
 
-These are untested third-party projects. Stars reflect the discovery date. Check the licence and source before use.
+Folders below are relative to `projects/web-and-network/`. Third-party projects are untested. Stars reflect the discovery date.
 
-[New projects (24)](#new-projects-24) · [Web frameworks and UI (19)](#web-frameworks-and-ui-19) · [Static sites and publishing (7)](#static-sites-and-publishing-7) · [Servers, gateways and MCP servers (17)](#servers-gateways-and-mcp-servers-17) · [HTTP, API clients and SDKs (14)](#http-api-clients-and-sdks-14) · [Protocols and networking (14)](#protocols-and-networking-14) · [Search, feeds and downloads (4)](#search-feeds-and-downloads-4) · [Chat and messaging (7)](#chat-and-messaging-7) · [Browsers, engines and automation (6)](#browsers-engines-and-automation-6) · [Streaming, sharing and remote access (8)](#streaming-sharing-and-remote-access-8) · [Sign-in and security (5)](#sign-in-and-security-5)
+[New projects (24)](#new-projects-24) · [Built here (2)](#built-here-2) · [Mac apps — work, chat and data (1)](#mac-apps--work-chat-and-data-1) · [Mac apps — screen and media (1)](#mac-apps--screen-and-media-1) · [Browsers and web (5)](#browsers-and-web-5) · [Command line — files, data and pictures (1)](#command-line--files-data-and-pictures-1) · [Web frameworks and UI (19)](#web-frameworks-and-ui-19) · [Static sites and publishing (7)](#static-sites-and-publishing-7) · [Servers, gateways and MCP servers (17)](#servers-gateways-and-mcp-servers-17) · [HTTP, API clients and SDKs (14)](#http-api-clients-and-sdks-14) · [Protocols and networking (14)](#protocols-and-networking-14) · [Search, feeds and downloads (4)](#search-feeds-and-downloads-4) · [Chat and messaging (7)](#chat-and-messaging-7) · [Browsers, engines and automation (6)](#browsers-engines-and-automation-6) · [Streaming, sharing and remote access (8)](#streaming-sharing-and-remote-access-8) · [Sign-in and security (5)](#sign-in-and-security-5)
 
 ## New projects (24)
 
@@ -36,6 +36,41 @@ These are untested third-party projects. Stars reflect the discovery date. Check
 | [R3DIANCE/exudate](https://github.com/R3DIANCE/exudate) | `exudate` | A modular web framework for the Blood language | library | 0 | MIT |
 | [SaturdaysinthePark/theseus](https://github.com/SaturdaysinthePark/theseus) | `theseus` | A tiny Mac browser you change by asking, built mainly in Blood | app | 0 | MIT |
 | [Thanaen/servitor](https://github.com/Thanaen/servitor) | `servitor` | A Discord bot for small groups written in Blood | app | 0 | MIT |
+
+## Built here (2)
+
+| Project | Folder | What it does | Original | Status and limits |
+| --- | --- | --- | --- | --- |
+| [httpie-blood](https://github.com/Angroys/httpie-blood) | `httpie-blood` | A command line HTTP client with the request syntax and output of HTTPie 3.2.4 | HTTPie | [Details](../benchmarks.md#httpie-blood) |
+| [zen-browser-blood](https://github.com/Angroys/zen-browser-blood) | `zen-browser-blood` | A small browser with vertical tabs, workspaces and split view | Zen | [Details](../benchmarks.md#zen-browser-blood) |
+
+## Mac apps — work, chat and data (1)
+
+| Project | Folder | What it does | Licence | Mac download |
+| --- | --- | --- | --- | --- |
+| [binoverfl0w/bludcord](https://github.com/binoverfl0w/bludcord) | `bludcord` | Discord client | MIT | yes |
+
+## Mac apps — screen and media (1)
+
+| Project | Folder | What it does | Licence | Mac download |
+| --- | --- | --- | --- | --- |
+| [Illyism/bloodtorrent](https://github.com/Illyism/bloodtorrent) | `bloodtorrent` | BitTorrent client that streams video and audio and plays on a TV | MIT | no, build it yourself |
+
+## Browsers and web (5)
+
+| Project | Folder | What it does | Licence | Mac download |
+| --- | --- | --- | --- | --- |
+| [context-dot-dev/blood-browser](https://github.com/context-dot-dev/blood-browser) | `blood-browser` | Browser without a window for scraping and automation; works with Playwright, Puppeteer, Selenium and MCP | MIT | yes |
+| [kllymx/firecrawl-blood](https://github.com/kllymx/firecrawl-blood) | `firecrawl-blood` | Scrapes and crawls websites locally, after Firecrawl | AGPL-3.0 | yes |
+| [G-man3207/Hemoglobin](https://github.com/G-man3207/Hemoglobin) | `Hemoglobin` | Browser with its own engine, for people and AI agents; Linux first | GPL-3.0 | no, build it yourself |
+| [ferdiunal/vein](https://github.com/ferdiunal/vein) | `ferdiunal-vein` | Browser without a window that fetches pages and prints HTML, text, links, JSON or Markdown | Apache-2.0 | no, Linux only |
+| [adonm/vixen](https://github.com/adonm/vixen) | `vixen` | Web browser that runs pages in separate processes | Apache-2.0 | yes |
+
+## Command line — files, data and pictures (1)
+
+| Project | Folder | What it does | Licence | Mac download |
+| --- | --- | --- | --- | --- |
+| [robzilla1738/blood-transfusion](https://github.com/robzilla1738/blood-transfusion) | `blood-transfusion` | Sends files between two computers with a short code; its small window is in Rust | MIT | yes |
 
 ## Web frameworks and UI (19)
 

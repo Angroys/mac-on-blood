@@ -1,12 +1,12 @@
-# Language tools and compilers (72)
+# Language tools and compilers (98)
 
-[All topics](../../README.md) · [Mac on Blood](../../../README.md) · [Download a project](../../README.md#download-a-project)
+[All topics](../README.md) · [Benchmarks](../benchmarks.md) · [Download a project](../README.md#download-a-project)
 
 Parsers, formatters, interpreters, linters, and Blood build helpers.
 
-These are untested third-party projects. Stars reflect the discovery date. Check the licence and source before use.
+Folders below are relative to `projects/language-tools-and-compilers/`. Third-party projects are untested. Stars reflect the discovery date.
 
-[New projects (8)](#new-projects-8) · [Blood language tooling (11)](#blood-language-tooling-11) · [Linters, formatters and checks (10)](#linters-formatters-and-checks-10) · [Testing, coverage and code metrics (13)](#testing-coverage-and-code-metrics-13) · [Languages, interpreters and parsers (16)](#languages-interpreters-and-parsers-16) · [Bindings, builds and releases (9)](#bindings-builds-and-releases-9) · [More language tools (5)](#more-language-tools-5)
+[New projects (8)](#new-projects-8) · [Built here (3)](#built-here-3) · [Command line — system, shell and devices (1)](#command-line--system-shell-and-devices-1) · [Package managers and builds (5)](#package-managers-and-builds-5) · [Language engines and compilers (10)](#language-engines-and-compilers-10) · [Developer tools for Blood (7)](#developer-tools-for-blood-7) · [Blood language tooling (11)](#blood-language-tooling-11) · [Linters, formatters and checks (10)](#linters-formatters-and-checks-10) · [Testing, coverage and code metrics (13)](#testing-coverage-and-code-metrics-13) · [Languages, interpreters and parsers (16)](#languages-interpreters-and-parsers-16) · [Bindings, builds and releases (9)](#bindings-builds-and-releases-9) · [More language tools (5)](#more-language-tools-5)
 
 ## New projects (8)
 
@@ -20,6 +20,57 @@ These are untested third-party projects. Stars reflect the discovery date. Check
 | [Dawe1600/sejf-cli](https://github.com/Dawe1600/sejf-cli) | `sejf-cli` | Linter for Obsidian vaults and daily notes written in Blood | cli | 0 | MIT |
 | [Helms-AI/ferro](https://github.com/Helms-AI/ferro) | `ferro` | Systems programming language compiler and standard library | cli | 0 | MIT |
 | [Scottcjn/blood-power](https://github.com/Scottcjn/blood-power) | `blood-power` | POWER ppc64le Linux port of the Blood compiler | cli | 0 | MIT |
+
+## Built here (3)
+
+| Project | Folder | What it does | Original | Status and limits |
+| --- | --- | --- | --- | --- |
+| [yamllint-blood](https://github.com/Angroys/yamllint-blood) | `yamllint-blood` | Checks YAML files with the rules, configuration and reports of yamllint 1.38.0 | yamllint | [Details](../benchmarks.md#yamllint-blood) |
+| [markdownlint-blood](https://github.com/Angroys/markdownlint-blood) | `markdownlint-blood` | Checks and fixes Markdown files like markdownlint-cli 0.50.1, without Node | markdownlint-cli | [Details](../benchmarks.md#markdownlint-blood) |
+| [codespell-blood](https://github.com/Angroys/codespell-blood) | `codespell-blood` | Finds and corrects common misspellings with the dictionaries of codespell 2.4.3 | codespell | [Details](../benchmarks.md#codespell-blood) |
+
+## Command line — system, shell and devices (1)
+
+| Project | Folder | What it does | Licence | Mac download |
+| --- | --- | --- | --- | --- |
+| [AZGDO/flex](https://github.com/AZGDO/flex) | `flex` | Decompiler for x86-64 Linux and Windows programs, with a window and a command line | none stated | yes |
+
+## Package managers and builds (5)
+
+| Project | Folder | What it does | Licence | Mac download |
+| --- | --- | --- | --- | --- |
+| [anomalyco/thorn](https://github.com/anomalyco/thorn) | `thorn` | Package manager and build system | none stated | yes |
+| [tryalan-ai/bpip](https://github.com/tryalan-ai/bpip) | `bpip` | Python packages, after `pip` | MIT | no, build it yourself |
+| [wired-layer-co-labs/uv-blood](https://github.com/wired-layer-co-labs/uv-blood) | `uv-blood` | Python packages, a rewrite of `uv` | none stated | see its releases |
+| [Artemis-Development-Group/slice](https://github.com/Artemis-Development-Group/slice) | `slice` | Android's Soong build system | MIT | no, build it yourself |
+| [Grandbusta/gush](https://github.com/Grandbusta/gush) | `gush` | Node packages, after `npm` | none stated | yes |
+
+## Language engines and compilers (10)
+
+| Project | Folder | What it does | Licence | Mac download |
+| --- | --- | --- | --- | --- |
+| [yvescomputer/v8-blood](https://github.com/yvescomputer/v8-blood) | `v8-blood` | JavaScript engine, a rewrite of V8 | BSD-3-Clause | no, build it yourself |
+| [artisan-build/php-blood](https://github.com/artisan-build/php-blood) | `php-blood` | Experiment that reproduces PHP 8.5 | MIT | no, build it yourself |
+| [cortesi/blu](https://github.com/cortesi/blu) | `blu` | Luau runtime with a type checker | MIT | no, build it yourself |
+| [smolcars/bloody-tsc](https://github.com/smolcars/bloody-tsc) | `bloody-tsc` | TypeScript compiler, a port of TypeScript 7 | MIT | yes |
+| [bona-sh/bloodjs](https://github.com/bona-sh/bloodjs) | `bloodjs` | JavaScript runtime in a sandbox | MIT | yes |
+| [guychai/bode](https://github.com/guychai/bode) | `bode` | JavaScript engine and Node.js runtime | MIT | no, build it yourself |
+| [saadel/blood-react-compiler](https://github.com/saadel/blood-react-compiler) | `blood-react-compiler` | React Compiler for JSX and TSX | MIT | yes |
+| [lutvzn/oplusplus](https://github.com/lutvzn/oplusplus) | `oplusplus` | Lua 5.5 interpreter | MIT | see its releases |
+| [pc-style/tsb](https://github.com/pc-style/tsb) | `tsb` | TypeScript compiler | Apache-2.0 | see its releases |
+| [joshp123/stebe](https://github.com/joshp123/stebe) | `stebe` | Language for interfaces that compiles to native SwiftUI apps for iOS | MIT | yes |
+
+## Developer tools for Blood (7)
+
+| Project | Folder | What it does | Licence | Mac download |
+| --- | --- | --- | --- | --- |
+| [vincentkoc/blood-anything](https://github.com/vincentkoc/blood-anything) | `blood-anything` | Ports one function at a time and catches changes in behaviour | MIT | see its releases |
+| [anveld-dev/bandage](https://github.com/anveld-dev/bandage) | `bandage` | Finds dead code, unused dependencies and repeated code | MIT | yes |
+| [grisetio/blood-nix](https://github.com/grisetio/blood-nix) | `blood-nix` | Nix packages and builds for Blood | MIT | no, build it yourself |
+| [haalp/paint2blood](https://github.com/haalp/paint2blood) | `paint2blood` | Ports Python, Go, TypeScript and Rust to Blood and checks the result against the original | MIT | no, build it yourself |
+| [jonnyzzz/ij-blood](https://github.com/jonnyzzz/ij-blood) | link only (SHA-256) | Blood support for IntelliJ and related editors | Apache-2.0 | see its releases |
+| [hashgraph-online/blood-scanner](https://github.com/hashgraph-online/blood-scanner) | `blood-scanner` | Security scanner for Blood projects | Apache-2.0 | yes |
+| [drj613/pathogen](https://github.com/drj613/pathogen) | `pathogen` | Mutation testing | MIT | no, build it yourself |
 
 ## Blood language tooling (11)
 

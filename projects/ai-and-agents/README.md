@@ -1,12 +1,12 @@
-# AI and agents (82)
+# AI and agents (106)
 
-[All topics](../../README.md) · [Mac on Blood](../../../README.md) · [Download a project](../../README.md#download-a-project)
+[All topics](../README.md) · [Benchmarks](../benchmarks.md) · [Download a project](../README.md#download-a-project)
 
 MCP servers, coding-agent helpers, tokenizers, and local LLM tooling.
 
-These are untested third-party projects. Stars reflect the discovery date. Check the licence and source before use.
+Folders below are relative to `projects/ai-and-agents/`. Third-party projects are untested. Stars reflect the discovery date.
 
-[New projects (20)](#new-projects-20) · [Coding agents and harnesses (9)](#coding-agents-and-harnesses-9) · [Agent frameworks and SDKs (6)](#agent-frameworks-and-sdks-6) · [MCP servers and agent tools (7)](#mcp-servers-and-agent-tools-7) · [Model inference and training (18)](#model-inference-and-training-18) · [Memory, context and search (10)](#memory-context-and-search-10) · [Usage and cost (3)](#usage-and-cost-3) · [Model APIs and clients (4)](#model-apis-and-clients-4) · [More AI projects (5)](#more-ai-projects-5)
+[New projects (20)](#new-projects-20) · [Built here (7)](#built-here-7) · [Mac apps — work, chat and data (1)](#mac-apps--work-chat-and-data-1) · [AI and coding agents (16)](#ai-and-coding-agents-16) · [Coding agents and harnesses (9)](#coding-agents-and-harnesses-9) · [Agent frameworks and SDKs (6)](#agent-frameworks-and-sdks-6) · [MCP servers and agent tools (7)](#mcp-servers-and-agent-tools-7) · [Model inference and training (18)](#model-inference-and-training-18) · [Memory, context and search (10)](#memory-context-and-search-10) · [Usage and cost (3)](#usage-and-cost-3) · [Model APIs and clients (4)](#model-apis-and-clients-4) · [More AI projects (5)](#more-ai-projects-5)
 
 ## New projects (20)
 
@@ -32,6 +32,45 @@ These are untested third-party projects. Stars reflect the discovery date. Check
 | [PatrickBamber/ballastd-blood](https://github.com/PatrickBamber/ballastd-blood) | `ballastd-blood` | Single-binary resource and lease daemon for AI coding agents | server | 0 | Apache-2.0 |
 | [SuarezPM/bloodopolis](https://github.com/SuarezPM/bloodopolis) | `bloodopolis` | Browser-based city simulation game with AI-written mayors | app | 0 | GPL-3.0 |
 | [Tygaclaw/blood-strata](https://github.com/Tygaclaw/blood-strata) | `blood-strata` | Port of Strata AI model weight placement tool to Blood language | cli | 0 | MIT |
+
+## Built here (7)
+
+| Project | Folder | What it does | Original | Status and limits |
+| --- | --- | --- | --- | --- |
+| [openevolve-blood](https://github.com/Angroys/openevolve-blood) | `openevolve-blood` | Improves code step by step with a language model: the command of OpenEvolve 0.4.1 | OpenEvolve | [Details](../benchmarks.md#openevolve-blood) |
+| [autoharness-blood](https://github.com/Angroys/autoharness-blood) | `autoharness-blood` | A Claude Code plugin that keeps a library of skills, like autoharness 0.6.0 | autoharness | [Details](../benchmarks.md#autoharness-blood) |
+| [everos-blood](https://github.com/Angroys/everos-blood) | `everos-blood` | Keeps memories for AI agents as Markdown files | EverOS | [Details](../benchmarks.md#everos-blood) |
+| [evo-blood](https://github.com/Angroys/evo-blood) | `evo-blood` | Runs automated experiments in a repository: the local engine of evo | evo | [Details](../benchmarks.md#evo-blood) |
+| [minbpe-blood](https://github.com/Angroys/minbpe-blood) | `minbpe-blood` | Trains and uses byte-pair tokenizers for language models, with the same merges and files as minbpe | minbpe | [Details](../benchmarks.md#minbpe-blood) |
+| [datasketch-blood](https://github.com/Angroys/datasketch-blood) | `datasketch-blood` | Finds near-duplicates and estimates set similarity and distinct counts, with the methods of the Python library datasketch | datasketch | [Details](../benchmarks.md#datasketch-blood) |
+| [sacrebleu-blood](https://github.com/Angroys/sacrebleu-blood) | `sacrebleu-blood` | Scores machine translations with BLEU, chrF and TER, like sacreBLEU 2.6.0 | sacreBLEU | [Details](../benchmarks.md#sacrebleu-blood) |
+
+## Mac apps — work, chat and data (1)
+
+| Project | Folder | What it does | Licence | Mac download |
+| --- | --- | --- | --- | --- |
+| [sidpremkumar/clawban](https://github.com/sidpremkumar/clawban) | `clawban` | Kanban board with Linear sync and coding agents | see repository | see its releases |
+
+## AI and coding agents (16)
+
+| Project | Folder | What it does | Licence | Mac download |
+| --- | --- | --- | --- | --- |
+| [Heman10x-NGU/llama.blood](https://github.com/Heman10x-NGU/llama.blood) | `llama.blood` | Runs language models on Apple's Metal | MIT | see its releases |
+| [galfrevn/typ0](https://github.com/galfrevn/typ0) | `typ0` | Coding agent for the terminal | Apache-2.0 | yes |
+| [robzilla1738/blood-computer-use](https://github.com/robzilla1738/blood-computer-use) | `blood-computer-use` | Lets AI agents use Mac apps in the background | MIT | yes |
+| [AndreaGriffiths11/blood-mcp](https://github.com/AndreaGriffiths11/blood-mcp) | `blood-mcp` | MCP server | MIT | yes |
+| [mattmartinez/Murmur](https://github.com/mattmartinez/Murmur) | `Murmur` | Dictation in the background for Hyprland on Linux | MIT | see its releases |
+| [maria-rcks/b3code](https://github.com/maria-rcks/b3code) | `b3code` | Rewrite of the coding agent app T3 Code | MIT | no, build it yourself |
+| [G-man3207/oh-my-blood](https://github.com/G-man3207/oh-my-blood) | `oh-my-blood` | Coding agent for the terminal | MIT | yes |
+| [shanmukh05/BloodLFM](https://github.com/shanmukh05/BloodLFM) | `BloodLFM` | Runs the language model LFM3-1.7B | MIT | no, build it yourself |
+| [KirinDave/transfusion](https://github.com/KirinDave/transfusion) | link only (SHA-256) | Switches between local models, after llama-swap | MIT | no, build it yourself |
+| [sanguine-blood/sanguine](https://github.com/sanguine-blood/sanguine) | `sanguine` | Coding agent for the terminal | MIT | yes |
+| [wojteksacewicz/bloodflow](https://github.com/wojteksacewicz/bloodflow) | `bloodflow` | Makes pictures and videos with Google Flow, for people and AI agents | MIT | no, build it yourself |
+| [decocereus/blood-code](https://github.com/decocereus/blood-code) | `blood-code` | Web interface for T3 Code, compiled to WebAssembly | MIT | no, build it yourself |
+| [consolelabs/leech](https://github.com/consolelabs/leech) | `consolelabs-leech` | Small AI agent that lives in a browser tab and carries on after a refresh | MIT | yes |
+| [ricfulop/Glimmer15-Blood](https://github.com/ricfulop/Glimmer15-Blood) | `Glimmer15-Blood` | Runs the Muse Glimmer 1.5 30B model on Apple silicon Macs | Apache-2.0 | no, build it yourself |
+| [sxnzs/bloodborne](https://github.com/sxnzs/bloodborne) | `bloodborne` | Coding agent for the terminal, a fork of Pi | MIT | no, Linux only |
+| [saadel/bctx](https://github.com/saadel/bctx) | `bctx` | Gives AI coding agents context from your code, on your own computer | MIT | no, build it yourself |
 
 ## Coding agents and harnesses (9)
 

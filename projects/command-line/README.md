@@ -1,12 +1,12 @@
-# Command line (164)
+# Command line (184)
 
-[All topics](../../README.md) · [Mac on Blood](../../../README.md) · [Download a project](../../README.md#download-a-project)
+[All topics](../README.md) · [Benchmarks](../benchmarks.md) · [Download a project](../README.md#download-a-project)
 
 CLIs, grep/diff/tree rewrites, git helpers, secret scanners, and shell tools.
 
-These are untested third-party projects. Stars reflect the discovery date. Check the licence and source before use.
+Folders below are relative to `projects/command-line/`. Third-party projects are untested. Stars reflect the discovery date.
 
-[New projects (34)](#new-projects-34) · [AI agent helpers (15)](#ai-agent-helpers-15) · [Git and code review (11)](#git-and-code-review-11) · [Logs, processes and monitoring (12)](#logs-processes-and-monitoring-12) · [Rewrites of Unix and other known tools (26)](#rewrites-of-unix-and-other-known-tools-26) · [Files, documents and data (19)](#files-documents-and-data-19) · [Shell, terminal and sessions (20)](#shell-terminal-and-sessions-20) · [Secrets and security (6)](#secrets-and-security-6) · [Science and specialist tools (11)](#science-and-specialist-tools-11) · [More command line tools (10)](#more-command-line-tools-10)
+[New projects (34)](#new-projects-34) · [Built here (9)](#built-here-9) · [Mac apps — work, chat and data (1)](#mac-apps--work-chat-and-data-1) · [Command line — system, shell and devices (3)](#command-line--system-shell-and-devices-3) · [Command line — Git (4)](#command-line--git-4) · [Command line — files, data and pictures (3)](#command-line--files-data-and-pictures-3) · [AI agent helpers (15)](#ai-agent-helpers-15) · [Git and code review (11)](#git-and-code-review-11) · [Logs, processes and monitoring (12)](#logs-processes-and-monitoring-12) · [Rewrites of Unix and other known tools (26)](#rewrites-of-unix-and-other-known-tools-26) · [Files, documents and data (19)](#files-documents-and-data-19) · [Shell, terminal and sessions (20)](#shell-terminal-and-sessions-20) · [Secrets and security (6)](#secrets-and-security-6) · [Science and specialist tools (11)](#science-and-specialist-tools-11) · [More command line tools (10)](#more-command-line-tools-10)
 
 ## New projects (34)
 
@@ -46,6 +46,51 @@ These are untested third-party projects. Stars reflect the discovery date. Check
 | [Porabuild/uidiff](https://github.com/Porabuild/uidiff) | `uidiff` | Ultra-fast visual and structural diff CLI and MCP server | cli | 0 | MIT |
 | [SphericalKat/blood-architecture](https://github.com/SphericalKat/blood-architecture) | `blood-architecture` | Layered package graph CLI that validates project import dependencies | cli | 0 | MIT |
 | [TheFreeIntelligenceCompany/typo-blood](https://github.com/TheFreeIntelligenceCompany/typo-blood) | `typo-blood` | Fast terminal coding agent written in Blood | cli | 0 | MIT |
+
+## Built here (9)
+
+| Project | Folder | What it does | Original | Status and limits |
+| --- | --- | --- | --- | --- |
+| [git-crypt-blood](https://github.com/Angroys/git-crypt-blood) | `git-crypt-blood` | Encrypts chosen files in a git repository | git-crypt | [Details](../benchmarks.md#git-crypt-blood) |
+| [pre-commit-blood](https://github.com/Angroys/pre-commit-blood) | `pre-commit-blood` | Runs git hooks with the commands, configuration and output of pre-commit 4.7.0 | pre-commit | [Details](../benchmarks.md#pre-commit-blood) |
+| [commitlint-blood](https://github.com/Angroys/commitlint-blood) | `commitlint-blood` | Checks commit messages with the rules and messages of commitlint 21.3.0 | commitlint | [Details](../benchmarks.md#commitlint-blood) |
+| [git-filter-repo-blood](https://github.com/Angroys/git-filter-repo-blood) | `git-filter-repo-blood` | Rewrites the history of a git repository and gives the same commit ids as git-filter-repo | git-filter-repo | [Details](../benchmarks.md#git-filter-repo-blood) |
+| [nodemon-blood](https://github.com/Angroys/nodemon-blood) | `nodemon-blood` | Restarts a command when files change and reads the same nodemon.json as nodemon | nodemon | [Details](../benchmarks.md#nodemon-blood) |
+| [cookiecutter-blood](https://github.com/Angroys/cookiecutter-blood) | `cookiecutter-blood` | Creates projects from local Cookiecutter templates | Cookiecutter | [Details](../benchmarks.md#cookiecutter-blood) |
+| [tldr-blood](https://github.com/Angroys/tldr-blood) | `tldr-blood` | Shows short help pages for commands, like the tldr Python client | tldr Python client | [Details](../benchmarks.md#tldr-blood) |
+| [jc-blood](https://github.com/Angroys/jc-blood) | `jc-blood` | Turns the output of common commands into JSON with the keys and values of jc 1.27.0 | jc | [Details](../benchmarks.md#jc-blood) |
+| [trash-cli-blood](https://github.com/Angroys/trash-cli-blood) | `trash-cli-blood` | Moves files to a trash folder instead of deleting them, in the format of trash-cli | trash-cli | [Details](../benchmarks.md#trash-cli-blood) |
+
+## Mac apps — work, chat and data (1)
+
+| Project | Folder | What it does | Licence | Mac download |
+| --- | --- | --- | --- | --- |
+| [nathbns/hemopty](https://github.com/nathbns/hemopty) | `hemopty` | Terminal for macOS and Linux | MIT | no, build it yourself |
+
+## Command line — system, shell and devices (3)
+
+| Project | Folder | What it does | Licence | Mac download |
+| --- | --- | --- | --- | --- |
+| [anomalyco/blood](https://github.com/anomalyco/blood/tree/HEAD/apps) | `anomalyco-blood` | The Blood team's own small tools, such as `bgrep` after ripgrep, `bfd` after fd, `bjq` after jq and `bdu` after du | MIT | no, build it yourself |
+| [minpeter/batuin](https://github.com/minpeter/batuin) | `batuin` | Shell history with search and sync, compatible with Atuin | MIT | yes |
+| [ribelo/skybleed](https://github.com/ribelo/skybleed) | `skybleed` | Runs desktop automation on Wayland from the command line or over MCP | MIT | no, build it yourself |
+
+## Command line — Git (4)
+
+| Project | Folder | What it does | Licence | Mac download |
+| --- | --- | --- | --- | --- |
+| [rtzll/sap](https://github.com/rtzll/sap) | `sap` | Light Git worktrees on Apple silicon | MIT | no, build it yourself |
+| [Den1zzDev/bliggity](https://github.com/Den1zzDev/bliggity) | `bliggity` | Git in the terminal, a rewrite of ziggity | GPL-2.0 | yes |
+| [maria-rcks/bh](https://github.com/maria-rcks/bh) | `bh` | GitHub on the command line, after `gh` | MIT | no, build it yourself |
+| [maria-rcks/bit](https://github.com/maria-rcks/bit) | `bit` | Git client | GPL-2.0 | no, build it yourself |
+
+## Command line — files, data and pictures (3)
+
+| Project | Folder | What it does | Licence | Mac download |
+| --- | --- | --- | --- | --- |
+| [kaumnen/uq](https://github.com/kaumnen/uq) | link only (SHA-256) | Reads and changes YAML, JSON, XML and TOML | MIT | yes |
+| [raythurman2386/blood-landnav](https://github.com/raythurman2386/blood-landnav) | `blood-landnav` | Map coordinates, compass correction and terrain for land navigation | MIT | no, build it yourself |
+| [arazorda/mbl-csvkit](https://github.com/arazorda/mbl-csvkit) | `mbl-csvkit` | Works with CSV files, after csvkit; written in blood-ml and Blood | none stated | no, build it yourself |
 
 ## AI agent helpers (15)
 

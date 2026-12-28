@@ -1,12 +1,12 @@
-# Graphics, audio and games (190)
+# Graphics, audio and games (213)
 
-[All topics](../../README.md) · [Mac on Blood](../../../README.md) · [Download a project](../../README.md#download-a-project)
+[All topics](../README.md) · [Benchmarks](../benchmarks.md) · [Download a project](../README.md#download-a-project)
 
 2D/3D engines, image codecs, audio synths, and terminal or native games.
 
-These are untested third-party projects. Stars reflect the discovery date. Check the licence and source before use.
+Folders below are relative to `projects/graphics-audio-and-games/`. Third-party projects are untested. Stars reflect the discovery date.
 
-[New projects (53)](#new-projects-53) · [Emulators and game ports (13)](#emulators-and-game-ports-13) · [Game engines and frameworks (13)](#game-engines-and-frameworks-13) · [Games (34)](#games-34) · [3D, rendering and graphics libraries (15)](#3d-rendering-and-graphics-libraries-15) · [Images, fonts and icons (11)](#images-fonts-and-icons-11) · [Audio and music (17)](#audio-and-music-17) · [Video and screen recording (12)](#video-and-screen-recording-12) · [Visualizers and terminal art (9)](#visualizers-and-terminal-art-9) · [Windows and desktop helpers (9)](#windows-and-desktop-helpers-9) · [Design and creative apps (4)](#design-and-creative-apps-4)
+[New projects (53)](#new-projects-53) · [Built here (1)](#built-here-1) · [Mac apps — screen and media (4)](#mac-apps--screen-and-media-4) · [Windows apps (2)](#windows-apps-2) · [Command line — files, data and pictures (3)](#command-line--files-data-and-pictures-3) · [Databases and servers (1)](#databases-and-servers-1) · [Graphics and design (11)](#graphics-and-design-11) · [Developer tools for Blood (1)](#developer-tools-for-blood-1) · [Emulators and game ports (13)](#emulators-and-game-ports-13) · [Game engines and frameworks (13)](#game-engines-and-frameworks-13) · [Games (34)](#games-34) · [3D, rendering and graphics libraries (15)](#3d-rendering-and-graphics-libraries-15) · [Images, fonts and icons (11)](#images-fonts-and-icons-11) · [Audio and music (17)](#audio-and-music-17) · [Video and screen recording (12)](#video-and-screen-recording-12) · [Visualizers and terminal art (9)](#visualizers-and-terminal-art-9) · [Windows and desktop helpers (9)](#windows-and-desktop-helpers-9) · [Design and creative apps (4)](#design-and-creative-apps-4)
 
 ## New projects (53)
 
@@ -65,6 +65,64 @@ These are untested third-party projects. Stars reflect the discovery date. Check
 | [Solvely-Colin/aidnd-blood](https://github.com/Solvely-Colin/aidnd-blood) | `aidnd-blood` | Deterministic RPG engine in Blood compiling to WASM with 3D table | app | 0 | MIT |
 | [TON14/blood-gltf-viewer](https://github.com/TON14/blood-gltf-viewer) | `blood-gltf-viewer` | Pure-Blood glTF 2.0/GLB viewer with CPU PBR rasterizer and WebGL2 backend | app | 0 | MIT |
 | [TON14/blood-gltf](https://github.com/TON14/blood-gltf) | `blood-gltf` | Pure-Blood glTF 2.0 and GLB parser, validator, and encoder library | library | 0 | MIT |
+
+## Built here (1)
+
+| Project | Folder | What it does | Original | Status and limits |
+| --- | --- | --- | --- | --- |
+| [svgo-blood](https://github.com/Angroys/svgo-blood) | `svgo-blood` | Makes SVG files smaller with the safest steps of SVGO | SVGO | [Details](../benchmarks.md#svgo-blood) |
+
+## Mac apps — screen and media (4)
+
+| Project | Folder | What it does | Licence | Mac download |
+| --- | --- | --- | --- | --- |
+| [isthisben/clot](https://github.com/isthisben/clot) | `clot` | Screen recorder with an MCP server; much of it is Objective-C | MIT | yes |
+| [ismaelosuna7824/sanguina](https://github.com/ismaelosuna7824/sanguina) | `sanguina` | Live wallpapers | GPL-3.0 | yes |
+| [maria-rcks/clottr](https://github.com/maria-rcks/clottr) | `clottr` | Screenshot tool | MIT | no, build it yourself |
+| [alexeira/bloodcast](https://github.com/alexeira/bloodcast) | `alexeira-bloodcast` | Screen recorder that moves the camera for you | MIT | yes |
+
+## Windows apps (2)
+
+| Project | Folder | What it does | Licence | Mac download |
+| --- | --- | --- | --- | --- |
+| [bentsignal/vial](https://github.com/bentsignal/vial) | `vial` | Records and clips your games | MIT | no, Windows only |
+| [mateussfernandess/drawblood](https://github.com/mateussfernandess/drawblood) | `drawblood` | Screenshot tool, after the Snipping Tool | MIT | no, Windows only |
+
+## Command line — files, data and pictures (3)
+
+| Project | Folder | What it does | Licence | Mac download |
+| --- | --- | --- | --- | --- |
+| [Kyza/blxl](https://github.com/Kyza/blxl) | `blxl` | JPEG XL pictures: reads, writes and converts | none stated | no, build it yourself |
+| [jb381/bmmdc](https://github.com/jb381/bmmdc) | `bmmdc` | Draws Mermaid diagrams without a browser, after mermaid-cli | MIT | yes |
+| [nexxeln/torrential](https://github.com/nexxeln/torrential) | `torrential` | Finds films and shows and plays them while they download | MIT | yes |
+
+## Databases and servers (1)
+
+| Project | Folder | What it does | Licence | Mac download |
+| --- | --- | --- | --- | --- |
+| [beichenmc/beichenmc](https://github.com/beichenmc/beichenmc) | `beichenmc` | Minecraft Java Edition server | MIT | no, build it yourself |
+
+## Graphics and design (11)
+
+| Project | Folder | What it does | Licence | Mac download |
+| --- | --- | --- | --- | --- |
+| [anomalyco/bloodshot](https://github.com/anomalyco/bloodshot) | `bloodshot` | Film studio controlled by code | MIT | yes |
+| [BenGFly/retina](https://github.com/BenGFly/retina) | `retina` | Path tracer that runs on the graphics card | MIT | see its releases |
+| [BackplaneWorks/kicad-blood](https://github.com/BackplaneWorks/kicad-blood) | `kicad-blood` | Experimental port of KiCad's board and schematic engine; its editor is in Rust | GPL-3.0 | yes |
+| [corasan/platelet](https://github.com/corasan/platelet) | `platelet` | Pixel art from a small text file | MIT | yes |
+| [bikinmotion/bloodmotion](https://github.com/bikinmotion/bloodmotion) | `bloodmotion` | Turns HTML and CSS animations into video without a browser, an alternative to Hyperframes | Apache-2.0 | yes |
+| [tuancookiez-hub/bloodyframes](https://github.com/tuancookiez-hub/bloodyframes) | `bloodyframes` | Makes videos from code, with an editor in the browser; Windows first | MIT | no, build it yourself |
+| [Skeegan123/bloodspatial](https://github.com/Skeegan123/bloodspatial) | `bloodspatial` | Builds 3D scenes from photos or 360 video with Gaussian splats, with a Mac viewer | MIT | no, build it yourself |
+| [lassejlv/blood-blender](https://github.com/lassejlv/blood-blender) | `blood-blender` | Port of the 3D program Blender | GPL-3.0 | yes |
+| [codejunkie99/blender-blood](https://github.com/codejunkie99/blender-blood) | `blender-blood` | 3D program modelled on Blender, drawing with Metal | none stated | no, build it yourself |
+| [regueiroangel/arteria](https://github.com/regueiroangel/arteria) | `arteria` | Turns one JSON file into an MP4 motion graphic | MIT | yes |
+| [joshp123/reframe360](https://github.com/joshp123/reframe360) | `reframe360` | Edits Insta360 360 video through an AI agent or the command line | MIT | yes |
+
+## Developer tools for Blood (1)
+
+| Project | Folder | What it does | Licence | Mac download |
+| --- | --- | --- | --- | --- |
+| [MarrowMC/marrow](https://github.com/MarrowMC/marrow) | `MarrowMC-marrow` | Minecraft mods in Blood | MIT | yes |
 
 ## Emulators and game ports (13)
 
