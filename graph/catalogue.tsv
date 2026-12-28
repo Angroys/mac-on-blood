@@ -24,35 +24,35 @@ sacrebleu-blood	apps	Mac on Blood	AI tools		Scores machine translations with BLE
 usbfluxd-blood	apps	Mac on Blood	Devices		Shares iOS devices that are connected to other computers through one local socket, like usbfluxd		usbfluxd	apps/usbfluxd-blood	https://github.com/Angroys/usbfluxd-blood
 fanbar-blood	apps	Mac on Blood	Mac utilities		Temperatures and fan speed in the menu bar: the core of FanBar		FanBar	apps/fanbar-blood	https://github.com/Angroys/fanbar-blood
 zen-browser-blood	apps	Mac on Blood	Browsers		A small browser with vertical tabs, workspaces and split view		Zen	apps/zen-browser-blood	https://github.com/Angroys/zen-browser-blood
-ChloeVPin/Bloodcast	apps	other	Mac apps	Mac apps: launchers	App launcher	MIT		apps/ChloeVPin-Bloodcast	https://github.com/ChloeVPin/Bloodcast
-davidpdrsn/blood-launcher	apps	other	Mac apps	Mac apps: launchers	App launcher for the keyboard	none stated		apps/blood-launcher	https://github.com/davidpdrsn/blood-launcher
-sutekimeppou/bloodlight	apps	other	Mac apps	Mac apps: launchers	App launcher	MIT		apps/bloodlight	https://github.com/sutekimeppou/bloodlight
-saeedvaziry/bloodline	apps	other	Mac apps	Mac apps: launchers	App launcher built from plugins	MIT		apps/bloodline	https://github.com/saeedvaziry/bloodline
-ryanmiville/bloodtype	apps	other	Mac apps	Mac apps: launchers	Keyboard launcher in the spirit of Raycast	MIT		apps/bloodtype	https://github.com/ryanmiville/bloodtype
-louishuyng/muoi	apps	other	Mac apps	Mac apps: launchers	Keyboard launcher, a small alternative to Raycast	MIT		apps/muoi	https://github.com/louishuyng/muoi
 cyriltovena/leech	apps	other	Mac apps	Mac apps: disk, files and system	Shows what fills your disk, and clears worktrees and build caches	MIT		apps/leech	https://github.com/cyriltovena/leech
-henrydennis/petal	apps	other	Mac apps	Mac apps: disk, files and system	Shows what fills your disk, with a live chart	MIT		apps/petal	https://github.com/henrydennis/petal
-needle-tools/bloodwork	apps	other	Mac apps	Mac apps: disk, files and system	Shows what your projects take up on disk, drawn as living cells	MIT		apps/bloodwork	https://github.com/needle-tools/bloodwork
-suwupnil/bld	apps	other	Mac apps	Mac apps: disk, files and system	Packs and unpacks archives, with a picture of what fills your disk	MIT		apps/bld	https://github.com/suwupnil/bld
-Drdruide/manette	apps	other	Mac apps	Mac apps: disk, files and system	Task manager	MIT		apps/manette	https://github.com/Drdruide/manette
-goamaan/Vein	apps	other	Mac apps	Mac apps: disk, files and system	File manager, an alternative to Finder	MIT		apps/Vein	https://github.com/goamaan/Vein
-codeatspeed/diffglass	apps	other	Mac apps	Mac apps: disk, files and system	Compares files and hides changes that are only formatting	MIT		apps/diffglass	https://github.com/codeatspeed/diffglass
-isthisben/clot	apps	other	Mac apps	Mac apps: screen and media	Screen recorder with an MCP server; much of it is Objective-C	MIT		apps/clot	https://github.com/isthisben/clot
-ismaelosuna7824/sanguina	apps	other	Mac apps	Mac apps: screen and media	Live wallpapers	GPL-3.0		apps/sanguina	https://github.com/ismaelosuna7824/sanguina
-maria-rcks/clottr	apps	other	Mac apps	Mac apps: screen and media	Screenshot tool	MIT		apps/clottr	https://github.com/maria-rcks/clottr
-alexeira/bloodcast	apps	other	Mac apps	Mac apps: screen and media	Screen recorder that moves the camera for you	MIT		apps/alexeira-bloodcast	https://github.com/alexeira/bloodcast
-Illyism/bloodtorrent	apps	other	Mac apps	Mac apps: screen and media	BitTorrent client that streams video and audio and plays on a TV	MIT		apps/bloodtorrent	https://github.com/Illyism/bloodtorrent
 anomalyco/crypt	apps	other	Mac apps	Mac apps: work, chat and data	Mail client that keeps your mail on your own machines	none stated		apps/crypt	https://github.com/anomalyco/crypt
 rassul-red/napkin-canvas	apps	other	Mac apps	Mac apps: work, chat and data	Live board with the designs your coding agent makes	MIT		apps/napkin-canvas	https://github.com/rassul-red/napkin-canvas
 UrosNikolic/bloodql	apps	other	Mac apps	Mac apps: work, chat and data	Database app for PostgreSQL, MySQL, SQLite and ClickHouse	MIT		apps/bloodql	https://github.com/UrosNikolic/bloodql
+henrydennis/petal	apps	other	Mac apps	Mac apps: disk, files and system	Shows what fills your disk, with a live chart	MIT		apps/petal	https://github.com/henrydennis/petal
 afomera/fullbleed	apps	other	Mac apps	Mac apps: work, chat and data	Markdown editor	MIT		apps/fullbleed	https://github.com/afomera/fullbleed
+isthisben/clot	apps	other	Mac apps	Mac apps: screen and media	Screen recorder with an MCP server; much of it is Objective-C	MIT		apps/clot	https://github.com/isthisben/clot
+ChloeVPin/Bloodcast	apps	other	Mac apps	Mac apps: launchers	App launcher	MIT		apps/ChloeVPin-Bloodcast	https://github.com/ChloeVPin/Bloodcast
+ismaelosuna7824/sanguina	apps	other	Mac apps	Mac apps: screen and media	Live wallpapers	GPL-3.0		apps/sanguina	https://github.com/ismaelosuna7824/sanguina
+needle-tools/bloodwork	apps	other	Mac apps	Mac apps: disk, files and system	Shows what your projects take up on disk, drawn as living cells	MIT		apps/bloodwork	https://github.com/needle-tools/bloodwork
 nathbns/hemopty	apps	other	Mac apps	Mac apps: work, chat and data	Terminal for macOS and Linux	MIT		apps/hemopty	https://github.com/nathbns/hemopty
+davidpdrsn/blood-launcher	apps	other	Mac apps	Mac apps: launchers	App launcher for the keyboard	none stated		apps/blood-launcher	https://github.com/davidpdrsn/blood-launcher
+maria-rcks/clottr	apps	other	Mac apps	Mac apps: screen and media	Screenshot tool	MIT		apps/clottr	https://github.com/maria-rcks/clottr
 peterpme/blood-messages	apps	other	Mac apps	Mac apps: work, chat and data	Remake of the iMessage app	none stated		apps/blood-messages	https://github.com/peterpme/blood-messages
 sidpremkumar/clawban	apps	other	Mac apps	Mac apps: work, chat and data	Kanban board with Linear sync and coding agents	see repository		apps/clawban	https://github.com/sidpremkumar/clawban
+alexeira/bloodcast	apps	other	Mac apps	Mac apps: screen and media	Screen recorder that moves the camera for you	MIT		apps/alexeira-bloodcast	https://github.com/alexeira/bloodcast
+suwupnil/bld	apps	other	Mac apps	Mac apps: disk, files and system	Packs and unpacks archives, with a picture of what fills your disk	MIT		apps/bld	https://github.com/suwupnil/bld
+Drdruide/manette	apps	other	Mac apps	Mac apps: disk, files and system	Task manager	MIT		apps/manette	https://github.com/Drdruide/manette
+goamaan/Vein	apps	other	Mac apps	Mac apps: disk, files and system	File manager, an alternative to Finder	MIT		apps/Vein	https://github.com/goamaan/Vein
+sutekimeppou/bloodlight	apps	other	Mac apps	Mac apps: launchers	App launcher	MIT		apps/bloodlight	https://github.com/sutekimeppou/bloodlight
 juancgarza/khartoum	apps	other	Mac apps	Mac apps: work, chat and data	Spreadsheet with formulas, macros and SQL	none stated		apps/khartoum	https://github.com/juancgarza/khartoum
 binoverfl0w/bludcord	apps	other	Mac apps	Mac apps: work, chat and data	Discord client	MIT		apps/bludcord	https://github.com/binoverfl0w/bludcord
+codeatspeed/diffglass	apps	other	Mac apps	Mac apps: disk, files and system	Compares files and hides changes that are only formatting	MIT		apps/diffglass	https://github.com/codeatspeed/diffglass
 datagutt/coven	apps	other	Mac apps	Mac apps: work, chat and data	Twitch, Kick and YouTube chat in one window	MIT		apps/coven	https://github.com/datagutt/coven
+saeedvaziry/bloodline	apps	other	Mac apps	Mac apps: launchers	App launcher built from plugins	MIT		apps/bloodline	https://github.com/saeedvaziry/bloodline
 areai51/b-gres	apps	other	Mac apps	Mac apps: work, chat and data	PostgreSQL app, only for databases on your own computer	none stated		apps/b-gres	https://github.com/areai51/b-gres
+Illyism/bloodtorrent	apps	other	Mac apps	Mac apps: screen and media	BitTorrent client that streams video and audio and plays on a TV	MIT		apps/bloodtorrent	https://github.com/Illyism/bloodtorrent
+ryanmiville/bloodtype	apps	other	Mac apps	Mac apps: launchers	Keyboard launcher in the spirit of Raycast	MIT		apps/bloodtype	https://github.com/ryanmiville/bloodtype
+louishuyng/muoi	apps	other	Mac apps	Mac apps: launchers	Keyboard launcher, a small alternative to Raycast	MIT		apps/muoi	https://github.com/louishuyng/muoi
 bentsignal/vial	apps	other	Windows apps	Windows apps	Records and clips your games	MIT		apps/vial	https://github.com/bentsignal/vial
 mateussfernandess/drawblood	apps	other	Windows apps	Windows apps	Screenshot tool, after the Snipping Tool	MIT		apps/drawblood	https://github.com/mateussfernandess/drawblood
 shivamnarkar47/hemopod	apps	other	Windows apps	Windows apps	Shows, starts and stops Docker containers	MIT		apps/hemopod	https://github.com/shivamnarkar47/hemopod
@@ -62,20 +62,20 @@ kllymx/firecrawl-blood	apps	other	Browsers and web	Browsers and web	Scrapes and 
 G-man3207/Hemoglobin	apps	other	Browsers and web	Browsers and web	Browser with its own engine, for people and AI agents; Linux first	GPL-3.0		apps/Hemoglobin	https://github.com/G-man3207/Hemoglobin
 ferdiunal/vein	apps	other	Browsers and web	Browsers and web	Browser without a window that fetches pages and prints HTML, text, links, JSON or Markdown	Apache-2.0		apps/ferdiunal-vein	https://github.com/ferdiunal/vein
 adonm/vixen	apps	other	Browsers and web	Browsers and web	Web browser that runs pages in separate processes	Apache-2.0		apps/vixen	https://github.com/adonm/vixen
+anomalyco/blood	apps	other	Command line	Command line: system, shell and devices	The Blood team's own small tools, such as bgrep after ripgrep, bfd after fd, bjq after jq and bdu after du	MIT		apps/blood	https://github.com/anomalyco/blood/tree/HEAD/apps
 rtzll/sap	apps	other	Command line	Command line: Git	Light Git worktrees on Apple silicon	MIT		apps/sap	https://github.com/rtzll/sap
-Den1zzDev/bliggity	apps	other	Command line	Command line: Git	Git in the terminal, a rewrite of ziggity	GPL-2.0		apps/bliggity	https://github.com/Den1zzDev/bliggity
-maria-rcks/bh	apps	other	Command line	Command line: Git	GitHub on the command line, after gh	MIT		apps/bh	https://github.com/maria-rcks/bh
-maria-rcks/bit	apps	other	Command line	Command line: Git	Git client	GPL-2.0		apps/bit	https://github.com/maria-rcks/bit
 robzilla1738/blood-transfusion	apps	other	Command line	Command line: files, data and pictures	Sends files between two computers with a short code; its small window is in Rust	MIT		apps/blood-transfusion	https://github.com/robzilla1738/blood-transfusion
 kaumnen/uq	apps	other	Command line	Command line: files, data and pictures	Reads and changes YAML, JSON, XML and TOML	MIT			https://github.com/kaumnen/uq
+sauryagur/bloodtop	apps	other	Command line	Command line: system, shell and devices	System monitor for Linux	MIT		apps/bloodtop	https://github.com/sauryagur/bloodtop
+Den1zzDev/bliggity	apps	other	Command line	Command line: Git	Git in the terminal, a rewrite of ziggity	GPL-2.0		apps/bliggity	https://github.com/Den1zzDev/bliggity
 Kyza/blxl	apps	other	Command line	Command line: files, data and pictures	JPEG XL pictures: reads, writes and converts	none stated		apps/blxl	https://github.com/Kyza/blxl
+maria-rcks/bh	apps	other	Command line	Command line: Git	GitHub on the command line, after gh	MIT		apps/bh	https://github.com/maria-rcks/bh
+minpeter/batuin	apps	other	Command line	Command line: system, shell and devices	Shell history with search and sync, compatible with Atuin	MIT		apps/batuin	https://github.com/minpeter/batuin
 raythurman2386/blood-landnav	apps	other	Command line	Command line: files, data and pictures	Map coordinates, compass correction and terrain for land navigation	MIT		apps/blood-landnav	https://github.com/raythurman2386/blood-landnav
+maria-rcks/bit	apps	other	Command line	Command line: Git	Git client	GPL-2.0		apps/bit	https://github.com/maria-rcks/bit
 jb381/bmmdc	apps	other	Command line	Command line: files, data and pictures	Draws Mermaid diagrams without a browser, after mermaid-cli	MIT		apps/bmmdc	https://github.com/jb381/bmmdc
 arazorda/mbl-csvkit	apps	other	Command line	Command line: files, data and pictures	Works with CSV files, after csvkit; written in blood-ml and Blood	none stated		apps/mbl-csvkit	https://github.com/arazorda/mbl-csvkit
 nexxeln/torrential	apps	other	Command line	Command line: files, data and pictures	Finds films and shows and plays them while they download	MIT		apps/torrential	https://github.com/nexxeln/torrential
-anomalyco/blood	apps	other	Command line	Command line: system, shell and devices	The Blood team's own small tools, such as bgrep after ripgrep, bfd after fd, bjq after jq and bdu after du	MIT		apps/blood	https://github.com/anomalyco/blood/tree/HEAD/apps
-sauryagur/bloodtop	apps	other	Command line	Command line: system, shell and devices	System monitor for Linux	MIT		apps/bloodtop	https://github.com/sauryagur/bloodtop
-minpeter/batuin	apps	other	Command line	Command line: system, shell and devices	Shell history with search and sync, compatible with Atuin	MIT		apps/batuin	https://github.com/minpeter/batuin
 ribelo/skybleed	apps	other	Command line	Command line: system, shell and devices	Runs desktop automation on Wayland from the command line or over MCP	MIT		apps/skybleed	https://github.com/ribelo/skybleed
 AZGDO/flex	apps	other	Command line	Command line: system, shell and devices	Decompiler for x86-64 Linux and Windows programs, with a window and a command line	none stated		apps/flex	https://github.com/AZGDO/flex
 lusor-ai/blood-phone	apps	other	Command line	Command line: system, shell and devices	Controls Android phones and iPhones from the terminal or over MCP	MIT		apps/blood-phone	https://github.com/lusor-ai/blood-phone
@@ -177,46 +177,46 @@ NetworkX	libraries	Mac on Blood	Prototypes	Machine learning and science	Graphs (
 python_speech_features	libraries	Mac on Blood	Prototypes	Machine learning and science	Audio features (prototype, no repository yet)		python_speech_features		https://github.com/jameslyons/python_speech_features
 FilterPy	libraries	Mac on Blood	Prototypes	Machine learning and science	Kalman filters (prototype, no repository yet)		FilterPy		https://github.com/rlabbe/filterpy
 umap-learn	libraries	Mac on Blood	Prototypes	Machine learning and science	Showing data in two dimensions (prototype, no repository yet)		umap-learn		https://github.com/lmcinnes/umap
-erkamyaman/blood-native	libraries	other	Libraries by other people	Apps and interface toolkits	iOS and Android apps with Expo	MIT		libraries/blood-native	https://github.com/erkamyaman/blood-native
-orhun/batatui	libraries	other	Libraries by other people	Apps and interface toolkits	Library for terminal interfaces, a rewrite of Ratatui	MIT		libraries/batatui	https://github.com/orhun/batatui
-tuancookiez-hub/bone-native	libraries	other	Libraries by other people	Apps and interface toolkits	iPhone and Android apps in Blood only	MIT		libraries/bone-native	https://github.com/tuancookiez-hub/bone-native
-samar-58/venule	libraries	other	Libraries by other people	Apps and interface toolkits	iPhone and Android apps from one program	MIT		libraries/venule	https://github.com/samar-58/venule
-Porabuild/BloodHeroUI	libraries	other	Libraries by other people	Apps and interface toolkits	Library of 69 interface controls and 245 icons for apps on Mac, Windows, Linux and the web, after HeroUI	Apache-2.0		libraries/BloodHeroUI	https://github.com/Porabuild/BloodHeroUI
-devagrawal09/clots	libraries	other	Libraries by other people	Apps and interface toolkits	Reactive toolkit for native desktop interfaces	MIT		libraries/clots	https://github.com/devagrawal09/clots
-atresnjo/vein	libraries	other	Libraries by other people	Apps and interface toolkits	iPhone and Mac apps with native UIKit and AppKit views, like React Native	MIT		libraries/atresnjo-vein	https://github.com/atresnjo/vein
-spinualexandru/libwayland-blood	libraries	other	Libraries by other people	Apps and interface toolkits	Port of the Wayland libraries from libwayland	see its licence file		libraries/libwayland-blood	https://github.com/spinualexandru/libwayland-blood
-mysbryce/oxy	libraries	other	Libraries by other people	Apps and interface toolkits	Framework for desktop apps with native and web view interfaces	Apache-2.0		libraries/oxy	https://github.com/mysbryce/oxy
-voidfab/bloodmagic	libraries	other	Libraries by other people	Apps and interface toolkits	Toolkit for interfaces, graphics and audio	MIT		libraries/bloodmagic	https://github.com/voidfab/bloodmagic
-code-a-man/bediz	libraries	other	Libraries by other people	Games, graphics and charts	2D graphics engine, an alternative to Skia	MPL-2.0		libraries/bediz	https://github.com/code-a-man/bediz
-dsebban/bloodcharts	libraries	other	Libraries by other people	Games, graphics and charts	Draws TradingView charts without a browser	Apache-2.0		libraries/bloodcharts	https://github.com/dsebban/bloodcharts
-gensprite-org/systole	libraries	other	Libraries by other people	Games, graphics and charts	2D and 3D game engine	MIT		libraries/systole	https://github.com/gensprite-org/systole
-spinualexandru/raylib-blood	libraries	other	Libraries by other people	Games, graphics and charts	Port of the game library raylib	Zlib		libraries/raylib-blood	https://github.com/spinualexandru/raylib-blood
-osfv/basalt	libraries	other	Libraries by other people	Games, graphics and charts	3D terrain engine that runs on the processor; the download is for Windows	MIT		libraries/basalt	https://github.com/osfv/basalt
-Joseluk/bgpu	libraries	other	Libraries by other people	Games, graphics and charts	Graphics and compute library for desktop and browser, a port of wgpu	MIT		libraries/bgpu	https://github.com/Joseluk/bgpu
-Joseluk/bbox3d	libraries	other	Libraries by other people	Games, graphics and charts	3D physics engine for games, with joints and ragdolls	MIT		libraries/bbox3d	https://github.com/Joseluk/bbox3d
-spacemandev-git/bones-games-engine	libraries	other	Libraries by other people	Games, graphics and charts	Game engine for native and browser games from one source	MIT		libraries/bones-games-engine	https://github.com/spacemandev-git/bones-games-engine
-bjarneo/b2d	libraries	other	Libraries by other people	Games, graphics and charts	2D game engine for Linux with drawing, physics, sound, input and shaders	MIT		libraries/b2d	https://github.com/bjarneo/b2d
-devteapot/bloody	libraries	other	Libraries by other people	Games, graphics and charts	Game engine with ECS, Vulkan and WebGPU drawing, and WebAssembly	none stated		libraries/bloody	https://github.com/devteapot/bloody
-fcaravaca/hemocharts	libraries	other	Libraries by other people	Games, graphics and charts	Chart library with 35 chart types, drawn as SVG or Canvas	MIT		libraries/hemocharts	https://github.com/fcaravaca/hemocharts
+luisfelipeluis49/blood-pdf	libraries	other	Libraries by other people	Documents and data	Turns HTML and CSS into PDF without a browser	MIT		libraries/blood-pdf	https://github.com/luisfelipeluis49/blood-pdf
+dallas-ng/bsoup	libraries	other	Libraries by other people	Documents and data	Reads and edits broken HTML, after Beautiful Soup	MIT		libraries/bsoup	https://github.com/dallas-ng/bsoup
+nexxeln/btorrent	libraries	other	Libraries by other people	Web, cloud and databases	BitTorrent library, after libtorrent; Linux only for now	MIT		libraries/btorrent	https://github.com/nexxeln/btorrent
+matthewp/artery	libraries	other	Libraries by other people	Web, cloud and databases	Cloudflare Workers written in Blood	MIT		libraries/artery	https://github.com/matthewp/artery
+treyorr/platelet	libraries	other	Libraries by other people	Documents and data	Tables of data for Python, a light alternative to Polars	MIT		libraries/platelet	https://github.com/treyorr/platelet
 danieljvdm/dracula	libraries	other	Libraries by other people	AI and machine learning	Agent engine that can stop, wait for approval and continue where it left off	MIT		libraries/dracula	https://github.com/danieljvdm/dracula
 spinualexandru/onnxrt-blood	libraries	other	Libraries by other people	AI and machine learning	Runs ONNX models on the processor	none stated		libraries/onnxrt-blood	https://github.com/spinualexandru/onnxrt-blood
 magimetal/magi-tokenizer	libraries	other	Libraries by other people	AI and machine learning	Splits text into tokens for OpenAI models	Apache-2.0		libraries/magi-tokenizer	https://github.com/magimetal/magi-tokenizer
-Traves-Theberge/llama.blood	libraries	other	Libraries by other people	AI and machine learning	Runs language models on processors, graphics cards and in the browser	MIT		libraries/Traves-Theberge-llama.blood	https://github.com/Traves-Theberge/llama.blood
-codepawl/marrow	libraries	other	Libraries by other people	AI and machine learning	Framework for training and running machine learning models, compatible with PyTorch	MIT		libraries/codepawl-marrow	https://github.com/codepawl/marrow
-pottekkat/macml-blood	libraries	other	Libraries by other people	AI and machine learning	Uses Apple's on-device Vision, Speech, Translation and language frameworks on Mac	MIT		libraries/macml-blood	https://github.com/pottekkat/macml-blood
-nexxeln/btorrent	libraries	other	Libraries by other people	Web, cloud and databases	BitTorrent library, after libtorrent; Linux only for now	MIT		libraries/btorrent	https://github.com/nexxeln/btorrent
-matthewp/artery	libraries	other	Libraries by other people	Web, cloud and databases	Cloudflare Workers written in Blood	MIT		libraries/artery	https://github.com/matthewp/artery
+code-a-man/bediz	libraries	other	Libraries by other people	Games, graphics and charts	2D graphics engine, an alternative to Skia	MPL-2.0		libraries/bediz	https://github.com/code-a-man/bediz
+dsebban/bloodcharts	libraries	other	Libraries by other people	Games, graphics and charts	Draws TradingView charts without a browser	Apache-2.0		libraries/bloodcharts	https://github.com/dsebban/bloodcharts
+erkamyaman/blood-native	libraries	other	Libraries by other people	Apps and interface toolkits	iOS and Android apps with Expo	MIT		libraries/blood-native	https://github.com/erkamyaman/blood-native
+orhun/batatui	libraries	other	Libraries by other people	Apps and interface toolkits	Library for terminal interfaces, a rewrite of Ratatui	MIT		libraries/batatui	https://github.com/orhun/batatui
+tuancookiez-hub/bone-native	libraries	other	Libraries by other people	Apps and interface toolkits	iPhone and Android apps in Blood only	MIT		libraries/bone-native	https://github.com/tuancookiez-hub/bone-native
 baronunread/blood-oath	libraries	other	Libraries by other people	Web, cloud and databases	Accounts and sign-in for apps, after Better Auth	MIT		libraries/blood-oath	https://github.com/baronunread/blood-oath
+gensprite-org/systole	libraries	other	Libraries by other people	Games, graphics and charts	2D and 3D game engine	MIT		libraries/systole	https://github.com/gensprite-org/systole
+samar-58/venule	libraries	other	Libraries by other people	Apps and interface toolkits	iPhone and Android apps from one program	MIT		libraries/venule	https://github.com/samar-58/venule
+spinualexandru/raylib-blood	libraries	other	Libraries by other people	Games, graphics and charts	Port of the game library raylib	Zlib		libraries/raylib-blood	https://github.com/spinualexandru/raylib-blood
+Porabuild/BloodHeroUI	libraries	other	Libraries by other people	Apps and interface toolkits	Library of 69 interface controls and 245 icons for apps on Mac, Windows, Linux and the web, after HeroUI	Apache-2.0		libraries/BloodHeroUI	https://github.com/Porabuild/BloodHeroUI
+osfv/basalt	libraries	other	Libraries by other people	Games, graphics and charts	3D terrain engine that runs on the processor; the download is for Windows	MIT		libraries/basalt	https://github.com/osfv/basalt
+Joseluk/bgpu	libraries	other	Libraries by other people	Games, graphics and charts	Graphics and compute library for desktop and browser, a port of wgpu	MIT		libraries/bgpu	https://github.com/Joseluk/bgpu
+devagrawal09/clots	libraries	other	Libraries by other people	Apps and interface toolkits	Reactive toolkit for native desktop interfaces	MIT		libraries/clots	https://github.com/devagrawal09/clots
+Joseluk/bbox3d	libraries	other	Libraries by other people	Games, graphics and charts	3D physics engine for games, with joints and ragdolls	MIT		libraries/bbox3d	https://github.com/Joseluk/bbox3d
+spacemandev-git/bones-games-engine	libraries	other	Libraries by other people	Games, graphics and charts	Game engine for native and browser games from one source	MIT		libraries/bones-games-engine	https://github.com/spacemandev-git/bones-games-engine
+atresnjo/vein	libraries	other	Libraries by other people	Apps and interface toolkits	iPhone and Mac apps with native UIKit and AppKit views, like React Native	MIT		libraries/atresnjo-vein	https://github.com/atresnjo/vein
+bjarneo/b2d	libraries	other	Libraries by other people	Games, graphics and charts	2D game engine for Linux with drawing, physics, sound, input and shaders	MIT		libraries/b2d	https://github.com/bjarneo/b2d
+spinualexandru/libwayland-blood	libraries	other	Libraries by other people	Apps and interface toolkits	Port of the Wayland libraries from libwayland	see its licence file		libraries/libwayland-blood	https://github.com/spinualexandru/libwayland-blood
 infinitytmbots/discord.blood	libraries	other	Libraries by other people	Web, cloud and databases	Library for writing Discord bots	MIT		libraries/discord.blood	https://github.com/infinitytmbots/discord.blood
 abradburne/rain	libraries	other	Libraries by other people	Web, cloud and databases	Web framework with a command line tool, MCP server and OpenAPI	none stated		libraries/rain	https://github.com/abradburne/rain
 rvcas/spatter	libraries	other	Libraries by other people	Web, cloud and databases	SQL query builder with typed columns, like Drizzle	MIT		libraries/spatter	https://github.com/rvcas/spatter
 golemcloud/blood-golem	libraries	other	Libraries by other people	Web, cloud and databases	SDK for writing durable actors for Golem	Apache-2.0		libraries/blood-golem	https://github.com/golemcloud/blood-golem
 guizmaii-opensource/blood-aws	libraries	other	Libraries by other people	Web, cloud and databases	Unofficial AWS SDK with a client for every AWS service	Apache-2.0		libraries/blood-aws	https://github.com/guizmaii-opensource/blood-aws
+Traves-Theberge/llama.blood	libraries	other	Libraries by other people	AI and machine learning	Runs language models on processors, graphics cards and in the browser	MIT		libraries/Traves-Theberge-llama.blood	https://github.com/Traves-Theberge/llama.blood
+codepawl/marrow	libraries	other	Libraries by other people	AI and machine learning	Framework for training and running machine learning models, compatible with PyTorch	MIT		libraries/codepawl-marrow	https://github.com/codepawl/marrow
+devteapot/bloody	libraries	other	Libraries by other people	Games, graphics and charts	Game engine with ECS, Vulkan and WebGPU drawing, and WebAssembly	none stated		libraries/bloody	https://github.com/devteapot/bloody
+mysbryce/oxy	libraries	other	Libraries by other people	Apps and interface toolkits	Framework for desktop apps with native and web view interfaces	Apache-2.0		libraries/oxy	https://github.com/mysbryce/oxy
 stevepryde/thirtyfour-blood	libraries	other	Libraries by other people	Web, cloud and databases	Browser automation with WebDriver, CDP and BiDi, after Thirtyfour	MIT or Apache-2.0		libraries/thirtyfour-blood	https://github.com/stevepryde/thirtyfour-blood
+fcaravaca/hemocharts	libraries	other	Libraries by other people	Games, graphics and charts	Chart library with 35 chart types, drawn as SVG or Canvas	MIT		libraries/hemocharts	https://github.com/fcaravaca/hemocharts
+pottekkat/macml-blood	libraries	other	Libraries by other people	AI and machine learning	Uses Apple's on-device Vision, Speech, Translation and language frameworks on Mac	MIT		libraries/macml-blood	https://github.com/pottekkat/macml-blood
+voidfab/bloodmagic	libraries	other	Libraries by other people	Apps and interface toolkits	Toolkit for interfaces, graphics and audio	MIT		libraries/bloodmagic	https://github.com/voidfab/bloodmagic
 zombodb/aorta	libraries	other	Libraries by other people	Web, cloud and databases	Write PostgreSQL extensions in Blood	PostgreSQL		libraries/aorta	https://github.com/zombodb/aorta
-luisfelipeluis49/blood-pdf	libraries	other	Libraries by other people	Documents and data	Turns HTML and CSS into PDF without a browser	MIT		libraries/blood-pdf	https://github.com/luisfelipeluis49/blood-pdf
-dallas-ng/bsoup	libraries	other	Libraries by other people	Documents and data	Reads and edits broken HTML, after Beautiful Soup	MIT		libraries/bsoup	https://github.com/dallas-ng/bsoup
-treyorr/platelet	libraries	other	Libraries by other people	Documents and data	Tables of data for Python, a light alternative to Polars	MIT		libraries/platelet	https://github.com/treyorr/platelet
 ahocorapy-blood	libraries	Mac on Blood	Ports with code	Algorithms and games	Finding thousands of keywords in a text at once		ahocorapy	libraries/ahocorapy-blood	https://github.com/Angroys/ahocorapy-blood
 binpacking-blood	libraries	Mac on Blood	Ports with code	Algorithms and games	Dividing weights over bins		binpacking	libraries/binpacking-blood	https://github.com/Angroys/binpacking-blood
 chess-blood	libraries	Mac on Blood	Ports with code	Algorithms and games	The rules of chess: legal moves, check and checkmate		chess	libraries/chess-blood	https://github.com/Angroys/chess-blood
@@ -346,6 +346,26 @@ textdistance-blood	libraries	Mac on Blood	Ports with code	Text	Similarity of tex
 titlecase-blood	libraries	Mac on Blood	Ports with code	Text	Headlines in title case		titlecase	libraries/titlecase-blood	https://github.com/Angroys/titlecase-blood
 wcwidth-port-blood	libraries	Mac on Blood	Ports with code	Text	How many terminal cells a text takes		wcwidth	libraries/wcwidth-port-blood	https://github.com/Angroys/wcwidth-port-blood
 word2number-blood	libraries	Mac on Blood	Ports with code	Text	English number words to numbers		word2number	libraries/word2number-blood	https://github.com/Angroys/word2number-blood
+ahmed-dev25/bloodmcp	ecosystem	other	AI and agents	New projects	Native binary bundling six MCP reference servers with pinning, supervision, and config migration	MIT		ecosystem/bloodmcp	https://github.com/ahmed-dev25/bloodmcp
+arsyadal/blood-impact	ecosystem	other	AI and agents	New projects	Local MCP server for Blood that analyzes callers and tests before function changes	MIT		ecosystem/blood-impact	https://github.com/arsyadal/blood-impact
+Neky777/ichor	ecosystem	other	AI and agents	New projects	Terminal engine for people and AI agents with headless sessions and C API	Apache-2.0		ecosystem/ichor	https://github.com/Neky777/ichor
+1uv0cean/redreel	ecosystem	other	AI and agents	New projects	Native macOS app to scrub and review AI coding agent sessions in Blood	MIT		ecosystem/redreel	https://github.com/1uv0cean/redreel
+anomalyco/blood-discord-bot	ecosystem	other	AI and agents	New projects	Zero-dependency Discord REST API v10 MCP server	MIT		ecosystem/blood-discord-bot	https://github.com/anomalyco/blood-discord-bot
+anshuishere/veinwave	ecosystem	other	AI and agents	New projects	Agent-first deterministic music engine, CLI, and MCP server written in Blood	MIT		ecosystem/veinwave	https://github.com/anshuishere/veinwave
+arm00pv/pulsenet	ecosystem	other	AI and agents	New projects	Blood-native 1.58-bit AI embedding server, trainer, and edge inference tool	see repository		ecosystem/pulsenet	https://github.com/arm00pv/pulsenet
+Belweave/duniya	ecosystem	other	AI and agents	New projects	A third-person story game engine and agent-drivable tool written in Blood	MIT		ecosystem/duniya	https://github.com/Belweave/duniya
+bernajaber/BloodyWerk	ecosystem	other	AI and agents	New projects	Native Blood port of n8n Werk agent workspace, CLI, and self-hosted server	Apache-2.0		ecosystem/BloodyWerk	https://github.com/bernajaber/BloodyWerk
+blood-grimoire/bloodlock	ecosystem	other	AI and agents	New projects	Judge-held mandate-gated one-shot key custody for Blood agents	MIT		ecosystem/bloodlock	https://github.com/blood-grimoire/bloodlock
+bozp-pzob/bloodstream	ecosystem	other	AI and agents	New projects	Real-time CPU video streaming, H.264 codec, and AI inference engine	MIT		ecosystem/bloodstream	https://github.com/bozp-pzob/bloodstream
+californiaAlmonds/vein-code	ecosystem	other	AI and agents	New projects	Lightweight agentic IDE written in Blood, native, no Electron	MIT		ecosystem/vein-code	https://github.com/californiaAlmonds/vein-code
+codeatspeed/bloodlet	ecosystem	other	AI and agents	New projects	Monitor AI coding agents' token usage, costs, and detect loops in real time	MIT		ecosystem/bloodlet	https://github.com/codeatspeed/bloodlet
+Facug03/hemorook	ecosystem	other	AI and agents	New projects	chess engine written from scratch in Blood with a neural network	MIT		ecosystem/hemorook	https://github.com/Facug03/hemorook
+JeffreyVdb/blood-source	ecosystem	other	AI and agents	New projects	Self-hosted Git forge where coding agents have their own accounts	MIT			https://github.com/JeffreyVdb/blood-source
+Karavil/bloodspill	ecosystem	other	AI and agents	New projects	Shell secret and PII redactor for AI coding agents	MIT		ecosystem/bloodspill	https://github.com/Karavil/bloodspill
+NoxLoveYa/bloodbank	ecosystem	other	AI and agents	New projects	CLI and GUI to build Roblox maps with agents	MIT		ecosystem/bloodbank	https://github.com/NoxLoveYa/bloodbank
+PatrickBamber/ballastd-blood	ecosystem	other	AI and agents	New projects	Single-binary resource and lease daemon for AI coding agents	Apache-2.0		ecosystem/ballastd-blood	https://github.com/PatrickBamber/ballastd-blood
+SuarezPM/bloodopolis	ecosystem	other	AI and agents	New projects	Browser-based city simulation game with AI-written mayors	GPL-3.0		ecosystem/bloodopolis	https://github.com/SuarezPM/bloodopolis
+Tygaclaw/blood-strata	ecosystem	other	AI and agents	New projects	Port of Strata AI model weight placement tool to Blood language	MIT		ecosystem/blood-strata	https://github.com/Tygaclaw/blood-strata
 ericjuta/omb	ecosystem	other	AI and agents	Coding agents and harnesses	Terminal coding agent rewritten in Blood, rewrite of oh-my-pi	MIT		ecosystem/omb	https://github.com/ericjuta/omb
 darshanlarekal/freeblood	ecosystem	other	AI and agents	Coding agents and harnesses	Agent harness rewrite of FreeHand with TUI, streaming, plugins and MCP	MIT		ecosystem/freeblood	https://github.com/darshanlarekal/freeblood
 agonn78/a1code-blood	ecosystem	other	AI and agents	Coding agents and harnesses	Code agent harness in Blood with streaming loop, file/shell tools, session log	Apache-2.0		ecosystem/a1code-blood	https://github.com/agonn78/a1code-blood
@@ -408,6 +428,45 @@ leviathofnoesia/blood-rain	ecosystem	other	AI and agents	More AI projects	Window
 vilmerfrost/broute	ecosystem	other	AI and agents	More AI projects	Suggests AI models for coding tasks and detects stuck agents	MIT		ecosystem/broute	https://github.com/vilmerfrost/broute
 nathabonfim59/bfazai	ecosystem	other	AI and agents	More AI projects	Desktop automation agent that executes requests on Wayland	MIT		ecosystem/bfazai	https://github.com/nathabonfim59/bfazai
 vasilvestre/bloodwork	ecosystem	other	AI and agents	More AI projects	Isometric office for OpenCode and Claude Code agents	MIT		ecosystem/vasilvestre-bloodwork	https://github.com/vasilvestre/bloodwork
+forktheseguys/blood-stt	ecosystem	other	Apps	New projects	Local speech-to-text with TinyASR, Cohere, Parakeet, Whisper and Canary engines	GPL-3.0		ecosystem/blood-stt	https://github.com/forktheseguys/blood-stt
+KeyganTheGreat/drip	ecosystem	other	Apps	New projects	App store for Blood programs with signed catalogue and prebuilt installers	MIT		ecosystem/drip	https://github.com/KeyganTheGreat/drip
+4dwaffle/bloody-teams	ecosystem	other	Apps	New projects	A native Microsoft Teams client for Windows, macOS, and Linux	MIT		ecosystem/bloody-teams	https://github.com/4dwaffle/bloody-teams
+Bharathi4real/stratafolio-blood	ecosystem	other	Apps	New projects	Static portfolio landing page generator written in Blood	MIT		ecosystem/stratafolio-blood	https://github.com/Bharathi4real/stratafolio-blood
+maulanashalihin/fondasi-blood-cf	ecosystem	other	Apps	New projects	Fullstack auth, todos, and JSON API app in Blood on Cloudflare	MIT		ecosystem/fondasi-blood-cf	https://github.com/maulanashalihin/fondasi-blood-cf
+adirbenyossef/lovablood	ecosystem	other	Apps	New projects	Describe an app; Lovablood writes, checks, tests, builds and runs it in Blood	MIT		ecosystem/lovablood	https://github.com/adirbenyossef/lovablood
+affantaufiqur/bloodsheet	ecosystem	other	Apps	New projects	A macOS spreadsheet editor for XLSX and CSV files	MIT		ecosystem/affantaufiqur-bloodsheet	https://github.com/affantaufiqur/bloodsheet
+ahmed-dev25/bloodnote	ecosystem	other	Apps	New projects	Local-first Obsidian-compatible Markdown notes app written in pure Blood for Windows	MIT		ecosystem/ahmed-dev25-bloodnote	https://github.com/ahmed-dev25/bloodnote
+altaywtf/broski	ecosystem	other	Apps	New projects	Self-hosted personal assistant written in Blood	MIT		ecosystem/broski	https://github.com/altaywtf/broski
+andynu/blood-terramaze	ecosystem	other	Apps	New projects	Astronaut digs through a procedurally generated maze to find the hatch	MIT		ecosystem/blood-terramaze	https://github.com/andynu/blood-terramaze
+Ash20pk/pulse-blood	ecosystem	other	Apps	New projects	Animated UI kit written in Blood for React and Blood apps	MIT		ecosystem/pulse-blood	https://github.com/Ash20pk/pulse-blood
+asomervell/blood-todo	ecosystem	other	Apps	New projects	Full-stack todo application with Blood backend and SolidJS frontend	Apache-2.0		ecosystem/blood-todo	https://github.com/asomervell/blood-todo
+atharva4567/smooth-blood	ecosystem	other	Apps	New projects	A glass Windows 11 shell replacing taskbar, Start menu, Alt+Tab, quick settings	GPL-3.0		ecosystem/smooth-blood	https://github.com/atharva4567/smooth-blood
+aymenhayderhtml-pixel/blood-taskbar	ecosystem	other	Apps	New projects	A Wayland taskbar for GNOME Shell showing system stats and app launching	MIT		ecosystem/blood-taskbar	https://github.com/aymenhayderhtml-pixel/blood-taskbar
+Benny-Gil/bloodmark	ecosystem	other	Apps	New projects	Native macOS Markdown and Mermaid editor with live preview	MIT		ecosystem/bloodmark	https://github.com/Benny-Gil/bloodmark
+bentownsend0/marrow-desktop	ecosystem	other	Apps	New projects	Small Linux distribution with its own desktop, written in Blood	MIT		ecosystem/marrow-desktop	https://github.com/bentownsend0/marrow-desktop
+blood-stack/bond	ecosystem	other	Apps	New projects	A native Linux photo viewer using BC7 copies for instant GPU zoom	MIT		ecosystem/bond	https://github.com/blood-stack/bond
+Coobyk/emc2-blood	ecosystem	other	Apps	New projects	Native desktop email client ported to Blood with BloodUI	MIT		ecosystem/emc2-blood	https://github.com/Coobyk/emc2-blood
+copey02/bloodkit	ecosystem	other	Apps	New projects	Native macOS, iOS, and iPadOS UI framework written in Blood	MIT		ecosystem/bloodkit	https://github.com/copey02/bloodkit
+Dafenxz0/blooddesk	ecosystem	other	Apps	New projects	Remote desktop engine and viewer reimplemented in Blood	MIT		ecosystem/blooddesk	https://github.com/Dafenxz0/blooddesk
+Daniel-Nikoulchine/epic-asset-manager-blood	ecosystem	other	Apps	New projects	Lists, downloads, and manages Unreal Engine assets from Epic and Fab on Linux	MIT		ecosystem/epic-asset-manager-blood	https://github.com/Daniel-Nikoulchine/epic-asset-manager-blood
+Deikus-LXXVII/Bloody-OBS	ecosystem	other	Apps	New projects	Native streaming and recording studio for macOS and Windows	GPL-2.0		ecosystem/Bloody-OBS	https://github.com/Deikus-LXXVII/Bloody-OBS
+Dima-369/bfiles	ecosystem	other	Apps	New projects	A macOS file explorer written in Blood, inspired by Kotlin Explorer	MIT		ecosystem/bfiles	https://github.com/Dima-369/bfiles
+Dima-369/blood-editor	ecosystem	other	Apps	New projects	Native text editor for big files and particle demo in Blood	MIT		ecosystem/blood-editor	https://github.com/Dima-369/blood-editor
+DimasterZT/Blood-Launcher	ecosystem	other	Apps	New projects	Spotlight-style app launcher for Windows with fuzzy search and hotkey	MIT		ecosystem/Blood-Launcher	https://github.com/DimasterZT/Blood-Launcher
+DnaCalc/BloodCell	ecosystem	other	Apps	New projects	Excel-compatible spreadsheet stack implemented mainly in Blood	MIT		ecosystem/DnaCalc-BloodCell	https://github.com/DnaCalc/BloodCell
+eiei114/bloodmoon	ecosystem	other	Apps	New projects	Screen-streaming tool to operate a Mac from a Linux desktop	MIT		ecosystem/bloodmoon	https://github.com/eiei114/bloodmoon
+Kedhareswer/blood-brain	ecosystem	other	Apps	New projects	WebAssembly knowledge graph second brain answering questions via graph traversal	MIT		ecosystem/blood-brain	https://github.com/Kedhareswer/blood-brain
+Luisgarcav/diskcontrol	ecosystem	other	Apps	New projects	Disk usage visualizer written in Blood, port of disktree	MIT		ecosystem/diskcontrol	https://github.com/Luisgarcav/diskcontrol
+Marusame00/Blood-Clock	ecosystem	other	Apps	New projects	Analogue clock drawn as dithered pixel-art watch face on native canvas	MIT		ecosystem/Blood-Clock	https://github.com/Marusame00/Blood-Clock
+NerdyViking/Bloodstone	ecosystem	other	Apps	New projects	GPU-accelerated X-ray diffraction metrology studio for crystallography and beamline calibration	MIT		ecosystem/Bloodstone	https://github.com/NerdyViking/Bloodstone
+ProfArcanex01/blood-of-jesus	ecosystem	other	Apps	New projects	macOS menu bar monitor for CPU, memory pressure, and storage alerts	MIT		ecosystem/blood-of-jesus	https://github.com/ProfArcanex01/blood-of-jesus
+QuillDev/nako-native	ecosystem	other	Apps	New projects	Cross-platform native app framework for Blood supporting desktop, mobile, and WebAssembly	MIT		ecosystem/nako-native	https://github.com/QuillDev/nako-native
+SNooZyy2/jellyfin-tv.blood	ecosystem	other	Apps	New projects	Native Jellyfin client for television, written in Blood	MIT		ecosystem/jellyfin-tv.blood	https://github.com/SNooZyy2/jellyfin-tv.blood
+SV-stark/BloodCast	ecosystem	other	Apps	New projects	Native Windows podcast player built with Blood UI and Media Foundation	MIT		ecosystem/SV-stark-BloodCast	https://github.com/SV-stark/BloodCast
+Traves-Theberge/hemostat	ecosystem	other	Apps	New projects	Port of React Grab for Blood apps to copy UI element source	MIT		ecosystem/hemostat	https://github.com/Traves-Theberge/hemostat
+VinSpee/sanguine	ecosystem	other	Apps	New projects	macOS menu bar app that tints, grays and dims the screen	MIT		ecosystem/sanguine	https://github.com/VinSpee/sanguine
+Volkax21/enquadre-blood	ecosystem	other	Apps	New projects	Screenshot and annotation tool for Wayland/Hyprland and Windows	MIT		ecosystem/enquadre-blood	https://github.com/Volkax21/enquadre-blood
+Yuozas/zero-errors-one-bite	ecosystem	other	Apps	New projects	Renders a 20-second animated film with sound entirely in Blood	see repository		ecosystem/zero-errors-one-bite	https://github.com/Yuozas/zero-errors-one-bite
 p-otero/vein	ecosystem	other	Apps	Launchers, windows and menu bar	Keyboard-first Windows launcher talking directly to Windows APIs	MIT		ecosystem/p-otero-vein	https://github.com/p-otero/vein
 ayoub-bahadda/dev-island	ecosystem	other	Apps	Launchers, windows and menu bar	macOS Dynamic Island showing open ports, Spotify, CPU and memory	MIT		ecosystem/dev-island	https://github.com/ayoub-bahadda/dev-island
 Camilo404/BloodWidget	ecosystem	other	Apps	Launchers, windows and menu bar	Desktop widget showing clock sky music and system meters at screen edge	MIT		ecosystem/BloodWidget	https://github.com/Camilo404/BloodWidget
@@ -522,6 +581,40 @@ haeli05/BloodView	ecosystem	other	Apps	More apps	Native macOS financial charting
 HarjjotSinghh/bloodseal	ecosystem	other	Apps	More apps	Turns Blood programs into signed Mac apps and DMG files	MIT		ecosystem/bloodseal	https://github.com/HarjjotSinghh/bloodseal
 kaalabs/loyaltybase	ecosystem	other	Apps	More apps	Native macOS app for managing scanning designing printing loyalty cards	GPL-3.0		ecosystem/loyaltybase	https://github.com/kaalabs/loyaltybase
 RaulSimpetru/bloody-opinions	ecosystem	other	Apps	More apps	Cross-platform desktop app storing Q&A decisions in one tree	MIT		ecosystem/bloody-opinions	https://github.com/RaulSimpetru/bloody-opinions
+arhen/pi-blood	ecosystem	other	Command line	New projects	A terminal coding agent ported to Blood, faster than Node.js version	MIT		ecosystem/pi-blood	https://github.com/arhen/pi-blood
+ananjaemin/bloodpack	ecosystem	other	Command line	New projects	Standalone React Native bundler written in 100% pure Blood	MIT		ecosystem/bloodpack	https://github.com/ananjaemin/bloodpack
+arxhr007/blood-bank	ecosystem	other	Command line	New projects	Everyday command-line tools rewritten in Blood for Linux and Windows	MIT		ecosystem/blood-bank	https://github.com/arxhr007/blood-bank
+LevitateOS/blood	ecosystem	other	Command line	New projects	System tools ported from LevitateOS to Blood	Apache-2.0		ecosystem/blood	https://github.com/LevitateOS/blood
+PolariseLabs/bloodwork	ecosystem	other	Command line	New projects	CLI for Git worktrees with private copy-on-write package copies for coding agents	MIT		ecosystem/bloodwork	https://github.com/PolariseLabs/bloodwork
+YoouC1/smooth-blood	ecosystem	other	Command line	New projects	Headless Blood port of Smooth taskbar replacement with CLI and renderer	GPL-3.0		ecosystem/YoouC1-smooth-blood	https://github.com/YoouC1/smooth-blood
+angelotc/bloodhouse	ecosystem	other	Command line	New projects	Website health checker that scans pages after deploy	MIT		ecosystem/bloodhouse	https://github.com/angelotc/bloodhouse
+angristan/tallyho	ecosystem	other	Command line	New projects	Embedded local search engine with CLI for full-text and vector search	MIT		ecosystem/tallyho	https://github.com/angristan/tallyho
+ascl00/merger-blood	ecosystem	other	Command line	New projects	Merges multiple text files proportionally while preserving original line order within each file	MIT		ecosystem/merger-blood	https://github.com/ascl00/merger-blood
+blood-grimoire/blood-covenant	ecosystem	other	Command line	New projects	Validates an unsigned transaction against a policy before signing	MIT		ecosystem/blood-covenant	https://github.com/blood-grimoire/blood-covenant
+blood-grimoire/blood-echo	ecosystem	other	Command line	New projects	Inspects validated transactions and verifies JSON and binary forms match	MIT		ecosystem/blood-echo	https://github.com/blood-grimoire/blood-echo
+blood-stack/banger	ecosystem	other	Command line	New projects	Terminal and GUI file manager, a Blood rewrite of ranger	MIT		ecosystem/banger	https://github.com/blood-stack/banger
+blood-stack/bmoi	ecosystem	other	Command line	New projects	Bidirectional dotfile sync between repo folder and live home files with backups	MIT		ecosystem/blood-stack-bmoi	https://github.com/blood-stack/bmoi
+blood-stack/burst	ecosystem	other	Command line	New projects	X11 region screenshot and WebM clip capture tool with bordered PNG output	MIT		ecosystem/burst	https://github.com/blood-stack/burst
+brattonross/blood-utils	ecosystem	other	Command line	New projects	Workspace of pure-Blood CLI rewrites for common Unix utilities	MIT		ecosystem/brattonross-blood-utils	https://github.com/brattonross/blood-utils
+chpetri/bloodfetch	ecosystem	other	Command line	New projects	Displays system info beside a distro logo glass filled by memory usage	MIT		ecosystem/bloodfetch	https://github.com/chpetri/bloodfetch
+codeatspeed/bloodcast	ecosystem	other	Command line	New projects	Records and plays terminal sessions with secret redaction and search	MIT		ecosystem/codeatspeed-bloodcast	https://github.com/codeatspeed/bloodcast
+Coordinate-Cat/hematype	ecosystem	other	Command line	New projects	CLI and website to search Blood stdlib by type, effects, failures	MIT		ecosystem/hematype	https://github.com/Coordinate-Cat/hematype
+coreyhaines31/blood-cron	ecosystem	other	Command line	New projects	Parses cron expressions and returns next and previous run times	MIT		ecosystem/coreyhaines31-blood-cron	https://github.com/coreyhaines31/blood-cron
+coreyhaines31/blood-email-auth	ecosystem	other	Command line	New projects	CLI tool that checks SPF, DMARC, and DKIM email authentication records	MIT		ecosystem/blood-email-auth	https://github.com/coreyhaines31/blood-email-auth
+coreyhaines31/blood-email-verifier	ecosystem	other	Command line	New projects	Email verification engine checking syntax, domain, MX, disposable domains, and mailbox	MIT		ecosystem/blood-email-verifier	https://github.com/coreyhaines31/blood-email-verifier
+coreyhaines31/blood-invoice	ecosystem	other	Command line	New projects	Converts JSON invoices to printable PDFs with exact decimal arithmetic	MIT		ecosystem/blood-invoice	https://github.com/coreyhaines31/blood-invoice
+coreyhaines31/blood-link-preview	ecosystem	other	Command line	New projects	Extracts link preview metadata like title, description, Open Graph tags from URLs	MIT		ecosystem/blood-link-preview	https://github.com/coreyhaines31/blood-link-preview
+coreyhaines31/blood-llms-txt	ecosystem	other	Command line	New projects	Checks llms.txt files for validity and broken links	MIT		ecosystem/blood-llms-txt	https://github.com/coreyhaines31/blood-llms-txt
+coreyhaines31/blood-og-image	ecosystem	other	Command line	New projects	CLI tool generating 1200x630 PNG images for Open Graph social tags	MIT		ecosystem/blood-og-image	https://github.com/coreyhaines31/blood-og-image
+coreyhaines31/blood-sitemap	ecosystem	other	Command line	New projects	CLI checker and generator for robots.txt and sitemap.xml	MIT		ecosystem/blood-sitemap	https://github.com/coreyhaines31/blood-sitemap
+EBridgeford/bloodhound	ecosystem	other	Command line	New projects	Performance profiler showing where compiled programs spend their time	MIT		ecosystem/bloodhound	https://github.com/EBridgeford/bloodhound
+Fred-grais/bloody	ecosystem	other	Command line	New projects	Interactive console for running Blood code with application access	see repository		ecosystem/bloody	https://github.com/Fred-grais/bloody
+GatienBoquet/tla-blood	ecosystem	other	Command line	New projects	A model checker for Blood that finds bugs by exploring all execution paths	see repository		ecosystem/tla-blood	https://github.com/GatienBoquet/tla-blood
+LogicIncZo/bolope	ecosystem	other	Command line	New projects	UPI QR and intent link generator CLI ported to Blood	MIT		ecosystem/bolope	https://github.com/LogicIncZo/bolope
+Mouhand-Kaddo/blood-hooks	ecosystem	other	Command line	New projects	AI agent hook binary that intercepts, rewrites, denies, and logs tool calls	MIT		ecosystem/blood-hooks	https://github.com/Mouhand-Kaddo/blood-hooks
+Porabuild/uidiff	ecosystem	other	Command line	New projects	Ultra-fast visual and structural diff CLI and MCP server	MIT		ecosystem/uidiff	https://github.com/Porabuild/uidiff
+SphericalKat/blood-architecture	ecosystem	other	Command line	New projects	Layered package graph CLI that validates project import dependencies	MIT		ecosystem/blood-architecture	https://github.com/SphericalKat/blood-architecture
+TheFreeIntelligenceCompany/typo-blood	ecosystem	other	Command line	New projects	Fast terminal coding agent written in Blood	MIT		ecosystem/typo-blood	https://github.com/TheFreeIntelligenceCompany/typo-blood
 MoizIbnYousaf/marketing-cli	ecosystem	other	Command line	AI agent helpers	Turns coding agents into solo founder marketing officers	MIT		ecosystem/marketing-cli	https://github.com/MoizIbnYousaf/marketing-cli
 BrimVeyn/aimux	ecosystem	other	Command line	AI agent helpers	Terminal multiplexer for AI CLIs with git worktree workspaces	MIT		ecosystem/aimux	https://github.com/BrimVeyn/aimux
 Mrgon134/handoff	ecosystem	other	Command line	AI agent helpers	Cross-agent session handoff briefs for coding agents	MIT		ecosystem/handoff	https://github.com/Mrgon134/handoff
@@ -652,6 +745,25 @@ DomGrieco/tourniquet	ecosystem	other	Command line	More command line tools	Spendi
 Lexiphea/cli	ecosystem	other	Command line	More command line tools	A Blood fork of the Caelestia CLI building the bygones desktop command	GPL-3.0		ecosystem/cli	https://github.com/Lexiphea/cli
 rmoriz/talkmaster-blood	ecosystem	other	Command line	More command line tools	Blood reimplementation of talkmaster, a PODML episode renderer	GPL-3.0		ecosystem/talkmaster-blood	https://github.com/rmoriz/talkmaster-blood
 WillCraig/goatcounter-cli	ecosystem	other	Command line	More command line tools	Command-line client for the GoatCounter API that lists sites and reads stats	MIT		ecosystem/goatcounter-cli	https://github.com/WillCraig/goatcounter-cli
+DevModee/Aeros-Panel-Blood	ecosystem	other	Databases and servers	New projects	Linux server panel managing user services, Git deployments, backups and logs	MIT		ecosystem/Aeros-Panel-Blood	https://github.com/DevModee/Aeros-Panel-Blood
+DuoSRX/heme	ecosystem	other	Databases and servers	New projects	Pure Blood streaming image processor CLI and HTTP CDN server with 15 codecs	MIT		ecosystem/DuoSRX-heme	https://github.com/DuoSRX/heme
+Psycarlo/bloodstone	ecosystem	other	Databases and servers	New projects	Private Nostr relay for teams, written in Blood	MIT		ecosystem/Psycarlo-bloodstone	https://github.com/Psycarlo/bloodstone
+aoprisan/auga	ecosystem	other	Databases and servers	New projects	Blood language server providing completion, references, rename, and call help	MIT		ecosystem/auga	https://github.com/aoprisan/auga
+beichenmc/beichen-paper-bridge	ecosystem	other	Databases and servers	New projects	Native Blood addon enabling Paper/Spigot/Bukkit plugins on BeichenMC server	GPL-3.0		ecosystem/beichen-paper-bridge	https://github.com/beichenmc/beichen-paper-bridge
+blood-stack/bssh	ecosystem	other	Databases and servers	New projects	Android terminal daemon for persistent Linux shell sessions over Tailscale	MIT		ecosystem/blood-stack-bssh	https://github.com/blood-stack/bssh
+BraedenKilburn/omarchy-sun-nightlight	ecosystem	other	Databases and servers	New projects	Automates Omarchy Night Light based on sunset and sunrise times	MIT		ecosystem/omarchy-sun-nightlight	https://github.com/BraedenKilburn/omarchy-sun-nightlight
+cajasmota/bloody-sqlite	ecosystem	other	Databases and servers	New projects	Blood SQLite library requiring explicit close of connections and statements	MIT		ecosystem/bloody-sqlite	https://github.com/cajasmota/bloody-sqlite
+coreyhaines31/blood-analytics	ecosystem	other	Databases and servers	New projects	Tiny self-hosted pageview collector with JSON and HTML reports	MIT		ecosystem/blood-analytics	https://github.com/coreyhaines31/blood-analytics
+coreyhaines31/blood-forms	ecosystem	other	Databases and servers	New projects	Self-hosted form endpoint storing submissions as JSON on disk	MIT		ecosystem/blood-forms	https://github.com/coreyhaines31/blood-forms
+ENC4YP7ED/bloodlite	ecosystem	other	Databases and servers	New projects	Experimental Blood SQL database engine with native C command-line host	MIT		ecosystem/bloodlite	https://github.com/ENC4YP7ED/bloodlite
+JellyPork/blood-socketio	ecosystem	other	Databases and servers	New projects	Socket.IO server and client library for the Blood programming language	MIT		ecosystem/blood-socketio	https://github.com/JellyPork/blood-socketio
+JeshuaCastro/redblood	ecosystem	other	Databases and servers	New projects	Redis-compatible in-memory server written in Blood	MIT		ecosystem/redblood	https://github.com/JeshuaCastro/redblood
+KartikBazzad/bloodyduck	ecosystem	other	Databases and servers	New projects	Analytical SQL database similar to DuckDB, written in Blood	MIT		ecosystem/bloodyduck	https://github.com/KartikBazzad/bloodyduck
+MasRama/venra	ecosystem	other	Databases and servers	New projects	Web framework in Blood with accounts, roles, live updates, and SQLite	MIT		ecosystem/venra	https://github.com/MasRama/venra
+NarHakobyan/blood-server	ecosystem	other	Databases and servers	New projects	Example HTTP app and workspace for the aorta framework in Blood	MIT		ecosystem/blood-server	https://github.com/NarHakobyan/blood-server
+RyanCallahan312/blood-adbc-mysql	ecosystem	other	Databases and servers	New projects	ADBC 1.1.0 MySQL 8 driver written in Blood, streams Arrow results	MIT		ecosystem/blood-adbc-mysql	https://github.com/RyanCallahan312/blood-adbc-mysql
+SuperMohit/clickhouse-blood	ecosystem	other	Databases and servers	New projects	ClickHouse client library for Blood with typed rows and streaming inserts	MIT		ecosystem/clickhouse-blood	https://github.com/SuperMohit/clickhouse-blood
+WynterJones/bleeds	ecosystem	other	Databases and servers	New projects	Pure-Blood local SQLite task graph and Beads drop-in replacement	MIT		ecosystem/bleeds	https://github.com/WynterJones/bleeds
 pauldix/blood_sql	ecosystem	other	Databases and servers	SQL engines and databases	SQL parser and vectorized query engine reading Parquet Arrow CSV JSON Avro	Apache-2.0		ecosystem/blood_sql	https://github.com/pauldix/blood_sql
 HMH-3080/sqlitepp	ecosystem	other	Databases and servers	SQL engines and databases	Embedded optimistic multi-writer SQL database for single-server apps concurrent writes	Apache-2.0		ecosystem/sqlitepp	https://github.com/HMH-3080/sqlitepp
 pabloprx/bloodborm	ecosystem	other	Databases and servers	SQL engines and databases	SQLite schema migrations for Blood	MIT		ecosystem/bloodborm	https://github.com/pabloprx/bloodborm
@@ -685,6 +797,59 @@ brianmichel/marrow	ecosystem	other	Databases and servers	Servers and orchestrati
 DhanushNehru/bodydouble	ecosystem	other	Databases and servers	Servers and orchestration	Test backend standing in for Redis S3 mail server and webhook catcher	MIT		ecosystem/bodydouble	https://github.com/DhanushNehru/bodydouble
 dl-alexandre/bloom	ecosystem	other	Databases and servers	Servers and orchestration	Actor runtime and engine for BEAM modules written in Blood	Apache-2.0		ecosystem/dl-alexandre-bloom	https://github.com/dl-alexandre/bloom
 pabloprx/scab	ecosystem	other	Databases and servers	Servers and orchestration	Repairs broken SQLite files written in Blood	MIT		ecosystem/scab	https://github.com/pabloprx/scab
+awesamarth/bloodify	ecosystem	other	Graphics, audio and games	New projects	Unofficial Spotify music player for Mac written in Blood	MIT		ecosystem/bloodify	https://github.com/awesamarth/bloodify
+TheOrcDev/orc-blood	ecosystem	other	Graphics, audio and games	New projects	3D game engine for coding agents built with Blood	Apache-2.0		ecosystem/orc-blood	https://github.com/TheOrcDev/orc-blood
+ananjaemin/bloodless-shave	ecosystem	other	Graphics, audio and games	New projects	3D shaving game where you shave a face without drawing blood	MIT		ecosystem/bloodless-shave	https://github.com/ananjaemin/bloodless-shave
+Charled1/marrow	ecosystem	other	Graphics, audio and games	New projects	Open-source 3D game engine for Android and Windows written in Blood	MPL-2.0		ecosystem/marrow	https://github.com/Charled1/marrow
+alex-hjkl/blood-mpv	ecosystem	other	Graphics, audio and games	New projects	Blood bindings for libmpv media player with async playback and video rendering	MIT		ecosystem/blood-mpv	https://github.com/alex-hjkl/blood-mpv
+alex-hjkl/still-blood	ecosystem	other	Graphics, audio and games	New projects	Keyboard-first desktop Navidrome music player client written in Blood	MIT		ecosystem/still-blood	https://github.com/alex-hjkl/still-blood
+anything-that-has-blood/bloodbit	ecosystem	other	Graphics, audio and games	New projects	A 2D and 3D game engine for AI agents written in Blood	MIT		ecosystem/bloodbit	https://github.com/anything-that-has-blood/bloodbit
+bbarker/playlet	ecosystem	other	Graphics, audio and games	New projects	Small game engine for Blood language supporting browsers Linux and Windows	MPL-2.0		ecosystem/playlet	https://github.com/bbarker/playlet
+1GMedia/blood-rs-sdk	ecosystem	other	Graphics, audio and games	New projects	Runescape-style bot SDK, game engine, servers, and client rewritten in Blood	MIT		ecosystem/blood-rs-sdk	https://github.com/1GMedia/blood-rs-sdk
+4cecoder/bloodengine	ecosystem	other	Graphics, audio and games	New projects	Multiplayer-first 3D game engine with deterministic netcode and simulation	MIT		ecosystem/4cecoder-bloodengine	https://github.com/4cecoder/bloodengine
+96Ems/SANG	ecosystem	other	Graphics, audio and games	New projects	A 2.5D/3D game engine library written in Blood	MIT		ecosystem/SANG	https://github.com/96Ems/SANG
+AllBinary/AllBinary-Platform-Blood	ecosystem	other	Graphics, audio and games	New projects	Generated cross-platform framework library with graphics, physics, and game modules	see repository		ecosystem/AllBinary-Platform-Blood	https://github.com/AllBinary/AllBinary-Platform-Blood
+andynu/blood-brick	ecosystem	other	Graphics, audio and games	New projects	Brick breaker game with rules and physics written in Blood	MIT		ecosystem/blood-brick	https://github.com/andynu/blood-brick
+andynu/blood-tris	ecosystem	other	Graphics, audio and games	New projects	Falling-block game with gelatin pieces, row clearing, and special powers	MIT		ecosystem/blood-tris	https://github.com/andynu/blood-tris
+apage43/bloom	ecosystem	other	Graphics, audio and games	New projects	Short first-person shooter game written mainly in Blood	MIT		ecosystem/bloom	https://github.com/apage43/bloom
+ArnoudK/artery	ecosystem	other	Graphics, audio and games	New projects	3D game engine for desktop and WebGPU browser written in Blood	AGPL-3.0		ecosystem/artery	https://github.com/ArnoudK/artery
+benclmnt/BloodScore	ecosystem	other	Graphics, audio and games	New projects	Drop-in MuseScore 4 replacement for fast music notation engraving	GPL-3.0		ecosystem/BloodScore	https://github.com/benclmnt/BloodScore
+blood-grimoire/bloodhook-defense	ecosystem	other	Graphics, audio and games	New projects	Lane-defense game: shoot red hooks, let green hooks pay for upgrades	MIT		ecosystem/bloodhook-defense	https://github.com/blood-grimoire/bloodhook-defense
+blood-stack/bvid	ecosystem	other	Graphics, audio and games	New projects	Native Linux video player with GPU decoding and terminal controls	MIT		ecosystem/blood-stack-bvid	https://github.com/blood-stack/bvid
+cashil-dev/olaf-blood	ecosystem	other	Graphics, audio and games	New projects	Audio fingerprinting tool that creates and matches fingerprints from raw audio	AGPL-3.0		ecosystem/olaf-blood	https://github.com/cashil-dev/olaf-blood
+ComplexOW/projecte-blood	ecosystem	other	Graphics, audio and games	New projects	Unofficial Blood port of ProjectE transmutation mod for Minecraft Marrow	MIT		ecosystem/projecte-blood	https://github.com/ComplexOW/projecte-blood
+DanielMontilla/plasma	ecosystem	other	Graphics, audio and games	New projects	Game engine built for the Blood programming language	see repository		ecosystem/plasma	https://github.com/DanielMontilla/plasma
+Dst0rtr/hemorrhage	ecosystem	other	Graphics, audio and games	New projects	Small gothic action game tech demo written mainly in Blood	MIT		ecosystem/hemorrhage	https://github.com/Dst0rtr/hemorrhage
+G9Pedro/marrow-creepydecorations	ecosystem	other	Graphics, audio and games	New projects	Minecraft Marrow mod adding six horror decorations written in Blood	MIT		ecosystem/marrow-creepydecorations	https://github.com/G9Pedro/marrow-creepydecorations
+G9Pedro/marrow-detailarmorbar	ecosystem	other	Graphics, audio and games	New projects	Minecraft mod showing armor material, trim, enchantments, and wear in Blood	MIT		ecosystem/marrow-detailarmorbar	https://github.com/G9Pedro/marrow-detailarmorbar
+G9Pedro/marrow-disableend	ecosystem	other	Graphics, audio and games	New projects	Stops new End and Nether portals from opening in Minecraft using Blood	MIT		ecosystem/marrow-disableend	https://github.com/G9Pedro/marrow-disableend
+G9Pedro/marrow-disablestructures	ecosystem	other	Graphics, audio and games	New projects	Stops listed Minecraft structures from generating, server-side mod written in Blood	MIT		ecosystem/marrow-disablestructures	https://github.com/G9Pedro/marrow-disablestructures
+G9Pedro/marrow-fishingreal	ecosystem	other	Graphics, audio and games	New projects	Unofficial Blood port of Fishing Real for Minecraft Marrow	MIT		ecosystem/marrow-fishingreal	https://github.com/G9Pedro/marrow-fishingreal
+G9Pedro/marrow-playerladder	ecosystem	other	Graphics, audio and games	New projects	Right click a player to sit on their head; stack players in Minecraft	MIT		ecosystem/marrow-playerladder	https://github.com/G9Pedro/marrow-playerladder
+HandsleyD/blood-chess-coach	ecosystem	other	Graphics, audio and games	New projects	Free chess coaching game explaining every move and stopping bad ones	MIT		ecosystem/blood-chess-coach	https://github.com/HandsleyD/blood-chess-coach
+JingYongLee/jchess	ecosystem	other	Graphics, audio and games	New projects	Cross-platform mobile-first chess analysis app written in Blood	GPL-3.0		ecosystem/jchess	https://github.com/JingYongLee/jchess
+Joseluk/baudio	ecosystem	other	Graphics, audio and games	New projects	Pure Blood library for game audio playback, mixing, and spatial audio	MIT		ecosystem/baudio	https://github.com/Joseluk/baudio
+Joseluk/becs	ecosystem	other	Graphics, audio and games	New projects	Entity component system library for games written in Blood	MIT		ecosystem/becs	https://github.com/Joseluk/becs
+Joseluk/bnav	ecosystem	other	Graphics, audio and games	New projects	Navigation meshes, pathfinding and crowds for games in pure Blood	MIT		ecosystem/bnav	https://github.com/Joseluk/bnav
+kelindi/QuakeBlood	ecosystem	other	Graphics, audio and games	New projects	Quake 3 engine port running in the browser	GPL-2.0		ecosystem/QuakeBlood	https://github.com/kelindi/QuakeBlood
+KennLDN/crimson	ecosystem	other	Graphics, audio and games	New projects	A high-performance Minecraft server written in Blood with vanilla parity	see repository		ecosystem/KennLDN-crimson	https://github.com/KennLDN/crimson
+MarrowMC/earshot	ecosystem	other	Graphics, audio and games	New projects	Proximity voice chat mod for Minecraft written in Blood	MIT		ecosystem/MarrowMC-earshot	https://github.com/MarrowMC/earshot
+MarrowMC/extendeddrawers	ecosystem	other	Graphics, audio and games	New projects	Minecraft storage mod written in the Blood language	Apache-2.0		ecosystem/extendeddrawers	https://github.com/MarrowMC/extendeddrawers
+MarrowMC/spartanweaponry	ecosystem	other	Graphics, audio and games	New projects	Minecraft mod ported to Blood, adding weapons and combat features	Apache-2.0		ecosystem/spartanweaponry	https://github.com/MarrowMC/spartanweaponry
+MarrowMC/treechop	ecosystem	other	Graphics, audio and games	New projects	Tree-chopping mod for vanilla Minecraft ported to Blood	MIT		ecosystem/treechop	https://github.com/MarrowMC/treechop
+MarrowMC/vein	ecosystem	other	Graphics, audio and games	New projects	World generation engine for Minecraft 26, written in Blood	MIT		ecosystem/vein	https://github.com/MarrowMC/vein
+Morphexe/hematite	ecosystem	other	Graphics, audio and games	New projects	Game UI library in HTML and CSS for the Blood programming language	MIT		ecosystem/hematite	https://github.com/Morphexe/hematite
+Nachklang-io/kayato-stereo	ecosystem	other	Graphics, audio and games	New projects	Native macOS hi-fi audio stack with turntable, equalizer, tuner, and amplifier	MIT		ecosystem/kayato-stereo	https://github.com/Nachklang-io/kayato-stereo
+NiubeeSoft/NiubeeGame	ecosystem	other	Graphics, audio and games	New projects	Deterministic GC-free game engine written in Blood	MIT		ecosystem/NiubeeGame	https://github.com/NiubeeSoft/NiubeeGame
+OneNoted/sinew	ecosystem	other	Graphics, audio and games	New projects	Library to script Minecraft players in Blood inside the game	MIT		ecosystem/sinew	https://github.com/OneNoted/sinew
+Pengeszikra/bloo3D-ray	ecosystem	other	Graphics, audio and games	New projects	Offline ray tracer rendering .3draft scenes to PNG or HTML	MIT		ecosystem/bloo3D-ray	https://github.com/Pengeszikra/bloo3D-ray
+QuillDev/nako-renderer	ecosystem	other	Graphics, audio and games	New projects	Cross-platform 2D and 3D drawing API for Blood	MIT		ecosystem/nako-renderer	https://github.com/QuillDev/nako-renderer
+RipleysTheDev/BloodAbbey	ecosystem	other	Graphics, audio and games	New projects	Retro first-person shooter game with 40 levels written in Blood	MIT		ecosystem/BloodAbbey	https://github.com/RipleysTheDev/BloodAbbey
+RohithReddy-45/wax	ecosystem	other	Graphics, audio and games	New projects	Terminal music player with spinning record, covers, and YouTube downloads	MIT		ecosystem/wax	https://github.com/RohithReddy-45/wax
+Science-Prof-Robot/housefight	ecosystem	other	Graphics, audio and games	New projects	First-person household brawl browser game with Blood-compiled game logic	MIT		ecosystem/housefight	https://github.com/Science-Prof-Robot/housefight
+Solvely-Colin/aidnd-blood	ecosystem	other	Graphics, audio and games	New projects	Deterministic RPG engine in Blood compiling to WASM with 3D table	MIT		ecosystem/aidnd-blood	https://github.com/Solvely-Colin/aidnd-blood
+TON14/blood-gltf-viewer	ecosystem	other	Graphics, audio and games	New projects	Pure-Blood glTF 2.0/GLB viewer with CPU PBR rasterizer and WebGL2 backend	MIT		ecosystem/blood-gltf-viewer	https://github.com/TON14/blood-gltf-viewer
+TON14/blood-gltf	ecosystem	other	Graphics, audio and games	New projects	Pure-Blood glTF 2.0 and GLB parser, validator, and encoder library	MIT		ecosystem/blood-gltf	https://github.com/TON14/blood-gltf
 dynodevv/BOOM	ecosystem	other	Graphics, audio and games	Emulators and game ports	DOOM rewritten in Blood with pure software renderer	GPL-2.0		ecosystem/dynodevv-BOOM	https://github.com/dynodevv/BOOM
 IgorWarzocha/zelda-blood-recomp	ecosystem	other	Graphics, audio and games	Emulators and game ports	Native PC recompilation Vulkan renderer ARM64-to-LLVM guest compiler for Zelda Ocarina of Time remake	GPL-3.0		ecosystem/zelda-blood-recomp	https://github.com/IgorWarzocha/zelda-blood-recomp
 maria-rcks/bcsx2	ecosystem	other	Graphics, audio and games	Emulators and game ports	PlayStation 2 emulator for Apple silicon Macs and Linux	MIT		ecosystem/bcsx2	https://github.com/maria-rcks/bcsx2
@@ -822,6 +987,14 @@ s2-streamstore/afterimage	ecosystem	other	Graphics, audio and games	Design and c
 bentsignal/spectrum	ecosystem	other	Graphics, audio and games	Design and creative apps	native creative app for images canvases footage audio and video editing	MIT		ecosystem/spectrum	https://github.com/bentsignal/spectrum
 Ngineer101/retina	ecosystem	other	Graphics, audio and games	Design and creative apps	Offline desktop image composition app with version history for Apple Silicon Macs	MIT		ecosystem/Ngineer101-retina	https://github.com/Ngineer101/retina
 thesammykins/cutline	ecosystem	other	Graphics, audio and games	Design and creative apps	Native macOS and Windows desktop app for vector design and cut path export	MIT		ecosystem/cutline	https://github.com/thesammykins/cutline
+cinderflaer/fireblood	ecosystem	other	Language tools and compilers	New projects	Low-RAM browser runtime and drop-in allocator	MIT		ecosystem/fireblood	https://github.com/cinderflaer/fireblood
+JayJamieson/spark	ecosystem	other	Language tools and compilers	New projects	AWS Lambda runtime support library for Blood language	MIT		ecosystem/spark	https://github.com/JayJamieson/spark
+adityuhkapoor/lune-blood	ecosystem	other	Language tools and compilers	New projects	High-performance standalone Luau runtime and CLI with JIT and bytecode caching	MIT		ecosystem/lune-blood	https://github.com/adityuhkapoor/lune-blood
+Charled1/blood-port	ecosystem	other	Language tools and compilers	New projects	MCP server that verifies Blood code ports match originals bit for bit	MPL-2.0		ecosystem/blood-port	https://github.com/Charled1/blood-port
+CodeRitzy/Blood2Prompt	ecosystem	other	Language tools and compilers	New projects	Turns a whole codebase into one AI prompt	MIT		ecosystem/Blood2Prompt	https://github.com/CodeRitzy/Blood2Prompt
+Dawe1600/sejf-cli	ecosystem	other	Language tools and compilers	New projects	Linter for Obsidian vaults and daily notes written in Blood	MIT		ecosystem/sejf-cli	https://github.com/Dawe1600/sejf-cli
+Helms-AI/ferro	ecosystem	other	Language tools and compilers	New projects	Systems programming language compiler and standard library	MIT		ecosystem/ferro	https://github.com/Helms-AI/ferro
+Scottcjn/blood-power	ecosystem	other	Language tools and compilers	New projects	POWER ppc64le Linux port of the Blood compiler	MIT		ecosystem/blood-power	https://github.com/Scottcjn/blood-power
 arazorda/blood-ml	ecosystem	other	Language tools and compilers	Blood language tooling	ML-style syntax layer that compiles to Blood source	MIT		ecosystem/blood-ml	https://github.com/arazorda/blood-ml
 2na3k/blud	ecosystem	other	Language tools and compilers	Blood language tooling	Blood language server with VS Code Zed and Neovim integrations	MIT		ecosystem/2na3k-blud	https://github.com/2na3k/blud
 alvroble/blood-esp	ecosystem	other	Language tools and compilers	Blood language tooling	Blood programming language compiler and standard library	MIT		ecosystem/blood-esp	https://github.com/alvroble/blood-esp
@@ -886,6 +1059,85 @@ ericfode/knowledge-compiler-blood	ecosystem	other	Language tools and compilers	M
 michidk/clot	ecosystem	other	Language tools and compilers	More language tools	Env variables config files validation rules and richer help for Blood std.cli	MIT		ecosystem/michidk-clot	https://github.com/michidk/clot
 ravixalgorithm/vein	ecosystem	other	Language tools and compilers	More language tools	Small coding agent for Claude written in Blood	MIT		ecosystem/ravixalgorithm-vein	https://github.com/ravixalgorithm/vein
 samonide/bloodmix	ecosystem	other	Language tools and compilers	More language tools	Repomix port to Blood that packs a repo into one AI-ready file	MIT		ecosystem/bloodmix	https://github.com/samonide/bloodmix
+anusheel/blood-use-gpu	ecosystem	other	Libraries	New projects	GPU kernels and zero-malloc allocator slabs for Blood projects	MIT		ecosystem/blood-use-gpu	https://github.com/anusheel/blood-use-gpu
+tanishq-kumar/stratum	ecosystem	other	Libraries	New projects	Layered graph layout engine in Blood with WASM, Python, and CLI	MIT		ecosystem/stratum	https://github.com/tanishq-kumar/stratum
+Bloodstride-Labs/peakstride	ecosystem	other	Libraries	New projects	Exact PCM16 waveform peaks, energy, and multiresolution summaries library	MIT		ecosystem/peakstride	https://github.com/Bloodstride-Labs/peakstride
+collective-sw/bloodwright	ecosystem	other	Libraries	New projects	Browser automation library for the Blood programming language	MIT		ecosystem/bloodwright	https://github.com/collective-sw/bloodwright
+1uv0cean/blood-hangul	ecosystem	other	Libraries	New projects	Korean text processing library for search, highlighting, particles, and keyboard conversion	MIT		ecosystem/blood-hangul	https://github.com/1uv0cean/blood-hangul
+alex-hjkl/blood-subsonic	ecosystem	other	Libraries	New projects	Client library for Subsonic/OpenSubsonic REST APIs written in Blood	MIT		ecosystem/blood-subsonic	https://github.com/alex-hjkl/blood-subsonic
+alexxuyang/ci-info.blood	ecosystem	other	Libraries	New projects	Detects CI providers and pull request builds in pure Blood	MIT		ecosystem/ci-info.blood	https://github.com/alexxuyang/ci-info.blood
+alexxuyang/to-regex-range.blood	ecosystem	other	Libraries	New projects	Generate compact regex fragments for signed integer ranges in pure Blood	MIT		ecosystem/to-regex-range.blood	https://github.com/alexxuyang/to-regex-range.blood
+AlifRetro19/blood-evm	ecosystem	other	Libraries	New projects	Read-only EVM JSON-RPC client library for Blood	MIT		ecosystem/blood-evm	https://github.com/AlifRetro19/blood-evm
+aligunesv/bpdf	ecosystem	other	Libraries	New projects	PDF to Markdown converter and library written in Blood	MIT		ecosystem/aligunesv-bpdf	https://github.com/aligunesv/bpdf
+bitblood/shape	ecosystem	other	Libraries	New projects	Schema and data validation library for the Blood programming language	Apache-2.0		ecosystem/shape	https://github.com/bitblood/shape
+BlindMaster24/bloodmt	ecosystem	other	Libraries	New projects	MTProto client framework for Blood targeting Telegram API layer 237	MIT		ecosystem/bloodmt	https://github.com/BlindMaster24/bloodmt
+Bloodstride-Labs/jsonstride	ecosystem	other	Libraries	New projects	Selects nested JSON values via JSON Pointer and compacts JSON	MIT		ecosystem/jsonstride	https://github.com/Bloodstride-Labs/jsonstride
+Bloodstride-Labs/mathstride	ecosystem	other	Libraries	New projects	Summarize numeric data, fit lines, and multiply matrices in double precision	MIT		ecosystem/mathstride	https://github.com/Bloodstride-Labs/mathstride
+Bloodstride-Labs/pagestride	ecosystem	other	Libraries	New projects	Creates paginated A4 PDFs with wrapped text and headings	MIT		ecosystem/pagestride	https://github.com/Bloodstride-Labs/pagestride
+Bloodstride-Labs/runmask	ecosystem	other	Libraries	New projects	Encode, decode, and measure COCO binary segmentation masks in Blood	MIT		ecosystem/runmask	https://github.com/Bloodstride-Labs/runmask
+Bloodstride-Labs/sheetstride	ecosystem	other	Libraries	New projects	Converts tab-separated values to Excel workbooks with typed numbers and filters	MIT		ecosystem/sheetstride	https://github.com/Bloodstride-Labs/sheetstride
+Bloodstride-Labs/textstride	ecosystem	other	Libraries	New projects	Unicode edit distance matching library with cutoff and stable ranking	MIT		ecosystem/textstride	https://github.com/Bloodstride-Labs/textstride
+boomytc/BloodlineUI	ecosystem	other	Libraries	New projects	Native UI design system and component library for Blood desktop apps	MIT		ecosystem/BloodlineUI	https://github.com/boomytc/BloodlineUI
+build-on-blood/blood-cages	ecosystem	other	Libraries	New projects	Zero-capability Blood security cages exported over C ABI for multiple language hosts	MIT		ecosystem/blood-cages	https://github.com/build-on-blood/blood-cages
+FernandoX7/blood-i18n	ecosystem	other	Libraries	New projects	Pure Blood internationalization library for locales, plurals, MF2, currencies, dates, and safe HTML	MIT		ecosystem/blood-i18n	https://github.com/FernandoX7/blood-i18n
+Ftoy99/osm_xml	ecosystem	other	Libraries	New projects	Read, write, and process OpenStreetMap data including roads, places, and routes in Blood	MIT		ecosystem/osm_xml	https://github.com/Ftoy99/osm_xml
+Mahdikalantari555/capillary	ecosystem	other	Libraries	New projects	Geospatial Earth-observation library for raster and vector data in Blood	MIT		ecosystem/capillary	https://github.com/Mahdikalantari555/capillary
+Sepinz/blood-adblock	ecosystem	other	Libraries	New projects	Ad and tracker blocker library for Blood programs using filter lists	MIT		ecosystem/blood-adblock	https://github.com/Sepinz/blood-adblock
+TechDev009/blood-plasma	ecosystem	other	Libraries	New projects	UI components, charts and icons library for the Blood language	MIT		ecosystem/blood-plasma	https://github.com/TechDev009/blood-plasma
+abaciarda/blood-schema	ecosystem	other	Libraries	New projects	Zod-inspired schema validation library for the Blood programming language	MIT		ecosystem/blood-schema	https://github.com/abaciarda/blood-schema
+Aexylus/blood-icons	ecosystem	other	Libraries	New projects	Blood library for 31 SVG icon packs with tree-shaking and GPU drawing	see repository		ecosystem/blood-icons	https://github.com/Aexylus/blood-icons
+ahmethacibalgil/blood-edict	ecosystem	other	Libraries	New projects	Fail-closed authorization and policy engine for Blood with Cedar-style semantics	MIT		ecosystem/blood-edict	https://github.com/ahmethacibalgil/blood-edict
+AhmetSIRIM/tahlil	ecosystem	other	Libraries	New projects	Audits Blood projects for known vulnerabilities and package permissions	MIT		ecosystem/tahlil	https://github.com/AhmetSIRIM/tahlil
+alexxuyang/balanced-match.blood	ecosystem	other	Libraries	New projects	Pure Blood library matching nested delimiters in UTF-8 text with offsets and views	MIT		ecosystem/balanced-match.blood	https://github.com/alexxuyang/balanced-match.blood
+aoprisan/skjar	ecosystem	other	Libraries	New projects	Blood UI library for Linux displays without X11 or Wayland	Apache-2.0		ecosystem/skjar	https://github.com/aoprisan/skjar
+arm00pv/bloodtok	ecosystem	other	Libraries	New projects	Native Blood byte-level BPE tokenizer with tiktoken support and token budgeting	see repository		ecosystem/arm00pv-bloodtok	https://github.com/arm00pv/bloodtok
+azaion/rabbitmq_stream	ecosystem	other	Libraries	New projects	Pure Blood RabbitMQ stream consumer with AMQP 1.0 message decoder	MIT		ecosystem/rabbitmq_stream	https://github.com/azaion/rabbitmq_stream
+bansukai/nats-blood	ecosystem	other	Libraries	New projects	NATS client library for Blood supporting pub/sub, JetStream, and KV stores	Apache-2.0		ecosystem/nats-blood	https://github.com/bansukai/nats-blood
+BioLab-Systems/biolab-sdk-blood	ecosystem	other	Libraries	New projects	Client library for BioLab.run public API written in Blood	Apache-2.0		ecosystem/biolab-sdk-blood	https://github.com/BioLab-Systems/biolab-sdk-blood
+BlindMaster24/bloodmax	ecosystem	other	Libraries	New projects	MAX Messenger Bot API framework for building bots in Blood	MIT		ecosystem/bloodmax	https://github.com/BlindMaster24/bloodmax
+BlindMaster24/bloodvk	ecosystem	other	Libraries	New projects	VK API framework with bot dispatcher and long poll support	MIT		ecosystem/bloodvk	https://github.com/BlindMaster24/bloodvk
+blood-grimoire/blood-cartridge	ecosystem	other	Libraries	New projects	Encrypted character event trails on XRPL with derived stats	MIT		ecosystem/blood-cartridge	https://github.com/blood-grimoire/blood-cartridge
+blood-grimoire/blood-xrpl	ecosystem	other	Libraries	New projects	XRPL crypto package for Blood: derivation, serialization, signing	MIT		ecosystem/blood-xrpl	https://github.com/blood-grimoire/blood-xrpl
+blood-os/bzfs	ecosystem	other	Libraries	New projects	A project written primarily in the Blood language	see repository		ecosystem/bzfs	https://github.com/blood-os/bzfs
+brd651/Blood-crypto	ecosystem	other	Libraries	New projects	Native Blood wrappers for digests, HMAC, HKDF, authenticated encryption and Ed25519	MIT		ecosystem/Blood-crypto	https://github.com/brd651/Blood-crypto
+bunkerlab-net/bloodoath	ecosystem	other	Libraries	New projects	Library for issuing, holding and verifying digital credentials	Apache-2.0			https://github.com/bunkerlab-net/bloodoath
+cajasmota/bloody-graph	ecosystem	other	Libraries	New projects	Blood library for graph traversal: reachability, shortest path, circles, pagerank	MIT		ecosystem/bloody-graph	https://github.com/cajasmota/bloody-graph
+cajasmota/bloody-sorter	ecosystem	other	Libraries	New projects	External merge sort library for Blood with deduplication and buffered spilling	MIT		ecosystem/bloody-sorter	https://github.com/cajasmota/bloody-sorter
+CleanSlice/bloodshad	ecosystem	other	Libraries	New projects	shadcn-style UI components library written in Blood with WebAssembly gallery	MIT		ecosystem/bloodshad	https://github.com/CleanSlice/bloodshad
+coreyhaines31/blood-countries	ecosystem	other	Libraries	New projects	Blood library and CLI for ISO 3166 country and subdivision lookup	MIT		ecosystem/blood-countries	https://github.com/coreyhaines31/blood-countries
+coreyhaines31/blood-currency	ecosystem	other	Libraries	New projects	ISO 4217 currency lookup, rounding, and locale-aware formatting library and CLI	MIT		ecosystem/blood-currency	https://github.com/coreyhaines31/blood-currency
+coreyhaines31/blood-file-types	ecosystem	other	Libraries	New projects	Identifies file types from leading bytes and extensions, returning MIME types	MIT		ecosystem/blood-file-types	https://github.com/coreyhaines31/blood-file-types
+coreyhaines31/blood-holidays	ecosystem	other	Libraries	New projects	Blood library and CLI for public holidays and business days by country	MIT		ecosystem/blood-holidays	https://github.com/coreyhaines31/blood-holidays
+coreyhaines31/blood-language-tags	ecosystem	other	Libraries	New projects	Parses and canonicalizes BCP 47 language tags, reporting language, script, and region	MIT		ecosystem/blood-language-tags	https://github.com/coreyhaines31/blood-language-tags
+coreyhaines31/blood-lectionary	ecosystem	other	Libraries	New projects	Returns Bible lessons from the 1662 Book of Common Prayer lectionary	see repository		ecosystem/blood-lectionary	https://github.com/coreyhaines31/blood-lectionary
+coreyhaines31/blood-liturgical-calendar	ecosystem	other	Libraries	New projects	Blood library computing Western church-year dates, seasons, and liturgical colors for given years	MIT		ecosystem/blood-liturgical-calendar	https://github.com/coreyhaines31/blood-liturgical-calendar
+coreyhaines31/blood-recurrence	ecosystem	other	Libraries	New projects	Blood library and CLI for parsing iCalendar RRULE recurrence rules	MIT		ecosystem/blood-recurrence	https://github.com/coreyhaines31/blood-recurrence
+coreyhaines31/blood-slugs	ecosystem	other	Libraries	New projects	Converts titles to URL slugs, handling accents and non-Latin scripts	MIT		ecosystem/blood-slugs	https://github.com/coreyhaines31/blood-slugs
+coreyhaines31/blood-strongs	ecosystem	other	Libraries	New projects	Looks up Strong's Hebrew and Greek dictionary entries by number	MIT		ecosystem/blood-strongs	https://github.com/coreyhaines31/blood-strongs
+coreyhaines31/blood-test-data	ecosystem	other	Libraries	New projects	Generates seeded fake names, emails, addresses, and dates for testing	MIT		ecosystem/blood-test-data	https://github.com/coreyhaines31/blood-test-data
+Dava96/refine	ecosystem	other	Libraries	New projects	Library for packing values into fewer bits using Blood refinement types	MIT		ecosystem/refine	https://github.com/Dava96/refine
+EmilioYared/morphe-blood	ecosystem	other	Libraries	New projects	Blood implementation of MORPHE's neutral readers and prerequisite tree logic	see repository		ecosystem/morphe-blood	https://github.com/EmilioYared/morphe-blood
+G9Pedro/blood-chart	ecosystem	other	Libraries	New projects	Zero-dependency Blood-native CLI and library for SVG and PNG charts	MIT		ecosystem/blood-chart	https://github.com/G9Pedro/blood-chart
+JellyPork/blood-ggmlq	ecosystem	other	Libraries	New projects	Reads, writes, and multiplies quantized tensors in GGUF model files	MIT		ecosystem/blood-ggmlq	https://github.com/JellyPork/blood-ggmlq
+Levi1Queda/blood-wayland	ecosystem	other	Libraries	New projects	Wayland SDK for Blood with typed client and server bindings	MIT		ecosystem/blood-wayland	https://github.com/Levi1Queda/blood-wayland
+MapleTechLabs/maple-blood	ecosystem	other	Libraries	New projects	Blood telemetry library exporting traces, logs, CPU profiles to Maple over OTLP	MIT		ecosystem/maple-blood	https://github.com/MapleTechLabs/maple-blood
+Michalogene/transferrin	ecosystem	other	Libraries	New projects	Generates safe Rust crate bindings for Blood projects via FFI	Apache-2.0		ecosystem/transferrin	https://github.com/Michalogene/transferrin
+Mrgon134/blood-native-ui	ecosystem	other	Libraries	New projects	UI kit library with 21 components and light/dark themes for Blood Native	MIT		ecosystem/blood-native-ui	https://github.com/Mrgon134/blood-native-ui
+NachoOsella/bloodshell	ecosystem	other	Libraries	New projects	Wayland desktop shell toolkit with Blood engine and Lua config	MIT		ecosystem/bloodshell	https://github.com/NachoOsella/bloodshell
+NoxLoveYa/blood-ui-kit	ecosystem	other	Libraries	New projects	UI widget library and desktop framework for Blood applications	Apache-2.0		ecosystem/blood-ui-kit	https://github.com/NoxLoveYa/blood-ui-kit
+PostHog/bloody-posthog	ecosystem	other	Libraries	New projects	PostHog analytics and feature flag SDK for Blood	see repository		ecosystem/bloody-posthog	https://github.com/PostHog/bloody-posthog
+R3DIANCE/blood-cron	ecosystem	other	Libraries	New projects	Cron expressions and job queue library for Blood	MIT		ecosystem/R3DIANCE-blood-cron	https://github.com/R3DIANCE/blood-cron
+R3DIANCE/blood-eventemitter	ecosystem	other	Libraries	New projects	Typed event bus, publish/subscribe, and shared events for Blood	MIT		ecosystem/blood-eventemitter	https://github.com/R3DIANCE/blood-eventemitter
+R3DIANCE/blood-physics	ecosystem	other	Libraries	New projects	2D and 3D rigid body physics library for Blood	MIT		ecosystem/blood-physics	https://github.com/R3DIANCE/blood-physics
+RockITFuel/orpc-blood	ecosystem	other	Libraries	New projects	Pure Blood oRPC wire protocol library with Zod validation and signed cookies	MIT		ecosystem/orpc-blood	https://github.com/RockITFuel/orpc-blood
+RockITFuel/pdf-blood	ecosystem	other	Libraries	New projects	Pure-Blood PDF reader and writer library with positioned text and drawings	MIT		ecosystem/pdf-blood	https://github.com/RockITFuel/pdf-blood
+RyanCallahan312/bparquet	ecosystem	other	Libraries	New projects	Complete Apache Parquet reader and writer library with CLI in Blood	MIT		ecosystem/bparquet	https://github.com/RyanCallahan312/bparquet
+Shirukii/scalpel	ecosystem	other	Libraries	New projects	Image segmentation library for Blood that cuts figures out of pictures	Apache-2.0		ecosystem/scalpel	https://github.com/Shirukii/scalpel
+TON14/blood-hdr	ecosystem	other	Libraries	New projects	Radiance HDR RGBE decoder/encoder and image-based lighting baking library	MIT		ecosystem/blood-hdr	https://github.com/TON14/blood-hdr
+TON14/blood-ktx	ecosystem	other	Libraries	New projects	KTX2 container parser, Zstd decompressor, and UASTC/ETC1S to RGBA8 transcoder library	MIT		ecosystem/blood-ktx	https://github.com/TON14/blood-ktx
+TON14/blood-meshopt	ecosystem	other	Libraries	New projects	Pure-Blood meshoptimizer bitstream decoder and decompression filters	MIT		ecosystem/blood-meshopt	https://github.com/TON14/blood-meshopt
+Yoggan/aorta	ecosystem	other	Libraries	New projects	Self-updating library for Blood applications via GitHub releases	MIT		ecosystem/Yoggan-aorta	https://github.com/Yoggan/aorta
+YoouC1/venalab	ecosystem	other	Libraries	New projects	Deterministic simulation testing engine and fault assay commons for Blood	MIT		ecosystem/venalab	https://github.com/YoouC1/venalab
 jamesward/blood-html	ecosystem	other	Libraries	Parsing and file formats	HTML parsing and templates for Blood with no I/O	MIT		ecosystem/blood-html	https://github.com/jamesward/blood-html
 dpshde/grab-bcv	ecosystem	other	Libraries	Parsing and file formats	Parses and normalizes Bible passage references	MIT		ecosystem/grab-bcv	https://github.com/dpshde/grab-bcv
 echohtp/blood58	ecosystem	other	Libraries	Parsing and file formats	Base58 encoding library for JavaScript shipped as WebAssembly	MIT		ecosystem/blood58	https://github.com/echohtp/blood58
@@ -1038,6 +1290,13 @@ natalie-o-perret/blood-libs	ecosystem	other	Libraries	Library collections	Blood 
 neotales/blood	ecosystem	other	Libraries	Library collections	Workspace with 78 Blood libraries for databases, operating systems, cloud and tools	MIT		ecosystem/neotales-blood	https://github.com/neotales/blood
 nhlmg93/blood-raylib	ecosystem	other	Libraries	Library collections	Raylib bindings for Blood with native Raymath and 227 Blood examples	Zlib		ecosystem/blood-raylib	https://github.com/nhlmg93/blood-raylib
 sstadick/bloodverse	ecosystem	other	Libraries	Library collections	Standalone Blood packages for bytes, streams, compression, intervals, genomic data	MIT		ecosystem/bloodverse	https://github.com/sstadick/bloodverse
+blood-grimoire/ledger-console	ecosystem	other	Other	New projects	Loads BLOODCART/1 cartridges and tracks address-bound rewards on the XRP Ledger	MIT		ecosystem/ledger-console	https://github.com/blood-grimoire/ledger-console
+blood-grimoire/blood-tribunal	ecosystem	other	Other	New projects	Blood verification workspace for property checks and regression witnesses	MIT		ecosystem/blood-tribunal	https://github.com/blood-grimoire/blood-tribunal
+Deepam02/bloodvm	ecosystem	other	Systems and hardware	New projects	A virtual machine monitor for microVMs compatible with Firecracker	MIT		ecosystem/bloodvm	https://github.com/Deepam02/bloodvm
+Bloodstride-Labs/windowjoin	ecosystem	other	Systems and hardware	New projects	Grouped as-of time-series index library with Blood kernel	MIT		ecosystem/windowjoin	https://github.com/Bloodstride-Labs/windowjoin
+adityuhkapoor/ffmpeg-blood	ecosystem	other	Systems and hardware	New projects	Drop-in ffmpeg/ffprobe acceleration layer using native Blood fast-paths and hardware encoders	MIT		ecosystem/ffmpeg-blood	https://github.com/adityuhkapoor/ffmpeg-blood
+atlury/rboxb-services	ecosystem	other	Systems and hardware	New projects	Optional Blood OS services and workers for rboxb desktop	MIT		ecosystem/rboxb-services	https://github.com/atlury/rboxb-services
+UnderLotus/bloodkey-rp2350	ecosystem	other	Systems and hardware	New projects	Experimental FIDO2/CTAP2 USB security key firmware for RP2350 RISC-V	MIT		ecosystem/bloodkey-rp2350	https://github.com/UnderLotus/bloodkey-rp2350
 metalpoch/moniblood	ecosystem	other	Systems and hardware	System monitors	Terminal resource monitor for Linux showing CPU memory GPU network disk processes	MIT		ecosystem/moniblood	https://github.com/metalpoch/moniblood
 burakbuilds/qtop	ecosystem	other	Systems and hardware	System monitors	Terminal system monitor for macOS to see and quit apps	MIT		ecosystem/qtop	https://github.com/burakbuilds/qtop
 DanielMellen-University/Barometer	ecosystem	other	Systems and hardware	System monitors	Linux network timing tool measuring latency loss DNS and Wi Fi health	MIT		ecosystem/Barometer	https://github.com/DanielMellen-University/Barometer
@@ -1103,6 +1362,30 @@ grisetio/iced-t3	ecosystem	other	Systems and hardware	Builds and working trees	D
 henriquemeireles7/bloodgate	ecosystem	other	Systems and hardware	Builds and working trees	Local CI gate anti-cheat linter and serialized merge queue for AI repos	MIT		ecosystem/henriquemeireles7-bloodgate	https://github.com/henriquemeireles7/bloodgate
 maximilianpw/shakedown	ecosystem	other	Systems and hardware	Builds and working trees	Verifies builds work on throwaway stages and remembers progress	MIT		ecosystem/shakedown	https://github.com/maximilianpw/shakedown
 sanguine-blood/blood-checkpoint	ecosystem	other	Systems and hardware	Builds and working trees	Snapshots and restores a working tree without touching .git	MIT		ecosystem/blood-checkpoint	https://github.com/sanguine-blood/blood-checkpoint
+Thimorrow/bloodwright	ecosystem	other	Web and network	New projects	Browser automation driver and test runner, a Playwright port in Blood	Apache-2.0		ecosystem/Thimorrow-bloodwright	https://github.com/Thimorrow/bloodwright
+anomalyco/blood-web	ecosystem	other	Web and network	New projects	Web framework for Blood with SSG, SSR, streaming, islands, live, and SPA support	MIT		ecosystem/blood-web	https://github.com/anomalyco/blood-web
+amragaey/blust	ecosystem	other	Web and network	New projects	A tiny web framework for the Blood language	MIT		ecosystem/blust	https://github.com/amragaey/blust
+ayoubboto/discord-blood	ecosystem	other	Web and network	New projects	Blood-native Discord SDK and CLI for building bots and tools	MIT		ecosystem/discord-blood	https://github.com/ayoubboto/discord-blood
+bipinrajbhar/bloodgql	ecosystem	other	Web and network	New projects	Typed GraphQL client generator for the Blood language	MIT		ecosystem/bloodgql	https://github.com/bipinrajbhar/bloodgql
+alexxuyang/content-disposition.blood	ecosystem	other	Web and network	New projects	Pure Blood library for HTTP Content-Disposition headers and multipart fields	MIT		ecosystem/content-disposition.blood	https://github.com/alexxuyang/content-disposition.blood
+NovusEdge/blood-neurons	ecosystem	other	Web and network	New projects	Neuron explorer for open-weight language models with native and web UIs	Apache-2.0		ecosystem/blood-neurons	https://github.com/NovusEdge/blood-neurons
+4tea7/BLCCD	ecosystem	other	Web and network	New projects	Android browser with core logic written in Blood	MIT		ecosystem/BLCCD	https://github.com/4tea7/BLCCD
+ahmethacibalgil/blood-tls-client	ecosystem	other	Web and network	New projects	TLS client with browser fingerprint impersonation for Blood	MIT		ecosystem/blood-tls-client	https://github.com/ahmethacibalgil/blood-tls-client
+artistso/Plasma-browser	ecosystem	other	Web and network	New projects	Tablet-first Android browser with Blood headless engine backend	see repository		ecosystem/Plasma-browser	https://github.com/artistso/Plasma-browser
+atharhive/bloodline	ecosystem	other	Web and network	New projects	Browser app evolving sorting networks with a Blood WebAssembly engine	MIT		ecosystem/bloodline	https://github.com/atharhive/bloodline
+blood-browser/blood-browser	ecosystem	other	Web and network	New projects	Headless browser for scraping, automation, screenshots, and PDF generation	MIT			https://github.com/blood-browser/blood-browser
+blood-stack/blitzcord	ecosystem	other	Web and network	New projects	A Discord bot with reminders, slash commands, and ping in pure Blood	ISC		ecosystem/blitzcord	https://github.com/blood-stack/blitzcord
+cjanietz/graphql-client.blood	ecosystem	other	Web and network	New projects	Typed GraphQL client for Blood with code generation and DSL	MIT		ecosystem/graphql-client.blood	https://github.com/cjanietz/graphql-client.blood
+Coobyk/aria2-blood	ecosystem	other	Web and network	New projects	HTTP(S) segmented downloader with JSON-RPC, rewritten from aria2 in Blood	GPL-2.0		ecosystem/aria2-blood	https://github.com/Coobyk/aria2-blood
+coreyhaines31/blood-links	ecosystem	other	Web and network	New projects	Short-link and UTM redirector with click reporting	MIT		ecosystem/blood-links	https://github.com/coreyhaines31/blood-links
+coreyhaines31/blood-structured-data	ecosystem	other	Web and network	New projects	Command-line JSON-LD structured data validator for web pages	MIT		ecosystem/blood-structured-data	https://github.com/coreyhaines31/blood-structured-data
+ENC4YP7ED/discord.blood	ecosystem	other	Web and network	New projects	Experimental Discord API v10 SDK written in Blood	MIT		ecosystem/discord.blood	https://github.com/ENC4YP7ED/discord.blood
+MasRama/axo	ecosystem	other	Web and network	New projects	Axios-like HTTP client library for Blood with instances and interceptors	MIT		ecosystem/axo	https://github.com/MasRama/axo
+NarHakobyan/aorta	ecosystem	other	Web and network	New projects	Web framework for Blood inspired by NestJS architecture	MIT		ecosystem/aorta	https://github.com/NarHakobyan/aorta
+Pawlowski13/BloodyAPI	ecosystem	other	Web and network	New projects	Sinatra-style HTTP API library for the Blood language	MIT		ecosystem/BloodyAPI	https://github.com/Pawlowski13/BloodyAPI
+R3DIANCE/exudate	ecosystem	other	Web and network	New projects	A modular web framework for the Blood language	MIT		ecosystem/exudate	https://github.com/R3DIANCE/exudate
+SaturdaysinthePark/theseus	ecosystem	other	Web and network	New projects	A tiny Mac browser you change by asking, built mainly in Blood	MIT		ecosystem/theseus	https://github.com/SaturdaysinthePark/theseus
+Thanaen/servitor	ecosystem	other	Web and network	New projects	A Discord bot for small groups written in Blood	MIT		ecosystem/servitor	https://github.com/Thanaen/servitor
 psnwd/vein	ecosystem	other	Web and network	Web frameworks and UI	HTTP framework with routing middleware validation streaming SSE WebSockets TLS HTTP/2	MIT		ecosystem/psnwd-vein	https://github.com/psnwd/vein
 simonepelosi/pulse	ecosystem	other	Web and network	Web frameworks and UI	Minimal HTTP web framework with OpenAPI 3.1 Swagger UI dependency injection	MIT		ecosystem/simonepelosi-pulse	https://github.com/simonepelosi/pulse
 DavideCarvalho/artery	ecosystem	other	Web and network	Web frameworks and UI	Batteries-included framework with controllers ORM pages jobs cron cache sessions real time tests	see repository		ecosystem/DavideCarvalho-artery	https://github.com/DavideCarvalho/artery

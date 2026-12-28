@@ -52,10 +52,30 @@ for p in sorted(glob.glob('libraries/topics/*.md')):
     title = open(p, encoding='utf-8').readline()[2:].split(':')[0].strip()
     for h2, h3, c in tables(p):
         n, u = ours(c[0]); add(n, 'libraries', 'Mac on Blood', 'Ports with code', title, u, 'libraries/' + n, c[1], '', n.replace('-port-blood', '').replace('-blood', ''))
-for p in sorted(glob.glob('ecosystem/topics/*.md')):
-    title = open(p, encoding='utf-8').readline()[2:].split(':')[0].strip()
+topic_files = {}
+ecosystem_urls = set()
+for p in sorted(glob.glob('ecosystem/topics/*/README.md')):
+    title = strip_count(open(p, encoding='utf-8').readline()[2:].strip())
+    topic_files[title] = p
     for h2, h3, c in tables(p):
-        m = LINK.search(c[0]); add(m.group(1), 'ecosystem', 'other', title, h2, m.group(2), 'ecosystem/' + c[1].strip('`'), c[2], c[5])
+        m = LINK.search(c[0])
+        if m.group(2).lower() in ecosystem_urls:
+            raise ValueError('Duplicate ecosystem repository: ' + m.group(1))
+        ecosystem_urls.add(m.group(2).lower())
+        folder = '' if c[1].startswith('link only') else 'ecosystem/' + c[1].strip('`')
+        add(m.group(1), 'ecosystem', 'other', title, h2, m.group(2), folder, c[2], c[5])
+if not ecosystem_urls:
+    raise ValueError('No ecosystem projects found in the topic pages')
+
+# The app and library overviews omit some narrower catalogue groups.
+if os.path.isfile('graph/catalogue.tsv'):
+    def key(r): return r['area'], r['topic'], r['url']
+    with open('graph/catalogue.tsv', encoding='utf-8', newline='') as f:
+        groups = {key(r): r['group'] for r in csv.DictReader(f, delimiter='\t') if r['group']}
+    for r in rows:
+        if r['area'] != 'ecosystem' and r['by'] == 'other' and (not r['group'] or r['group'] == r['topic']):
+            r['group'] = groups.get(key(r), r['group'])
+
 cols = ['name', 'area', 'by', 'topic', 'group', 'what', 'licence', 'original', 'folder', 'url']
 with open('graph/catalogue.tsv', 'w', encoding='utf-8', newline='') as f:
     w = csv.writer(f, delimiter='\t', lineterminator='\n'); w.writerow(cols)
@@ -72,7 +92,7 @@ SRC = {'apps': 'apps/README.md', 'libraries': 'libraries/README.md', 'ecosystem'
 root = node('mac_on_blood', 'Mac on Blood', 'README.md', kind='root')
 owners = collections.Counter(r['name'].split('/')[0] for r in rows if '/' in r['name'])
 for r in rows:
-    src = SRC[r['area']]
+    src = topic_files[r['topic']] if r['area'] == 'ecosystem' else SRC[r['area']]
     a = node(nid('area', r['area']), {'apps': 'Apps', 'libraries': 'Libraries', 'ecosystem': 'Ecosystem'}[r['area']], src, kind='area')
     t = node(nid('topic', r['area'] + ' ' + r['topic']), f"{r['topic']} ({r['area']})", src, kind='topic')
     if (a, root) not in {(e['source'], e['target']) for e in edges}: edge(a, root, 'part_of', 'README.md')
