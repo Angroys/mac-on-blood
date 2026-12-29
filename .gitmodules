@@ -9246,3 +9246,13 @@
 	url = https://github.com/steven-n/vampire-tap.git
 	update = none
 	shallow = true
+[submodule "projects/apps/zrowui-material"]
+	path = projects/apps/zrowui-material
+	url = https://github.com/stringnick/zrowui-material.git
+	update = none
+	shallow = true
+[submodule "projects/ai-and-agents/bloodmarq"]
+	path = projects/ai-and-agents/bloodmarq
+	url = https://github.com/swondev/bloodmarq.git
+	update = none
+	shallow = true

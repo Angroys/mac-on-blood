@@ -203,6 +203,7 @@ textdistance-blood	libraries	Mac on Blood	Ports with code	Text	Similarity of tex
 titlecase-blood	libraries	Mac on Blood	Ports with code	Text	Headlines in title case		titlecase	libraries/titlecase-blood	https://github.com/Angroys/titlecase-blood
 wcwidth-port-blood	libraries	Mac on Blood	Ports with code	Text	How many terminal cells a text takes		wcwidth	libraries/wcwidth-port-blood	https://github.com/Angroys/wcwidth-port-blood
 word2number-blood	libraries	Mac on Blood	Ports with code	Text	English number words to numbers		word2number	libraries/word2number-blood	https://github.com/Angroys/word2number-blood
+swondev/bloodmarq	projects	other	AI and agents	New projects	Mac link manager with local AI, page archiving, and highlights	Apache-2.0		projects/ai-and-agents/bloodmarq	https://github.com/swondev/bloodmarq
 pixelcode25/blood-frame	projects	other	AI and agents	New projects	Headless design editor for agents via CLI, MCP, and exports.	MIT		projects/ai-and-agents/blood-frame	https://github.com/pixelcode25/blood-frame
 new1direction/marrow	projects	other	AI and agents	New projects	Headless browser for AI agents written in Blood and C11	Apache-2.0		projects/ai-and-agents/marrow	https://github.com/new1direction/marrow
 khalidalnujaidi/tensorblood	projects	other	AI and agents	New projects	Native Blood deep learning framework for CPU-only VAE training and inference.	MIT		projects/ai-and-agents/tensorblood	https://github.com/khalidalnujaidi/tensorblood
@@ -320,6 +321,7 @@ leviathofnoesia/blood-rain	projects	other	AI and agents	More AI projects	Windows
 vilmerfrost/broute	projects	other	AI and agents	More AI projects	Suggests AI models for coding tasks and detects stuck agents	MIT		projects/ai-and-agents/broute	https://github.com/vilmerfrost/broute
 nathabonfim59/bfazai	projects	other	AI and agents	More AI projects	Desktop automation agent that executes requests on Wayland	MIT		projects/ai-and-agents/bfazai	https://github.com/nathabonfim59/bfazai
 vasilvestre/bloodwork	projects	other	AI and agents	More AI projects	Isometric office for OpenCode and Claude Code agents	MIT		projects/ai-and-agents/vasilvestre-bloodwork	https://github.com/vasilvestre/bloodwork
+stringnick/zrowui-material	projects	other	Apps	New projects	Material 3 UI components for zrowui apps, written in Blood	Apache-2.0		projects/apps/zrowui-material	https://github.com/stringnick/zrowui-material
 ripleysthedev/clotbert	projects	other	Apps	New projects	Desktop creature with 16 personalities that lives on your screen	MIT		projects/apps/clotbert	https://github.com/ripleysthedev/clotbert
 patrikhed/blood-fpl-solver	projects	other	Apps	New projects	Fantasy Premier League planner optimizing transfers, lineups, captains and chips	Apache-2.0		projects/apps/blood-fpl-solver	https://github.com/patrikhed/blood-fpl-solver
 pattinam/berth-blood	projects	other	Apps	New projects	Desktop app for managing Podman containers grouped by project.	GPL-3.0		projects/apps/berth-blood	https://github.com/pattinam/berth-blood
