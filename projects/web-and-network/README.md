@@ -1,4 +1,4 @@
-# Web and network (162)
+# Web and network (163)
 
 [All topics](../README.md) · [Benchmarks](../benchmarks.md) · [Download a project](../README.md#download-a-project)
 
@@ -6,12 +6,13 @@ HTTP servers, proxies, Matrix clients, DNS tools, and protocol parsers.
 
 Folders below are relative to `projects/web-and-network/`. Third-party projects are untested. Stars reflect the discovery date.
 
-[New projects (51)](#new-projects-51) · [Built here (2)](#built-here-2) · [Mac apps — work, chat and data (1)](#mac-apps--work-chat-and-data-1) · [Mac apps — screen and media (1)](#mac-apps--screen-and-media-1) · [Browsers and web (5)](#browsers-and-web-5) · [Command line — files, data and pictures (1)](#command-line--files-data-and-pictures-1) · [Web frameworks and UI (19)](#web-frameworks-and-ui-19) · [Static sites and publishing (7)](#static-sites-and-publishing-7) · [Servers, gateways and MCP servers (17)](#servers-gateways-and-mcp-servers-17) · [HTTP, API clients and SDKs (14)](#http-api-clients-and-sdks-14) · [Protocols and networking (14)](#protocols-and-networking-14) · [Search, feeds and downloads (4)](#search-feeds-and-downloads-4) · [Chat and messaging (7)](#chat-and-messaging-7) · [Browsers, engines and automation (6)](#browsers-engines-and-automation-6) · [Streaming, sharing and remote access (8)](#streaming-sharing-and-remote-access-8) · [Sign-in and security (5)](#sign-in-and-security-5)
+[New projects (52)](#new-projects-52) · [Built here (2)](#built-here-2) · [Mac apps — work, chat and data (1)](#mac-apps--work-chat-and-data-1) · [Mac apps — screen and media (1)](#mac-apps--screen-and-media-1) · [Browsers and web (5)](#browsers-and-web-5) · [Command line — files, data and pictures (1)](#command-line--files-data-and-pictures-1) · [Web frameworks and UI (19)](#web-frameworks-and-ui-19) · [Static sites and publishing (7)](#static-sites-and-publishing-7) · [Servers, gateways and MCP servers (17)](#servers-gateways-and-mcp-servers-17) · [HTTP, API clients and SDKs (14)](#http-api-clients-and-sdks-14) · [Protocols and networking (14)](#protocols-and-networking-14) · [Search, feeds and downloads (4)](#search-feeds-and-downloads-4) · [Chat and messaging (7)](#chat-and-messaging-7) · [Browsers, engines and automation (6)](#browsers-engines-and-automation-6) · [Streaming, sharing and remote access (8)](#streaming-sharing-and-remote-access-8) · [Sign-in and security (5)](#sign-in-and-security-5)
 
-## New projects (51)
+## New projects (52)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
+| [xxcreepz/blood-syshttp](https://github.com/xxcreepz/blood-syshttp) | `blood-syshttp` | HTTPS for Blood via system libcurl or WinHTTP, no C sources | library | 0 | MIT |
 | [tannermidd/pi-pocket-showcase](https://github.com/tannermidd/pi-pocket-showcase) | `pi-pocket-showcase` | Interactive web showcase of Pi Pocket written in Blood. | app | 0 | MIT |
 | [steven-n/vampire-tap](https://github.com/steven-n/vampire-tap) | `vampire-tap` | Network traffic recorder and analyzer, a Wireshark rewrite in Blood | app | 1 | GPL-3.0 |
 | [rubenconf/bloodscan](https://github.com/rubenconf/bloodscan) | `bloodscan` | Fast TCP port scanner that finds open ports, services, and scan diffs | cli | 0 | MIT |

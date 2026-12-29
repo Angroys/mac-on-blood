@@ -1,4 +1,4 @@
-# AI and agents (119)
+# AI and agents (120)
 
 [All topics](../README.md) · [Benchmarks](../benchmarks.md) · [Download a project](../README.md#download-a-project)
 
@@ -6,12 +6,13 @@ MCP servers, coding-agent helpers, tokenizers, and local LLM tooling.
 
 Folders below are relative to `projects/ai-and-agents/`. Third-party projects are untested. Stars reflect the discovery date.
 
-[New projects (33)](#new-projects-33) · [Built here (7)](#built-here-7) · [Mac apps — work, chat and data (1)](#mac-apps--work-chat-and-data-1) · [AI and coding agents (16)](#ai-and-coding-agents-16) · [Coding agents and harnesses (9)](#coding-agents-and-harnesses-9) · [Agent frameworks and SDKs (6)](#agent-frameworks-and-sdks-6) · [MCP servers and agent tools (7)](#mcp-servers-and-agent-tools-7) · [Model inference and training (18)](#model-inference-and-training-18) · [Memory, context and search (10)](#memory-context-and-search-10) · [Usage and cost (3)](#usage-and-cost-3) · [Model APIs and clients (4)](#model-apis-and-clients-4) · [More AI projects (5)](#more-ai-projects-5)
+[New projects (34)](#new-projects-34) · [Built here (7)](#built-here-7) · [Mac apps — work, chat and data (1)](#mac-apps--work-chat-and-data-1) · [AI and coding agents (16)](#ai-and-coding-agents-16) · [Coding agents and harnesses (9)](#coding-agents-and-harnesses-9) · [Agent frameworks and SDKs (6)](#agent-frameworks-and-sdks-6) · [MCP servers and agent tools (7)](#mcp-servers-and-agent-tools-7) · [Model inference and training (18)](#model-inference-and-training-18) · [Memory, context and search (10)](#memory-context-and-search-10) · [Usage and cost (3)](#usage-and-cost-3) · [Model APIs and clients (4)](#model-apis-and-clients-4) · [More AI projects (5)](#more-ai-projects-5)
 
-## New projects (33)
+## New projects (34)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
+| [wyrmkeep/omp-orch-blood](https://github.com/wyrmkeep/omp-orch-blood) | `omp-orch-blood` | CLI orchestrator for headless omp sub-agents with weighted routing and schema enforcement | cli | 0 | MIT |
 | [tec10101/basalt-ada-blood-server](https://github.com/tec10101/basalt-ada-blood-server) | `basalt-ada-blood-server` | Native Python-free Blood HTTP/SSE inference server for Basalt-Ada LLMs | server | 0 | MIT |
 | [swondev/bloodmarq](https://github.com/swondev/bloodmarq) | `bloodmarq` | Mac link manager with local AI, page archiving, and highlights | app | 1 | Apache-2.0 |
 | [pixelcode25/blood-frame](https://github.com/pixelcode25/blood-frame) | `blood-frame` | Headless design editor for agents via CLI, MCP, and exports. | app | 0 | MIT |

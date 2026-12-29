@@ -9321,3 +9321,28 @@
 	url = https://github.com/werner1201/sample.git
 	update = none
 	shallow = true
+[submodule "projects/libraries/bacnet.blood"]
+	path = projects/libraries/bacnet.blood
+	url = https://github.com/wobi848/bacnet.blood.git
+	update = none
+	shallow = true
+[submodule "projects/ai-and-agents/omp-orch-blood"]
+	path = projects/ai-and-agents/omp-orch-blood
+	url = https://github.com/wyrmkeep/omp-orch-blood.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/blood-doctext"]
+	path = projects/libraries/blood-doctext
+	url = https://github.com/xxcreepz/blood-doctext.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/xxcreepz-blood-exif"]
+	path = projects/libraries/xxcreepz-blood-exif
+	url = https://github.com/xxcreepz/blood-exif.git
+	update = none
+	shallow = true
+[submodule "projects/web-and-network/blood-syshttp"]
+	path = projects/web-and-network/blood-syshttp
+	url = https://github.com/xxcreepz/blood-syshttp.git
+	update = none
+	shallow = true
