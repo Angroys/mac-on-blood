@@ -9181,3 +9181,23 @@
 	url = https://github.com/pattinam/wtmp-blood.git
 	update = none
 	shallow = true
+[submodule "projects/language-tools-and-compilers/bloodletting"]
+	path = projects/language-tools-and-compilers/bloodletting
+	url = https://github.com/paulofranco/bloodletting.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/hemodoc"]
+	path = projects/libraries/hemodoc
+	url = https://github.com/paulofranco/hemodoc.git
+	update = none
+	shallow = true
+[submodule "projects/graphics-audio-and-games/wyoming-space-station"]
+	path = projects/graphics-audio-and-games/wyoming-space-station
+	url = https://github.com/pengeszikra/wyoming-space-station.git
+	update = none
+	shallow = true
+[submodule "projects/graphics-audio-and-games/b3d"]
+	path = projects/graphics-audio-and-games/b3d
+	url = https://github.com/perquiro/b3d.git
+	update = none
+	shallow = true
