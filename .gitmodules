@@ -8681,3 +8681,13 @@
 	url = https://github.com/atpaawej/blood-ai-sdk.git
 	update = none
 	shallow = true
+[submodule "projects/apps/storyblood"]
+	path = projects/apps/storyblood
+	url = https://github.com/auramnesia/storyblood.git
+	update = none
+	shallow = true
+[submodule "projects/ai-and-agents/blood-sport"]
+	path = projects/ai-and-agents/blood-sport
+	url = https://github.com/az9713/blood-sport.git
+	update = none
+	shallow = true

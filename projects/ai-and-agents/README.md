@@ -1,4 +1,4 @@
-# AI and agents (111)
+# AI and agents (112)
 
 [All topics](../README.md) · [Benchmarks](../benchmarks.md) · [Download a project](../README.md#download-a-project)
 
@@ -6,12 +6,13 @@ MCP servers, coding-agent helpers, tokenizers, and local LLM tooling.
 
 Folders below are relative to `projects/ai-and-agents/`. Third-party projects are untested. Stars reflect the discovery date.
 
-[New projects (25)](#new-projects-25) · [Built here (7)](#built-here-7) · [Mac apps — work, chat and data (1)](#mac-apps--work-chat-and-data-1) · [AI and coding agents (16)](#ai-and-coding-agents-16) · [Coding agents and harnesses (9)](#coding-agents-and-harnesses-9) · [Agent frameworks and SDKs (6)](#agent-frameworks-and-sdks-6) · [MCP servers and agent tools (7)](#mcp-servers-and-agent-tools-7) · [Model inference and training (18)](#model-inference-and-training-18) · [Memory, context and search (10)](#memory-context-and-search-10) · [Usage and cost (3)](#usage-and-cost-3) · [Model APIs and clients (4)](#model-apis-and-clients-4) · [More AI projects (5)](#more-ai-projects-5)
+[New projects (26)](#new-projects-26) · [Built here (7)](#built-here-7) · [Mac apps — work, chat and data (1)](#mac-apps--work-chat-and-data-1) · [AI and coding agents (16)](#ai-and-coding-agents-16) · [Coding agents and harnesses (9)](#coding-agents-and-harnesses-9) · [Agent frameworks and SDKs (6)](#agent-frameworks-and-sdks-6) · [MCP servers and agent tools (7)](#mcp-servers-and-agent-tools-7) · [Model inference and training (18)](#model-inference-and-training-18) · [Memory, context and search (10)](#memory-context-and-search-10) · [Usage and cost (3)](#usage-and-cost-3) · [Model APIs and clients (4)](#model-apis-and-clients-4) · [More AI projects (5)](#more-ai-projects-5)
 
-## New projects (25)
+## New projects (26)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
+| [az9713/blood-sport](https://github.com/az9713/blood-sport) | `blood-sport` | 11v11 browser football game with Blood match simulation, win forecast, and AI coach. | app | 0 | MIT |
 | [atharva-kanherkar/key-blood-test](https://github.com/atharva-kanherkar/key-blood-test) | `key-blood-test` | Scans local AI chats for leaked API keys and reports them. | cli | 0 | MIT |
 | [atpaawej/blood-ai-sdk](https://github.com/atpaawej/blood-ai-sdk) | `blood-ai-sdk` | Unified multi-provider AI SDK for the Blood programming language | library | 0 | MIT |
 | [andreasnahrgang/wiener-harness](https://github.com/andreasnahrgang/wiener-harness) | `wiener-harness` | Viennese waiter persona MCP server and Blood package for AI coding agents | app | 1 | MIT |

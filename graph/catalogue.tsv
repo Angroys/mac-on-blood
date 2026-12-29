@@ -203,6 +203,7 @@ textdistance-blood	libraries	Mac on Blood	Ports with code	Text	Similarity of tex
 titlecase-blood	libraries	Mac on Blood	Ports with code	Text	Headlines in title case		titlecase	libraries/titlecase-blood	https://github.com/Angroys/titlecase-blood
 wcwidth-port-blood	libraries	Mac on Blood	Ports with code	Text	How many terminal cells a text takes		wcwidth	libraries/wcwidth-port-blood	https://github.com/Angroys/wcwidth-port-blood
 word2number-blood	libraries	Mac on Blood	Ports with code	Text	English number words to numbers		word2number	libraries/word2number-blood	https://github.com/Angroys/word2number-blood
+az9713/blood-sport	projects	other	AI and agents	New projects	11v11 browser football game with Blood match simulation, win forecast, and AI coach.	MIT		projects/ai-and-agents/blood-sport	https://github.com/az9713/blood-sport
 atharva-kanherkar/key-blood-test	projects	other	AI and agents	New projects	Scans local AI chats for leaked API keys and reports them.	MIT		projects/ai-and-agents/key-blood-test	https://github.com/atharva-kanherkar/key-blood-test
 atpaawej/blood-ai-sdk	projects	other	AI and agents	New projects	Unified multi-provider AI SDK for the Blood programming language	MIT		projects/ai-and-agents/blood-ai-sdk	https://github.com/atpaawej/blood-ai-sdk
 andreasnahrgang/wiener-harness	projects	other	AI and agents	New projects	Viennese waiter persona MCP server and Blood package for AI coding agents	MIT		projects/ai-and-agents/wiener-harness	https://github.com/andreasnahrgang/wiener-harness
@@ -314,6 +315,7 @@ leviathofnoesia/blood-rain	projects	other	AI and agents	More AI projects	Windows
 vilmerfrost/broute	projects	other	AI and agents	More AI projects	Suggests AI models for coding tasks and detects stuck agents	MIT		projects/ai-and-agents/broute	https://github.com/vilmerfrost/broute
 nathabonfim59/bfazai	projects	other	AI and agents	More AI projects	Desktop automation agent that executes requests on Wayland	MIT		projects/ai-and-agents/bfazai	https://github.com/nathabonfim59/bfazai
 vasilvestre/bloodwork	projects	other	AI and agents	More AI projects	Isometric office for OpenCode and Claude Code agents	MIT		projects/ai-and-agents/vasilvestre-bloodwork	https://github.com/vasilvestre/bloodwork
+auramnesia/storyblood	projects	other	Apps	New projects	osu! storyboard editor for mania with timeline, effects, and export	MIT		projects/apps/storyblood	https://github.com/auramnesia/storyblood
 arch-fan/bloodcam	projects	other	Apps	New projects	Removes webcam backgrounds and microphone noise on Linux using virtual devices	GPL-3.0		projects/apps/bloodcam	https://github.com/arch-fan/bloodcam
 anmolsrivastavadev-pixel/pulse	projects	other	Apps	New projects	Open-source encrypted group chat with signed messages and native clients	MIT		projects/apps/pulse	https://github.com/anmolsrivastavadev-pixel/pulse
 alistairreay/omactivity-blood	projects	other	Apps	New projects	Touch-first task manager for Omarchy written in Blood	MIT		projects/apps/omactivity-blood	https://github.com/alistairreay/omactivity-blood
