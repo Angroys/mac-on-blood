@@ -8466,3 +8466,28 @@
 	url = https://github.com/danielgtmn/bloodbank.git
 	update = none
 	shallow = true
+[submodule "projects/web-and-network/discordblood"]
+	path = projects/web-and-network/discordblood
+	url = https://github.com/0x00-sys/discordblood.git
+	update = none
+	shallow = true
+[submodule "projects/command-line/0xmmhh-bloodfetch"]
+	path = projects/command-line/0xmmhh-bloodfetch
+	url = https://github.com/0xmmhh/bloodfetch.git
+	update = none
+	shallow = true
+[submodule "projects/web-and-network/onevein"]
+	path = projects/web-and-network/onevein
+	url = https://github.com/21prnv/onevein.git
+	update = none
+	shallow = true
+[submodule "projects/graphics-audio-and-games/framewake"]
+	path = projects/graphics-audio-and-games/framewake
+	url = https://github.com/danjdewhurst/framewake.git
+	update = none
+	shallow = true
+[submodule "projects/web-and-network/redweft"]
+	path = projects/web-and-network/redweft
+	url = https://github.com/danjdewhurst/redweft.git
+	update = none
+	shallow = true

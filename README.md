@@ -21,19 +21,19 @@ have to learn anything new. Every tool is measured next to its original, and an 
 
 | Topic | What you find there | Today |
 | --- | --- | --- |
-| [Projects](projects/README.md) | Apps, tools and community projects in 10 topics | 1,294 projects, including 293 new |
+| [Projects](projects/README.md) | Apps, tools and community projects in 10 topics | 1,299 projects, including 298 new |
 | [Libraries](libraries/README.md) | Python and Blood libraries | 11 ready to install, 129 ports to build yourself, 24 prototypes, 40 by other people |
 | [App benchmarks](projects/benchmarks.md) | Test results, features and known limits | 25 tools built here |
 
 [Why](#why-mac-on-blood-exists) · [How it works](#how-a-tool-gets-rebuilt) · [Quick start](#quick-start) · [Contribute](#contribute) · [Questions](#questions) · [Results](#results)
 
-## Browse Blood projects (1,294 projects)
+## Browse Blood projects (1,299 projects)
 
 [All topics](projects/README.md) · [Search the catalogue](graph/catalogue.tsv) · [Explore the graph](graph/README.md)
 
-The watcher list includes 293 projects. Each topic lists its new entries first.
+The watcher list includes 298 projects. Each topic lists its new entries first.
 
-[Command line (184)](projects/command-line/README.md) · [Apps (174)](projects/apps/README.md) · [Web and network (137)](projects/web-and-network/README.md) · [Databases and servers (63)](projects/databases-and-servers/README.md) · [AI and agents (106)](projects/ai-and-agents/README.md) · [Graphics, audio and games (213)](projects/graphics-audio-and-games/README.md) · [Language tools and compilers (100)](projects/language-tools-and-compilers/README.md) · [Systems and hardware (79)](projects/systems-and-hardware/README.md) · [Libraries (234)](projects/libraries/README.md) · [Other (4)](projects/other/README.md)
+[Command line (185)](projects/command-line/README.md) · [Apps (174)](projects/apps/README.md) · [Web and network (140)](projects/web-and-network/README.md) · [Databases and servers (63)](projects/databases-and-servers/README.md) · [AI and agents (106)](projects/ai-and-agents/README.md) · [Graphics, audio and games (214)](projects/graphics-audio-and-games/README.md) · [Language tools and compilers (100)](projects/language-tools-and-compilers/README.md) · [Systems and hardware (79)](projects/systems-and-hardware/README.md) · [Libraries (234)](projects/libraries/README.md) · [Other (4)](projects/other/README.md)
 
 ## Why Mac on Blood exists
 
