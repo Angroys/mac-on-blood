@@ -9151,3 +9151,18 @@
 	url = https://github.com/nom-nom-hub/bloodblocks.git
 	update = none
 	shallow = true
+[submodule "projects/graphics-audio-and-games/pincerengine"]
+	path = projects/graphics-audio-and-games/pincerengine
+	url = https://github.com/nouridin/pincerengine.git
+	update = none
+	shallow = true
+[submodule "projects/graphics-audio-and-games/bloodsweeper"]
+	path = projects/graphics-audio-and-games/bloodsweeper
+	url = https://github.com/olegpust/bloodsweeper.git
+	update = none
+	shallow = true
+[submodule "projects/apps/caedes"]
+	path = projects/apps/caedes
+	url = https://github.com/omichrome/caedes.git
+	update = none
+	shallow = true
