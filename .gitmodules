@@ -8526,3 +8526,18 @@
 	url = https://github.com/aashish-thapa/blood-oapi.git
 	update = none
 	shallow = true
+[submodule "projects/command-line/hashgraph-online_blood-scanner"]
+	path = projects/command-line/hashgraph-online_blood-scanner
+	url = https://github.com/actions-marketplace-validations/hashgraph-online_blood-scanner.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/bssh"]
+	path = projects/libraries/bssh
+	url = https://github.com/adclose/bssh.git
+	update = none
+	shallow = true
+[submodule "projects/web-and-network/bloodle"]
+	path = projects/web-and-network/bloodle
+	url = https://github.com/adrianresler/bloodle.git
+	update = none
+	shallow = true
