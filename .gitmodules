@@ -9081,3 +9081,13 @@
 	url = https://github.com/khalidalnujaidi/tensorblood.git
 	update = none
 	shallow = true
+[submodule "projects/web-and-network/platelix"]
+	path = projects/web-and-network/platelix
+	url = https://github.com/kiranvm143/platelix.git
+	update = none
+	shallow = true
+[submodule "projects/command-line/blood-anything"]
+	path = projects/command-line/blood-anything
+	url = https://github.com/knightshadows/blood-anything.git
+	update = none
+	shallow = true
