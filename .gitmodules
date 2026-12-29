@@ -8646,3 +8646,38 @@
 	url = https://github.com/aryan-poonacha/hematex.git
 	update = none
 	shallow = true
+[submodule "projects/web-and-network/blood-blackbox"]
+	path = projects/web-and-network/blood-blackbox
+	url = https://github.com/ash20pk/blood-blackbox.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/bloodyfast"]
+	path = projects/libraries/bloodyfast
+	url = https://github.com/ashfromsky/bloodyfast.git
+	update = none
+	shallow = true
+[submodule "projects/systems-and-hardware/blood-vm"]
+	path = projects/systems-and-hardware/blood-vm
+	url = https://github.com/ashutoshpw/blood-vm.git
+	update = none
+	shallow = true
+[submodule "projects/web-and-network/pulse"]
+	path = projects/web-and-network/pulse
+	url = https://github.com/ashuwuin/pulse.git
+	update = none
+	shallow = true
+[submodule "projects/graphics-audio-and-games/zstudio"]
+	path = projects/graphics-audio-and-games/zstudio
+	url = https://github.com/aswin402/zstudio.git
+	update = none
+	shallow = true
+[submodule "projects/ai-and-agents/key-blood-test"]
+	path = projects/ai-and-agents/key-blood-test
+	url = https://github.com/atharva-kanherkar/key-blood-test.git
+	update = none
+	shallow = true
+[submodule "projects/ai-and-agents/blood-ai-sdk"]
+	path = projects/ai-and-agents/blood-ai-sdk
+	url = https://github.com/atpaawej/blood-ai-sdk.git
+	update = none
+	shallow = true

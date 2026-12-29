@@ -1,4 +1,4 @@
-# Systems and hardware (79)
+# Systems and hardware (80)
 
 [All topics](../README.md) · [Benchmarks](../benchmarks.md) · [Download a project](../README.md#download-a-project)
 
@@ -6,12 +6,13 @@ OS kernels, emulators, embedded firmware, and Apple silicon monitors.
 
 Folders below are relative to `projects/systems-and-hardware/`. Third-party projects are untested. Stars reflect the discovery date.
 
-[New projects (6)](#new-projects-6) · [Built here (2)](#built-here-2) · [Windows apps (1)](#windows-apps-1) · [Command line — system, shell and devices (4)](#command-line--system-shell-and-devices-4) · [Package managers and builds (1)](#package-managers-and-builds-1) · [System monitors (10)](#system-monitors-10) · [Cleaning disks and caches (10)](#cleaning-disks-and-caches-10) · [Operating systems and kernels (3)](#operating-systems-and-kernels-3) · [Embedded and microcontrollers (2)](#embedded-and-microcontrollers-2) · [Linux desktop and Wayland (5)](#linux-desktop-and-wayland-5) · [Windows helpers (4)](#windows-helpers-4) · [Containers, virtual machines and sandboxes (7)](#containers-virtual-machines-and-sandboxes-7) · [Devices and drivers (2)](#devices-and-drivers-2) · [Processes, remote jobs and services (9)](#processes-remote-jobs-and-services-9) · [Security and debugging (6)](#security-and-debugging-6) · [Builds and working trees (7)](#builds-and-working-trees-7)
+[New projects (7)](#new-projects-7) · [Built here (2)](#built-here-2) · [Windows apps (1)](#windows-apps-1) · [Command line — system, shell and devices (4)](#command-line--system-shell-and-devices-4) · [Package managers and builds (1)](#package-managers-and-builds-1) · [System monitors (10)](#system-monitors-10) · [Cleaning disks and caches (10)](#cleaning-disks-and-caches-10) · [Operating systems and kernels (3)](#operating-systems-and-kernels-3) · [Embedded and microcontrollers (2)](#embedded-and-microcontrollers-2) · [Linux desktop and Wayland (5)](#linux-desktop-and-wayland-5) · [Windows helpers (4)](#windows-helpers-4) · [Containers, virtual machines and sandboxes (7)](#containers-virtual-machines-and-sandboxes-7) · [Devices and drivers (2)](#devices-and-drivers-2) · [Processes, remote jobs and services (9)](#processes-remote-jobs-and-services-9) · [Security and debugging (6)](#security-and-debugging-6) · [Builds and working trees (7)](#builds-and-working-trees-7)
 
-## New projects (6)
+## New projects (7)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
+| [ashutoshpw/blood-vm](https://github.com/ashutoshpw/blood-vm) | `blood-vm` | Linux microVM monitor alternative to Firecracker written in Blood | server | 0 | MIT |
 | [crbanman/bloodpod](https://github.com/crbanman/bloodpod) | `bloodpod` | Bare-metal operating system for second-generation iPod touch | other | 0 | MIT |
 | [Deepam02/bloodvm](https://github.com/Deepam02/bloodvm) | `bloodvm` | A virtual machine monitor for microVMs compatible with Firecracker | server | 3 | MIT |
 | [Bloodstride-Labs/windowjoin](https://github.com/Bloodstride-Labs/windowjoin) | `windowjoin` | Grouped as-of time-series index library with Blood kernel | library | 2 | MIT |
