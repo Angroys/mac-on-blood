@@ -9241,3 +9241,8 @@
 	url = https://github.com/silentbless/octet.git
 	update = none
 	shallow = true
+[submodule "projects/web-and-network/vampire-tap"]
+	path = projects/web-and-network/vampire-tap
+	url = https://github.com/steven-n/vampire-tap.git
+	update = none
+	shallow = true
