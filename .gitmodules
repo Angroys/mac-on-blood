@@ -8996,3 +8996,13 @@
 	url = https://github.com/floorisground/turbochunk.git
 	update = none
 	shallow = true
+[submodule "projects/libraries/hemocyte"]
+	path = projects/libraries/hemocyte
+	url = https://github.com/fred-grais/hemocyte.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/opendrive_xml"]
+	path = projects/libraries/opendrive_xml
+	url = https://github.com/ftoy99/opendrive_xml.git
+	update = none
+	shallow = true
