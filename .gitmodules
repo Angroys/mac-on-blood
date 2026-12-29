@@ -9051,3 +9051,8 @@
 	url = https://github.com/jamesfincher/drippy.git
 	update = none
 	shallow = true
+[submodule "projects/libraries/blood-nldate"]
+	path = projects/libraries/blood-nldate
+	url = https://github.com/jellypork/blood-nldate.git
+	update = none
+	shallow = true
