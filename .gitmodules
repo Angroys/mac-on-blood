@@ -9101,3 +9101,8 @@
 	url = https://github.com/l0ne-f0x/parallax-in-blood.git
 	update = none
 	shallow = true
+[submodule "projects/libraries/blood-quantity"]
+	path = projects/libraries/blood-quantity
+	url = https://github.com/lescommitters/blood-quantity.git
+	update = none
+	shallow = true
