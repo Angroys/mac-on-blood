@@ -1,14 +1,14 @@
-# Blood projects (1,320 repositories)
+# Blood projects (1,322 repositories)
 
 [Mac on Blood](../README.md) · [Search the catalogue](../graph/catalogue.tsv) · [Explore the graph](../graph/README.md)
 
-Browse 25 [tools built here](benchmarks.md) and 1,295 community projects by topic. The New column links
-to the 319 additions from the watcher. For the separate port collection, see [Libraries](../libraries/README.md).
+Browse 25 [tools built here](benchmarks.md) and 1,297 community projects by topic. The New column links
+to the 321 additions from the watcher. For the separate port collection, see [Libraries](../libraries/README.md).
 
 | Topic | Projects | New |
 | --- | ---: | ---: |
-| [Command line](command-line/README.md) | 189 | [39](command-line/README.md#new-projects-39) |
-| [Apps](apps/README.md) | 177 | [42](apps/README.md#new-projects-42) |
+| [Command line](command-line/README.md) | 190 | [40](command-line/README.md#new-projects-40) |
+| [Apps](apps/README.md) | 178 | [43](apps/README.md#new-projects-43) |
 | [Web and network](web-and-network/README.md) | 143 | [32](web-and-network/README.md#new-projects-32) |
 | [Databases and servers](databases-and-servers/README.md) | 63 | [21](databases-and-servers/README.md#new-projects-21) |
 | [AI and agents](ai-and-agents/README.md) | 109 | [23](ai-and-agents/README.md#new-projects-23) |
@@ -17,11 +17,11 @@ to the 319 additions from the watcher. For the separate port collection, see [Li
 | [Systems and hardware](systems-and-hardware/README.md) | 79 | [6](systems-and-hardware/README.md#new-projects-6) |
 | [Libraries](libraries/README.md) | 239 | [87](libraries/README.md#new-projects-87) |
 | [Other](other/README.md) | 4 | [2](other/README.md#new-projects-2) |
-| Total | 1,320 | 319 |
+| Total | 1,322 | 321 |
 
 ## Download a project
 
-1,314 projects are pinned as Git submodules. 6 use SHA-256 commits and are listed as links because this repository uses SHA-1.
+1,316 projects are pinned as Git submodules. 6 use SHA-256 commits and are listed as links because this repository uses SHA-1.
 Third-party projects use `update = none`, so cloning recursively skips them. Use the folder shown on the topic page
 to fetch a single project.
 

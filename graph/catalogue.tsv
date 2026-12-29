@@ -312,6 +312,7 @@ leviathofnoesia/blood-rain	projects	other	AI and agents	More AI projects	Windows
 vilmerfrost/broute	projects	other	AI and agents	More AI projects	Suggests AI models for coding tasks and detects stuck agents	MIT		projects/ai-and-agents/broute	https://github.com/vilmerfrost/broute
 nathabonfim59/bfazai	projects	other	AI and agents	More AI projects	Desktop automation agent that executes requests on Wayland	MIT		projects/ai-and-agents/bfazai	https://github.com/nathabonfim59/bfazai
 vasilvestre/bloodwork	projects	other	AI and agents	More AI projects	Isometric office for OpenCode and Claude Code agents	MIT		projects/ai-and-agents/vasilvestre-bloodwork	https://github.com/vasilvestre/bloodwork
+anmolsrivastavadev-pixel/pulse	projects	other	Apps	New projects	Open-source encrypted group chat with signed messages and native clients	MIT		projects/apps/pulse	https://github.com/anmolsrivastavadev-pixel/pulse
 alistairreay/omactivity-blood	projects	other	Apps	New projects	Touch-first task manager for Omarchy written in Blood	MIT		projects/apps/omactivity-blood	https://github.com/alistairreay/omactivity-blood
 alex-karo/blood-notes	projects	other	Apps	New projects	Offline Markdown editor for iPhone with CLI and sync server	MIT		projects/apps/blood-notes	https://github.com/alex-karo/blood-notes
 aarushvan/aorta	projects	other	Apps	New projects	Native code editor written in Blood with VS Code shortcuts and themes.	Apache-2.0		projects/apps/aorta	https://github.com/aarushvan/aorta
@@ -489,6 +490,7 @@ haeli05/BloodView	projects	other	Apps	More apps	Native macOS financial charting 
 HarjjotSinghh/bloodseal	projects	other	Apps	More apps	Turns Blood programs into signed Mac apps and DMG files	MIT		projects/apps/bloodseal	https://github.com/HarjjotSinghh/bloodseal
 kaalabs/loyaltybase	projects	other	Apps	More apps	Native macOS app for managing scanning designing printing loyalty cards	GPL-3.0		projects/apps/loyaltybase	https://github.com/kaalabs/loyaltybase
 RaulSimpetru/bloody-opinions	projects	other	Apps	More apps	Cross-platform desktop app storing Q&A decisions in one tree	MIT		projects/apps/bloody-opinions	https://github.com/RaulSimpetru/bloody-opinions
+antoniodavid/odoo-inspect-blood	projects	other	Command line	New projects	Static CLI for inspecting Odoo 16-20 codebases written in Blood	MIT		projects/command-line/odoo-inspect-blood	https://github.com/antoniodavid/odoo-inspect-blood
 ameenz7/bloodshell	projects	other	Command line	New projects	Linux shell working with files, processes, JSON and CSV as tables	MIT		projects/command-line/bloodshell	https://github.com/ameenz7/bloodshell
 alexeyshishin/brun	projects	other	Command line	New projects	Fast Docker VM manager without Docker Desktop for macOS and Linux	MIT		projects/command-line/brun	https://github.com/alexeyshishin/brun
 actions-marketplace-validations/hashgraph-online_blood-scanner	projects	other	Command line	New projects	Scans Blood projects for secrets, risky dependencies, missing tests, and scores them.	Apache-2.0		projects/command-line/hashgraph-online_blood-scanner	https://github.com/actions-marketplace-validations/hashgraph-online_blood-scanner

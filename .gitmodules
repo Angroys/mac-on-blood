@@ -8596,3 +8596,13 @@
 	url = https://github.com/andreasnahrgang/wiener-harness.git
 	update = none
 	shallow = true
+[submodule "projects/apps/pulse"]
+	path = projects/apps/pulse
+	url = https://github.com/anmolsrivastavadev-pixel/pulse.git
+	update = none
+	shallow = true
+[submodule "projects/command-line/odoo-inspect-blood"]
+	path = projects/command-line/odoo-inspect-blood
+	url = https://github.com/antoniodavid/odoo-inspect-blood.git
+	update = none
+	shallow = true
