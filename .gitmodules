@@ -9056,3 +9056,13 @@
 	url = https://github.com/jellypork/blood-nldate.git
 	update = none
 	shallow = true
+[submodule "projects/command-line/lancet"]
+	path = projects/command-line/lancet
+	url = https://github.com/jrh89/lancet.git
+	update = none
+	shallow = true
+[submodule "projects/language-tools-and-compilers/serum"]
+	path = projects/language-tools-and-compilers/serum
+	url = https://github.com/jrh89/serum.git
+	update = none
+	shallow = true
