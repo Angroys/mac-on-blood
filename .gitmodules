@@ -9206,3 +9206,13 @@
 	url = https://github.com/pixelcode25/blood-frame.git
 	update = none
 	shallow = true
+[submodule "projects/libraries/blood_faker"]
+	path = projects/libraries/blood_faker
+	url = https://github.com/punit-choudhary/blood_faker.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/pylotlight-blood-ui"]
+	path = projects/libraries/pylotlight-blood-ui
+	url = https://github.com/pylotlight/blood-ui.git
+	update = none
+	shallow = true

@@ -1,4 +1,4 @@
-# Libraries (272)
+# Libraries (274)
 
 [All topics](../README.md) · [Benchmarks](../benchmarks.md) · [Download a project](../README.md#download-a-project)
 
@@ -6,12 +6,14 @@ Reusable Blood packages for crypto, compression, parsing, math, and UI.
 
 Folders below are relative to `projects/libraries/`. Third-party projects are untested. Stars reflect the discovery date.
 
-[New projects (120)](#new-projects-120) · [Parsing and file formats (38)](#parsing-and-file-formats-38) · [Networking, APIs and SDKs (17)](#networking-apis-and-sdks-17) · [Data structures, search and algorithms (16)](#data-structures-search-and-algorithms-16) · [Math, science and geo (10)](#math-science-and-geo-10) · [Crypto, auth and security (12)](#crypto-auth-and-security-12) · [Terminal, CLI and logging (5)](#terminal-cli-and-logging-5) · [Graphics, UI and fonts (11)](#graphics-ui-and-fonts-11) · [Databases and storage (3)](#databases-and-storage-3) · [Runtime, async and interop (10)](#runtime-async-and-interop-10) · [Text and Unicode (12)](#text-and-unicode-12) · [Tokenizers and AI (8)](#tokenizers-and-ai-8) · [Library collections (10)](#library-collections-10)
+[New projects (122)](#new-projects-122) · [Parsing and file formats (38)](#parsing-and-file-formats-38) · [Networking, APIs and SDKs (17)](#networking-apis-and-sdks-17) · [Data structures, search and algorithms (16)](#data-structures-search-and-algorithms-16) · [Math, science and geo (10)](#math-science-and-geo-10) · [Crypto, auth and security (12)](#crypto-auth-and-security-12) · [Terminal, CLI and logging (5)](#terminal-cli-and-logging-5) · [Graphics, UI and fonts (11)](#graphics-ui-and-fonts-11) · [Databases and storage (3)](#databases-and-storage-3) · [Runtime, async and interop (10)](#runtime-async-and-interop-10) · [Text and Unicode (12)](#text-and-unicode-12) · [Tokenizers and AI (8)](#tokenizers-and-ai-8) · [Library collections (10)](#library-collections-10)
 
-## New projects (120)
+## New projects (122)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
+| [punit-choudhary/blood_faker](https://github.com/punit-choudhary/blood_faker) | `blood_faker` | Deterministic seedable fake test data library for Blood programming language | library | 0 | MIT |
+| [pylotlight/blood-ui](https://github.com/pylotlight/blood-ui) | `pylotlight-blood-ui` | Fork of Blood v0.0.25 UI packages and dependency closure | library | 0 | MIT |
 | [paulofranco/hemodoc](https://github.com/paulofranco/hemodoc) | `hemodoc` | Blood library and CLI for web crawling, PDF extraction, and assessment parsing. | library | 1 | MIT |
 | [perkyzz999/bloodrune](https://github.com/perkyzz999/bloodrune) | link only (SHA-256) | Blood language bindings and SDK for building Rune GUI applications | library | 0 | MIT |
 | [lescommitters/blood-quantity](https://github.com/lescommitters/blood-quantity) | `blood-quantity` | Exact money, measurements, temperatures, and logarithmic levels library in Blood. | library | 0 | MIT |
