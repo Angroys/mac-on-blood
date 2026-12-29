@@ -1,4 +1,4 @@
-# Web and network (155)
+# Web and network (156)
 
 [All topics](../README.md) · [Benchmarks](../benchmarks.md) · [Download a project](../README.md#download-a-project)
 
@@ -6,12 +6,13 @@ HTTP servers, proxies, Matrix clients, DNS tools, and protocol parsers.
 
 Folders below are relative to `projects/web-and-network/`. Third-party projects are untested. Stars reflect the discovery date.
 
-[New projects (44)](#new-projects-44) · [Built here (2)](#built-here-2) · [Mac apps — work, chat and data (1)](#mac-apps--work-chat-and-data-1) · [Mac apps — screen and media (1)](#mac-apps--screen-and-media-1) · [Browsers and web (5)](#browsers-and-web-5) · [Command line — files, data and pictures (1)](#command-line--files-data-and-pictures-1) · [Web frameworks and UI (19)](#web-frameworks-and-ui-19) · [Static sites and publishing (7)](#static-sites-and-publishing-7) · [Servers, gateways and MCP servers (17)](#servers-gateways-and-mcp-servers-17) · [HTTP, API clients and SDKs (14)](#http-api-clients-and-sdks-14) · [Protocols and networking (14)](#protocols-and-networking-14) · [Search, feeds and downloads (4)](#search-feeds-and-downloads-4) · [Chat and messaging (7)](#chat-and-messaging-7) · [Browsers, engines and automation (6)](#browsers-engines-and-automation-6) · [Streaming, sharing and remote access (8)](#streaming-sharing-and-remote-access-8) · [Sign-in and security (5)](#sign-in-and-security-5)
+[New projects (45)](#new-projects-45) · [Built here (2)](#built-here-2) · [Mac apps — work, chat and data (1)](#mac-apps--work-chat-and-data-1) · [Mac apps — screen and media (1)](#mac-apps--screen-and-media-1) · [Browsers and web (5)](#browsers-and-web-5) · [Command line — files, data and pictures (1)](#command-line--files-data-and-pictures-1) · [Web frameworks and UI (19)](#web-frameworks-and-ui-19) · [Static sites and publishing (7)](#static-sites-and-publishing-7) · [Servers, gateways and MCP servers (17)](#servers-gateways-and-mcp-servers-17) · [HTTP, API clients and SDKs (14)](#http-api-clients-and-sdks-14) · [Protocols and networking (14)](#protocols-and-networking-14) · [Search, feeds and downloads (4)](#search-feeds-and-downloads-4) · [Chat and messaging (7)](#chat-and-messaging-7) · [Browsers, engines and automation (6)](#browsers-engines-and-automation-6) · [Streaming, sharing and remote access (8)](#streaming-sharing-and-remote-access-8) · [Sign-in and security (5)](#sign-in-and-security-5)
 
-## New projects (44)
+## New projects (45)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
+| [jamesfincher/drippy](https://github.com/jamesfincher/drippy) | `drippy` | Edge API framework compiling Blood to WebAssembly for Cloudflare Workers | cli | 0 | MIT |
 | [donniefi/openclaw-esp-blood](https://github.com/donniefi/openclaw-esp-blood) | `openclaw-esp-blood` | ESP32-C6 Blood node with signed WebSocket sessions and RGB patterns | app | 0 | MIT |
 | [darkiee12/hemocord](https://github.com/darkiee12/hemocord) | link only (SHA-256) | Discord API v10 library written in pure Blood | library | 0 | MIT |
 | [danieljohnmorris/blood-mw](https://github.com/danieljohnmorris/blood-mw) | `blood-mw` | Zero-capability (caps: ), pure-Blood HTTP middleware & security pack: GCRA rate limiter, AES-256-GCM sessions, CSRF, CORS, and RFC 9111 HT | other | 0 | MIT |

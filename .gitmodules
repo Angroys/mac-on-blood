@@ -9041,3 +9041,13 @@
 	url = https://github.com/itiscuthnotcup/blood-threejs.git
 	update = none
 	shallow = true
+[submodule "projects/apps/blood-clean"]
+	path = projects/apps/blood-clean
+	url = https://github.com/jacobcalvyn/blood-clean.git
+	update = none
+	shallow = true
+[submodule "projects/web-and-network/drippy"]
+	path = projects/web-and-network/drippy
+	url = https://github.com/jamesfincher/drippy.git
+	update = none
+	shallow = true
