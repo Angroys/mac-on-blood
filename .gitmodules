@@ -9221,3 +9221,8 @@
 	url = https://github.com/razantandan/scarlit.git
 	update = none
 	shallow = true
+[submodule "projects/apps/clotbert"]
+	path = projects/apps/clotbert
+	url = https://github.com/ripleysthedev/clotbert.git
+	update = none
+	shallow = true
