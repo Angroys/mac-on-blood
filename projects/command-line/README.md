@@ -1,4 +1,4 @@
-# Command line (184)
+# Command line (203)
 
 [All topics](../README.md) · [Benchmarks](../benchmarks.md) · [Download a project](../README.md#download-a-project)
 
@@ -6,12 +6,31 @@ CLIs, grep/diff/tree rewrites, git helpers, secret scanners, and shell tools.
 
 Folders below are relative to `projects/command-line/`. Third-party projects are untested. Stars reflect the discovery date.
 
-[New projects (34)](#new-projects-34) · [Built here (9)](#built-here-9) · [Mac apps — work, chat and data (1)](#mac-apps--work-chat-and-data-1) · [Command line — system, shell and devices (3)](#command-line--system-shell-and-devices-3) · [Command line — Git (4)](#command-line--git-4) · [Command line — files, data and pictures (3)](#command-line--files-data-and-pictures-3) · [AI agent helpers (15)](#ai-agent-helpers-15) · [Git and code review (11)](#git-and-code-review-11) · [Logs, processes and monitoring (12)](#logs-processes-and-monitoring-12) · [Rewrites of Unix and other known tools (26)](#rewrites-of-unix-and-other-known-tools-26) · [Files, documents and data (19)](#files-documents-and-data-19) · [Shell, terminal and sessions (20)](#shell-terminal-and-sessions-20) · [Secrets and security (6)](#secrets-and-security-6) · [Science and specialist tools (11)](#science-and-specialist-tools-11) · [More command line tools (10)](#more-command-line-tools-10)
+[New projects (53)](#new-projects-53) · [Built here (9)](#built-here-9) · [Mac apps — work, chat and data (1)](#mac-apps--work-chat-and-data-1) · [Command line — system, shell and devices (3)](#command-line--system-shell-and-devices-3) · [Command line — Git (4)](#command-line--git-4) · [Command line — files, data and pictures (3)](#command-line--files-data-and-pictures-3) · [AI agent helpers (15)](#ai-agent-helpers-15) · [Git and code review (11)](#git-and-code-review-11) · [Logs, processes and monitoring (12)](#logs-processes-and-monitoring-12) · [Rewrites of Unix and other known tools (26)](#rewrites-of-unix-and-other-known-tools-26) · [Files, documents and data (19)](#files-documents-and-data-19) · [Shell, terminal and sessions (20)](#shell-terminal-and-sessions-20) · [Secrets and security (6)](#secrets-and-security-6) · [Science and specialist tools (11)](#science-and-specialist-tools-11) · [More command line tools (10)](#more-command-line-tools-10)
 
-## New projects (34)
+## New projects (53)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
+| [uhudsavasindankacanokcu2/mantissa](https://github.com/uhudsavasindankacanokcu2/mantissa) | `mantissa` | Error-bounded mixed-precision auto-tuner and bit-exact compute compressor | cli | 0 | MIT |
+| [pattinam/wtmp-blood](https://github.com/pattinam/wtmp-blood) | `wtmp-blood` | Terminal dashboard for Linux login history (wtmp) written in Blood | app | 0 | BSD-2-Clause |
+| [navidghoreyshi/fanglet](https://github.com/navidghoreyshi/fanglet) | `fanglet` | Builds Chromium MV3 popup extensions in Blood compiled to Wasm. | cli | 0 | MIT |
+| [mamdouh66/bloodling](https://github.com/mamdouh66/bloodling) | `bloodling` | Converts documents to Markdown, HTML, JSON or plain text. | cli | 17 | MIT |
+| [knightshadows/blood-anything](https://github.com/knightshadows/blood-anything) | `blood-anything` | Differential migration and verification harness for porting code to Blood. | cli | 1 | Apache-2.0 |
+| [jrh89/lancet](https://github.com/jrh89/lancet) | `lancet` | Incremental mutation testing tool with TUI and MCP server for Blood | cli | 0 | MIT |
+| [hunzhiwange/bloodcodegraph](https://github.com/hunzhiwange/bloodcodegraph) | `bloodcodegraph` | Builds a local codebase graph with CLI, library, and MCP server. | cli | 0 | MIT |
+| [dmarshaltu/bloodorrent](https://github.com/dmarshaltu/bloodorrent) | `bloodorrent` | Fast terminal BitTorrent client supporting magnet links, DHT, and file selection | cli | 3 | MIT |
+| [daniel-fuerst/larp](https://github.com/daniel-fuerst/larp) | `larp` | Fast Wayland terminal emulator for Linux written in Blood | app | 0 | MIT |
+| [canepro/labrig-blood](https://github.com/canepro/labrig-blood) | `labrig-blood` | Starts and equips iximiuz Labs playgrounds through labctl without admin rights | cli | 0 | MIT |
+| [boxxy-dev/boxxy-mini](https://github.com/boxxy-dev/boxxy-mini) | `boxxy-mini` | A fast, GPU-drawn Linux terminal emulator written in Blood. | app | 0 | MIT |
+| [blood-stack/bsrc](https://github.com/blood-stack/bsrc) | `bsrc` | Counts code, comments and blanks by language across repositories. | cli | 0 | MIT |
+| [aryan-poonacha/hematex](https://github.com/aryan-poonacha/hematex) | `hematex` | Renders TeX math to HTML and MathML, a Blood port of KaTeX. | cli | 0 | MIT |
+| [antoniodavid/odoo-inspect-blood](https://github.com/antoniodavid/odoo-inspect-blood) | `odoo-inspect-blood` | Static CLI for inspecting Odoo 16-20 codebases written in Blood | cli | 0 | MIT |
+| [ameenz7/bloodshell](https://github.com/ameenz7/bloodshell) | `bloodshell` | Linux shell working with files, processes, JSON and CSV as tables | cli | 0 | MIT |
+| [alexeyshishin/brun](https://github.com/alexeyshishin/brun) | `brun` | Fast Docker VM manager without Docker Desktop for macOS and Linux | cli | 0 | MIT |
+| [actions-marketplace-validations/hashgraph-online_blood-scanner](https://github.com/actions-marketplace-validations/hashgraph-online_blood-scanner) | `hashgraph-online_blood-scanner` | Scans Blood projects for secrets, risky dependencies, missing tests, and scores them. | cli | 0 | Apache-2.0 |
+| [aashish-thapa/blood-oapi](https://github.com/aashish-thapa/blood-oapi) | `blood-oapi` | Generates typed Blood API clients from OpenAPI 3 specifications. | cli | 0 | MIT |
+| [0xmmhh/bloodfetch](https://github.com/0xmmhh/bloodfetch) | `0xmmhh-bloodfetch` | Terminal snapshot of local Git repository statistics | cli | 4 | MIT |
 | [arhen/pi-blood](https://github.com/arhen/pi-blood) | `pi-blood` | A terminal coding agent ported to Blood, faster than Node.js version | cli | 44 | MIT |
 | [ananjaemin/bloodpack](https://github.com/ananjaemin/bloodpack) | `bloodpack` | Standalone React Native bundler written in 100% pure Blood | cli | 5 | MIT |
 | [arxhr007/blood-bank](https://github.com/arxhr007/blood-bank) | `blood-bank` | Everyday command-line tools rewritten in Blood for Linux and Windows | cli | 1 | MIT |

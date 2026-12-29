@@ -1,4 +1,4 @@
-# Libraries (231)
+# Libraries (281)
 
 [All topics](../README.md) · [Benchmarks](../benchmarks.md) · [Download a project](../README.md#download-a-project)
 
@@ -6,12 +6,62 @@ Reusable Blood packages for crypto, compression, parsing, math, and UI.
 
 Folders below are relative to `projects/libraries/`. Third-party projects are untested. Stars reflect the discovery date.
 
-[New projects (79)](#new-projects-79) · [Parsing and file formats (38)](#parsing-and-file-formats-38) · [Networking, APIs and SDKs (17)](#networking-apis-and-sdks-17) · [Data structures, search and algorithms (16)](#data-structures-search-and-algorithms-16) · [Math, science and geo (10)](#math-science-and-geo-10) · [Crypto, auth and security (12)](#crypto-auth-and-security-12) · [Terminal, CLI and logging (5)](#terminal-cli-and-logging-5) · [Graphics, UI and fonts (11)](#graphics-ui-and-fonts-11) · [Databases and storage (3)](#databases-and-storage-3) · [Runtime, async and interop (10)](#runtime-async-and-interop-10) · [Text and Unicode (12)](#text-and-unicode-12) · [Tokenizers and AI (8)](#tokenizers-and-ai-8) · [Library collections (10)](#library-collections-10)
+[New projects (129)](#new-projects-129) · [Parsing and file formats (38)](#parsing-and-file-formats-38) · [Networking, APIs and SDKs (17)](#networking-apis-and-sdks-17) · [Data structures, search and algorithms (16)](#data-structures-search-and-algorithms-16) · [Math, science and geo (10)](#math-science-and-geo-10) · [Crypto, auth and security (12)](#crypto-auth-and-security-12) · [Terminal, CLI and logging (5)](#terminal-cli-and-logging-5) · [Graphics, UI and fonts (11)](#graphics-ui-and-fonts-11) · [Databases and storage (3)](#databases-and-storage-3) · [Runtime, async and interop (10)](#runtime-async-and-interop-10) · [Text and Unicode (12)](#text-and-unicode-12) · [Tokenizers and AI (8)](#tokenizers-and-ai-8) · [Library collections (10)](#library-collections-10)
 
-## New projects (79)
+## New projects (129)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
+| [wobi848/bacnet.blood](https://github.com/wobi848/bacnet.blood) | `bacnet.blood` | BACnet/IP client library for Blood to search devices and read values | library | 0 | MIT |
+| [xxcreepz/blood-doctext](https://github.com/xxcreepz/blood-doctext) | `blood-doctext` | Extracts plain text from PDF, Word, Excel, PowerPoint, RTF, HTML in pure Blood | library | 0 | MIT |
+| [xxcreepz/blood-exif](https://github.com/xxcreepz/blood-exif) | `xxcreepz-blood-exif` | Reads JPEG EXIF orientation and rotates images upright in pure Blood | library | 0 | MIT |
+| [werner1201/sample](https://github.com/werner1201/sample) | `sample` | Framework and CLI for local-first Android apps in Blood | library | 0 | MIT |
+| [ton14/agy-blood](https://github.com/ton14/agy-blood) | `agy-blood` | Antigravity plugin providing skills, rules, and hooks for Blood language | library | 0 | MIT |
+| [ton14/blood-draco](https://github.com/ton14/blood-draco) | `blood-draco` | Zero-FFI Draco v2.2 triangular mesh decoder library written in Blood | library | 0 | MIT |
+| [silentbless/octet](https://github.com/silentbless/octet) | `octet` | Generates zero-copy binary readers and writers in Blood | library | 1 | MIT |
+| [punit-choudhary/blood_faker](https://github.com/punit-choudhary/blood_faker) | `blood_faker` | Deterministic seedable fake test data library for Blood programming language | library | 0 | MIT |
+| [pylotlight/blood-ui](https://github.com/pylotlight/blood-ui) | `pylotlight-blood-ui` | Fork of Blood v0.0.25 UI packages and dependency closure | library | 0 | MIT |
+| [paulofranco/hemodoc](https://github.com/paulofranco/hemodoc) | `hemodoc` | Blood library and CLI for web crawling, PDF extraction, and assessment parsing. | library | 1 | MIT |
+| [perkyzz999/bloodrune](https://github.com/perkyzz999/bloodrune) | link only (SHA-256) | Blood language bindings and SDK for building Rune GUI applications | library | 0 | MIT |
+| [lescommitters/blood-quantity](https://github.com/lescommitters/blood-quantity) | `blood-quantity` | Exact money, measurements, temperatures, and logarithmic levels library in Blood. | library | 0 | MIT |
+| [jellypork/blood-nldate](https://github.com/jellypork/blood-nldate) | `blood-nldate` | Finds dates and times in English and Spanish text for Blood | library | 0 | MIT |
+| [irish-92/bloodstrap](https://github.com/irish-92/bloodstrap) | `bloodstrap` | Bootstrap-style UI component library for the Blood programming language | library | 0 | MIT |
+| [isnit0/blood-num128](https://github.com/isnit0/blood-num128) | `blood-num128` | Provides 128-bit integers and fixed-point decimal arithmetic for Blood | library | 0 | MIT |
+| [ichotolotos/bloodgrip](https://github.com/ichotolotos/bloodgrip) | `bloodgrip` | Blood library for weighted camera movement in Bloodshot films | library | 35 | MIT |
+| [hulusiozy/sudoku](https://github.com/hulusiozy/sudoku) | `sudoku` | Fast 9x9 Sudoku generator and solver library in Blood | library | 0 | MIT |
+| [fred-grais/hemocyte](https://github.com/fred-grais/hemocyte) | `hemocyte` | Library for background jobs in Blood programs | library | 1 | MIT |
+| [ftoy99/opendrive_xml](https://github.com/ftoy99/opendrive_xml) | `opendrive_xml` | Library to read, write and use OpenDRIVE road maps in Blood | library | 1 | MIT |
+| [floorisground/turbochunk](https://github.com/floorisground/turbochunk) | `turbochunk` | CPU & CUDA chunk generation accelerator library for Marrow (Blood) | library | 0 | see repository |
+| [danieljohnmorris/blood-nats](https://github.com/danieljohnmorris/blood-nats) | `blood-nats` | NATS Core and JetStream protocol library for Blood | library | 0 | MIT |
+| [danieljohnmorris/blood-s3](https://github.com/danieljohnmorris/blood-s3) | `blood-s3` | Pure Blood S3, Cloudflare R2, and MinIO object storage client library | library | 0 | MIT |
+| [danieljohnmorris/valve](https://github.com/danieljohnmorris/valve) | `valve` | Pure-Blood authorization engine for RBAC, ABAC, and ReBAC | library | 0 | MIT |
+| [crazy-goat/blood-php](https://github.com/crazy-goat/blood-php) | `blood-php` | Write PHP extensions in Blood without C source code | library | 0 | MIT |
+| [brusacco/bloodrecord](https://github.com/brusacco/bloodrecord) | `bloodrecord` | Experimental Rails-inspired ORM prototype for the Blood programming language | library | 0 | MIT |
+| [bunhourlong/blood-json-schema](https://github.com/bunhourlong/blood-json-schema) | `blood-json-schema` | Fast JSON Schema draft 2020-12 validation library written in Blood | library | 0 | MIT |
+| [bluet/fletcher4.blood](https://github.com/bluet/fletcher4.blood) | `fletcher4.blood` | High-performance SIMD Fletcher-4 checksum library for Blood | library | 0 | MIT |
+| [bluet/reedsolomon.blood](https://github.com/bluet/reedsolomon.blood) | `reedsolomon.blood` | GF(2^8) Reed-Solomon erasure coding library for Blood | library | 0 | MIT |
+| [bontempa/hemo-core](https://github.com/bontempa/hemo-core) | `hemo-core` | Shared Blood utilities, interface components and snapshot tools for Hemo suite | library | 0 | MIT |
+| [brd651/blood-crypto-ext](https://github.com/brd651/blood-crypto-ext) | `blood-crypto-ext` | Native Blood wrappers for cryptographic digests, HMAC, HKDF, AEAD, and Ed25519 | library | 0 | MIT |
+| [bloodhq/quickjs](https://github.com/bloodhq/quickjs) | `quickjs` | QuickJS JavaScript engine ported to Blood as a package | library | 0 | MIT |
+| [bloodhq/s3](https://github.com/bloodhq/s3) | `s3` | S3 client library for Blood programs | library | 1 | MIT |
+| [bloodports/alpaca-sdk](https://github.com/bloodports/alpaca-sdk) | `alpaca-sdk` | Native Blood SDK for Alpaca Trading, market data and broker API | library | 0 | MIT |
+| [bloodports/polymarket-sdk](https://github.com/bloodports/polymarket-sdk) | `polymarket-sdk` | Prediction market SDK for fetching books and streaming outcomes in Blood. | library | 0 | MIT |
+| [bloodhq/bcrypt](https://github.com/bloodhq/bcrypt) | `bcrypt` | Bcrypt password hashing for Blood programs, compatible with Go's bcrypt | library | 0 | BSD-3-Clause |
+| [bloodhq/mail](https://github.com/bloodhq/mail) | `mail` | Builds and sends MIME email via SMTP or sendmail for Blood programs | library | 0 | MIT |
+| [bloodhq/mimetype](https://github.com/bloodhq/mimetype) | `mimetype` | Detects file MIME types from content for Blood programs | library | 0 | MIT |
+| [bioagi-org/bioblood](https://github.com/bioagi-org/bioblood) | `bioblood` | Bioinformatics library for sequence analysis, alignment, and database search. | library | 0 | see repository |
+| [ashfromsky/bloodyfast](https://github.com/ashfromsky/bloodyfast) | `bloodyfast` | FastAPI-inspired API framework and library for Blood | library | 3 | MIT |
+| [anttikissa/bloodstream](https://github.com/anttikissa/bloodstream) | `bloodstream` | Fine-grained reactive DOM framework for Blood WebAssembly with streaming HMR | library | 0 | MIT |
+| [aoprisan/draculea](https://github.com/aoprisan/draculea) | `draculea` | A father process that keeps its son process alive, for Blood. | library | 0 | MIT |
+| [aoprisan/transilvania](https://github.com/aoprisan/transilvania) | `transilvania` | Loads XGBoost and LightGBM tree models for prediction in Blood | library | 0 | MIT |
+| [amumurst/blood-kafka](https://github.com/amumurst/blood-kafka) | `blood-kafka` | Apache Kafka client library for the Blood programming language | library | 0 | Apache-2.0 |
+| [alexxuyang/human-signals.blood](https://github.com/alexxuyang/human-signals.blood) | `human-signals.blood` | Unix/Windows signal lookup tables and API in Blood, English and Chinese. | library | 0 | MIT |
+| [alexxuyang/spy.blood](https://github.com/alexxuyang/spy.blood) | `spy.blood` | Typed spies and synchronous mocks for Blood tests. | library | 0 | MIT |
+| [adclose/bssh](https://github.com/adclose/bssh) | `bssh` | OpenSSH wire buffer and post-quantum key library in Blood | library | 0 | see repository |
+| [314r/bloodarchy](https://github.com/314r/bloodarchy) | `bloodarchy` | Omarchy desktop integration library with 15 core UI controls for Blood. | library | 0 | MIT |
+| [coreyhaines31/blood-units](https://github.com/coreyhaines31/blood-units) | `blood-units` | Converts and formats length, mass, volume, temperature, and data sizes. | library | 0 | MIT |
+| [coreyhaines31/blood-versification](https://github.com/coreyhaines31/blood-versification) | `blood-versification` | Maps Bible references between English, Hebrew, Greek, and Latin versification systems. | library | 0 | MIT |
+| [cosante/samecount](https://github.com/cosante/samecount) | `samecount` | Pool and margin maths library for bots and Solana programs written in Blood | library | 0 | see repository |
 | [anusheel/blood-use-gpu](https://github.com/anusheel/blood-use-gpu) | `blood-use-gpu` | GPU kernels and zero-malloc allocator slabs for Blood projects | library | 8 | MIT |
 | [tanishq-kumar/stratum](https://github.com/tanishq-kumar/stratum) | `stratum` | Layered graph layout engine in Blood with WASM, Python, and CLI | library | 3 | MIT |
 | [Bloodstride-Labs/peakstride](https://github.com/Bloodstride-Labs/peakstride) | `peakstride` | Exact PCM16 waveform peaks, energy, and multiresolution summaries library | library | 2 | MIT |

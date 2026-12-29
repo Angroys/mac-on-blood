@@ -8416,3 +8416,948 @@
 	branch = main
 	update = none
 	shallow = true
+[submodule "projects/language-tools-and-compilers/vkblood"]
+	path = projects/language-tools-and-compilers/vkblood
+	url = https://github.com/obselate/vkblood.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/blood-units"]
+	path = projects/libraries/blood-units
+	url = https://github.com/coreyhaines31/blood-units.git
+	update = none
+	shallow = true
+[submodule "projects/web-and-network/blood-uptime"]
+	path = projects/web-and-network/blood-uptime
+	url = https://github.com/coreyhaines31/blood-uptime.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/blood-versification"]
+	path = projects/libraries/blood-versification
+	url = https://github.com/coreyhaines31/blood-versification.git
+	update = none
+	shallow = true
+[submodule "projects/web-and-network/blood-webhooks"]
+	path = projects/web-and-network/blood-webhooks
+	url = https://github.com/coreyhaines31/blood-webhooks.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/samecount"]
+	path = projects/libraries/samecount
+	url = https://github.com/cosante/samecount.git
+	update = none
+	shallow = true
+[submodule "projects/systems-and-hardware/bloodpod"]
+	path = projects/systems-and-hardware/bloodpod
+	url = https://github.com/crbanman/bloodpod.git
+	update = none
+	shallow = true
+[submodule "projects/databases-and-servers/danube"]
+	path = projects/databases-and-servers/danube
+	url = https://github.com/crpier/danube.git
+	update = none
+	shallow = true
+[submodule "projects/language-tools-and-compilers/tholin-blood"]
+	path = projects/language-tools-and-compilers/tholin-blood
+	url = https://github.com/crucibis/tholin-blood.git
+	update = none
+	shallow = true
+[submodule "projects/databases-and-servers/bloodbank"]
+	path = projects/databases-and-servers/bloodbank
+	url = https://github.com/danielgtmn/bloodbank.git
+	update = none
+	shallow = true
+[submodule "projects/web-and-network/discordblood"]
+	path = projects/web-and-network/discordblood
+	url = https://github.com/0x00-sys/discordblood.git
+	update = none
+	shallow = true
+[submodule "projects/command-line/0xmmhh-bloodfetch"]
+	path = projects/command-line/0xmmhh-bloodfetch
+	url = https://github.com/0xmmhh/bloodfetch.git
+	update = none
+	shallow = true
+[submodule "projects/web-and-network/onevein"]
+	path = projects/web-and-network/onevein
+	url = https://github.com/21prnv/onevein.git
+	update = none
+	shallow = true
+[submodule "projects/graphics-audio-and-games/framewake"]
+	path = projects/graphics-audio-and-games/framewake
+	url = https://github.com/danjdewhurst/framewake.git
+	update = none
+	shallow = true
+[submodule "projects/web-and-network/redweft"]
+	path = projects/web-and-network/redweft
+	url = https://github.com/danjdewhurst/redweft.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/bloodarchy"]
+	path = projects/libraries/bloodarchy
+	url = https://github.com/314r/bloodarchy.git
+	update = none
+	shallow = true
+[submodule "projects/web-and-network/60000isk-discord.blood"]
+	path = projects/web-and-network/60000isk-discord.blood
+	url = https://github.com/60000isk/discord.blood.git
+	update = none
+	shallow = true
+[submodule "projects/graphics-audio-and-games/giftapfel"]
+	path = projects/graphics-audio-and-games/giftapfel
+	url = https://github.com/851-labs/giftapfel.git
+	update = none
+	shallow = true
+[submodule "projects/ai-and-agents/airblood"]
+	path = projects/ai-and-agents/airblood
+	url = https://github.com/aarochu/airblood.git
+	update = none
+	shallow = true
+[submodule "projects/language-tools-and-compilers/bfsc"]
+	path = projects/language-tools-and-compilers/bfsc
+	url = https://github.com/aaronp/bfsc.git
+	update = none
+	shallow = true
+[submodule "projects/apps/aorta"]
+	path = projects/apps/aorta
+	url = https://github.com/aarushvan/aorta.git
+	update = none
+	shallow = true
+[submodule "projects/command-line/blood-oapi"]
+	path = projects/command-line/blood-oapi
+	url = https://github.com/aashish-thapa/blood-oapi.git
+	update = none
+	shallow = true
+[submodule "projects/command-line/hashgraph-online_blood-scanner"]
+	path = projects/command-line/hashgraph-online_blood-scanner
+	url = https://github.com/actions-marketplace-validations/hashgraph-online_blood-scanner.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/bssh"]
+	path = projects/libraries/bssh
+	url = https://github.com/adclose/bssh.git
+	update = none
+	shallow = true
+[submodule "projects/web-and-network/bloodle"]
+	path = projects/web-and-network/bloodle
+	url = https://github.com/adrianresler/bloodle.git
+	update = none
+	shallow = true
+[submodule "projects/graphics-audio-and-games/jetrailsniper_bloodshot"]
+	path = projects/graphics-audio-and-games/jetrailsniper_bloodshot
+	url = https://github.com/akshbswas98/jetrailsniper_bloodshot.git
+	update = none
+	shallow = true
+[submodule "projects/ai-and-agents/chopux-blood"]
+	path = projects/ai-and-agents/chopux-blood
+	url = https://github.com/alecwce/chopux-blood.git
+	update = none
+	shallow = true
+[submodule "projects/apps/blood-notes"]
+	path = projects/apps/blood-notes
+	url = https://github.com/alex-karo/blood-notes.git
+	update = none
+	shallow = true
+[submodule "projects/command-line/brun"]
+	path = projects/command-line/brun
+	url = https://github.com/alexeyshishin/brun.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/human-signals.blood"]
+	path = projects/libraries/human-signals.blood
+	url = https://github.com/alexxuyang/human-signals.blood.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/spy.blood"]
+	path = projects/libraries/spy.blood
+	url = https://github.com/alexxuyang/spy.blood.git
+	update = none
+	shallow = true
+[submodule "projects/apps/omactivity-blood"]
+	path = projects/apps/omactivity-blood
+	url = https://github.com/alistairreay/omactivity-blood.git
+	update = none
+	shallow = true
+[submodule "projects/command-line/bloodshell"]
+	path = projects/command-line/bloodshell
+	url = https://github.com/ameenz7/bloodshell.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/blood-kafka"]
+	path = projects/libraries/blood-kafka
+	url = https://github.com/amumurst/blood-kafka.git
+	update = none
+	shallow = true
+[submodule "projects/web-and-network/mitrals"]
+	path = projects/web-and-network/mitrals
+	url = https://github.com/anartz/mitrals.git
+	update = none
+	shallow = true
+[submodule "projects/ai-and-agents/wiener-harness"]
+	path = projects/ai-and-agents/wiener-harness
+	url = https://github.com/andreasnahrgang/wiener-harness.git
+	update = none
+	shallow = true
+[submodule "projects/apps/pulse"]
+	path = projects/apps/pulse
+	url = https://github.com/anmolsrivastavadev-pixel/pulse.git
+	update = none
+	shallow = true
+[submodule "projects/command-line/odoo-inspect-blood"]
+	path = projects/command-line/odoo-inspect-blood
+	url = https://github.com/antoniodavid/odoo-inspect-blood.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/bloodstream"]
+	path = projects/libraries/bloodstream
+	url = https://github.com/anttikissa/bloodstream.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/draculea"]
+	path = projects/libraries/draculea
+	url = https://github.com/aoprisan/draculea.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/transilvania"]
+	path = projects/libraries/transilvania
+	url = https://github.com/aoprisan/transilvania.git
+	update = none
+	shallow = true
+[submodule "projects/apps/bloodcam"]
+	path = projects/apps/bloodcam
+	url = https://github.com/arch-fan/bloodcam.git
+	update = none
+	shallow = true
+[submodule "projects/databases-and-servers/bloodyui"]
+	path = projects/databases-and-servers/bloodyui
+	url = https://github.com/archimedescrypto/bloodyui.git
+	update = none
+	shallow = true
+[submodule "projects/graphics-audio-and-games/saucer"]
+	path = projects/graphics-audio-and-games/saucer
+	url = https://github.com/archodev/saucer.git
+	update = none
+	shallow = true
+[submodule "projects/databases-and-servers/bcache"]
+	path = projects/databases-and-servers/bcache
+	url = https://github.com/armancharan/bcache.git
+	update = none
+	shallow = true
+[submodule "projects/command-line/hematex"]
+	path = projects/command-line/hematex
+	url = https://github.com/aryan-poonacha/hematex.git
+	update = none
+	shallow = true
+[submodule "projects/web-and-network/blood-blackbox"]
+	path = projects/web-and-network/blood-blackbox
+	url = https://github.com/ash20pk/blood-blackbox.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/bloodyfast"]
+	path = projects/libraries/bloodyfast
+	url = https://github.com/ashfromsky/bloodyfast.git
+	update = none
+	shallow = true
+[submodule "projects/systems-and-hardware/blood-vm"]
+	path = projects/systems-and-hardware/blood-vm
+	url = https://github.com/ashutoshpw/blood-vm.git
+	update = none
+	shallow = true
+[submodule "projects/web-and-network/pulse"]
+	path = projects/web-and-network/pulse
+	url = https://github.com/ashuwuin/pulse.git
+	update = none
+	shallow = true
+[submodule "projects/graphics-audio-and-games/zstudio"]
+	path = projects/graphics-audio-and-games/zstudio
+	url = https://github.com/aswin402/zstudio.git
+	update = none
+	shallow = true
+[submodule "projects/ai-and-agents/key-blood-test"]
+	path = projects/ai-and-agents/key-blood-test
+	url = https://github.com/atharva-kanherkar/key-blood-test.git
+	update = none
+	shallow = true
+[submodule "projects/ai-and-agents/blood-ai-sdk"]
+	path = projects/ai-and-agents/blood-ai-sdk
+	url = https://github.com/atpaawej/blood-ai-sdk.git
+	update = none
+	shallow = true
+[submodule "projects/apps/storyblood"]
+	path = projects/apps/storyblood
+	url = https://github.com/auramnesia/storyblood.git
+	update = none
+	shallow = true
+[submodule "projects/ai-and-agents/blood-sport"]
+	path = projects/ai-and-agents/blood-sport
+	url = https://github.com/az9713/blood-sport.git
+	update = none
+	shallow = true
+[submodule "projects/language-tools-and-compilers/btempl"]
+	path = projects/language-tools-and-compilers/btempl
+	url = https://github.com/bencehornyak/btempl.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/bioblood"]
+	path = projects/libraries/bioblood
+	url = https://github.com/bioagi-org/bioblood.git
+	update = none
+	shallow = true
+[submodule "projects/web-and-network/noray-blood"]
+	path = projects/web-and-network/noray-blood
+	url = https://github.com/blankeos/noray-blood.git
+	update = none
+	shallow = true
+[submodule "projects/apps/paint-for-mac-blood"]
+	path = projects/apps/paint-for-mac-blood
+	url = https://github.com/blankeos/paint-for-mac-blood.git
+	update = none
+	shallow = true
+[submodule "projects/databases-and-servers/blood-client"]
+	path = projects/databases-and-servers/blood-client
+	url = https://github.com/blood-client/blood-client.git
+	update = none
+	shallow = true
+[submodule "projects/graphics-audio-and-games/tic-tac-toe"]
+	path = projects/graphics-audio-and-games/tic-tac-toe
+	url = https://github.com/blood-lang-code/tic-tac-toe.git
+	update = none
+	shallow = true
+[submodule "projects/command-line/bsrc"]
+	path = projects/command-line/bsrc
+	url = https://github.com/blood-stack/bsrc.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/bcrypt"]
+	path = projects/libraries/bcrypt
+	url = https://github.com/bloodhq/bcrypt.git
+	update = none
+	shallow = true
+[submodule "projects/databases-and-servers/https"]
+	path = projects/databases-and-servers/https
+	url = https://github.com/bloodhq/https.git
+	update = none
+	shallow = true
+[submodule "projects/language-tools-and-compilers/js"]
+	path = projects/language-tools-and-compilers/js
+	url = https://github.com/bloodhq/js.git
+	update = none
+	shallow = true
+[submodule "projects/databases-and-servers/litestream"]
+	path = projects/databases-and-servers/litestream
+	url = https://github.com/bloodhq/litestream.git
+	update = none
+	shallow = true
+[submodule "projects/databases-and-servers/ltx"]
+	path = projects/databases-and-servers/ltx
+	url = https://github.com/bloodhq/ltx.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/mail"]
+	path = projects/libraries/mail
+	url = https://github.com/bloodhq/mail.git
+	update = none
+	shallow = true
+[submodule "projects/web-and-network/mailtrap"]
+	path = projects/web-and-network/mailtrap
+	url = https://github.com/bloodhq/mailtrap.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/mimetype"]
+	path = projects/libraries/mimetype
+	url = https://github.com/bloodhq/mimetype.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/quickjs"]
+	path = projects/libraries/quickjs
+	url = https://github.com/bloodhq/quickjs.git
+	update = none
+	shallow = true
+[submodule "projects/web-and-network/relay"]
+	path = projects/web-and-network/relay
+	url = https://github.com/bloodhq/relay.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/s3"]
+	path = projects/libraries/s3
+	url = https://github.com/bloodhq/s3.git
+	update = none
+	shallow = true
+[submodule "projects/language-tools-and-compilers/wasm"]
+	path = projects/language-tools-and-compilers/wasm
+	url = https://github.com/bloodhq/wasm.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/alpaca-sdk"]
+	path = projects/libraries/alpaca-sdk
+	url = https://github.com/bloodports/alpaca-sdk.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/polymarket-sdk"]
+	path = projects/libraries/polymarket-sdk
+	url = https://github.com/bloodports/polymarket-sdk.git
+	update = none
+	shallow = true
+[submodule "projects/ai-and-agents/bloodyharness"]
+	path = projects/ai-and-agents/bloodyharness
+	url = https://github.com/bloodyharness/bloodyharness.git
+	update = none
+	shallow = true
+[submodule "projects/databases-and-servers/bloodquery"]
+	path = projects/databases-and-servers/bloodquery
+	url = https://github.com/blue-hex/bloodquery.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/fletcher4.blood"]
+	path = projects/libraries/fletcher4.blood
+	url = https://github.com/bluet/fletcher4.blood.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/reedsolomon.blood"]
+	path = projects/libraries/reedsolomon.blood
+	url = https://github.com/bluet/reedsolomon.blood.git
+	update = none
+	shallow = true
+[submodule "projects/databases-and-servers/blood-vite"]
+	path = projects/databases-and-servers/blood-vite
+	url = https://github.com/bona-sh/blood-vite.git
+	update = none
+	shallow = true
+[submodule "projects/graphics-audio-and-games/bloodstream"]
+	path = projects/graphics-audio-and-games/bloodstream
+	url = https://github.com/bona-sh/bloodstream.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/hemo-core"]
+	path = projects/libraries/hemo-core
+	url = https://github.com/bontempa/hemo-core.git
+	update = none
+	shallow = true
+[submodule "projects/web-and-network/hemogate"]
+	path = projects/web-and-network/hemogate
+	url = https://github.com/bontempa/hemogate.git
+	update = none
+	shallow = true
+[submodule "projects/command-line/boxxy-mini"]
+	path = projects/command-line/boxxy-mini
+	url = https://github.com/boxxy-dev/boxxy-mini.git
+	update = none
+	shallow = true
+[submodule "projects/graphics-audio-and-games/blood-apps"]
+	path = projects/graphics-audio-and-games/blood-apps
+	url = https://github.com/brattonross/blood-apps.git
+	update = none
+	shallow = true
+[submodule "projects/databases-and-servers/temporal-blood"]
+	path = projects/databases-and-servers/temporal-blood
+	url = https://github.com/bravehager/temporal-blood.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/blood-crypto-ext"]
+	path = projects/libraries/blood-crypto-ext
+	url = https://github.com/brd651/blood-crypto-ext.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/bloodrecord"]
+	path = projects/libraries/bloodrecord
+	url = https://github.com/brusacco/bloodrecord.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/blood-json-schema"]
+	path = projects/libraries/blood-json-schema
+	url = https://github.com/bunhourlong/blood-json-schema.git
+	update = none
+	shallow = true
+[submodule "projects/apps/bloodtoys"]
+	path = projects/apps/bloodtoys
+	url = https://github.com/bunhourlong/bloodtoys.git
+	update = none
+	shallow = true
+[submodule "projects/command-line/labrig-blood"]
+	path = projects/command-line/labrig-blood
+	url = https://github.com/canepro/labrig-blood.git
+	update = none
+	shallow = true
+[submodule "projects/web-and-network/blood-loadgen"]
+	path = projects/web-and-network/blood-loadgen
+	url = https://github.com/capacitylove/blood-loadgen.git
+	update = none
+	shallow = true
+[submodule "projects/web-and-network/bloodreaper"]
+	path = projects/web-and-network/bloodreaper
+	url = https://github.com/certidemy/bloodreaper.git
+	update = none
+	shallow = true
+[submodule "projects/web-and-network/blood-safari-extension"]
+	path = projects/web-and-network/blood-safari-extension
+	url = https://github.com/chandrakumarreddy/blood-safari-extension.git
+	update = none
+	shallow = true
+[submodule "projects/databases-and-servers/blood-short-url"]
+	path = projects/databases-and-servers/blood-short-url
+	url = https://github.com/chanzhaoyu/blood-short-url.git
+	update = none
+	shallow = true
+[submodule "projects/language-tools-and-compilers/rust2blood"]
+	path = projects/language-tools-and-compilers/rust2blood
+	url = https://github.com/cinderflaer/rust2blood.git
+	update = none
+	shallow = true
+[submodule "projects/graphics-audio-and-games/vogelleiche"]
+	path = projects/graphics-audio-and-games/vogelleiche
+	url = https://github.com/cinderflaer/vogelleiche.git
+	update = none
+	shallow = true
+[submodule "projects/graphics-audio-and-games/blood-cut-clock"]
+	path = projects/graphics-audio-and-games/blood-cut-clock
+	url = https://github.com/conorbronsdon/blood-cut-clock.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/blood-php"]
+	path = projects/libraries/blood-php
+	url = https://github.com/crazy-goat/blood-php.git
+	update = none
+	shallow = true
+[submodule "projects/apps/blood-tank"]
+	path = projects/apps/blood-tank
+	url = https://github.com/cyrisxd/blood-tank.git
+	update = none
+	shallow = true
+[submodule "projects/command-line/larp"]
+	path = projects/command-line/larp
+	url = https://github.com/daniel-fuerst/larp.git
+	update = none
+	shallow = true
+[submodule "projects/databases-and-servers/blood-jobs"]
+	path = projects/databases-and-servers/blood-jobs
+	url = https://github.com/danieljohnmorris/blood-jobs.git
+	update = none
+	shallow = true
+[submodule "projects/web-and-network/blood-mw"]
+	path = projects/web-and-network/blood-mw
+	url = https://github.com/danieljohnmorris/blood-mw.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/blood-nats"]
+	path = projects/libraries/blood-nats
+	url = https://github.com/danieljohnmorris/blood-nats.git
+	update = none
+	shallow = true
+[submodule "projects/databases-and-servers/blood-redis-ext"]
+	path = projects/databases-and-servers/blood-redis-ext
+	url = https://github.com/danieljohnmorris/blood-redis-ext.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/blood-s3"]
+	path = projects/libraries/blood-s3
+	url = https://github.com/danieljohnmorris/blood-s3.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/valve"]
+	path = projects/libraries/valve
+	url = https://github.com/danieljohnmorris/valve.git
+	update = none
+	shallow = true
+[submodule "projects/graphics-audio-and-games/blood"]
+	path = projects/graphics-audio-and-games/blood
+	url = https://github.com/dansidanutz/blood.git
+	update = none
+	shallow = true
+[submodule "projects/apps/vitals-blood"]
+	path = projects/apps/vitals-blood
+	url = https://github.com/danxspace/vitals-blood.git
+	update = none
+	shallow = true
+[submodule "projects/apps/bloodmail"]
+	path = projects/apps/bloodmail
+	url = https://github.com/dckt/bloodmail.git
+	update = none
+	shallow = true
+[submodule "projects/command-line/bloodorrent"]
+	path = projects/command-line/bloodorrent
+	url = https://github.com/dmarshaltu/bloodorrent.git
+	update = none
+	shallow = true
+[submodule "projects/apps/esp-blood"]
+	path = projects/apps/esp-blood
+	url = https://github.com/donniefi/esp-blood.git
+	update = none
+	shallow = true
+[submodule "projects/web-and-network/openclaw-esp-blood"]
+	path = projects/web-and-network/openclaw-esp-blood
+	url = https://github.com/donniefi/openclaw-esp-blood.git
+	update = none
+	shallow = true
+[submodule "projects/apps/bloodrawr"]
+	path = projects/apps/bloodrawr
+	url = https://github.com/ennyw/bloodrawr.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/turbochunk"]
+	path = projects/libraries/turbochunk
+	url = https://github.com/floorisground/turbochunk.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/hemocyte"]
+	path = projects/libraries/hemocyte
+	url = https://github.com/fred-grais/hemocyte.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/opendrive_xml"]
+	path = projects/libraries/opendrive_xml
+	url = https://github.com/ftoy99/opendrive_xml.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/sudoku"]
+	path = projects/libraries/sudoku
+	url = https://github.com/hulusiozy/sudoku.git
+	update = none
+	shallow = true
+[submodule "projects/command-line/bloodcodegraph"]
+	path = projects/command-line/bloodcodegraph
+	url = https://github.com/hunzhiwange/bloodcodegraph.git
+	update = none
+	shallow = true
+[submodule "projects/ai-and-agents/bloodmap"]
+	path = projects/ai-and-agents/bloodmap
+	url = https://github.com/iamunbounded/bloodmap.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/bloodgrip"]
+	path = projects/libraries/bloodgrip
+	url = https://github.com/ichotolotos/bloodgrip.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/bloodstrap"]
+	path = projects/libraries/bloodstrap
+	url = https://github.com/irish-92/bloodstrap.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/blood-num128"]
+	path = projects/libraries/blood-num128
+	url = https://github.com/isnit0/blood-num128.git
+	update = none
+	shallow = true
+[submodule "projects/graphics-audio-and-games/blood-threejs"]
+	path = projects/graphics-audio-and-games/blood-threejs
+	url = https://github.com/itiscuthnotcup/blood-threejs.git
+	update = none
+	shallow = true
+[submodule "projects/apps/blood-clean"]
+	path = projects/apps/blood-clean
+	url = https://github.com/jacobcalvyn/blood-clean.git
+	update = none
+	shallow = true
+[submodule "projects/web-and-network/drippy"]
+	path = projects/web-and-network/drippy
+	url = https://github.com/jamesfincher/drippy.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/blood-nldate"]
+	path = projects/libraries/blood-nldate
+	url = https://github.com/jellypork/blood-nldate.git
+	update = none
+	shallow = true
+[submodule "projects/command-line/lancet"]
+	path = projects/command-line/lancet
+	url = https://github.com/jrh89/lancet.git
+	update = none
+	shallow = true
+[submodule "projects/language-tools-and-compilers/serum"]
+	path = projects/language-tools-and-compilers/serum
+	url = https://github.com/jrh89/serum.git
+	update = none
+	shallow = true
+[submodule "projects/apps/bloodtray"]
+	path = projects/apps/bloodtray
+	url = https://github.com/juanlatorre/bloodtray.git
+	update = none
+	shallow = true
+[submodule "projects/apps/blood-browser-android-v1"]
+	path = projects/apps/blood-browser-android-v1
+	url = https://github.com/kalki9999/blood-browser-android-v1.git
+	update = none
+	shallow = true
+[submodule "projects/ai-and-agents/tensorblood"]
+	path = projects/ai-and-agents/tensorblood
+	url = https://github.com/khalidalnujaidi/tensorblood.git
+	update = none
+	shallow = true
+[submodule "projects/web-and-network/platelix"]
+	path = projects/web-and-network/platelix
+	url = https://github.com/kiranvm143/platelix.git
+	update = none
+	shallow = true
+[submodule "projects/command-line/blood-anything"]
+	path = projects/command-line/blood-anything
+	url = https://github.com/knightshadows/blood-anything.git
+	update = none
+	shallow = true
+[submodule "projects/apps/saltyui"]
+	path = projects/apps/saltyui
+	url = https://github.com/kvoltneon/saltyui.git
+	update = none
+	shallow = true
+[submodule "projects/graphics-audio-and-games/parallax-in-blood"]
+	path = projects/graphics-audio-and-games/parallax-in-blood
+	url = https://github.com/l0ne-f0x/parallax-in-blood.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/blood-quantity"]
+	path = projects/libraries/blood-quantity
+	url = https://github.com/lescommitters/blood-quantity.git
+	update = none
+	shallow = true
+[submodule "projects/apps/bloodloss"]
+	path = projects/apps/bloodloss
+	url = https://github.com/levitateos/bloodloss.git
+	update = none
+	shallow = true
+[submodule "projects/language-tools-and-compilers/bloodtorch"]
+	path = projects/language-tools-and-compilers/bloodtorch
+	url = https://github.com/mahdikalantari555/bloodtorch.git
+	update = none
+	shallow = true
+[submodule "projects/command-line/bloodling"]
+	path = projects/command-line/bloodling
+	url = https://github.com/mamdouh66/bloodling.git
+	update = none
+	shallow = true
+[submodule "projects/apps/bloodware"]
+	path = projects/apps/bloodware
+	url = https://github.com/mustafaqe/bloodware.git
+	update = none
+	shallow = true
+[submodule "projects/language-tools-and-compilers/tinylm"]
+	path = projects/language-tools-and-compilers/tinylm
+	url = https://github.com/musubiresearch/tinylm.git
+	update = none
+	shallow = true
+[submodule "projects/command-line/fanglet"]
+	path = projects/command-line/fanglet
+	url = https://github.com/navidghoreyshi/fanglet.git
+	update = none
+	shallow = true
+[submodule "projects/ai-and-agents/marrow"]
+	path = projects/ai-and-agents/marrow
+	url = https://github.com/new1direction/marrow.git
+	update = none
+	shallow = true
+[submodule "projects/web-and-network/blood-opfs"]
+	path = projects/web-and-network/blood-opfs
+	url = https://github.com/nickbreaton/blood-opfs.git
+	update = none
+	shallow = true
+[submodule "projects/graphics-audio-and-games/bloodblocks"]
+	path = projects/graphics-audio-and-games/bloodblocks
+	url = https://github.com/nom-nom-hub/bloodblocks.git
+	update = none
+	shallow = true
+[submodule "projects/graphics-audio-and-games/pincerengine"]
+	path = projects/graphics-audio-and-games/pincerengine
+	url = https://github.com/nouridin/pincerengine.git
+	update = none
+	shallow = true
+[submodule "projects/graphics-audio-and-games/bloodsweeper"]
+	path = projects/graphics-audio-and-games/bloodsweeper
+	url = https://github.com/olegpust/bloodsweeper.git
+	update = none
+	shallow = true
+[submodule "projects/apps/caedes"]
+	path = projects/apps/caedes
+	url = https://github.com/omichrome/caedes.git
+	update = none
+	shallow = true
+[submodule "projects/apps/blood-fpl-solver"]
+	path = projects/apps/blood-fpl-solver
+	url = https://github.com/patrikhed/blood-fpl-solver.git
+	update = none
+	shallow = true
+[submodule "projects/apps/berth-blood"]
+	path = projects/apps/berth-blood
+	url = https://github.com/pattinam/berth-blood.git
+	update = none
+	shallow = true
+[submodule "projects/command-line/wtmp-blood"]
+	path = projects/command-line/wtmp-blood
+	url = https://github.com/pattinam/wtmp-blood.git
+	update = none
+	shallow = true
+[submodule "projects/language-tools-and-compilers/bloodletting"]
+	path = projects/language-tools-and-compilers/bloodletting
+	url = https://github.com/paulofranco/bloodletting.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/hemodoc"]
+	path = projects/libraries/hemodoc
+	url = https://github.com/paulofranco/hemodoc.git
+	update = none
+	shallow = true
+[submodule "projects/graphics-audio-and-games/wyoming-space-station"]
+	path = projects/graphics-audio-and-games/wyoming-space-station
+	url = https://github.com/pengeszikra/wyoming-space-station.git
+	update = none
+	shallow = true
+[submodule "projects/graphics-audio-and-games/b3d"]
+	path = projects/graphics-audio-and-games/b3d
+	url = https://github.com/perquiro/b3d.git
+	update = none
+	shallow = true
+[submodule "projects/ai-and-agents/blood-frame"]
+	path = projects/ai-and-agents/blood-frame
+	url = https://github.com/pixelcode25/blood-frame.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/blood_faker"]
+	path = projects/libraries/blood_faker
+	url = https://github.com/punit-choudhary/blood_faker.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/pylotlight-blood-ui"]
+	path = projects/libraries/pylotlight-blood-ui
+	url = https://github.com/pylotlight/blood-ui.git
+	update = none
+	shallow = true
+[submodule "projects/web-and-network/scarlit"]
+	path = projects/web-and-network/scarlit
+	url = https://github.com/razantandan/scarlit.git
+	update = none
+	shallow = true
+[submodule "projects/apps/clotbert"]
+	path = projects/apps/clotbert
+	url = https://github.com/ripleysthedev/clotbert.git
+	update = none
+	shallow = true
+[submodule "projects/databases-and-servers/bloodbase"]
+	path = projects/databases-and-servers/bloodbase
+	url = https://github.com/royaldigital16/bloodbase.git
+	update = none
+	shallow = true
+[submodule "projects/web-and-network/bloodscan"]
+	path = projects/web-and-network/bloodscan
+	url = https://github.com/rubenconf/bloodscan.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/octet"]
+	path = projects/libraries/octet
+	url = https://github.com/silentbless/octet.git
+	update = none
+	shallow = true
+[submodule "projects/web-and-network/vampire-tap"]
+	path = projects/web-and-network/vampire-tap
+	url = https://github.com/steven-n/vampire-tap.git
+	update = none
+	shallow = true
+[submodule "projects/apps/zrowui-material"]
+	path = projects/apps/zrowui-material
+	url = https://github.com/stringnick/zrowui-material.git
+	update = none
+	shallow = true
+[submodule "projects/ai-and-agents/bloodmarq"]
+	path = projects/ai-and-agents/bloodmarq
+	url = https://github.com/swondev/bloodmarq.git
+	update = none
+	shallow = true
+[submodule "projects/web-and-network/pi-pocket-showcase"]
+	path = projects/web-and-network/pi-pocket-showcase
+	url = https://github.com/tannermidd/pi-pocket-showcase.git
+	update = none
+	shallow = true
+[submodule "projects/ai-and-agents/basalt-ada-blood-server"]
+	path = projects/ai-and-agents/basalt-ada-blood-server
+	url = https://github.com/tec10101/basalt-ada-blood-server.git
+	update = none
+	shallow = true
+[submodule "projects/graphics-audio-and-games/bloodcad"]
+	path = projects/graphics-audio-and-games/bloodcad
+	url = https://github.com/techhqusa/bloodcad.git
+	update = none
+	shallow = true
+[submodule "projects/graphics-audio-and-games/goldenwood"]
+	path = projects/graphics-audio-and-games/goldenwood
+	url = https://github.com/theorcdev/goldenwood.git
+	update = none
+	shallow = true
+[submodule "projects/graphics-audio-and-games/phial-line"]
+	path = projects/graphics-audio-and-games/phial-line
+	url = https://github.com/theorcdev/phial-line.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/agy-blood"]
+	path = projects/libraries/agy-blood
+	url = https://github.com/ton14/agy-blood.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/blood-draco"]
+	path = projects/libraries/blood-draco
+	url = https://github.com/ton14/blood-draco.git
+	update = none
+	shallow = true
+[submodule "projects/apps/tpateeq-bloodstone"]
+	path = projects/apps/tpateeq-bloodstone
+	url = https://github.com/tpateeq/bloodstone.git
+	update = none
+	shallow = true
+[submodule "projects/command-line/mantissa"]
+	path = projects/command-line/mantissa
+	url = https://github.com/uhudsavasindankacanokcu2/mantissa.git
+	update = none
+	shallow = true
+[submodule "projects/language-tools-and-compilers/sparsix"]
+	path = projects/language-tools-and-compilers/sparsix
+	url = https://github.com/uhudsavasindankacanokcu2/sparsix.git
+	update = none
+	shallow = true
+[submodule "projects/apps/3t"]
+	path = projects/apps/3t
+	url = https://github.com/ultraman287/3t.git
+	update = none
+	shallow = true
+[submodule "projects/databases-and-servers/blood-etl"]
+	path = projects/databases-and-servers/blood-etl
+	url = https://github.com/vickcg/blood-etl.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/sample"]
+	path = projects/libraries/sample
+	url = https://github.com/werner1201/sample.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/bacnet.blood"]
+	path = projects/libraries/bacnet.blood
+	url = https://github.com/wobi848/bacnet.blood.git
+	update = none
+	shallow = true
+[submodule "projects/ai-and-agents/omp-orch-blood"]
+	path = projects/ai-and-agents/omp-orch-blood
+	url = https://github.com/wyrmkeep/omp-orch-blood.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/blood-doctext"]
+	path = projects/libraries/blood-doctext
+	url = https://github.com/xxcreepz/blood-doctext.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/xxcreepz-blood-exif"]
+	path = projects/libraries/xxcreepz-blood-exif
+	url = https://github.com/xxcreepz/blood-exif.git
+	update = none
+	shallow = true
+[submodule "projects/web-and-network/blood-syshttp"]
+	path = projects/web-and-network/blood-syshttp
+	url = https://github.com/xxcreepz/blood-syshttp.git
+	update = none
+	shallow = true
+[submodule "projects/language-tools-and-compilers/globin"]
+	path = projects/language-tools-and-compilers/globin
+	url = https://github.com/yumemi-thomas/globin.git
+	update = none
+	shallow = true
+[submodule "projects/web-and-network/vein"]
+	path = projects/web-and-network/vein
+	url = https://github.com/zabaca/vein.git
+	update = none
+	shallow = true
+[submodule "projects/ai-and-agents/blood-instructor"]
+	path = projects/ai-and-agents/blood-instructor
+	url = https://github.com/zul-qarnain/blood-instructor.git
+	update = none
+	shallow = true

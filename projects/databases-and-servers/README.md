@@ -1,4 +1,4 @@
-# Databases and servers (61)
+# Databases and servers (77)
 
 [All topics](../README.md) · [Benchmarks](../benchmarks.md) · [Download a project](../README.md#download-a-project)
 
@@ -6,12 +6,28 @@ Storage engines, embedded key-value stores, SQL parsers, and daemons.
 
 Folders below are relative to `projects/databases-and-servers/`. Third-party projects are untested. Stars reflect the discovery date.
 
-[New projects (19)](#new-projects-19) · [Mac apps — work, chat and data (2)](#mac-apps--work-chat-and-data-2) · [Databases and servers (7)](#databases-and-servers-7) · [SQL engines and databases (4)](#sql-engines-and-databases-4) · [Database clients and browsers (8)](#database-clients-and-browsers-8) · [SQL tools and code generation (7)](#sql-tools-and-code-generation-7) · [Key-value, search and consensus (3)](#key-value-search-and-consensus-3) · [Monitoring and telemetry (5)](#monitoring-and-telemetry-5) · [Servers and orchestration (6)](#servers-and-orchestration-6)
+[New projects (35)](#new-projects-35) · [Mac apps — work, chat and data (2)](#mac-apps--work-chat-and-data-2) · [Databases and servers (7)](#databases-and-servers-7) · [SQL engines and databases (4)](#sql-engines-and-databases-4) · [Database clients and browsers (8)](#database-clients-and-browsers-8) · [SQL tools and code generation (7)](#sql-tools-and-code-generation-7) · [Key-value, search and consensus (3)](#key-value-search-and-consensus-3) · [Monitoring and telemetry (5)](#monitoring-and-telemetry-5) · [Servers and orchestration (6)](#servers-and-orchestration-6)
 
-## New projects (19)
+## New projects (35)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
+| [vickcg/blood-etl](https://github.com/vickcg/blood-etl) | `blood-etl` | Local ETL engine moving CSV and JSONL data to files, SQLite and PostgreSQL | cli | 1 | Apache-2.0 |
+| [royaldigital16/bloodbase](https://github.com/royaldigital16/bloodbase) | `bloodbase` | Lightweight Supabase alternative: REST API, auth, RLS, SQLite, live sync. | server | 0 | MIT |
+| [danieljohnmorris/blood-jobs](https://github.com/danieljohnmorris/blood-jobs) | `blood-jobs` | Transactional background job queue for Blood using SQL databases | library | 0 | MIT |
+| [danieljohnmorris/blood-redis-ext](https://github.com/danieljohnmorris/blood-redis-ext) | `blood-redis-ext` | Redis Cluster routing, Streams RESP encoders, and RESP3 client tracking L1 cache | library | 0 | MIT |
+| [chanzhaoyu/blood-short-url](https://github.com/chanzhaoyu/blood-short-url) | `blood-short-url` | Lightweight short link HTTP service with SQLite and LRU cache | server | 0 | MIT |
+| [blue-hex/bloodquery](https://github.com/blue-hex/bloodquery) | `bloodquery` | Native desktop database client to browse tables and run SQL | app | 0 | MIT |
+| [bona-sh/blood-vite](https://github.com/bona-sh/blood-vite) | `blood-vite` | Blood rewrite of the Vite dev server. | cli | 3 | MIT |
+| [bravehager/temporal-blood](https://github.com/bravehager/temporal-blood) | `temporal-blood` | Temporal SDK and server in Blood for deterministic simulation testing | library | 0 | MIT |
+| [bloodhq/https](https://github.com/bloodhq/https) | `https` | HTTPS server package for Blood with HTTP/1.1, HTTP/2, WebSockets | library | 0 | MIT |
+| [bloodhq/litestream](https://github.com/bloodhq/litestream) | `litestream` | Copies live SQLite databases to folders or S3 buckets for Blood. | library | 0 | MIT |
+| [bloodhq/ltx](https://github.com/bloodhq/ltx) | `ltx` | Reads and writes LTX database change files for Blood programs. | library | 0 | MIT |
+| [blood-client/blood-client](https://github.com/blood-client/blood-client) | `blood-client` | Solana client that verifies every block and signature without RPC | server | 1 | MIT |
+| [armancharan/bcache](https://github.com/armancharan/bcache) | `bcache` | A Redis-compatible server and embedded cache written in Blood | server | 0 | Apache-2.0 |
+| [archimedescrypto/bloodyui](https://github.com/archimedescrypto/bloodyui) | `bloodyui` | Native desktop editor and server rewrite of ComfyUI in Blood. | app | 1 | MIT |
+| [crpier/danube](https://github.com/crpier/danube) | `danube` | Self-hosted CI/CD system running Blood pipelines on Linux workers | server | 0 | MIT |
+| [danielgtmn/bloodbank](https://github.com/danielgtmn/bloodbank) | `bloodbank` | Distributed document database with Raft replication and HTTP JSON API | server | 0 | MIT |
 | [DevModee/Aeros-Panel-Blood](https://github.com/DevModee/Aeros-Panel-Blood) | `Aeros-Panel-Blood` | Linux server panel managing user services, Git deployments, backups and logs | app | 3 | MIT |
 | [DuoSRX/heme](https://github.com/DuoSRX/heme) | `DuoSRX-heme` | Pure Blood streaming image processor CLI and HTTP CDN server with 15 codecs | cli | 1 | MIT |
 | [Psycarlo/bloodstone](https://github.com/Psycarlo/bloodstone) | `Psycarlo-bloodstone` | Private Nostr relay for teams, written in Blood | server | 1 | MIT |

@@ -1,4 +1,4 @@
-# Language tools and compilers (98)
+# Language tools and compilers (111)
 
 [All topics](../README.md) · [Benchmarks](../benchmarks.md) · [Download a project](../README.md#download-a-project)
 
@@ -6,12 +6,25 @@ Parsers, formatters, interpreters, linters, and Blood build helpers.
 
 Folders below are relative to `projects/language-tools-and-compilers/`. Third-party projects are untested. Stars reflect the discovery date.
 
-[New projects (8)](#new-projects-8) · [Built here (3)](#built-here-3) · [Command line — system, shell and devices (1)](#command-line--system-shell-and-devices-1) · [Package managers and builds (5)](#package-managers-and-builds-5) · [Language engines and compilers (10)](#language-engines-and-compilers-10) · [Developer tools for Blood (7)](#developer-tools-for-blood-7) · [Blood language tooling (11)](#blood-language-tooling-11) · [Linters, formatters and checks (10)](#linters-formatters-and-checks-10) · [Testing, coverage and code metrics (13)](#testing-coverage-and-code-metrics-13) · [Languages, interpreters and parsers (16)](#languages-interpreters-and-parsers-16) · [Bindings, builds and releases (9)](#bindings-builds-and-releases-9) · [More language tools (5)](#more-language-tools-5)
+[New projects (21)](#new-projects-21) · [Built here (3)](#built-here-3) · [Command line — system, shell and devices (1)](#command-line--system-shell-and-devices-1) · [Package managers and builds (5)](#package-managers-and-builds-5) · [Language engines and compilers (10)](#language-engines-and-compilers-10) · [Developer tools for Blood (7)](#developer-tools-for-blood-7) · [Blood language tooling (11)](#blood-language-tooling-11) · [Linters, formatters and checks (10)](#linters-formatters-and-checks-10) · [Testing, coverage and code metrics (13)](#testing-coverage-and-code-metrics-13) · [Languages, interpreters and parsers (16)](#languages-interpreters-and-parsers-16) · [Bindings, builds and releases (9)](#bindings-builds-and-releases-9) · [More language tools (5)](#more-language-tools-5)
 
-## New projects (8)
+## New projects (21)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
+| [yumemi-thomas/globin](https://github.com/yumemi-thomas/globin) | `globin` | Incremental JavaScript TypeScript JSX and TSX parser written in Blood | library | 0 | MIT |
+| [uhudsavasindankacanokcu2/sparsix](https://github.com/uhudsavasindankacanokcu2/sparsix) | `sparsix` | Zero-dependency structured sparsity compiler and live zero-skipping SpMV engine (CSR / BSR-4x4 / 2:4 N:M) written 100% in Anomaly Blood | other | 0 | MIT |
+| [paulofranco/bloodletting](https://github.com/paulofranco/bloodletting) | `bloodletting` | Pure Blood PDF parser and text extractor library | library | 1 | MIT |
+| [musubiresearch/tinylm](https://github.com/musubiresearch/tinylm) | `tinylm` | Tiny character-level language model trained and run from scratch in Blood | cli | 0 | Apache-2.0 |
+| [mahdikalantari555/bloodtorch](https://github.com/mahdikalantari555/bloodtorch) | `bloodtorch` | CPU-first tensor runtime with reverse-mode autograd written in Blood. | library | 0 | see repository |
+| [jrh89/serum](https://github.com/jrh89/serum) | `serum` | Static API documentation generator and llms.txt exporter for Blood projects. | cli | 0 | MIT |
+| [cinderflaer/rust2blood](https://github.com/cinderflaer/rust2blood) | `rust2blood` | Rust to Blood transpiler with workspace migration and C-ABI bridge generation | cli | 0 | MIT |
+| [bloodhq/wasm](https://github.com/bloodhq/wasm) | `wasm` | WebAssembly runtime library and command-line tool written in Blood | library | 0 | MIT |
+| [bloodhq/js](https://github.com/bloodhq/js) | `js` | JavaScript engine and runtime written in Blood with an ARM64 JIT compiler | library | 0 | MIT |
+| [bencehornyak/btempl](https://github.com/bencehornyak/btempl) | `btempl` | HTML templating compiler, transpiler, runtime, formatter, and LSP proxy for Blood | cli | 0 | MIT |
+| [aaronp/bfsc](https://github.com/aaronp/bfsc) | `bfsc` | A fast Solidity compiler written in Blood for the Cancun EVM. | cli | 1 | Apache-2.0 |
+| [crucibis/tholin-blood](https://github.com/crucibis/tholin-blood) | `tholin-blood` | Prototype Tholin compiler written in Blood that emits verified Blood code. | cli | 0 | MIT |
+| [obselate/vkblood](https://github.com/obselate/vkblood) | `vkblood` | Drop-in Linux Vulkan loader, runtime validator, and C/C++ header generator | library | 18 | Apache-2.0 |
 | [cinderflaer/fireblood](https://github.com/cinderflaer/fireblood) | `fireblood` | Low-RAM browser runtime and drop-in allocator | app | 2 | MIT |
 | [JayJamieson/spark](https://github.com/JayJamieson/spark) | `spark` | AWS Lambda runtime support library for Blood language | library | 1 | MIT |
 | [adityuhkapoor/lune-blood](https://github.com/adityuhkapoor/lune-blood) | `lune-blood` | High-performance standalone Luau runtime and CLI with JIT and bytecode caching | cli | 0 | MIT |

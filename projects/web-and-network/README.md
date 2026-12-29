@@ -1,4 +1,4 @@
-# Web and network (135)
+# Web and network (164)
 
 [All topics](../README.md) · [Benchmarks](../benchmarks.md) · [Download a project](../README.md#download-a-project)
 
@@ -6,12 +6,41 @@ HTTP servers, proxies, Matrix clients, DNS tools, and protocol parsers.
 
 Folders below are relative to `projects/web-and-network/`. Third-party projects are untested. Stars reflect the discovery date.
 
-[New projects (24)](#new-projects-24) · [Built here (2)](#built-here-2) · [Mac apps — work, chat and data (1)](#mac-apps--work-chat-and-data-1) · [Mac apps — screen and media (1)](#mac-apps--screen-and-media-1) · [Browsers and web (5)](#browsers-and-web-5) · [Command line — files, data and pictures (1)](#command-line--files-data-and-pictures-1) · [Web frameworks and UI (19)](#web-frameworks-and-ui-19) · [Static sites and publishing (7)](#static-sites-and-publishing-7) · [Servers, gateways and MCP servers (17)](#servers-gateways-and-mcp-servers-17) · [HTTP, API clients and SDKs (14)](#http-api-clients-and-sdks-14) · [Protocols and networking (14)](#protocols-and-networking-14) · [Search, feeds and downloads (4)](#search-feeds-and-downloads-4) · [Chat and messaging (7)](#chat-and-messaging-7) · [Browsers, engines and automation (6)](#browsers-engines-and-automation-6) · [Streaming, sharing and remote access (8)](#streaming-sharing-and-remote-access-8) · [Sign-in and security (5)](#sign-in-and-security-5)
+[New projects (53)](#new-projects-53) · [Built here (2)](#built-here-2) · [Mac apps — work, chat and data (1)](#mac-apps--work-chat-and-data-1) · [Mac apps — screen and media (1)](#mac-apps--screen-and-media-1) · [Browsers and web (5)](#browsers-and-web-5) · [Command line — files, data and pictures (1)](#command-line--files-data-and-pictures-1) · [Web frameworks and UI (19)](#web-frameworks-and-ui-19) · [Static sites and publishing (7)](#static-sites-and-publishing-7) · [Servers, gateways and MCP servers (17)](#servers-gateways-and-mcp-servers-17) · [HTTP, API clients and SDKs (14)](#http-api-clients-and-sdks-14) · [Protocols and networking (14)](#protocols-and-networking-14) · [Search, feeds and downloads (4)](#search-feeds-and-downloads-4) · [Chat and messaging (7)](#chat-and-messaging-7) · [Browsers, engines and automation (6)](#browsers-engines-and-automation-6) · [Streaming, sharing and remote access (8)](#streaming-sharing-and-remote-access-8) · [Sign-in and security (5)](#sign-in-and-security-5)
 
-## New projects (24)
+## New projects (53)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
+| [zabaca/vein](https://github.com/zabaca/vein) | `vein` | Experimental web framework for Blood with server-rendered pages and browser events | library | 0 | MIT |
+| [xxcreepz/blood-syshttp](https://github.com/xxcreepz/blood-syshttp) | `blood-syshttp` | HTTPS for Blood via system libcurl or WinHTTP, no C sources | library | 0 | MIT |
+| [tannermidd/pi-pocket-showcase](https://github.com/tannermidd/pi-pocket-showcase) | `pi-pocket-showcase` | Interactive web showcase of Pi Pocket written in Blood. | app | 0 | MIT |
+| [steven-n/vampire-tap](https://github.com/steven-n/vampire-tap) | `vampire-tap` | Network traffic recorder and analyzer, a Wireshark rewrite in Blood | app | 1 | GPL-3.0 |
+| [rubenconf/bloodscan](https://github.com/rubenconf/bloodscan) | `bloodscan` | Fast TCP port scanner that finds open ports, services, and scan diffs | cli | 0 | MIT |
+| [razantandan/scarlit](https://github.com/razantandan/scarlit) | `scarlit` | Interactive web app framework for Blood, inspired by Streamlit | app | 4 | MIT |
+| [nickbreaton/blood-opfs](https://github.com/nickbreaton/blood-opfs) | `blood-opfs` | Implements std.sys.Fs using browser Origin Private File System for Blood | library | 0 | MIT |
+| [kiranvm143/platelix](https://github.com/kiranvm143/platelix) | `platelix` | A Blood UI framework and toolkit for building web applications. | library | 1 | Apache-2.0 |
+| [jamesfincher/drippy](https://github.com/jamesfincher/drippy) | `drippy` | Edge API framework compiling Blood to WebAssembly for Cloudflare Workers | cli | 0 | MIT |
+| [donniefi/openclaw-esp-blood](https://github.com/donniefi/openclaw-esp-blood) | `openclaw-esp-blood` | ESP32-C6 Blood node with signed WebSocket sessions and RGB patterns | app | 0 | MIT |
+| [darkiee12/hemocord](https://github.com/darkiee12/hemocord) | link only (SHA-256) | Discord API v10 library written in pure Blood | library | 0 | MIT |
+| [danieljohnmorris/blood-mw](https://github.com/danieljohnmorris/blood-mw) | `blood-mw` | Zero-capability (caps: ), pure-Blood HTTP middleware & security pack: GCRA rate limiter, AES-256-GCM sessions, CSRF, CORS, and RFC 9111 HT | other | 0 | MIT |
+| [certidemy/bloodreaper](https://github.com/certidemy/bloodreaper) | `bloodreaper` | Security-first web browser written mainly in Blood, fork of Hemoglobin. | app | 0 | GPL-3.0 |
+| [chandrakumarreddy/blood-safari-extension](https://github.com/chandrakumarreddy/blood-safari-extension) | `blood-safari-extension` | Safari content-blocker and web-extension core library written in Blood | library | 0 | MIT |
+| [capacitylove/blood-loadgen](https://github.com/capacitylove/blood-loadgen) | `blood-loadgen` | Load generator for HTTP, gRPC, WebSocket, and WebRTC traffic. | cli | 0 | Apache-2.0 |
+| [bontempa/hemogate](https://github.com/bontempa/hemogate) | `hemogate` | HTTPS reverse proxy for local Linux services written in Blood | cli | 0 | MIT |
+| [bloodhq/relay](https://github.com/bloodhq/relay) | `relay` | HTTP/1.1 reverse proxy package for the Blood programming language | library | 0 | MIT |
+| [bloodhq/mailtrap](https://github.com/bloodhq/mailtrap) | `mailtrap` | Catches SMTP mail for development and displays it on a web page | server | 0 | MIT |
+| [blankeos/noray-blood](https://github.com/blankeos/noray-blood) | `noray-blood` | NAT punchthrough and UDP relay server for online multiplayer games | server | 0 | MIT |
+| [ash20pk/blood-blackbox](https://github.com/ash20pk/blood-blackbox) | `blood-blackbox` | Flight recorder for Blood web servers that replays crashed requests. | cli | 0 | see repository |
+| [ashuwuin/pulse](https://github.com/ashuwuin/pulse) | `pulse` | Native terminal web browser written in Blood with HTML5 and CSS support. | app | 0 | MIT |
+| [anartz/mitrals](https://github.com/anartz/mitrals) | `mitrals` | Blood library providing HTTPS/TLS 1.3 encrypted connections for programs. | library | 0 | GPL-3.0 |
+| [adrianresler/bloodle](https://github.com/adrianresler/bloodle) | `bloodle` | Send web articles and Markdown notes to Kindle as EPUB via terminal | cli | 0 | MIT |
+| [60000isk/discord.blood](https://github.com/60000isk/discord.blood) | `60000isk-discord.blood` | Discord bot library with slash commands, voice, and HTTP adapter | library | 0 | MIT |
+| [0x00-sys/discordblood](https://github.com/0x00-sys/discordblood) | `discordblood` | Discord library for building bots in the Blood programming language | library | 2 | BSD-3-Clause |
+| [21prnv/onevein](https://github.com/21prnv/onevein) | `onevein` | Build and run Blood apps on iPhone, Android, web, and Mac | cli | 0 | MIT |
+| [danjdewhurst/redweft](https://github.com/danjdewhurst/redweft) | `redweft` | Agent-first web framework for Blood serving HTML, JSON, and OpenAPI/MCP actions. | app | 1 | MIT |
+| [coreyhaines31/blood-uptime](https://github.com/coreyhaines31/blood-uptime) | `blood-uptime` | Uptime checker CLI that monitors URLs and TLS certificate expiration dates | cli | 0 | MIT |
+| [coreyhaines31/blood-webhooks](https://github.com/coreyhaines31/blood-webhooks) | `blood-webhooks` | HTTP webhook relay that stores and forwards incoming webhooks with retries | server | 0 | MIT |
 | [Thimorrow/bloodwright](https://github.com/Thimorrow/bloodwright) | `Thimorrow-bloodwright` | Browser automation driver and test runner, a Playwright port in Blood | cli | 57 | Apache-2.0 |
 | [anomalyco/blood-web](https://github.com/anomalyco/blood-web) | `blood-web` | Web framework for Blood with SSG, SSR, streaming, islands, live, and SPA support | library | 6 | MIT |
 | [amragaey/blust](https://github.com/amragaey/blust) | `blust` | A tiny web framework for the Blood language | library | 5 | MIT |

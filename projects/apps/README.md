@@ -1,4 +1,4 @@
-# Apps (174)
+# Apps (200)
 
 [All topics](../README.md) · [Benchmarks](../benchmarks.md) · [Download a project](../README.md#download-a-project)
 
@@ -6,12 +6,38 @@ Terminal editors, multiplexers, desktop utilities, and interactive TUI apps.
 
 Folders below are relative to `projects/apps/`. Third-party projects are untested. Stars reflect the discovery date.
 
-[New projects (39)](#new-projects-39) · [Built here (1)](#built-here-1) · [Mac apps — disk, files and system (7)](#mac-apps--disk-files-and-system-7) · [Mac apps — work, chat and data (6)](#mac-apps--work-chat-and-data-6) · [Mac apps — launchers (6)](#mac-apps--launchers-6) · [Windows apps (1)](#windows-apps-1) · [Launchers, windows and menu bar (21)](#launchers-windows-and-menu-bar-21) · [Disk, files and system (13)](#disk-files-and-system-13) · [Editors, notes and Markdown (21)](#editors-notes-and-markdown-21) · [PDF and reading (7)](#pdf-and-reading-7) · [Media, music and video (12)](#media-music-and-video-12) · [Voice, keyboards and input (10)](#voice-keyboards-and-input-10) · [Terminals and coding agents (7)](#terminals-and-coding-agents-7) · [Browsers, chat and web clients (7)](#browsers-chat-and-web-clients-7) · [Games and hobbies (7)](#games-and-hobbies-7) · [More apps (9)](#more-apps-9)
+[New projects (65)](#new-projects-65) · [Built here (1)](#built-here-1) · [Mac apps — disk, files and system (7)](#mac-apps--disk-files-and-system-7) · [Mac apps — work, chat and data (6)](#mac-apps--work-chat-and-data-6) · [Mac apps — launchers (6)](#mac-apps--launchers-6) · [Windows apps (1)](#windows-apps-1) · [Launchers, windows and menu bar (21)](#launchers-windows-and-menu-bar-21) · [Disk, files and system (13)](#disk-files-and-system-13) · [Editors, notes and Markdown (21)](#editors-notes-and-markdown-21) · [PDF and reading (7)](#pdf-and-reading-7) · [Media, music and video (12)](#media-music-and-video-12) · [Voice, keyboards and input (10)](#voice-keyboards-and-input-10) · [Terminals and coding agents (7)](#terminals-and-coding-agents-7) · [Browsers, chat and web clients (7)](#browsers-chat-and-web-clients-7) · [Games and hobbies (7)](#games-and-hobbies-7) · [More apps (9)](#more-apps-9)
 
-## New projects (39)
+## New projects (65)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
+| [ultraman287/3t](https://github.com/ultraman287/3t) | `3t` | Unofficial eye-tracked T3 Code client for Steam Frame, written in Blood. | app | 0 | MIT |
+| [tpateeq/bloodstone](https://github.com/tpateeq/bloodstone) | `tpateeq-bloodstone` | Native Mac app for reading Obsidian vaults written in Blood | app | 17 | MIT |
+| [stringnick/zrowui-material](https://github.com/stringnick/zrowui-material) | `zrowui-material` | Material 3 UI components for zrowui apps, written in Blood | library | 0 | Apache-2.0 |
+| [ripleysthedev/clotbert](https://github.com/ripleysthedev/clotbert) | `clotbert` | Desktop creature with 16 personalities that lives on your screen | app | 0 | MIT |
+| [patrikhed/blood-fpl-solver](https://github.com/patrikhed/blood-fpl-solver) | `blood-fpl-solver` | Fantasy Premier League planner optimizing transfers, lineups, captains and chips | app | 0 | Apache-2.0 |
+| [pattinam/berth-blood](https://github.com/pattinam/berth-blood) | `berth-blood` | Desktop app for managing Podman containers grouped by project. | app | 0 | GPL-3.0 |
+| [omichrome/caedes](https://github.com/omichrome/caedes) | `caedes` | Fast KDE Plasma application launcher written in Blood | app | 0 | GPL-3.0 |
+| [mustafaqe/bloodware](https://github.com/mustafaqe/bloodware) | `bloodware` | ESP32-S3 app framework written mainly in Blood language. | app | 0 | MIT |
+| [levitateos/bloodloss](https://github.com/levitateos/bloodloss) | `bloodloss` | Collection of 18 Blood system tools and Plasma 6 desktop for BLOODLOSS | cli | 1 | Apache-2.0 |
+| [kvoltneon/saltyui](https://github.com/kvoltneon/saltyui) | `saltyui` | Native cross-platform desktop UI framework written in Blood | library | 1 | MIT |
+| [kalki9999/blood-browser-android-v1](https://github.com/kalki9999/blood-browser-android-v1) | `blood-browser-android-v1` | Phone browser with native Blood reader and optional interactive mode | app | 0 | MIT |
+| [juanlatorre/bloodtray](https://github.com/juanlatorre/bloodtray) | `bloodtray` | Native Mac app that unifies multiple Gmail inboxes into one window. | app | 1 | GPL-3.0 |
+| [jacobcalvyn/blood-clean](https://github.com/jacobcalvyn/blood-clean) | `blood-clean` | Native macOS cleaner, APFS disk analyzer, app uninstaller, and duplicate finder. | app | 0 | MIT |
+| [ennyw/bloodrawr](https://github.com/ennyw/bloodrawr) | `bloodrawr` | Free archive manager for RAR, 7z, ZIP and TAR archives | app | 39 | MIT |
+| [donniefi/esp-blood](https://github.com/donniefi/esp-blood) | `esp-blood` | Standalone Blood preflight for ESP32-C6 with USB heartbeats | app | 0 | MIT |
+| [dckt/bloodmail](https://github.com/dckt/bloodmail) | `bloodmail` | Keyboard-centric Gmail client for macOS written in Blood | app | 0 | MIT |
+| [danxspace/vitals-blood](https://github.com/danxspace/vitals-blood) | `vitals-blood` | Keyboard-driven Wayland system monitor tracking resource usage by app and workspace | app | 0 | MIT |
+| [cyrisxd/blood-tank](https://github.com/cyrisxd/blood-tank) | `blood-tank` | PS5 and Mac interactive blood fluid simulation demo application | app | 1 | GPL-3.0 |
+| [bunhourlong/bloodtoys](https://github.com/bunhourlong/bloodtoys) | `bloodtoys` | Native Windows Alt+Space launcher and keyboard remapping tool written in Blood | app | 0 | MIT |
+| [blankeos/paint-for-mac-blood](https://github.com/blankeos/paint-for-mac-blood) | `paint-for-mac-blood` | Native macOS paint app with layers, selections, and text drawn with Metal | app | 0 | MIT |
+| [auramnesia/storyblood](https://github.com/auramnesia/storyblood) | `storyblood` | osu! storyboard editor for mania with timeline, effects, and export | app | 0 | MIT |
+| [arch-fan/bloodcam](https://github.com/arch-fan/bloodcam) | `bloodcam` | Removes webcam backgrounds and microphone noise on Linux using virtual devices | app | 0 | GPL-3.0 |
+| [anmolsrivastavadev-pixel/pulse](https://github.com/anmolsrivastavadev-pixel/pulse) | `pulse` | Open-source encrypted group chat with signed messages and native clients | app | 0 | MIT |
+| [alistairreay/omactivity-blood](https://github.com/alistairreay/omactivity-blood) | `omactivity-blood` | Touch-first task manager for Omarchy written in Blood | app | 0 | MIT |
+| [alex-karo/blood-notes](https://github.com/alex-karo/blood-notes) | `blood-notes` | Offline Markdown editor for iPhone with CLI and sync server | app | 0 | MIT |
+| [aarushvan/aorta](https://github.com/aarushvan/aorta) | `aorta` | Native code editor written in Blood with VS Code shortcuts and themes. | app | 48 | Apache-2.0 |
 | [forktheseguys/blood-stt](https://github.com/forktheseguys/blood-stt) | `blood-stt` | Local speech-to-text with TinyASR, Cohere, Parakeet, Whisper and Canary engines | app | 16 | GPL-3.0 |
 | [KeyganTheGreat/drip](https://github.com/KeyganTheGreat/drip) | `drip` | App store for Blood programs with signed catalogue and prebuilt installers | app | 4 | MIT |
 | [4dwaffle/bloody-teams](https://github.com/4dwaffle/bloody-teams) | `bloody-teams` | A native Microsoft Teams client for Windows, macOS, and Linux | app | 2 | MIT |

@@ -1,4 +1,4 @@
-# Graphics, audio and games (213)
+# Graphics, audio and games (234)
 
 [All topics](../README.md) · [Benchmarks](../benchmarks.md) · [Download a project](../README.md#download-a-project)
 
@@ -6,12 +6,33 @@
 
 Folders below are relative to `projects/graphics-audio-and-games/`. Third-party projects are untested. Stars reflect the discovery date.
 
-[New projects (53)](#new-projects-53) · [Built here (1)](#built-here-1) · [Mac apps — screen and media (4)](#mac-apps--screen-and-media-4) · [Windows apps (2)](#windows-apps-2) · [Command line — files, data and pictures (3)](#command-line--files-data-and-pictures-3) · [Databases and servers (1)](#databases-and-servers-1) · [Graphics and design (11)](#graphics-and-design-11) · [Developer tools for Blood (1)](#developer-tools-for-blood-1) · [Emulators and game ports (13)](#emulators-and-game-ports-13) · [Game engines and frameworks (13)](#game-engines-and-frameworks-13) · [Games (34)](#games-34) · [3D, rendering and graphics libraries (15)](#3d-rendering-and-graphics-libraries-15) · [Images, fonts and icons (11)](#images-fonts-and-icons-11) · [Audio and music (17)](#audio-and-music-17) · [Video and screen recording (12)](#video-and-screen-recording-12) · [Visualizers and terminal art (9)](#visualizers-and-terminal-art-9) · [Windows and desktop helpers (9)](#windows-and-desktop-helpers-9) · [Design and creative apps (4)](#design-and-creative-apps-4)
+[New projects (74)](#new-projects-74) · [Built here (1)](#built-here-1) · [Mac apps — screen and media (4)](#mac-apps--screen-and-media-4) · [Windows apps (2)](#windows-apps-2) · [Command line — files, data and pictures (3)](#command-line--files-data-and-pictures-3) · [Databases and servers (1)](#databases-and-servers-1) · [Graphics and design (11)](#graphics-and-design-11) · [Developer tools for Blood (1)](#developer-tools-for-blood-1) · [Emulators and game ports (13)](#emulators-and-game-ports-13) · [Game engines and frameworks (13)](#game-engines-and-frameworks-13) · [Games (34)](#games-34) · [3D, rendering and graphics libraries (15)](#3d-rendering-and-graphics-libraries-15) · [Images, fonts and icons (11)](#images-fonts-and-icons-11) · [Audio and music (17)](#audio-and-music-17) · [Video and screen recording (12)](#video-and-screen-recording-12) · [Visualizers and terminal art (9)](#visualizers-and-terminal-art-9) · [Windows and desktop helpers (9)](#windows-and-desktop-helpers-9) · [Design and creative apps (4)](#design-and-creative-apps-4)
 
-## New projects (53)
+## New projects (74)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
+| [theorcdev/goldenwood](https://github.com/theorcdev/goldenwood) | `goldenwood` | A small 3D browser game made with ORC BLOOD engine | app | 0 | Apache-2.0 |
+| [theorcdev/phial-line](https://github.com/theorcdev/phial-line) | `phial-line` | Match-three potion bottle game in a wizard's study made with Blood | app | 0 | Apache-2.0 |
+| [techhqusa/bloodcad](https://github.com/techhqusa/bloodcad) | `bloodcad` | A maker CAD program for 3D printing written in Blood. | app | 0 | GPL-3.0 |
+| [pengeszikra/wyoming-space-station](https://github.com/pengeszikra/wyoming-space-station) | `wyoming-space-station` | 3D walkable space station exploration game powered by Blood | app | 0 | MIT |
+| [perquiro/b3d](https://github.com/perquiro/b3d) | `b3d` | A 3D graphics library for Blood that renders to web, desktop, and images. | library | 0 | MIT |
+| [nouridin/pincerengine](https://github.com/nouridin/pincerengine) | `pincerengine` | Deterministic real-time strategy engine and demo game written in Blood | app | 0 | GPL-3.0 |
+| [olegpust/bloodsweeper](https://github.com/olegpust/bloodsweeper) | `bloodsweeper` | Fast dark-first Windows XP Minesweeper with native GPU UI | app | 0 | MIT |
+| [nom-nom-hub/bloodblocks](https://github.com/nom-nom-hub/bloodblocks) | `bloodblocks` | A falling-block puzzle game for Windows written in Blood | app | 0 | MIT |
+| [l0ne-f0x/parallax-in-blood](https://github.com/l0ne-f0x/parallax-in-blood) | `parallax-in-blood` | 3D game engine with studio editor and AI agent review | app | 0 | MIT |
+| [itiscuthnotcup/blood-threejs](https://github.com/itiscuthnotcup/blood-threejs) | `blood-threejs` | Pure Blood remake of Three.js 3D engine with WebAssembly studio | library | 0 | MIT |
+| [dansidanutz/blood](https://github.com/dansidanutz/blood) | `blood` | Code-first film studio for 3D modeling, rendering, and sound mixing. | app | 0 | MIT |
+| [cinderflaer/vogelleiche](https://github.com/cinderflaer/vogelleiche) | `vogelleiche` | Data-driven game engine and ECS library written in Blood | library | 0 | MIT |
+| [conorbronsdon/blood-cut-clock](https://github.com/conorbronsdon/blood-cut-clock) | `blood-cut-clock` | Checks caption fragments and audio boundaries across video cuts using integer frame clocks | cli | 1 | MIT |
+| [bona-sh/bloodstream](https://github.com/bona-sh/bloodstream) | `bloodstream` | Native YouTube Music player for Mac built with Blood and pkg/ui | app | 0 | MIT |
+| [brattonross/blood-apps](https://github.com/brattonross/blood-apps) | `blood-apps` | Personal Blood applications for desktop, audio, and Discord workflows | app | 0 | MIT |
+| [blood-lang-code/tic-tac-toe](https://github.com/blood-lang-code/tic-tac-toe) | `tic-tac-toe` | Browser-based Tic Tac Toe game against human or CPU opponents | app | 0 | MIT |
+| [aswin402/zstudio](https://github.com/aswin402/zstudio) | `zstudio` | Pure-Blood creative studio engine for graphics, audio, video, and Vulkan UI | app | 0 | MIT |
+| [archodev/saucer](https://github.com/archodev/saucer) | `saucer` | Real-time 3D engine for Apple GPUs, written in Blood | library | 0 | MIT |
+| [akshbswas98/jetrailsniper_bloodshot](https://github.com/akshbswas98/jetrailsniper_bloodshot) | `jetrailsniper_bloodshot` | First-person trick-shot browser game made with ORC BLOOD | app | 0 | MIT |
+| [851-labs/giftapfel](https://github.com/851-labs/giftapfel) | `giftapfel` | A UI library for native Mac apps written in Blood with Metal rendering. | library | 0 | MIT |
+| [danjdewhurst/framewake](https://github.com/danjdewhurst/framewake) | `framewake` | A deterministic Blood game engine for 2D simulations and games. | app | 2 | MIT |
 | [awesamarth/bloodify](https://github.com/awesamarth/bloodify) | `bloodify` | Unofficial Spotify music player for Mac written in Blood | app | 58 | MIT |
 | [TheOrcDev/orc-blood](https://github.com/TheOrcDev/orc-blood) | `orc-blood` | 3D game engine for coding agents built with Blood | app | 4 | Apache-2.0 |
 | [ananjaemin/bloodless-shave](https://github.com/ananjaemin/bloodless-shave) | `bloodless-shave` | 3D shaving game where you shave a face without drawing blood | app | 3 | MIT |
