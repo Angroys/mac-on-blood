@@ -9131,3 +9131,8 @@
 	url = https://github.com/musubiresearch/tinylm.git
 	update = none
 	shallow = true
+[submodule "projects/command-line/fanglet"]
+	path = projects/command-line/fanglet
+	url = https://github.com/navidghoreyshi/fanglet.git
+	update = none
+	shallow = true
