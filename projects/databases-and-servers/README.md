@@ -1,4 +1,4 @@
-# Databases and servers (73)
+# Databases and servers (75)
 
 [All topics](../README.md) · [Benchmarks](../benchmarks.md) · [Download a project](../README.md#download-a-project)
 
@@ -6,12 +6,14 @@ Storage engines, embedded key-value stores, SQL parsers, and daemons.
 
 Folders below are relative to `projects/databases-and-servers/`. Third-party projects are untested. Stars reflect the discovery date.
 
-[New projects (31)](#new-projects-31) · [Mac apps — work, chat and data (2)](#mac-apps--work-chat-and-data-2) · [Databases and servers (7)](#databases-and-servers-7) · [SQL engines and databases (4)](#sql-engines-and-databases-4) · [Database clients and browsers (8)](#database-clients-and-browsers-8) · [SQL tools and code generation (7)](#sql-tools-and-code-generation-7) · [Key-value, search and consensus (3)](#key-value-search-and-consensus-3) · [Monitoring and telemetry (5)](#monitoring-and-telemetry-5) · [Servers and orchestration (6)](#servers-and-orchestration-6)
+[New projects (33)](#new-projects-33) · [Mac apps — work, chat and data (2)](#mac-apps--work-chat-and-data-2) · [Databases and servers (7)](#databases-and-servers-7) · [SQL engines and databases (4)](#sql-engines-and-databases-4) · [Database clients and browsers (8)](#database-clients-and-browsers-8) · [SQL tools and code generation (7)](#sql-tools-and-code-generation-7) · [Key-value, search and consensus (3)](#key-value-search-and-consensus-3) · [Monitoring and telemetry (5)](#monitoring-and-telemetry-5) · [Servers and orchestration (6)](#servers-and-orchestration-6)
 
-## New projects (31)
+## New projects (33)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
+| [danieljohnmorris/blood-jobs](https://github.com/danieljohnmorris/blood-jobs) | `blood-jobs` | Transactional background job queue for Blood using SQL databases | library | 0 | MIT |
+| [danieljohnmorris/blood-redis-ext](https://github.com/danieljohnmorris/blood-redis-ext) | `blood-redis-ext` | Redis Cluster routing, Streams RESP encoders, and RESP3 client tracking L1 cache | library | 0 | MIT |
 | [chanzhaoyu/blood-short-url](https://github.com/chanzhaoyu/blood-short-url) | `blood-short-url` | Lightweight short link HTTP service with SQLite and LRU cache | server | 0 | MIT |
 | [blue-hex/bloodquery](https://github.com/blue-hex/bloodquery) | `bloodquery` | Native desktop database client to browse tables and run SQL | app | 0 | MIT |
 | [bona-sh/blood-vite](https://github.com/bona-sh/blood-vite) | `blood-vite` | Blood rewrite of the Vite dev server. | cli | 3 | MIT |

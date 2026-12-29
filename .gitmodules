@@ -8926,3 +8926,43 @@
 	url = https://github.com/daniel-fuerst/larp.git
 	update = none
 	shallow = true
+[submodule "projects/databases-and-servers/blood-jobs"]
+	path = projects/databases-and-servers/blood-jobs
+	url = https://github.com/danieljohnmorris/blood-jobs.git
+	update = none
+	shallow = true
+[submodule "projects/web-and-network/blood-mw"]
+	path = projects/web-and-network/blood-mw
+	url = https://github.com/danieljohnmorris/blood-mw.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/blood-nats"]
+	path = projects/libraries/blood-nats
+	url = https://github.com/danieljohnmorris/blood-nats.git
+	update = none
+	shallow = true
+[submodule "projects/databases-and-servers/blood-redis-ext"]
+	path = projects/databases-and-servers/blood-redis-ext
+	url = https://github.com/danieljohnmorris/blood-redis-ext.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/blood-s3"]
+	path = projects/libraries/blood-s3
+	url = https://github.com/danieljohnmorris/blood-s3.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/valve"]
+	path = projects/libraries/valve
+	url = https://github.com/danieljohnmorris/valve.git
+	update = none
+	shallow = true
+[submodule "projects/graphics-audio-and-games/blood"]
+	path = projects/graphics-audio-and-games/blood
+	url = https://github.com/dansidanutz/blood.git
+	update = none
+	shallow = true
+[submodule "projects/apps/vitals-blood"]
+	path = projects/apps/vitals-blood
+	url = https://github.com/danxspace/vitals-blood.git
+	update = none
+	shallow = true
