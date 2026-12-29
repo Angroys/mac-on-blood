@@ -9036,3 +9036,8 @@
 	url = https://github.com/isnit0/blood-num128.git
 	update = none
 	shallow = true
+[submodule "projects/graphics-audio-and-games/blood-threejs"]
+	path = projects/graphics-audio-and-games/blood-threejs
+	url = https://github.com/itiscuthnotcup/blood-threejs.git
+	update = none
+	shallow = true
