@@ -319,6 +319,8 @@ leviathofnoesia/blood-rain	projects	other	AI and agents	More AI projects	Windows
 vilmerfrost/broute	projects	other	AI and agents	More AI projects	Suggests AI models for coding tasks and detects stuck agents	MIT		projects/ai-and-agents/broute	https://github.com/vilmerfrost/broute
 nathabonfim59/bfazai	projects	other	AI and agents	More AI projects	Desktop automation agent that executes requests on Wayland	MIT		projects/ai-and-agents/bfazai	https://github.com/nathabonfim59/bfazai
 vasilvestre/bloodwork	projects	other	AI and agents	More AI projects	Isometric office for OpenCode and Claude Code agents	MIT		projects/ai-and-agents/vasilvestre-bloodwork	https://github.com/vasilvestre/bloodwork
+patrikhed/blood-fpl-solver	projects	other	Apps	New projects	Fantasy Premier League planner optimizing transfers, lineups, captains and chips	Apache-2.0		projects/apps/blood-fpl-solver	https://github.com/patrikhed/blood-fpl-solver
+pattinam/berth-blood	projects	other	Apps	New projects	Desktop app for managing Podman containers grouped by project.	GPL-3.0		projects/apps/berth-blood	https://github.com/pattinam/berth-blood
 omichrome/caedes	projects	other	Apps	New projects	Fast KDE Plasma application launcher written in Blood	GPL-3.0		projects/apps/caedes	https://github.com/omichrome/caedes
 mustafaqe/bloodware	projects	other	Apps	New projects	ESP32-S3 app framework written mainly in Blood language.	MIT		projects/apps/bloodware	https://github.com/mustafaqe/bloodware
 levitateos/bloodloss	projects	other	Apps	New projects	Collection of 18 Blood system tools and Plasma 6 desktop for BLOODLOSS	Apache-2.0		projects/apps/bloodloss	https://github.com/levitateos/bloodloss
@@ -513,6 +515,7 @@ haeli05/BloodView	projects	other	Apps	More apps	Native macOS financial charting 
 HarjjotSinghh/bloodseal	projects	other	Apps	More apps	Turns Blood programs into signed Mac apps and DMG files	MIT		projects/apps/bloodseal	https://github.com/HarjjotSinghh/bloodseal
 kaalabs/loyaltybase	projects	other	Apps	More apps	Native macOS app for managing scanning designing printing loyalty cards	GPL-3.0		projects/apps/loyaltybase	https://github.com/kaalabs/loyaltybase
 RaulSimpetru/bloody-opinions	projects	other	Apps	More apps	Cross-platform desktop app storing Q&A decisions in one tree	MIT		projects/apps/bloody-opinions	https://github.com/RaulSimpetru/bloody-opinions
+pattinam/wtmp-blood	projects	other	Command line	New projects	Terminal dashboard for Linux login history (wtmp) written in Blood	BSD-2-Clause		projects/command-line/wtmp-blood	https://github.com/pattinam/wtmp-blood
 navidghoreyshi/fanglet	projects	other	Command line	New projects	Builds Chromium MV3 popup extensions in Blood compiled to Wasm.	MIT		projects/command-line/fanglet	https://github.com/navidghoreyshi/fanglet
 mamdouh66/bloodling	projects	other	Command line	New projects	Converts documents to Markdown, HTML, JSON or plain text.	MIT		projects/command-line/bloodling	https://github.com/mamdouh66/bloodling
 knightshadows/blood-anything	projects	other	Command line	New projects	Differential migration and verification harness for porting code to Blood.	Apache-2.0		projects/command-line/blood-anything	https://github.com/knightshadows/blood-anything

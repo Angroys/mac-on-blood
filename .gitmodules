@@ -9166,3 +9166,18 @@
 	url = https://github.com/omichrome/caedes.git
 	update = none
 	shallow = true
+[submodule "projects/apps/blood-fpl-solver"]
+	path = projects/apps/blood-fpl-solver
+	url = https://github.com/patrikhed/blood-fpl-solver.git
+	update = none
+	shallow = true
+[submodule "projects/apps/berth-blood"]
+	path = projects/apps/berth-blood
+	url = https://github.com/pattinam/berth-blood.git
+	update = none
+	shallow = true
+[submodule "projects/command-line/wtmp-blood"]
+	path = projects/command-line/wtmp-blood
+	url = https://github.com/pattinam/wtmp-blood.git
+	update = none
+	shallow = true
