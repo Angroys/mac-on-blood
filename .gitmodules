@@ -8856,3 +8856,18 @@
 	url = https://github.com/brd651/blood-crypto-ext.git
 	update = none
 	shallow = true
+[submodule "projects/libraries/bloodrecord"]
+	path = projects/libraries/bloodrecord
+	url = https://github.com/brusacco/bloodrecord.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/blood-json-schema"]
+	path = projects/libraries/blood-json-schema
+	url = https://github.com/bunhourlong/blood-json-schema.git
+	update = none
+	shallow = true
+[submodule "projects/apps/bloodtoys"]
+	path = projects/apps/bloodtoys
+	url = https://github.com/bunhourlong/bloodtoys.git
+	update = none
+	shallow = true
