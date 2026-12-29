@@ -1146,6 +1146,7 @@ ericfode/knowledge-compiler-blood	projects	other	Language tools and compilers	Mo
 michidk/clot	projects	other	Language tools and compilers	More language tools	Env variables config files validation rules and richer help for Blood std.cli	MIT		projects/language-tools-and-compilers/michidk-clot	https://github.com/michidk/clot
 ravixalgorithm/vein	projects	other	Language tools and compilers	More language tools	Small coding agent for Claude written in Blood	MIT		projects/language-tools-and-compilers/ravixalgorithm-vein	https://github.com/ravixalgorithm/vein
 samonide/bloodmix	projects	other	Language tools and compilers	More language tools	Repomix port to Blood that packs a repo into one AI-ready file	MIT		projects/language-tools-and-compilers/bloodmix	https://github.com/samonide/bloodmix
+werner1201/sample	projects	other	Libraries	New projects	Framework and CLI for local-first Android apps in Blood	MIT		projects/libraries/sample	https://github.com/werner1201/sample
 ton14/agy-blood	projects	other	Libraries	New projects	Antigravity plugin providing skills, rules, and hooks for Blood language	MIT		projects/libraries/agy-blood	https://github.com/ton14/agy-blood
 ton14/blood-draco	projects	other	Libraries	New projects	Zero-FFI Draco v2.2 triangular mesh decoder library written in Blood	MIT		projects/libraries/blood-draco	https://github.com/ton14/blood-draco
 silentbless/octet	projects	other	Libraries	New projects	Generates zero-copy binary readers and writers in Blood	MIT		projects/libraries/octet	https://github.com/silentbless/octet

@@ -9316,3 +9316,8 @@
 	url = https://github.com/vickcg/blood-etl.git
 	update = none
 	shallow = true
+[submodule "projects/libraries/sample"]
+	path = projects/libraries/sample
+	url = https://github.com/werner1201/sample.git
+	update = none
+	shallow = true
