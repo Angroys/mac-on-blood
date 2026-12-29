@@ -1,4 +1,4 @@
-# Databases and servers (65)
+# Databases and servers (66)
 
 [All topics](../README.md) · [Benchmarks](../benchmarks.md) · [Download a project](../README.md#download-a-project)
 
@@ -6,12 +6,13 @@ Storage engines, embedded key-value stores, SQL parsers, and daemons.
 
 Folders below are relative to `projects/databases-and-servers/`. Third-party projects are untested. Stars reflect the discovery date.
 
-[New projects (23)](#new-projects-23) · [Mac apps — work, chat and data (2)](#mac-apps--work-chat-and-data-2) · [Databases and servers (7)](#databases-and-servers-7) · [SQL engines and databases (4)](#sql-engines-and-databases-4) · [Database clients and browsers (8)](#database-clients-and-browsers-8) · [SQL tools and code generation (7)](#sql-tools-and-code-generation-7) · [Key-value, search and consensus (3)](#key-value-search-and-consensus-3) · [Monitoring and telemetry (5)](#monitoring-and-telemetry-5) · [Servers and orchestration (6)](#servers-and-orchestration-6)
+[New projects (24)](#new-projects-24) · [Mac apps — work, chat and data (2)](#mac-apps--work-chat-and-data-2) · [Databases and servers (7)](#databases-and-servers-7) · [SQL engines and databases (4)](#sql-engines-and-databases-4) · [Database clients and browsers (8)](#database-clients-and-browsers-8) · [SQL tools and code generation (7)](#sql-tools-and-code-generation-7) · [Key-value, search and consensus (3)](#key-value-search-and-consensus-3) · [Monitoring and telemetry (5)](#monitoring-and-telemetry-5) · [Servers and orchestration (6)](#servers-and-orchestration-6)
 
-## New projects (23)
+## New projects (24)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
+| [blood-client/blood-client](https://github.com/blood-client/blood-client) | `blood-client` | Solana client that verifies every block and signature without RPC | server | 1 | MIT |
 | [armancharan/bcache](https://github.com/armancharan/bcache) | `bcache` | A Redis-compatible server and embedded cache written in Blood | server | 0 | Apache-2.0 |
 | [archimedescrypto/bloodyui](https://github.com/archimedescrypto/bloodyui) | `bloodyui` | Native desktop editor and server rewrite of ComfyUI in Blood. | app | 1 | MIT |
 | [crpier/danube](https://github.com/crpier/danube) | `danube` | Self-hosted CI/CD system running Blood pipelines on Linux workers | server | 0 | MIT |

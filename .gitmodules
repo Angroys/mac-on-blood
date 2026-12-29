@@ -8706,3 +8706,23 @@
 	url = https://github.com/blankeos/noray-blood.git
 	update = none
 	shallow = true
+[submodule "projects/apps/paint-for-mac-blood"]
+	path = projects/apps/paint-for-mac-blood
+	url = https://github.com/blankeos/paint-for-mac-blood.git
+	update = none
+	shallow = true
+[submodule "projects/databases-and-servers/blood-client"]
+	path = projects/databases-and-servers/blood-client
+	url = https://github.com/blood-client/blood-client.git
+	update = none
+	shallow = true
+[submodule "projects/graphics-audio-and-games/tic-tac-toe"]
+	path = projects/graphics-audio-and-games/tic-tac-toe
+	url = https://github.com/blood-lang-code/tic-tac-toe.git
+	update = none
+	shallow = true
+[submodule "projects/command-line/bsrc"]
+	path = projects/command-line/bsrc
+	url = https://github.com/blood-stack/bsrc.git
+	update = none
+	shallow = true
