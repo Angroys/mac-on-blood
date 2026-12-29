@@ -1,4 +1,4 @@
-# Libraries (244)
+# Libraries (247)
 
 [All topics](../README.md) · [Benchmarks](../benchmarks.md) · [Download a project](../README.md#download-a-project)
 
@@ -6,12 +6,15 @@ Reusable Blood packages for crypto, compression, parsing, math, and UI.
 
 Folders below are relative to `projects/libraries/`. Third-party projects are untested. Stars reflect the discovery date.
 
-[New projects (92)](#new-projects-92) · [Parsing and file formats (38)](#parsing-and-file-formats-38) · [Networking, APIs and SDKs (17)](#networking-apis-and-sdks-17) · [Data structures, search and algorithms (16)](#data-structures-search-and-algorithms-16) · [Math, science and geo (10)](#math-science-and-geo-10) · [Crypto, auth and security (12)](#crypto-auth-and-security-12) · [Terminal, CLI and logging (5)](#terminal-cli-and-logging-5) · [Graphics, UI and fonts (11)](#graphics-ui-and-fonts-11) · [Databases and storage (3)](#databases-and-storage-3) · [Runtime, async and interop (10)](#runtime-async-and-interop-10) · [Text and Unicode (12)](#text-and-unicode-12) · [Tokenizers and AI (8)](#tokenizers-and-ai-8) · [Library collections (10)](#library-collections-10)
+[New projects (95)](#new-projects-95) · [Parsing and file formats (38)](#parsing-and-file-formats-38) · [Networking, APIs and SDKs (17)](#networking-apis-and-sdks-17) · [Data structures, search and algorithms (16)](#data-structures-search-and-algorithms-16) · [Math, science and geo (10)](#math-science-and-geo-10) · [Crypto, auth and security (12)](#crypto-auth-and-security-12) · [Terminal, CLI and logging (5)](#terminal-cli-and-logging-5) · [Graphics, UI and fonts (11)](#graphics-ui-and-fonts-11) · [Databases and storage (3)](#databases-and-storage-3) · [Runtime, async and interop (10)](#runtime-async-and-interop-10) · [Text and Unicode (12)](#text-and-unicode-12) · [Tokenizers and AI (8)](#tokenizers-and-ai-8) · [Library collections (10)](#library-collections-10)
 
-## New projects (92)
+## New projects (95)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
+| [bloodhq/bcrypt](https://github.com/bloodhq/bcrypt) | `bcrypt` | Bcrypt password hashing for Blood programs, compatible with Go's bcrypt | library | 0 | BSD-3-Clause |
+| [bloodhq/mail](https://github.com/bloodhq/mail) | `mail` | Builds and sends MIME email via SMTP or sendmail for Blood programs | library | 0 | MIT |
+| [bloodhq/mimetype](https://github.com/bloodhq/mimetype) | `mimetype` | Detects file MIME types from content for Blood programs | library | 0 | MIT |
 | [bioagi-org/bioblood](https://github.com/bioagi-org/bioblood) | `bioblood` | Bioinformatics library for sequence analysis, alignment, and database search. | library | 0 | see repository |
 | [ashfromsky/bloodyfast](https://github.com/ashfromsky/bloodyfast) | `bloodyfast` | FastAPI-inspired API framework and library for Blood | library | 3 | MIT |
 | [anttikissa/bloodstream](https://github.com/anttikissa/bloodstream) | `bloodstream` | Fine-grained reactive DOM framework for Blood WebAssembly with streaming HMR | library | 0 | MIT |

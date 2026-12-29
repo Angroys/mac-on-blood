@@ -1,4 +1,4 @@
-# Databases and servers (66)
+# Databases and servers (69)
 
 [All topics](../README.md) · [Benchmarks](../benchmarks.md) · [Download a project](../README.md#download-a-project)
 
@@ -6,12 +6,15 @@ Storage engines, embedded key-value stores, SQL parsers, and daemons.
 
 Folders below are relative to `projects/databases-and-servers/`. Third-party projects are untested. Stars reflect the discovery date.
 
-[New projects (24)](#new-projects-24) · [Mac apps — work, chat and data (2)](#mac-apps--work-chat-and-data-2) · [Databases and servers (7)](#databases-and-servers-7) · [SQL engines and databases (4)](#sql-engines-and-databases-4) · [Database clients and browsers (8)](#database-clients-and-browsers-8) · [SQL tools and code generation (7)](#sql-tools-and-code-generation-7) · [Key-value, search and consensus (3)](#key-value-search-and-consensus-3) · [Monitoring and telemetry (5)](#monitoring-and-telemetry-5) · [Servers and orchestration (6)](#servers-and-orchestration-6)
+[New projects (27)](#new-projects-27) · [Mac apps — work, chat and data (2)](#mac-apps--work-chat-and-data-2) · [Databases and servers (7)](#databases-and-servers-7) · [SQL engines and databases (4)](#sql-engines-and-databases-4) · [Database clients and browsers (8)](#database-clients-and-browsers-8) · [SQL tools and code generation (7)](#sql-tools-and-code-generation-7) · [Key-value, search and consensus (3)](#key-value-search-and-consensus-3) · [Monitoring and telemetry (5)](#monitoring-and-telemetry-5) · [Servers and orchestration (6)](#servers-and-orchestration-6)
 
-## New projects (24)
+## New projects (27)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
+| [bloodhq/https](https://github.com/bloodhq/https) | `https` | HTTPS server package for Blood with HTTP/1.1, HTTP/2, WebSockets | library | 0 | MIT |
+| [bloodhq/litestream](https://github.com/bloodhq/litestream) | `litestream` | Copies live SQLite databases to folders or S3 buckets for Blood. | library | 0 | MIT |
+| [bloodhq/ltx](https://github.com/bloodhq/ltx) | `ltx` | Reads and writes LTX database change files for Blood programs. | library | 0 | MIT |
 | [blood-client/blood-client](https://github.com/blood-client/blood-client) | `blood-client` | Solana client that verifies every block and signature without RPC | server | 1 | MIT |
 | [armancharan/bcache](https://github.com/armancharan/bcache) | `bcache` | A Redis-compatible server and embedded cache written in Blood | server | 0 | Apache-2.0 |
 | [archimedescrypto/bloodyui](https://github.com/archimedescrypto/bloodyui) | `bloodyui` | Native desktop editor and server rewrite of ComfyUI in Blood. | app | 1 | MIT |

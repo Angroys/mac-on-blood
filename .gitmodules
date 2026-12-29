@@ -8726,3 +8726,43 @@
 	url = https://github.com/blood-stack/bsrc.git
 	update = none
 	shallow = true
+[submodule "projects/libraries/bcrypt"]
+	path = projects/libraries/bcrypt
+	url = https://github.com/bloodhq/bcrypt.git
+	update = none
+	shallow = true
+[submodule "projects/databases-and-servers/https"]
+	path = projects/databases-and-servers/https
+	url = https://github.com/bloodhq/https.git
+	update = none
+	shallow = true
+[submodule "projects/language-tools-and-compilers/js"]
+	path = projects/language-tools-and-compilers/js
+	url = https://github.com/bloodhq/js.git
+	update = none
+	shallow = true
+[submodule "projects/databases-and-servers/litestream"]
+	path = projects/databases-and-servers/litestream
+	url = https://github.com/bloodhq/litestream.git
+	update = none
+	shallow = true
+[submodule "projects/databases-and-servers/ltx"]
+	path = projects/databases-and-servers/ltx
+	url = https://github.com/bloodhq/ltx.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/mail"]
+	path = projects/libraries/mail
+	url = https://github.com/bloodhq/mail.git
+	update = none
+	shallow = true
+[submodule "projects/web-and-network/mailtrap"]
+	path = projects/web-and-network/mailtrap
+	url = https://github.com/bloodhq/mailtrap.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/mimetype"]
+	path = projects/libraries/mimetype
+	url = https://github.com/bloodhq/mimetype.git
+	update = none
+	shallow = true
