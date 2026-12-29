@@ -9236,3 +9236,8 @@
 	url = https://github.com/rubenconf/bloodscan.git
 	update = none
 	shallow = true
+[submodule "projects/libraries/octet"]
+	path = projects/libraries/octet
+	url = https://github.com/silentbless/octet.git
+	update = none
+	shallow = true
