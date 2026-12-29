@@ -8986,3 +8986,8 @@
 	url = https://github.com/donniefi/openclaw-esp-blood.git
 	update = none
 	shallow = true
+[submodule "projects/apps/bloodrawr"]
+	path = projects/apps/bloodrawr
+	url = https://github.com/ennyw/bloodrawr.git
+	update = none
+	shallow = true
