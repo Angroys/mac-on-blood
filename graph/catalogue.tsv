@@ -491,6 +491,7 @@ haeli05/BloodView	projects	other	Apps	More apps	Native macOS financial charting 
 HarjjotSinghh/bloodseal	projects	other	Apps	More apps	Turns Blood programs into signed Mac apps and DMG files	MIT		projects/apps/bloodseal	https://github.com/HarjjotSinghh/bloodseal
 kaalabs/loyaltybase	projects	other	Apps	More apps	Native macOS app for managing scanning designing printing loyalty cards	GPL-3.0		projects/apps/loyaltybase	https://github.com/kaalabs/loyaltybase
 RaulSimpetru/bloody-opinions	projects	other	Apps	More apps	Cross-platform desktop app storing Q&A decisions in one tree	MIT		projects/apps/bloody-opinions	https://github.com/RaulSimpetru/bloody-opinions
+aryan-poonacha/hematex	projects	other	Command line	New projects	Renders TeX math to HTML and MathML, a Blood port of KaTeX.	MIT		projects/command-line/hematex	https://github.com/aryan-poonacha/hematex
 antoniodavid/odoo-inspect-blood	projects	other	Command line	New projects	Static CLI for inspecting Odoo 16-20 codebases written in Blood	MIT		projects/command-line/odoo-inspect-blood	https://github.com/antoniodavid/odoo-inspect-blood
 ameenz7/bloodshell	projects	other	Command line	New projects	Linux shell working with files, processes, JSON and CSV as tables	MIT		projects/command-line/bloodshell	https://github.com/ameenz7/bloodshell
 alexeyshishin/brun	projects	other	Command line	New projects	Fast Docker VM manager without Docker Desktop for macOS and Linux	MIT		projects/command-line/brun	https://github.com/alexeyshishin/brun
@@ -681,6 +682,7 @@ DomGrieco/tourniquet	projects	other	Command line	More command line tools	Spendin
 Lexiphea/cli	projects	other	Command line	More command line tools	A Blood fork of the Caelestia CLI building the bygones desktop command	GPL-3.0		projects/command-line/cli	https://github.com/Lexiphea/cli
 rmoriz/talkmaster-blood	projects	other	Command line	More command line tools	Blood reimplementation of talkmaster, a PODML episode renderer	GPL-3.0		projects/command-line/talkmaster-blood	https://github.com/rmoriz/talkmaster-blood
 WillCraig/goatcounter-cli	projects	other	Command line	More command line tools	Command-line client for the GoatCounter API that lists sites and reads stats	MIT		projects/command-line/goatcounter-cli	https://github.com/WillCraig/goatcounter-cli
+armancharan/bcache	projects	other	Databases and servers	New projects	A Redis-compatible server and embedded cache written in Blood	Apache-2.0		projects/databases-and-servers/bcache	https://github.com/armancharan/bcache
 archimedescrypto/bloodyui	projects	other	Databases and servers	New projects	Native desktop editor and server rewrite of ComfyUI in Blood.	MIT		projects/databases-and-servers/bloodyui	https://github.com/archimedescrypto/bloodyui
 crpier/danube	projects	other	Databases and servers	New projects	Self-hosted CI/CD system running Blood pipelines on Linux workers	MIT		projects/databases-and-servers/danube	https://github.com/crpier/danube
 danielgtmn/bloodbank	projects	other	Databases and servers	New projects	Distributed document database with Raft replication and HTTP JSON API	MIT		projects/databases-and-servers/bloodbank	https://github.com/danielgtmn/bloodbank

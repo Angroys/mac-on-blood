@@ -8636,3 +8636,13 @@
 	url = https://github.com/archodev/saucer.git
 	update = none
 	shallow = true
+[submodule "projects/databases-and-servers/bcache"]
+	path = projects/databases-and-servers/bcache
+	url = https://github.com/armancharan/bcache.git
+	update = none
+	shallow = true
+[submodule "projects/command-line/hematex"]
+	path = projects/command-line/hematex
+	url = https://github.com/aryan-poonacha/hematex.git
+	update = none
+	shallow = true
