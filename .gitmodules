@@ -8491,3 +8491,38 @@
 	url = https://github.com/danjdewhurst/redweft.git
 	update = none
 	shallow = true
+[submodule "projects/libraries/bloodarchy"]
+	path = projects/libraries/bloodarchy
+	url = https://github.com/314r/bloodarchy.git
+	update = none
+	shallow = true
+[submodule "projects/web-and-network/60000isk-discord.blood"]
+	path = projects/web-and-network/60000isk-discord.blood
+	url = https://github.com/60000isk/discord.blood.git
+	update = none
+	shallow = true
+[submodule "projects/graphics-audio-and-games/giftapfel"]
+	path = projects/graphics-audio-and-games/giftapfel
+	url = https://github.com/851-labs/giftapfel.git
+	update = none
+	shallow = true
+[submodule "projects/ai-and-agents/airblood"]
+	path = projects/ai-and-agents/airblood
+	url = https://github.com/aarochu/airblood.git
+	update = none
+	shallow = true
+[submodule "projects/language-tools-and-compilers/bfsc"]
+	path = projects/language-tools-and-compilers/bfsc
+	url = https://github.com/aaronp/bfsc.git
+	update = none
+	shallow = true
+[submodule "projects/apps/aorta"]
+	path = projects/apps/aorta
+	url = https://github.com/aarushvan/aorta.git
+	update = none
+	shallow = true
+[submodule "projects/command-line/blood-oapi"]
+	path = projects/command-line/blood-oapi
+	url = https://github.com/aashish-thapa/blood-oapi.git
+	update = none
+	shallow = true
