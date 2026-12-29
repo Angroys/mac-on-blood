@@ -9066,3 +9066,8 @@
 	url = https://github.com/jrh89/serum.git
 	update = none
 	shallow = true
+[submodule "projects/apps/bloodtray"]
+	path = projects/apps/bloodtray
+	url = https://github.com/juanlatorre/bloodtray.git
+	update = none
+	shallow = true
