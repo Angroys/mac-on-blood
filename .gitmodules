@@ -9006,3 +9006,13 @@
 	url = https://github.com/ftoy99/opendrive_xml.git
 	update = none
 	shallow = true
+[submodule "projects/libraries/sudoku"]
+	path = projects/libraries/sudoku
+	url = https://github.com/hulusiozy/sudoku.git
+	update = none
+	shallow = true
+[submodule "projects/command-line/bloodcodegraph"]
+	path = projects/command-line/bloodcodegraph
+	url = https://github.com/hunzhiwange/bloodcodegraph.git
+	update = none
+	shallow = true

@@ -503,6 +503,7 @@ haeli05/BloodView	projects	other	Apps	More apps	Native macOS financial charting 
 HarjjotSinghh/bloodseal	projects	other	Apps	More apps	Turns Blood programs into signed Mac apps and DMG files	MIT		projects/apps/bloodseal	https://github.com/HarjjotSinghh/bloodseal
 kaalabs/loyaltybase	projects	other	Apps	More apps	Native macOS app for managing scanning designing printing loyalty cards	GPL-3.0		projects/apps/loyaltybase	https://github.com/kaalabs/loyaltybase
 RaulSimpetru/bloody-opinions	projects	other	Apps	More apps	Cross-platform desktop app storing Q&A decisions in one tree	MIT		projects/apps/bloody-opinions	https://github.com/RaulSimpetru/bloody-opinions
+hunzhiwange/bloodcodegraph	projects	other	Command line	New projects	Builds a local codebase graph with CLI, library, and MCP server.	MIT		projects/command-line/bloodcodegraph	https://github.com/hunzhiwange/bloodcodegraph
 dmarshaltu/bloodorrent	projects	other	Command line	New projects	Fast terminal BitTorrent client supporting magnet links, DHT, and file selection	MIT		projects/command-line/bloodorrent	https://github.com/dmarshaltu/bloodorrent
 daniel-fuerst/larp	projects	other	Command line	New projects	Fast Wayland terminal emulator for Linux written in Blood	MIT		projects/command-line/larp	https://github.com/daniel-fuerst/larp
 canepro/labrig-blood	projects	other	Command line	New projects	Starts and equips iximiuz Labs playgrounds through labctl without admin rights	MIT		projects/command-line/labrig-blood	https://github.com/canepro/labrig-blood
@@ -1103,6 +1104,7 @@ ericfode/knowledge-compiler-blood	projects	other	Language tools and compilers	Mo
 michidk/clot	projects	other	Language tools and compilers	More language tools	Env variables config files validation rules and richer help for Blood std.cli	MIT		projects/language-tools-and-compilers/michidk-clot	https://github.com/michidk/clot
 ravixalgorithm/vein	projects	other	Language tools and compilers	More language tools	Small coding agent for Claude written in Blood	MIT		projects/language-tools-and-compilers/ravixalgorithm-vein	https://github.com/ravixalgorithm/vein
 samonide/bloodmix	projects	other	Language tools and compilers	More language tools	Repomix port to Blood that packs a repo into one AI-ready file	MIT		projects/language-tools-and-compilers/bloodmix	https://github.com/samonide/bloodmix
+hulusiozy/sudoku	projects	other	Libraries	New projects	Fast 9x9 Sudoku generator and solver library in Blood	MIT		projects/libraries/sudoku	https://github.com/hulusiozy/sudoku
 fred-grais/hemocyte	projects	other	Libraries	New projects	Library for background jobs in Blood programs	MIT		projects/libraries/hemocyte	https://github.com/fred-grais/hemocyte
 ftoy99/opendrive_xml	projects	other	Libraries	New projects	Library to read, write and use OpenDRIVE road maps in Blood	MIT		projects/libraries/opendrive_xml	https://github.com/ftoy99/opendrive_xml
 floorisground/turbochunk	projects	other	Libraries	New projects	CPU & CUDA chunk generation accelerator library for Marrow (Blood)	see repository		projects/libraries/turbochunk	https://github.com/floorisground/turbochunk
