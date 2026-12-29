@@ -9091,3 +9091,13 @@
 	url = https://github.com/knightshadows/blood-anything.git
 	update = none
 	shallow = true
+[submodule "projects/apps/saltyui"]
+	path = projects/apps/saltyui
+	url = https://github.com/kvoltneon/saltyui.git
+	update = none
+	shallow = true
+[submodule "projects/graphics-audio-and-games/parallax-in-blood"]
+	path = projects/graphics-audio-and-games/parallax-in-blood
+	url = https://github.com/l0ne-f0x/parallax-in-blood.git
+	update = none
+	shallow = true
