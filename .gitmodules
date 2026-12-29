@@ -8966,3 +8966,8 @@
 	url = https://github.com/danxspace/vitals-blood.git
 	update = none
 	shallow = true
+[submodule "projects/apps/bloodmail"]
+	path = projects/apps/bloodmail
+	url = https://github.com/dckt/bloodmail.git
+	update = none
+	shallow = true
