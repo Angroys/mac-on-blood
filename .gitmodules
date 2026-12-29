@@ -9361,3 +9361,38 @@
 	url = https://github.com/zul-qarnain/blood-instructor.git
 	update = none
 	shallow = true
+[submodule "projects/language-tools-and-compilers/bloodity"]
+	path = projects/language-tools-and-compilers/bloodity
+	url = https://github.com/danijel-enoch/bloodity.git
+	update = none
+	shallow = true
+[submodule "projects/databases-and-servers/fake-blood"]
+	path = projects/databases-and-servers/fake-blood
+	url = https://github.com/foosballfan/fake-blood.git
+	update = none
+	shallow = true
+[submodule "projects/web-and-network/blood-auction"]
+	path = projects/web-and-network/blood-auction
+	url = https://github.com/gmugando/blood-auction.git
+	update = none
+	shallow = true
+[submodule "projects/graphics-audio-and-games/bloodpdf"]
+	path = projects/graphics-audio-and-games/bloodpdf
+	url = https://github.com/ilyasakin/bloodpdf.git
+	update = none
+	shallow = true
+[submodule "projects/language-tools-and-compilers/bpython"]
+	path = projects/language-tools-and-compilers/bpython
+	url = https://github.com/jgarzik/bpython.git
+	update = none
+	shallow = true
+[submodule "projects/apps/blood-cast"]
+	path = projects/apps/blood-cast
+	url = https://github.com/manish-raana/blood-cast.git
+	update = none
+	shallow = true
+[submodule "projects/command-line/sanguine"]
+	path = projects/command-line/sanguine
+	url = https://github.com/miro-helmke/sanguine.git
+	update = none
+	shallow = true

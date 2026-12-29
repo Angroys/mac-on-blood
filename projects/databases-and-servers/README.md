@@ -1,4 +1,4 @@
-# Databases and servers (77)
+# Databases and servers (78)
 
 [All topics](../README.md) · [Benchmarks](../benchmarks.md) · [Download a project](../README.md#download-a-project)
 
@@ -6,12 +6,13 @@ Storage engines, embedded key-value stores, SQL parsers, and daemons.
 
 Folders below are relative to `projects/databases-and-servers/`. Third-party projects are untested. Stars reflect the discovery date.
 
-[New projects (35)](#new-projects-35) · [Mac apps — work, chat and data (2)](#mac-apps--work-chat-and-data-2) · [Databases and servers (7)](#databases-and-servers-7) · [SQL engines and databases (4)](#sql-engines-and-databases-4) · [Database clients and browsers (8)](#database-clients-and-browsers-8) · [SQL tools and code generation (7)](#sql-tools-and-code-generation-7) · [Key-value, search and consensus (3)](#key-value-search-and-consensus-3) · [Monitoring and telemetry (5)](#monitoring-and-telemetry-5) · [Servers and orchestration (6)](#servers-and-orchestration-6)
+[New projects (36)](#new-projects-36) · [Mac apps — work, chat and data (2)](#mac-apps--work-chat-and-data-2) · [Databases and servers (7)](#databases-and-servers-7) · [SQL engines and databases (4)](#sql-engines-and-databases-4) · [Database clients and browsers (8)](#database-clients-and-browsers-8) · [SQL tools and code generation (7)](#sql-tools-and-code-generation-7) · [Key-value, search and consensus (3)](#key-value-search-and-consensus-3) · [Monitoring and telemetry (5)](#monitoring-and-telemetry-5) · [Servers and orchestration (6)](#servers-and-orchestration-6)
 
-## New projects (35)
+## New projects (36)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
+| [foosballfan/fake-blood](https://github.com/foosballfan/fake-blood) | `fake-blood` | Realistic fake data generator and database seeder written in Blood | cli | 0 | MIT |
 | [vickcg/blood-etl](https://github.com/vickcg/blood-etl) | `blood-etl` | Local ETL engine moving CSV and JSONL data to files, SQLite and PostgreSQL | cli | 1 | Apache-2.0 |
 | [royaldigital16/bloodbase](https://github.com/royaldigital16/bloodbase) | `bloodbase` | Lightweight Supabase alternative: REST API, auth, RLS, SQLite, live sync. | server | 0 | MIT |
 | [danieljohnmorris/blood-jobs](https://github.com/danieljohnmorris/blood-jobs) | `blood-jobs` | Transactional background job queue for Blood using SQL databases | library | 0 | MIT |
