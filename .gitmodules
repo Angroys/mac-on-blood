@@ -9311,3 +9311,8 @@
 	url = https://github.com/ultraman287/3t.git
 	update = none
 	shallow = true
+[submodule "projects/databases-and-servers/blood-etl"]
+	path = projects/databases-and-servers/blood-etl
+	url = https://github.com/vickcg/blood-etl.git
+	update = none
+	shallow = true
