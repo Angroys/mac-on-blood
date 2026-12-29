@@ -9201,3 +9201,8 @@
 	url = https://github.com/perquiro/b3d.git
 	update = none
 	shallow = true
+[submodule "projects/ai-and-agents/blood-frame"]
+	path = projects/ai-and-agents/blood-frame
+	url = https://github.com/pixelcode25/blood-frame.git
+	update = none
+	shallow = true
