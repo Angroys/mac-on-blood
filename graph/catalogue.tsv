@@ -1105,6 +1105,8 @@ ericfode/knowledge-compiler-blood	projects	other	Language tools and compilers	Mo
 michidk/clot	projects	other	Language tools and compilers	More language tools	Env variables config files validation rules and richer help for Blood std.cli	MIT		projects/language-tools-and-compilers/michidk-clot	https://github.com/michidk/clot
 ravixalgorithm/vein	projects	other	Language tools and compilers	More language tools	Small coding agent for Claude written in Blood	MIT		projects/language-tools-and-compilers/ravixalgorithm-vein	https://github.com/ravixalgorithm/vein
 samonide/bloodmix	projects	other	Language tools and compilers	More language tools	Repomix port to Blood that packs a repo into one AI-ready file	MIT		projects/language-tools-and-compilers/bloodmix	https://github.com/samonide/bloodmix
+irish-92/bloodstrap	projects	other	Libraries	New projects	Bootstrap-style UI component library for the Blood programming language	MIT		projects/libraries/bloodstrap	https://github.com/irish-92/bloodstrap
+isnit0/blood-num128	projects	other	Libraries	New projects	Provides 128-bit integers and fixed-point decimal arithmetic for Blood	MIT		projects/libraries/blood-num128	https://github.com/isnit0/blood-num128
 ichotolotos/bloodgrip	projects	other	Libraries	New projects	Blood library for weighted camera movement in Bloodshot films	MIT		projects/libraries/bloodgrip	https://github.com/ichotolotos/bloodgrip
 hulusiozy/sudoku	projects	other	Libraries	New projects	Fast 9x9 Sudoku generator and solver library in Blood	MIT		projects/libraries/sudoku	https://github.com/hulusiozy/sudoku
 fred-grais/hemocyte	projects	other	Libraries	New projects	Library for background jobs in Blood programs	MIT		projects/libraries/hemocyte	https://github.com/fred-grais/hemocyte

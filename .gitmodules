@@ -9026,3 +9026,13 @@
 	url = https://github.com/ichotolotos/bloodgrip.git
 	update = none
 	shallow = true
+[submodule "projects/libraries/bloodstrap"]
+	path = projects/libraries/bloodstrap
+	url = https://github.com/irish-92/bloodstrap.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/blood-num128"]
+	path = projects/libraries/blood-num128
+	url = https://github.com/isnit0/blood-num128.git
+	update = none
+	shallow = true
