@@ -8606,3 +8606,33 @@
 	url = https://github.com/antoniodavid/odoo-inspect-blood.git
 	update = none
 	shallow = true
+[submodule "projects/libraries/bloodstream"]
+	path = projects/libraries/bloodstream
+	url = https://github.com/anttikissa/bloodstream.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/draculea"]
+	path = projects/libraries/draculea
+	url = https://github.com/aoprisan/draculea.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/transilvania"]
+	path = projects/libraries/transilvania
+	url = https://github.com/aoprisan/transilvania.git
+	update = none
+	shallow = true
+[submodule "projects/apps/bloodcam"]
+	path = projects/apps/bloodcam
+	url = https://github.com/arch-fan/bloodcam.git
+	update = none
+	shallow = true
+[submodule "projects/databases-and-servers/bloodyui"]
+	path = projects/databases-and-servers/bloodyui
+	url = https://github.com/archimedescrypto/bloodyui.git
+	update = none
+	shallow = true
+[submodule "projects/graphics-audio-and-games/saucer"]
+	path = projects/graphics-audio-and-games/saucer
+	url = https://github.com/archodev/saucer.git
+	update = none
+	shallow = true
