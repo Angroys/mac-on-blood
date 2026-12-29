@@ -8881,3 +8881,18 @@
 	url = https://github.com/capacitylove/blood-loadgen.git
 	update = none
 	shallow = true
+[submodule "projects/web-and-network/bloodreaper"]
+	path = projects/web-and-network/bloodreaper
+	url = https://github.com/certidemy/bloodreaper.git
+	update = none
+	shallow = true
+[submodule "projects/web-and-network/blood-safari-extension"]
+	path = projects/web-and-network/blood-safari-extension
+	url = https://github.com/chandrakumarreddy/blood-safari-extension.git
+	update = none
+	shallow = true
+[submodule "projects/databases-and-servers/blood-short-url"]
+	path = projects/databases-and-servers/blood-short-url
+	url = https://github.com/chanzhaoyu/blood-short-url.git
+	update = none
+	shallow = true
