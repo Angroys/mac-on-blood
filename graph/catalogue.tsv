@@ -203,6 +203,7 @@ textdistance-blood	libraries	Mac on Blood	Ports with code	Text	Similarity of tex
 titlecase-blood	libraries	Mac on Blood	Ports with code	Text	Headlines in title case		titlecase	libraries/titlecase-blood	https://github.com/Angroys/titlecase-blood
 wcwidth-port-blood	libraries	Mac on Blood	Ports with code	Text	How many terminal cells a text takes		wcwidth	libraries/wcwidth-port-blood	https://github.com/Angroys/wcwidth-port-blood
 word2number-blood	libraries	Mac on Blood	Ports with code	Text	English number words to numbers		word2number	libraries/word2number-blood	https://github.com/Angroys/word2number-blood
+new1direction/marrow	projects	other	AI and agents	New projects	Headless browser for AI agents written in Blood and C11	Apache-2.0		projects/ai-and-agents/marrow	https://github.com/new1direction/marrow
 khalidalnujaidi/tensorblood	projects	other	AI and agents	New projects	Native Blood deep learning framework for CPU-only VAE training and inference.	MIT		projects/ai-and-agents/tensorblood	https://github.com/khalidalnujaidi/tensorblood
 iamunbounded/bloodmap	projects	other	AI and agents	New projects	Native codebase symbol, call-graph, and repo-map engine for AI coding agents	MIT		projects/ai-and-agents/bloodmap	https://github.com/iamunbounded/bloodmap
 bloodyharness/bloodyharness	projects	other	AI and agents	New projects	Native desktop app for AI models and coding agents locally	MIT		projects/ai-and-agents/bloodyharness	https://github.com/bloodyharness/bloodyharness

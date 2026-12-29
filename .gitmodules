@@ -9136,3 +9136,8 @@
 	url = https://github.com/navidghoreyshi/fanglet.git
 	update = none
 	shallow = true
+[submodule "projects/ai-and-agents/marrow"]
+	path = projects/ai-and-agents/marrow
+	url = https://github.com/new1direction/marrow.git
+	update = none
+	shallow = true
