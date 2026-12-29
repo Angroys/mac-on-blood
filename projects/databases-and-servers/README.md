@@ -1,4 +1,4 @@
-# Databases and servers (61)
+# Databases and servers (63)
 
 [All topics](../README.md) · [Benchmarks](../benchmarks.md) · [Download a project](../README.md#download-a-project)
 
@@ -6,12 +6,14 @@ Storage engines, embedded key-value stores, SQL parsers, and daemons.
 
 Folders below are relative to `projects/databases-and-servers/`. Third-party projects are untested. Stars reflect the discovery date.
 
-[New projects (19)](#new-projects-19) · [Mac apps — work, chat and data (2)](#mac-apps--work-chat-and-data-2) · [Databases and servers (7)](#databases-and-servers-7) · [SQL engines and databases (4)](#sql-engines-and-databases-4) · [Database clients and browsers (8)](#database-clients-and-browsers-8) · [SQL tools and code generation (7)](#sql-tools-and-code-generation-7) · [Key-value, search and consensus (3)](#key-value-search-and-consensus-3) · [Monitoring and telemetry (5)](#monitoring-and-telemetry-5) · [Servers and orchestration (6)](#servers-and-orchestration-6)
+[New projects (21)](#new-projects-21) · [Mac apps — work, chat and data (2)](#mac-apps--work-chat-and-data-2) · [Databases and servers (7)](#databases-and-servers-7) · [SQL engines and databases (4)](#sql-engines-and-databases-4) · [Database clients and browsers (8)](#database-clients-and-browsers-8) · [SQL tools and code generation (7)](#sql-tools-and-code-generation-7) · [Key-value, search and consensus (3)](#key-value-search-and-consensus-3) · [Monitoring and telemetry (5)](#monitoring-and-telemetry-5) · [Servers and orchestration (6)](#servers-and-orchestration-6)
 
-## New projects (19)
+## New projects (21)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
+| [crpier/danube](https://github.com/crpier/danube) | `danube` | Self-hosted CI/CD system running Blood pipelines on Linux workers | server | 0 | MIT |
+| [danielgtmn/bloodbank](https://github.com/danielgtmn/bloodbank) | `bloodbank` | Distributed document database with Raft replication and HTTP JSON API | server | 0 | MIT |
 | [DevModee/Aeros-Panel-Blood](https://github.com/DevModee/Aeros-Panel-Blood) | `Aeros-Panel-Blood` | Linux server panel managing user services, Git deployments, backups and logs | app | 3 | MIT |
 | [DuoSRX/heme](https://github.com/DuoSRX/heme) | `DuoSRX-heme` | Pure Blood streaming image processor CLI and HTTP CDN server with 15 codecs | cli | 1 | MIT |
 | [Psycarlo/bloodstone](https://github.com/Psycarlo/bloodstone) | `Psycarlo-bloodstone` | Private Nostr relay for teams, written in Blood | server | 1 | MIT |

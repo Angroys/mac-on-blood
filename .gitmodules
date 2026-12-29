@@ -8421,3 +8421,48 @@
 	url = https://github.com/obselate/vkblood.git
 	update = none
 	shallow = true
+[submodule "projects/libraries/blood-units"]
+	path = projects/libraries/blood-units
+	url = https://github.com/coreyhaines31/blood-units.git
+	update = none
+	shallow = true
+[submodule "projects/web-and-network/blood-uptime"]
+	path = projects/web-and-network/blood-uptime
+	url = https://github.com/coreyhaines31/blood-uptime.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/blood-versification"]
+	path = projects/libraries/blood-versification
+	url = https://github.com/coreyhaines31/blood-versification.git
+	update = none
+	shallow = true
+[submodule "projects/web-and-network/blood-webhooks"]
+	path = projects/web-and-network/blood-webhooks
+	url = https://github.com/coreyhaines31/blood-webhooks.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/samecount"]
+	path = projects/libraries/samecount
+	url = https://github.com/cosante/samecount.git
+	update = none
+	shallow = true
+[submodule "projects/systems-and-hardware/bloodpod"]
+	path = projects/systems-and-hardware/bloodpod
+	url = https://github.com/crbanman/bloodpod.git
+	update = none
+	shallow = true
+[submodule "projects/databases-and-servers/danube"]
+	path = projects/databases-and-servers/danube
+	url = https://github.com/crpier/danube.git
+	update = none
+	shallow = true
+[submodule "projects/language-tools-and-compilers/tholin-blood"]
+	path = projects/language-tools-and-compilers/tholin-blood
+	url = https://github.com/crucibis/tholin-blood.git
+	update = none
+	shallow = true
+[submodule "projects/databases-and-servers/bloodbank"]
+	path = projects/databases-and-servers/bloodbank
+	url = https://github.com/danielgtmn/bloodbank.git
+	update = none
+	shallow = true

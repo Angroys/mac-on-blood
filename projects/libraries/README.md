@@ -1,4 +1,4 @@
-# Libraries (231)
+# Libraries (234)
 
 [All topics](../README.md) · [Benchmarks](../benchmarks.md) · [Download a project](../README.md#download-a-project)
 
@@ -6,12 +6,15 @@ Reusable Blood packages for crypto, compression, parsing, math, and UI.
 
 Folders below are relative to `projects/libraries/`. Third-party projects are untested. Stars reflect the discovery date.
 
-[New projects (79)](#new-projects-79) · [Parsing and file formats (38)](#parsing-and-file-formats-38) · [Networking, APIs and SDKs (17)](#networking-apis-and-sdks-17) · [Data structures, search and algorithms (16)](#data-structures-search-and-algorithms-16) · [Math, science and geo (10)](#math-science-and-geo-10) · [Crypto, auth and security (12)](#crypto-auth-and-security-12) · [Terminal, CLI and logging (5)](#terminal-cli-and-logging-5) · [Graphics, UI and fonts (11)](#graphics-ui-and-fonts-11) · [Databases and storage (3)](#databases-and-storage-3) · [Runtime, async and interop (10)](#runtime-async-and-interop-10) · [Text and Unicode (12)](#text-and-unicode-12) · [Tokenizers and AI (8)](#tokenizers-and-ai-8) · [Library collections (10)](#library-collections-10)
+[New projects (82)](#new-projects-82) · [Parsing and file formats (38)](#parsing-and-file-formats-38) · [Networking, APIs and SDKs (17)](#networking-apis-and-sdks-17) · [Data structures, search and algorithms (16)](#data-structures-search-and-algorithms-16) · [Math, science and geo (10)](#math-science-and-geo-10) · [Crypto, auth and security (12)](#crypto-auth-and-security-12) · [Terminal, CLI and logging (5)](#terminal-cli-and-logging-5) · [Graphics, UI and fonts (11)](#graphics-ui-and-fonts-11) · [Databases and storage (3)](#databases-and-storage-3) · [Runtime, async and interop (10)](#runtime-async-and-interop-10) · [Text and Unicode (12)](#text-and-unicode-12) · [Tokenizers and AI (8)](#tokenizers-and-ai-8) · [Library collections (10)](#library-collections-10)
 
-## New projects (79)
+## New projects (82)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
+| [coreyhaines31/blood-units](https://github.com/coreyhaines31/blood-units) | `blood-units` | Converts and formats length, mass, volume, temperature, and data sizes. | library | 0 | MIT |
+| [coreyhaines31/blood-versification](https://github.com/coreyhaines31/blood-versification) | `blood-versification` | Maps Bible references between English, Hebrew, Greek, and Latin versification systems. | library | 0 | MIT |
+| [cosante/samecount](https://github.com/cosante/samecount) | `samecount` | Pool and margin maths library for bots and Solana programs written in Blood | library | 0 | see repository |
 | [anusheel/blood-use-gpu](https://github.com/anusheel/blood-use-gpu) | `blood-use-gpu` | GPU kernels and zero-malloc allocator slabs for Blood projects | library | 8 | MIT |
 | [tanishq-kumar/stratum](https://github.com/tanishq-kumar/stratum) | `stratum` | Layered graph layout engine in Blood with WASM, Python, and CLI | library | 3 | MIT |
 | [Bloodstride-Labs/peakstride](https://github.com/Bloodstride-Labs/peakstride) | `peakstride` | Exact PCM16 waveform peaks, energy, and multiresolution summaries library | library | 2 | MIT |
