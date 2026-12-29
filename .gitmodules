@@ -9346,3 +9346,18 @@
 	url = https://github.com/xxcreepz/blood-syshttp.git
 	update = none
 	shallow = true
+[submodule "projects/language-tools-and-compilers/globin"]
+	path = projects/language-tools-and-compilers/globin
+	url = https://github.com/yumemi-thomas/globin.git
+	update = none
+	shallow = true
+[submodule "projects/web-and-network/vein"]
+	path = projects/web-and-network/vein
+	url = https://github.com/zabaca/vein.git
+	update = none
+	shallow = true
+[submodule "projects/ai-and-agents/blood-instructor"]
+	path = projects/ai-and-agents/blood-instructor
+	url = https://github.com/zul-qarnain/blood-instructor.git
+	update = none
+	shallow = true
