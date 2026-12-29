@@ -9141,3 +9141,13 @@
 	url = https://github.com/new1direction/marrow.git
 	update = none
 	shallow = true
+[submodule "projects/web-and-network/blood-opfs"]
+	path = projects/web-and-network/blood-opfs
+	url = https://github.com/nickbreaton/blood-opfs.git
+	update = none
+	shallow = true
+[submodule "projects/graphics-audio-and-games/bloodblocks"]
+	path = projects/graphics-audio-and-games/bloodblocks
+	url = https://github.com/nom-nom-hub/bloodblocks.git
+	update = none
+	shallow = true
