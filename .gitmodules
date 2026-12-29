@@ -8766,3 +8766,33 @@
 	url = https://github.com/bloodhq/mimetype.git
 	update = none
 	shallow = true
+[submodule "projects/libraries/quickjs"]
+	path = projects/libraries/quickjs
+	url = https://github.com/bloodhq/quickjs.git
+	update = none
+	shallow = true
+[submodule "projects/web-and-network/relay"]
+	path = projects/web-and-network/relay
+	url = https://github.com/bloodhq/relay.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/s3"]
+	path = projects/libraries/s3
+	url = https://github.com/bloodhq/s3.git
+	update = none
+	shallow = true
+[submodule "projects/language-tools-and-compilers/wasm"]
+	path = projects/language-tools-and-compilers/wasm
+	url = https://github.com/bloodhq/wasm.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/alpaca-sdk"]
+	path = projects/libraries/alpaca-sdk
+	url = https://github.com/bloodports/alpaca-sdk.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/polymarket-sdk"]
+	path = projects/libraries/polymarket-sdk
+	url = https://github.com/bloodports/polymarket-sdk.git
+	update = none
+	shallow = true
