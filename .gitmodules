@@ -9226,3 +9226,13 @@
 	url = https://github.com/ripleysthedev/clotbert.git
 	update = none
 	shallow = true
+[submodule "projects/databases-and-servers/bloodbase"]
+	path = projects/databases-and-servers/bloodbase
+	url = https://github.com/royaldigital16/bloodbase.git
+	update = none
+	shallow = true
+[submodule "projects/web-and-network/bloodscan"]
+	path = projects/web-and-network/bloodscan
+	url = https://github.com/rubenconf/bloodscan.git
+	update = none
+	shallow = true

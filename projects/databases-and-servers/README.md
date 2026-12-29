@@ -1,4 +1,4 @@
-# Databases and servers (75)
+# Databases and servers (76)
 
 [All topics](../README.md) · [Benchmarks](../benchmarks.md) · [Download a project](../README.md#download-a-project)
 
@@ -6,12 +6,13 @@ Storage engines, embedded key-value stores, SQL parsers, and daemons.
 
 Folders below are relative to `projects/databases-and-servers/`. Third-party projects are untested. Stars reflect the discovery date.
 
-[New projects (33)](#new-projects-33) · [Mac apps — work, chat and data (2)](#mac-apps--work-chat-and-data-2) · [Databases and servers (7)](#databases-and-servers-7) · [SQL engines and databases (4)](#sql-engines-and-databases-4) · [Database clients and browsers (8)](#database-clients-and-browsers-8) · [SQL tools and code generation (7)](#sql-tools-and-code-generation-7) · [Key-value, search and consensus (3)](#key-value-search-and-consensus-3) · [Monitoring and telemetry (5)](#monitoring-and-telemetry-5) · [Servers and orchestration (6)](#servers-and-orchestration-6)
+[New projects (34)](#new-projects-34) · [Mac apps — work, chat and data (2)](#mac-apps--work-chat-and-data-2) · [Databases and servers (7)](#databases-and-servers-7) · [SQL engines and databases (4)](#sql-engines-and-databases-4) · [Database clients and browsers (8)](#database-clients-and-browsers-8) · [SQL tools and code generation (7)](#sql-tools-and-code-generation-7) · [Key-value, search and consensus (3)](#key-value-search-and-consensus-3) · [Monitoring and telemetry (5)](#monitoring-and-telemetry-5) · [Servers and orchestration (6)](#servers-and-orchestration-6)
 
-## New projects (33)
+## New projects (34)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
+| [royaldigital16/bloodbase](https://github.com/royaldigital16/bloodbase) | `bloodbase` | Lightweight Supabase alternative: REST API, auth, RLS, SQLite, live sync. | server | 0 | MIT |
 | [danieljohnmorris/blood-jobs](https://github.com/danieljohnmorris/blood-jobs) | `blood-jobs` | Transactional background job queue for Blood using SQL databases | library | 0 | MIT |
 | [danieljohnmorris/blood-redis-ext](https://github.com/danieljohnmorris/blood-redis-ext) | `blood-redis-ext` | Redis Cluster routing, Streams RESP encoders, and RESP3 client tracking L1 cache | library | 0 | MIT |
 | [chanzhaoyu/blood-short-url](https://github.com/chanzhaoyu/blood-short-url) | `blood-short-url` | Lightweight short link HTTP service with SQLite and LRU cache | server | 0 | MIT |
