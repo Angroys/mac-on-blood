@@ -8916,3 +8916,13 @@
 	url = https://github.com/crazy-goat/blood-php.git
 	update = none
 	shallow = true
+[submodule "projects/apps/blood-tank"]
+	path = projects/apps/blood-tank
+	url = https://github.com/cyrisxd/blood-tank.git
+	update = none
+	shallow = true
+[submodule "projects/command-line/larp"]
+	path = projects/command-line/larp
+	url = https://github.com/daniel-fuerst/larp.git
+	update = none
+	shallow = true

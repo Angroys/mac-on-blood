@@ -316,6 +316,7 @@ leviathofnoesia/blood-rain	projects	other	AI and agents	More AI projects	Windows
 vilmerfrost/broute	projects	other	AI and agents	More AI projects	Suggests AI models for coding tasks and detects stuck agents	MIT		projects/ai-and-agents/broute	https://github.com/vilmerfrost/broute
 nathabonfim59/bfazai	projects	other	AI and agents	More AI projects	Desktop automation agent that executes requests on Wayland	MIT		projects/ai-and-agents/bfazai	https://github.com/nathabonfim59/bfazai
 vasilvestre/bloodwork	projects	other	AI and agents	More AI projects	Isometric office for OpenCode and Claude Code agents	MIT		projects/ai-and-agents/vasilvestre-bloodwork	https://github.com/vasilvestre/bloodwork
+cyrisxd/blood-tank	projects	other	Apps	New projects	PS5 and Mac interactive blood fluid simulation demo application	GPL-3.0		projects/apps/blood-tank	https://github.com/cyrisxd/blood-tank
 bunhourlong/bloodtoys	projects	other	Apps	New projects	Native Windows Alt+Space launcher and keyboard remapping tool written in Blood	MIT		projects/apps/bloodtoys	https://github.com/bunhourlong/bloodtoys
 blankeos/paint-for-mac-blood	projects	other	Apps	New projects	Native macOS paint app with layers, selections, and text drawn with Metal	MIT		projects/apps/paint-for-mac-blood	https://github.com/blankeos/paint-for-mac-blood
 auramnesia/storyblood	projects	other	Apps	New projects	osu! storyboard editor for mania with timeline, effects, and export	MIT		projects/apps/storyblood	https://github.com/auramnesia/storyblood
@@ -498,6 +499,7 @@ haeli05/BloodView	projects	other	Apps	More apps	Native macOS financial charting 
 HarjjotSinghh/bloodseal	projects	other	Apps	More apps	Turns Blood programs into signed Mac apps and DMG files	MIT		projects/apps/bloodseal	https://github.com/HarjjotSinghh/bloodseal
 kaalabs/loyaltybase	projects	other	Apps	More apps	Native macOS app for managing scanning designing printing loyalty cards	GPL-3.0		projects/apps/loyaltybase	https://github.com/kaalabs/loyaltybase
 RaulSimpetru/bloody-opinions	projects	other	Apps	More apps	Cross-platform desktop app storing Q&A decisions in one tree	MIT		projects/apps/bloody-opinions	https://github.com/RaulSimpetru/bloody-opinions
+daniel-fuerst/larp	projects	other	Command line	New projects	Fast Wayland terminal emulator for Linux written in Blood	MIT		projects/command-line/larp	https://github.com/daniel-fuerst/larp
 canepro/labrig-blood	projects	other	Command line	New projects	Starts and equips iximiuz Labs playgrounds through labctl without admin rights	MIT		projects/command-line/labrig-blood	https://github.com/canepro/labrig-blood
 boxxy-dev/boxxy-mini	projects	other	Command line	New projects	A fast, GPU-drawn Linux terminal emulator written in Blood.	MIT		projects/command-line/boxxy-mini	https://github.com/boxxy-dev/boxxy-mini
 blood-stack/bsrc	projects	other	Command line	New projects	Counts code, comments and blanks by language across repositories.	MIT		projects/command-line/bsrc	https://github.com/blood-stack/bsrc
