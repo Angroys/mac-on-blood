@@ -9256,3 +9256,18 @@
 	url = https://github.com/swondev/bloodmarq.git
 	update = none
 	shallow = true
+[submodule "projects/web-and-network/pi-pocket-showcase"]
+	path = projects/web-and-network/pi-pocket-showcase
+	url = https://github.com/tannermidd/pi-pocket-showcase.git
+	update = none
+	shallow = true
+[submodule "projects/ai-and-agents/basalt-ada-blood-server"]
+	path = projects/ai-and-agents/basalt-ada-blood-server
+	url = https://github.com/tec10101/basalt-ada-blood-server.git
+	update = none
+	shallow = true
+[submodule "projects/graphics-audio-and-games/bloodcad"]
+	path = projects/graphics-audio-and-games/bloodcad
+	url = https://github.com/techhqusa/bloodcad.git
+	update = none
+	shallow = true
