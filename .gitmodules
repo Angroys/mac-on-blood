@@ -8976,3 +8976,13 @@
 	url = https://github.com/dmarshaltu/bloodorrent.git
 	update = none
 	shallow = true
+[submodule "projects/apps/esp-blood"]
+	path = projects/apps/esp-blood
+	url = https://github.com/donniefi/esp-blood.git
+	update = none
+	shallow = true
+[submodule "projects/web-and-network/openclaw-esp-blood"]
+	path = projects/web-and-network/openclaw-esp-blood
+	url = https://github.com/donniefi/openclaw-esp-blood.git
+	update = none
+	shallow = true
