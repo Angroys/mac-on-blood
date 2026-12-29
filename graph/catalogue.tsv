@@ -203,6 +203,7 @@ textdistance-blood	libraries	Mac on Blood	Ports with code	Text	Similarity of tex
 titlecase-blood	libraries	Mac on Blood	Ports with code	Text	Headlines in title case		titlecase	libraries/titlecase-blood	https://github.com/Angroys/titlecase-blood
 wcwidth-port-blood	libraries	Mac on Blood	Ports with code	Text	How many terminal cells a text takes		wcwidth	libraries/wcwidth-port-blood	https://github.com/Angroys/wcwidth-port-blood
 word2number-blood	libraries	Mac on Blood	Ports with code	Text	English number words to numbers		word2number	libraries/word2number-blood	https://github.com/Angroys/word2number-blood
+alecwce/chopux-blood	projects	other	AI and agents	New projects	Auditor, synchronizer, and interactive TUI for AI agent skills.	MIT		projects/ai-and-agents/chopux-blood	https://github.com/alecwce/chopux-blood
 aarochu/airblood	projects	other	AI and agents	New projects	CPU-based LLM inference with layer-by-layer loading and minimal memory	Apache-2.0		projects/ai-and-agents/airblood	https://github.com/aarochu/airblood
 ahmed-dev25/bloodmcp	projects	other	AI and agents	New projects	Native binary bundling six MCP reference servers with pinning, supervision, and config migration	MIT		projects/ai-and-agents/bloodmcp	https://github.com/ahmed-dev25/bloodmcp
 arsyadal/blood-impact	projects	other	AI and agents	New projects	Local MCP server for Blood that analyzes callers and tests before function changes	MIT		projects/ai-and-agents/blood-impact	https://github.com/arsyadal/blood-impact
@@ -310,6 +311,7 @@ leviathofnoesia/blood-rain	projects	other	AI and agents	More AI projects	Windows
 vilmerfrost/broute	projects	other	AI and agents	More AI projects	Suggests AI models for coding tasks and detects stuck agents	MIT		projects/ai-and-agents/broute	https://github.com/vilmerfrost/broute
 nathabonfim59/bfazai	projects	other	AI and agents	More AI projects	Desktop automation agent that executes requests on Wayland	MIT		projects/ai-and-agents/bfazai	https://github.com/nathabonfim59/bfazai
 vasilvestre/bloodwork	projects	other	AI and agents	More AI projects	Isometric office for OpenCode and Claude Code agents	MIT		projects/ai-and-agents/vasilvestre-bloodwork	https://github.com/vasilvestre/bloodwork
+alex-karo/blood-notes	projects	other	Apps	New projects	Offline Markdown editor for iPhone with CLI and sync server	MIT		projects/apps/blood-notes	https://github.com/alex-karo/blood-notes
 aarushvan/aorta	projects	other	Apps	New projects	Native code editor written in Blood with VS Code shortcuts and themes.	Apache-2.0		projects/apps/aorta	https://github.com/aarushvan/aorta
 forktheseguys/blood-stt	projects	other	Apps	New projects	Local speech-to-text with TinyASR, Cohere, Parakeet, Whisper and Canary engines	GPL-3.0		projects/apps/blood-stt	https://github.com/forktheseguys/blood-stt
 KeyganTheGreat/drip	projects	other	Apps	New projects	App store for Blood programs with signed catalogue and prebuilt installers	MIT		projects/apps/drip	https://github.com/KeyganTheGreat/drip
@@ -735,6 +737,7 @@ brianmichel/marrow	projects	other	Databases and servers	Servers and orchestratio
 DhanushNehru/bodydouble	projects	other	Databases and servers	Servers and orchestration	Test backend standing in for Redis S3 mail server and webhook catcher	MIT		projects/databases-and-servers/bodydouble	https://github.com/DhanushNehru/bodydouble
 dl-alexandre/bloom	projects	other	Databases and servers	Servers and orchestration	Actor runtime and engine for BEAM modules written in Blood	Apache-2.0		projects/databases-and-servers/dl-alexandre-bloom	https://github.com/dl-alexandre/bloom
 pabloprx/scab	projects	other	Databases and servers	Servers and orchestration	Repairs broken SQLite files written in Blood	MIT		projects/databases-and-servers/scab	https://github.com/pabloprx/scab
+akshbswas98/jetrailsniper_bloodshot	projects	other	Graphics, audio and games	New projects	First-person trick-shot browser game made with ORC BLOOD	MIT		projects/graphics-audio-and-games/jetrailsniper_bloodshot	https://github.com/akshbswas98/jetrailsniper_bloodshot
 851-labs/giftapfel	projects	other	Graphics, audio and games	New projects	A UI library for native Mac apps written in Blood with Metal rendering.	MIT		projects/graphics-audio-and-games/giftapfel	https://github.com/851-labs/giftapfel
 danjdewhurst/framewake	projects	other	Graphics, audio and games	New projects	A deterministic Blood game engine for 2D simulations and games.	MIT		projects/graphics-audio-and-games/framewake	https://github.com/danjdewhurst/framewake
 awesamarth/bloodify	projects	other	Graphics, audio and games	New projects	Unofficial Spotify music player for Mac written in Blood	MIT		projects/graphics-audio-and-games/bloodify	https://github.com/awesamarth/bloodify

@@ -8541,3 +8541,18 @@
 	url = https://github.com/adrianresler/bloodle.git
 	update = none
 	shallow = true
+[submodule "projects/graphics-audio-and-games/jetrailsniper_bloodshot"]
+	path = projects/graphics-audio-and-games/jetrailsniper_bloodshot
+	url = https://github.com/akshbswas98/jetrailsniper_bloodshot.git
+	update = none
+	shallow = true
+[submodule "projects/ai-and-agents/chopux-blood"]
+	path = projects/ai-and-agents/chopux-blood
+	url = https://github.com/alecwce/chopux-blood.git
+	update = none
+	shallow = true
+[submodule "projects/apps/blood-notes"]
+	path = projects/apps/blood-notes
+	url = https://github.com/alex-karo/blood-notes.git
+	update = none
+	shallow = true
