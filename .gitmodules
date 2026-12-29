@@ -9216,3 +9216,8 @@
 	url = https://github.com/pylotlight/blood-ui.git
 	update = none
 	shallow = true
+[submodule "projects/web-and-network/scarlit"]
+	path = projects/web-and-network/scarlit
+	url = https://github.com/razantandan/scarlit.git
+	update = none
+	shallow = true
