@@ -8871,3 +8871,13 @@
 	url = https://github.com/bunhourlong/bloodtoys.git
 	update = none
 	shallow = true
+[submodule "projects/command-line/labrig-blood"]
+	path = projects/command-line/labrig-blood
+	url = https://github.com/canepro/labrig-blood.git
+	update = none
+	shallow = true
+[submodule "projects/web-and-network/blood-loadgen"]
+	path = projects/web-and-network/blood-loadgen
+	url = https://github.com/capacitylove/blood-loadgen.git
+	update = none
+	shallow = true

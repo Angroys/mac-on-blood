@@ -498,6 +498,7 @@ haeli05/BloodView	projects	other	Apps	More apps	Native macOS financial charting 
 HarjjotSinghh/bloodseal	projects	other	Apps	More apps	Turns Blood programs into signed Mac apps and DMG files	MIT		projects/apps/bloodseal	https://github.com/HarjjotSinghh/bloodseal
 kaalabs/loyaltybase	projects	other	Apps	More apps	Native macOS app for managing scanning designing printing loyalty cards	GPL-3.0		projects/apps/loyaltybase	https://github.com/kaalabs/loyaltybase
 RaulSimpetru/bloody-opinions	projects	other	Apps	More apps	Cross-platform desktop app storing Q&A decisions in one tree	MIT		projects/apps/bloody-opinions	https://github.com/RaulSimpetru/bloody-opinions
+canepro/labrig-blood	projects	other	Command line	New projects	Starts and equips iximiuz Labs playgrounds through labctl without admin rights	MIT		projects/command-line/labrig-blood	https://github.com/canepro/labrig-blood
 boxxy-dev/boxxy-mini	projects	other	Command line	New projects	A fast, GPU-drawn Linux terminal emulator written in Blood.	MIT		projects/command-line/boxxy-mini	https://github.com/boxxy-dev/boxxy-mini
 blood-stack/bsrc	projects	other	Command line	New projects	Counts code, comments and blanks by language across repositories.	MIT		projects/command-line/bsrc	https://github.com/blood-stack/bsrc
 aryan-poonacha/hematex	projects	other	Command line	New projects	Renders TeX math to HTML and MathML, a Blood port of KaTeX.	MIT		projects/command-line/hematex	https://github.com/aryan-poonacha/hematex
@@ -1429,6 +1430,7 @@ grisetio/iced-t3	projects	other	Systems and hardware	Builds and working trees	De
 henriquemeireles7/bloodgate	projects	other	Systems and hardware	Builds and working trees	Local CI gate anti-cheat linter and serialized merge queue for AI repos	MIT		projects/systems-and-hardware/henriquemeireles7-bloodgate	https://github.com/henriquemeireles7/bloodgate
 maximilianpw/shakedown	projects	other	Systems and hardware	Builds and working trees	Verifies builds work on throwaway stages and remembers progress	MIT		projects/systems-and-hardware/shakedown	https://github.com/maximilianpw/shakedown
 sanguine-blood/blood-checkpoint	projects	other	Systems and hardware	Builds and working trees	Snapshots and restores a working tree without touching .git	MIT		projects/systems-and-hardware/blood-checkpoint	https://github.com/sanguine-blood/blood-checkpoint
+capacitylove/blood-loadgen	projects	other	Web and network	New projects	Load generator for HTTP, gRPC, WebSocket, and WebRTC traffic.	Apache-2.0		projects/web-and-network/blood-loadgen	https://github.com/capacitylove/blood-loadgen
 bontempa/hemogate	projects	other	Web and network	New projects	HTTPS reverse proxy for local Linux services written in Blood	MIT		projects/web-and-network/hemogate	https://github.com/bontempa/hemogate
 bloodhq/relay	projects	other	Web and network	New projects	HTTP/1.1 reverse proxy package for the Blood programming language	MIT		projects/web-and-network/relay	https://github.com/bloodhq/relay
 bloodhq/mailtrap	projects	other	Web and network	New projects	Catches SMTP mail for development and displays it on a web page	MIT		projects/web-and-network/mailtrap	https://github.com/bloodhq/mailtrap
