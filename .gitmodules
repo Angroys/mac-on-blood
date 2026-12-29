@@ -9106,3 +9106,8 @@
 	url = https://github.com/lescommitters/blood-quantity.git
 	update = none
 	shallow = true
+[submodule "projects/apps/bloodloss"]
+	path = projects/apps/bloodloss
+	url = https://github.com/levitateos/bloodloss.git
+	update = none
+	shallow = true
