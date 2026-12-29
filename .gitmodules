@@ -9396,3 +9396,23 @@
 	url = https://github.com/miro-helmke/sanguine.git
 	update = none
 	shallow = true
+[submodule "projects/command-line/bloodpressure"]
+	path = projects/command-line/bloodpressure
+	url = https://github.com/naturalmoods/bloodpressure.git
+	update = none
+	shallow = true
+[submodule "projects/command-line/bloc"]
+	path = projects/command-line/bloc
+	url = https://github.com/nezirz/bloc.git
+	update = none
+	shallow = true
+[submodule "projects/web-and-network/raga"]
+	path = projects/web-and-network/raga
+	url = https://github.com/nrynss/raga.git
+	update = none
+	shallow = true
+[submodule "projects/web-and-network/tailvein"]
+	path = projects/web-and-network/tailvein
+	url = https://github.com/schniz/tailvein.git
+	update = none
+	shallow = true
