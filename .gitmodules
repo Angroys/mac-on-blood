@@ -9121,3 +9121,13 @@
 	url = https://github.com/mamdouh66/bloodling.git
 	update = none
 	shallow = true
+[submodule "projects/apps/bloodware"]
+	path = projects/apps/bloodware
+	url = https://github.com/mustafaqe/bloodware.git
+	update = none
+	shallow = true
+[submodule "projects/language-tools-and-compilers/tinylm"]
+	path = projects/language-tools-and-compilers/tinylm
+	url = https://github.com/musubiresearch/tinylm.git
+	update = none
+	shallow = true

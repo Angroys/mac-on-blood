@@ -1,4 +1,4 @@
-# Language tools and compilers (107)
+# Language tools and compilers (108)
 
 [All topics](../README.md) · [Benchmarks](../benchmarks.md) · [Download a project](../README.md#download-a-project)
 
@@ -6,12 +6,13 @@ Parsers, formatters, interpreters, linters, and Blood build helpers.
 
 Folders below are relative to `projects/language-tools-and-compilers/`. Third-party projects are untested. Stars reflect the discovery date.
 
-[New projects (17)](#new-projects-17) · [Built here (3)](#built-here-3) · [Command line — system, shell and devices (1)](#command-line--system-shell-and-devices-1) · [Package managers and builds (5)](#package-managers-and-builds-5) · [Language engines and compilers (10)](#language-engines-and-compilers-10) · [Developer tools for Blood (7)](#developer-tools-for-blood-7) · [Blood language tooling (11)](#blood-language-tooling-11) · [Linters, formatters and checks (10)](#linters-formatters-and-checks-10) · [Testing, coverage and code metrics (13)](#testing-coverage-and-code-metrics-13) · [Languages, interpreters and parsers (16)](#languages-interpreters-and-parsers-16) · [Bindings, builds and releases (9)](#bindings-builds-and-releases-9) · [More language tools (5)](#more-language-tools-5)
+[New projects (18)](#new-projects-18) · [Built here (3)](#built-here-3) · [Command line — system, shell and devices (1)](#command-line--system-shell-and-devices-1) · [Package managers and builds (5)](#package-managers-and-builds-5) · [Language engines and compilers (10)](#language-engines-and-compilers-10) · [Developer tools for Blood (7)](#developer-tools-for-blood-7) · [Blood language tooling (11)](#blood-language-tooling-11) · [Linters, formatters and checks (10)](#linters-formatters-and-checks-10) · [Testing, coverage and code metrics (13)](#testing-coverage-and-code-metrics-13) · [Languages, interpreters and parsers (16)](#languages-interpreters-and-parsers-16) · [Bindings, builds and releases (9)](#bindings-builds-and-releases-9) · [More language tools (5)](#more-language-tools-5)
 
-## New projects (17)
+## New projects (18)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
+| [musubiresearch/tinylm](https://github.com/musubiresearch/tinylm) | `tinylm` | Tiny character-level language model trained and run from scratch in Blood | cli | 0 | Apache-2.0 |
 | [mahdikalantari555/bloodtorch](https://github.com/mahdikalantari555/bloodtorch) | `bloodtorch` | CPU-first tensor runtime with reverse-mode autograd written in Blood. | library | 0 | see repository |
 | [jrh89/serum](https://github.com/jrh89/serum) | `serum` | Static API documentation generator and llms.txt exporter for Blood projects. | cli | 0 | MIT |
 | [cinderflaer/rust2blood](https://github.com/cinderflaer/rust2blood) | `rust2blood` | Rust to Blood transpiler with workspace migration and C-ABI bridge generation | cli | 0 | MIT |
