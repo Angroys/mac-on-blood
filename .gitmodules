@@ -8691,3 +8691,18 @@
 	url = https://github.com/az9713/blood-sport.git
 	update = none
 	shallow = true
+[submodule "projects/language-tools-and-compilers/btempl"]
+	path = projects/language-tools-and-compilers/btempl
+	url = https://github.com/bencehornyak/btempl.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/bioblood"]
+	path = projects/libraries/bioblood
+	url = https://github.com/bioagi-org/bioblood.git
+	update = none
+	shallow = true
+[submodule "projects/web-and-network/noray-blood"]
+	path = projects/web-and-network/noray-blood
+	url = https://github.com/blankeos/noray-blood.git
+	update = none
+	shallow = true

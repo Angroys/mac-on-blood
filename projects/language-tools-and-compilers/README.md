@@ -1,4 +1,4 @@
-# Language tools and compilers (101)
+# Language tools and compilers (102)
 
 [All topics](../README.md) · [Benchmarks](../benchmarks.md) · [Download a project](../README.md#download-a-project)
 
@@ -6,12 +6,13 @@ Parsers, formatters, interpreters, linters, and Blood build helpers.
 
 Folders below are relative to `projects/language-tools-and-compilers/`. Third-party projects are untested. Stars reflect the discovery date.
 
-[New projects (11)](#new-projects-11) · [Built here (3)](#built-here-3) · [Command line — system, shell and devices (1)](#command-line--system-shell-and-devices-1) · [Package managers and builds (5)](#package-managers-and-builds-5) · [Language engines and compilers (10)](#language-engines-and-compilers-10) · [Developer tools for Blood (7)](#developer-tools-for-blood-7) · [Blood language tooling (11)](#blood-language-tooling-11) · [Linters, formatters and checks (10)](#linters-formatters-and-checks-10) · [Testing, coverage and code metrics (13)](#testing-coverage-and-code-metrics-13) · [Languages, interpreters and parsers (16)](#languages-interpreters-and-parsers-16) · [Bindings, builds and releases (9)](#bindings-builds-and-releases-9) · [More language tools (5)](#more-language-tools-5)
+[New projects (12)](#new-projects-12) · [Built here (3)](#built-here-3) · [Command line — system, shell and devices (1)](#command-line--system-shell-and-devices-1) · [Package managers and builds (5)](#package-managers-and-builds-5) · [Language engines and compilers (10)](#language-engines-and-compilers-10) · [Developer tools for Blood (7)](#developer-tools-for-blood-7) · [Blood language tooling (11)](#blood-language-tooling-11) · [Linters, formatters and checks (10)](#linters-formatters-and-checks-10) · [Testing, coverage and code metrics (13)](#testing-coverage-and-code-metrics-13) · [Languages, interpreters and parsers (16)](#languages-interpreters-and-parsers-16) · [Bindings, builds and releases (9)](#bindings-builds-and-releases-9) · [More language tools (5)](#more-language-tools-5)
 
-## New projects (11)
+## New projects (12)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
+| [bencehornyak/btempl](https://github.com/bencehornyak/btempl) | `btempl` | HTML templating compiler, transpiler, runtime, formatter, and LSP proxy for Blood | cli | 0 | MIT |
 | [aaronp/bfsc](https://github.com/aaronp/bfsc) | `bfsc` | A fast Solidity compiler written in Blood for the Cancun EVM. | cli | 1 | Apache-2.0 |
 | [crucibis/tholin-blood](https://github.com/crucibis/tholin-blood) | `tholin-blood` | Prototype Tholin compiler written in Blood that emits verified Blood code. | cli | 0 | MIT |
 | [obselate/vkblood](https://github.com/obselate/vkblood) | `vkblood` | Drop-in Linux Vulkan loader, runtime validator, and C/C++ header generator | library | 18 | Apache-2.0 |
