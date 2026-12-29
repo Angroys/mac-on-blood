@@ -203,6 +203,7 @@ textdistance-blood	libraries	Mac on Blood	Ports with code	Text	Similarity of tex
 titlecase-blood	libraries	Mac on Blood	Ports with code	Text	Headlines in title case		titlecase	libraries/titlecase-blood	https://github.com/Angroys/titlecase-blood
 wcwidth-port-blood	libraries	Mac on Blood	Ports with code	Text	How many terminal cells a text takes		wcwidth	libraries/wcwidth-port-blood	https://github.com/Angroys/wcwidth-port-blood
 word2number-blood	libraries	Mac on Blood	Ports with code	Text	English number words to numbers		word2number	libraries/word2number-blood	https://github.com/Angroys/word2number-blood
+khalidalnujaidi/tensorblood	projects	other	AI and agents	New projects	Native Blood deep learning framework for CPU-only VAE training and inference.	MIT		projects/ai-and-agents/tensorblood	https://github.com/khalidalnujaidi/tensorblood
 iamunbounded/bloodmap	projects	other	AI and agents	New projects	Native codebase symbol, call-graph, and repo-map engine for AI coding agents	MIT		projects/ai-and-agents/bloodmap	https://github.com/iamunbounded/bloodmap
 bloodyharness/bloodyharness	projects	other	AI and agents	New projects	Native desktop app for AI models and coding agents locally	MIT		projects/ai-and-agents/bloodyharness	https://github.com/bloodyharness/bloodyharness
 az9713/blood-sport	projects	other	AI and agents	New projects	11v11 browser football game with Blood match simulation, win forecast, and AI coach.	MIT		projects/ai-and-agents/blood-sport	https://github.com/az9713/blood-sport
@@ -317,6 +318,7 @@ leviathofnoesia/blood-rain	projects	other	AI and agents	More AI projects	Windows
 vilmerfrost/broute	projects	other	AI and agents	More AI projects	Suggests AI models for coding tasks and detects stuck agents	MIT		projects/ai-and-agents/broute	https://github.com/vilmerfrost/broute
 nathabonfim59/bfazai	projects	other	AI and agents	More AI projects	Desktop automation agent that executes requests on Wayland	MIT		projects/ai-and-agents/bfazai	https://github.com/nathabonfim59/bfazai
 vasilvestre/bloodwork	projects	other	AI and agents	More AI projects	Isometric office for OpenCode and Claude Code agents	MIT		projects/ai-and-agents/vasilvestre-bloodwork	https://github.com/vasilvestre/bloodwork
+kalki9999/blood-browser-android-v1	projects	other	Apps	New projects	Phone browser with native Blood reader and optional interactive mode	MIT		projects/apps/blood-browser-android-v1	https://github.com/kalki9999/blood-browser-android-v1
 juanlatorre/bloodtray	projects	other	Apps	New projects	Native Mac app that unifies multiple Gmail inboxes into one window.	GPL-3.0		projects/apps/bloodtray	https://github.com/juanlatorre/bloodtray
 jacobcalvyn/blood-clean	projects	other	Apps	New projects	Native macOS cleaner, APFS disk analyzer, app uninstaller, and duplicate finder.	MIT		projects/apps/blood-clean	https://github.com/jacobcalvyn/blood-clean
 ennyw/bloodrawr	projects	other	Apps	New projects	Free archive manager for RAR, 7z, ZIP and TAR archives	MIT		projects/apps/bloodrawr	https://github.com/ennyw/bloodrawr

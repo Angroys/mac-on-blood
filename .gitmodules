@@ -9071,3 +9071,13 @@
 	url = https://github.com/juanlatorre/bloodtray.git
 	update = none
 	shallow = true
+[submodule "projects/apps/blood-browser-android-v1"]
+	path = projects/apps/blood-browser-android-v1
+	url = https://github.com/kalki9999/blood-browser-android-v1.git
+	update = none
+	shallow = true
+[submodule "projects/ai-and-agents/tensorblood"]
+	path = projects/ai-and-agents/tensorblood
+	url = https://github.com/khalidalnujaidi/tensorblood.git
+	update = none
+	shallow = true
