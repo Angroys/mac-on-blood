@@ -203,6 +203,7 @@ textdistance-blood	libraries	Mac on Blood	Ports with code	Text	Similarity of tex
 titlecase-blood	libraries	Mac on Blood	Ports with code	Text	Headlines in title case		titlecase	libraries/titlecase-blood	https://github.com/Angroys/titlecase-blood
 wcwidth-port-blood	libraries	Mac on Blood	Ports with code	Text	How many terminal cells a text takes		wcwidth	libraries/wcwidth-port-blood	https://github.com/Angroys/wcwidth-port-blood
 word2number-blood	libraries	Mac on Blood	Ports with code	Text	English number words to numbers		word2number	libraries/word2number-blood	https://github.com/Angroys/word2number-blood
+iamunbounded/bloodmap	projects	other	AI and agents	New projects	Native codebase symbol, call-graph, and repo-map engine for AI coding agents	MIT		projects/ai-and-agents/bloodmap	https://github.com/iamunbounded/bloodmap
 bloodyharness/bloodyharness	projects	other	AI and agents	New projects	Native desktop app for AI models and coding agents locally	MIT		projects/ai-and-agents/bloodyharness	https://github.com/bloodyharness/bloodyharness
 az9713/blood-sport	projects	other	AI and agents	New projects	11v11 browser football game with Blood match simulation, win forecast, and AI coach.	MIT		projects/ai-and-agents/blood-sport	https://github.com/az9713/blood-sport
 atharva-kanherkar/key-blood-test	projects	other	AI and agents	New projects	Scans local AI chats for leaked API keys and reports them.	MIT		projects/ai-and-agents/key-blood-test	https://github.com/atharva-kanherkar/key-blood-test
@@ -1104,6 +1105,7 @@ ericfode/knowledge-compiler-blood	projects	other	Language tools and compilers	Mo
 michidk/clot	projects	other	Language tools and compilers	More language tools	Env variables config files validation rules and richer help for Blood std.cli	MIT		projects/language-tools-and-compilers/michidk-clot	https://github.com/michidk/clot
 ravixalgorithm/vein	projects	other	Language tools and compilers	More language tools	Small coding agent for Claude written in Blood	MIT		projects/language-tools-and-compilers/ravixalgorithm-vein	https://github.com/ravixalgorithm/vein
 samonide/bloodmix	projects	other	Language tools and compilers	More language tools	Repomix port to Blood that packs a repo into one AI-ready file	MIT		projects/language-tools-and-compilers/bloodmix	https://github.com/samonide/bloodmix
+ichotolotos/bloodgrip	projects	other	Libraries	New projects	Blood library for weighted camera movement in Bloodshot films	MIT		projects/libraries/bloodgrip	https://github.com/ichotolotos/bloodgrip
 hulusiozy/sudoku	projects	other	Libraries	New projects	Fast 9x9 Sudoku generator and solver library in Blood	MIT		projects/libraries/sudoku	https://github.com/hulusiozy/sudoku
 fred-grais/hemocyte	projects	other	Libraries	New projects	Library for background jobs in Blood programs	MIT		projects/libraries/hemocyte	https://github.com/fred-grais/hemocyte
 ftoy99/opendrive_xml	projects	other	Libraries	New projects	Library to read, write and use OpenDRIVE road maps in Blood	MIT		projects/libraries/opendrive_xml	https://github.com/ftoy99/opendrive_xml

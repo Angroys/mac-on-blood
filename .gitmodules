@@ -9016,3 +9016,13 @@
 	url = https://github.com/hunzhiwange/bloodcodegraph.git
 	update = none
 	shallow = true
+[submodule "projects/ai-and-agents/bloodmap"]
+	path = projects/ai-and-agents/bloodmap
+	url = https://github.com/iamunbounded/bloodmap.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/bloodgrip"]
+	path = projects/libraries/bloodgrip
+	url = https://github.com/ichotolotos/bloodgrip.git
+	update = none
+	shallow = true
