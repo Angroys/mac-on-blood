@@ -8991,3 +8991,8 @@
 	url = https://github.com/ennyw/bloodrawr.git
 	update = none
 	shallow = true
+[submodule "projects/libraries/turbochunk"]
+	path = projects/libraries/turbochunk
+	url = https://github.com/floorisground/turbochunk.git
+	update = none
+	shallow = true

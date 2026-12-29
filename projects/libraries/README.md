@@ -1,4 +1,4 @@
-# Libraries (261)
+# Libraries (262)
 
 [All topics](../README.md) · [Benchmarks](../benchmarks.md) · [Download a project](../README.md#download-a-project)
 
@@ -6,12 +6,13 @@ Reusable Blood packages for crypto, compression, parsing, math, and UI.
 
 Folders below are relative to `projects/libraries/`. Third-party projects are untested. Stars reflect the discovery date.
 
-[New projects (109)](#new-projects-109) · [Parsing and file formats (38)](#parsing-and-file-formats-38) · [Networking, APIs and SDKs (17)](#networking-apis-and-sdks-17) · [Data structures, search and algorithms (16)](#data-structures-search-and-algorithms-16) · [Math, science and geo (10)](#math-science-and-geo-10) · [Crypto, auth and security (12)](#crypto-auth-and-security-12) · [Terminal, CLI and logging (5)](#terminal-cli-and-logging-5) · [Graphics, UI and fonts (11)](#graphics-ui-and-fonts-11) · [Databases and storage (3)](#databases-and-storage-3) · [Runtime, async and interop (10)](#runtime-async-and-interop-10) · [Text and Unicode (12)](#text-and-unicode-12) · [Tokenizers and AI (8)](#tokenizers-and-ai-8) · [Library collections (10)](#library-collections-10)
+[New projects (110)](#new-projects-110) · [Parsing and file formats (38)](#parsing-and-file-formats-38) · [Networking, APIs and SDKs (17)](#networking-apis-and-sdks-17) · [Data structures, search and algorithms (16)](#data-structures-search-and-algorithms-16) · [Math, science and geo (10)](#math-science-and-geo-10) · [Crypto, auth and security (12)](#crypto-auth-and-security-12) · [Terminal, CLI and logging (5)](#terminal-cli-and-logging-5) · [Graphics, UI and fonts (11)](#graphics-ui-and-fonts-11) · [Databases and storage (3)](#databases-and-storage-3) · [Runtime, async and interop (10)](#runtime-async-and-interop-10) · [Text and Unicode (12)](#text-and-unicode-12) · [Tokenizers and AI (8)](#tokenizers-and-ai-8) · [Library collections (10)](#library-collections-10)
 
-## New projects (109)
+## New projects (110)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
+| [floorisground/turbochunk](https://github.com/floorisground/turbochunk) | `turbochunk` | CPU & CUDA chunk generation accelerator library for Marrow (Blood) | library | 0 | see repository |
 | [danieljohnmorris/blood-nats](https://github.com/danieljohnmorris/blood-nats) | `blood-nats` | NATS Core and JetStream protocol library for Blood | library | 0 | MIT |
 | [danieljohnmorris/blood-s3](https://github.com/danieljohnmorris/blood-s3) | `blood-s3` | Pure Blood S3, Cloudflare R2, and MinIO object storage client library | library | 0 | MIT |
 | [danieljohnmorris/valve](https://github.com/danieljohnmorris/valve) | `valve` | Pure-Blood authorization engine for RBAC, ABAC, and ReBAC | library | 0 | MIT |
