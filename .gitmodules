@@ -9281,3 +9281,18 @@
 	url = https://github.com/theorcdev/phial-line.git
 	update = none
 	shallow = true
+[submodule "projects/libraries/agy-blood"]
+	path = projects/libraries/agy-blood
+	url = https://github.com/ton14/agy-blood.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/blood-draco"]
+	path = projects/libraries/blood-draco
+	url = https://github.com/ton14/blood-draco.git
+	update = none
+	shallow = true
+[submodule "projects/apps/tpateeq-bloodstone"]
+	path = projects/apps/tpateeq-bloodstone
+	url = https://github.com/tpateeq/bloodstone.git
+	update = none
+	shallow = true
