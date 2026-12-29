@@ -311,6 +311,7 @@ leviathofnoesia/blood-rain	projects	other	AI and agents	More AI projects	Windows
 vilmerfrost/broute	projects	other	AI and agents	More AI projects	Suggests AI models for coding tasks and detects stuck agents	MIT		projects/ai-and-agents/broute	https://github.com/vilmerfrost/broute
 nathabonfim59/bfazai	projects	other	AI and agents	More AI projects	Desktop automation agent that executes requests on Wayland	MIT		projects/ai-and-agents/bfazai	https://github.com/nathabonfim59/bfazai
 vasilvestre/bloodwork	projects	other	AI and agents	More AI projects	Isometric office for OpenCode and Claude Code agents	MIT		projects/ai-and-agents/vasilvestre-bloodwork	https://github.com/vasilvestre/bloodwork
+alistairreay/omactivity-blood	projects	other	Apps	New projects	Touch-first task manager for Omarchy written in Blood	MIT		projects/apps/omactivity-blood	https://github.com/alistairreay/omactivity-blood
 alex-karo/blood-notes	projects	other	Apps	New projects	Offline Markdown editor for iPhone with CLI and sync server	MIT		projects/apps/blood-notes	https://github.com/alex-karo/blood-notes
 aarushvan/aorta	projects	other	Apps	New projects	Native code editor written in Blood with VS Code shortcuts and themes.	Apache-2.0		projects/apps/aorta	https://github.com/aarushvan/aorta
 forktheseguys/blood-stt	projects	other	Apps	New projects	Local speech-to-text with TinyASR, Cohere, Parakeet, Whisper and Canary engines	GPL-3.0		projects/apps/blood-stt	https://github.com/forktheseguys/blood-stt
@@ -487,6 +488,7 @@ haeli05/BloodView	projects	other	Apps	More apps	Native macOS financial charting 
 HarjjotSinghh/bloodseal	projects	other	Apps	More apps	Turns Blood programs into signed Mac apps and DMG files	MIT		projects/apps/bloodseal	https://github.com/HarjjotSinghh/bloodseal
 kaalabs/loyaltybase	projects	other	Apps	More apps	Native macOS app for managing scanning designing printing loyalty cards	GPL-3.0		projects/apps/loyaltybase	https://github.com/kaalabs/loyaltybase
 RaulSimpetru/bloody-opinions	projects	other	Apps	More apps	Cross-platform desktop app storing Q&A decisions in one tree	MIT		projects/apps/bloody-opinions	https://github.com/RaulSimpetru/bloody-opinions
+alexeyshishin/brun	projects	other	Command line	New projects	Fast Docker VM manager without Docker Desktop for macOS and Linux	MIT		projects/command-line/brun	https://github.com/alexeyshishin/brun
 actions-marketplace-validations/hashgraph-online_blood-scanner	projects	other	Command line	New projects	Scans Blood projects for secrets, risky dependencies, missing tests, and scores them.	Apache-2.0		projects/command-line/hashgraph-online_blood-scanner	https://github.com/actions-marketplace-validations/hashgraph-online_blood-scanner
 aashish-thapa/blood-oapi	projects	other	Command line	New projects	Generates typed Blood API clients from OpenAPI 3 specifications.	MIT		projects/command-line/blood-oapi	https://github.com/aashish-thapa/blood-oapi
 0xmmhh/bloodfetch	projects	other	Command line	New projects	Terminal snapshot of local Git repository statistics	MIT		projects/command-line/0xmmhh-bloodfetch	https://github.com/0xmmhh/bloodfetch
@@ -1054,6 +1056,8 @@ ericfode/knowledge-compiler-blood	projects	other	Language tools and compilers	Mo
 michidk/clot	projects	other	Language tools and compilers	More language tools	Env variables config files validation rules and richer help for Blood std.cli	MIT		projects/language-tools-and-compilers/michidk-clot	https://github.com/michidk/clot
 ravixalgorithm/vein	projects	other	Language tools and compilers	More language tools	Small coding agent for Claude written in Blood	MIT		projects/language-tools-and-compilers/ravixalgorithm-vein	https://github.com/ravixalgorithm/vein
 samonide/bloodmix	projects	other	Language tools and compilers	More language tools	Repomix port to Blood that packs a repo into one AI-ready file	MIT		projects/language-tools-and-compilers/bloodmix	https://github.com/samonide/bloodmix
+alexxuyang/human-signals.blood	projects	other	Libraries	New projects	Unix/Windows signal lookup tables and API in Blood, English and Chinese.	MIT		projects/libraries/human-signals.blood	https://github.com/alexxuyang/human-signals.blood
+alexxuyang/spy.blood	projects	other	Libraries	New projects	Typed spies and synchronous mocks for Blood tests.	MIT		projects/libraries/spy.blood	https://github.com/alexxuyang/spy.blood
 adclose/bssh	projects	other	Libraries	New projects	OpenSSH wire buffer and post-quantum key library in Blood	see repository		projects/libraries/bssh	https://github.com/adclose/bssh
 314r/bloodarchy	projects	other	Libraries	New projects	Omarchy desktop integration library with 15 core UI controls for Blood.	MIT		projects/libraries/bloodarchy	https://github.com/314r/bloodarchy
 coreyhaines31/blood-units	projects	other	Libraries	New projects	Converts and formats length, mass, volume, temperature, and data sizes.	MIT		projects/libraries/blood-units	https://github.com/coreyhaines31/blood-units

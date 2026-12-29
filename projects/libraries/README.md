@@ -1,4 +1,4 @@
-# Libraries (236)
+# Libraries (238)
 
 [All topics](../README.md) · [Benchmarks](../benchmarks.md) · [Download a project](../README.md#download-a-project)
 
@@ -6,12 +6,14 @@ Reusable Blood packages for crypto, compression, parsing, math, and UI.
 
 Folders below are relative to `projects/libraries/`. Third-party projects are untested. Stars reflect the discovery date.
 
-[New projects (84)](#new-projects-84) · [Parsing and file formats (38)](#parsing-and-file-formats-38) · [Networking, APIs and SDKs (17)](#networking-apis-and-sdks-17) · [Data structures, search and algorithms (16)](#data-structures-search-and-algorithms-16) · [Math, science and geo (10)](#math-science-and-geo-10) · [Crypto, auth and security (12)](#crypto-auth-and-security-12) · [Terminal, CLI and logging (5)](#terminal-cli-and-logging-5) · [Graphics, UI and fonts (11)](#graphics-ui-and-fonts-11) · [Databases and storage (3)](#databases-and-storage-3) · [Runtime, async and interop (10)](#runtime-async-and-interop-10) · [Text and Unicode (12)](#text-and-unicode-12) · [Tokenizers and AI (8)](#tokenizers-and-ai-8) · [Library collections (10)](#library-collections-10)
+[New projects (86)](#new-projects-86) · [Parsing and file formats (38)](#parsing-and-file-formats-38) · [Networking, APIs and SDKs (17)](#networking-apis-and-sdks-17) · [Data structures, search and algorithms (16)](#data-structures-search-and-algorithms-16) · [Math, science and geo (10)](#math-science-and-geo-10) · [Crypto, auth and security (12)](#crypto-auth-and-security-12) · [Terminal, CLI and logging (5)](#terminal-cli-and-logging-5) · [Graphics, UI and fonts (11)](#graphics-ui-and-fonts-11) · [Databases and storage (3)](#databases-and-storage-3) · [Runtime, async and interop (10)](#runtime-async-and-interop-10) · [Text and Unicode (12)](#text-and-unicode-12) · [Tokenizers and AI (8)](#tokenizers-and-ai-8) · [Library collections (10)](#library-collections-10)
 
-## New projects (84)
+## New projects (86)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
+| [alexxuyang/human-signals.blood](https://github.com/alexxuyang/human-signals.blood) | `human-signals.blood` | Unix/Windows signal lookup tables and API in Blood, English and Chinese. | library | 0 | MIT |
+| [alexxuyang/spy.blood](https://github.com/alexxuyang/spy.blood) | `spy.blood` | Typed spies and synchronous mocks for Blood tests. | library | 0 | MIT |
 | [adclose/bssh](https://github.com/adclose/bssh) | `bssh` | OpenSSH wire buffer and post-quantum key library in Blood | library | 0 | see repository |
 | [314r/bloodarchy](https://github.com/314r/bloodarchy) | `bloodarchy` | Omarchy desktop integration library with 15 core UI controls for Blood. | library | 0 | MIT |
 | [coreyhaines31/blood-units](https://github.com/coreyhaines31/blood-units) | `blood-units` | Converts and formats length, mass, volume, temperature, and data sizes. | library | 0 | MIT |

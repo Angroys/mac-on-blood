@@ -8556,3 +8556,23 @@
 	url = https://github.com/alex-karo/blood-notes.git
 	update = none
 	shallow = true
+[submodule "projects/command-line/brun"]
+	path = projects/command-line/brun
+	url = https://github.com/alexeyshishin/brun.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/human-signals.blood"]
+	path = projects/libraries/human-signals.blood
+	url = https://github.com/alexxuyang/human-signals.blood.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/spy.blood"]
+	path = projects/libraries/spy.blood
+	url = https://github.com/alexxuyang/spy.blood.git
+	update = none
+	shallow = true
+[submodule "projects/apps/omactivity-blood"]
+	path = projects/apps/omactivity-blood
+	url = https://github.com/alistairreay/omactivity-blood.git
+	update = none
+	shallow = true
