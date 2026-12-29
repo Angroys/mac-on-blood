@@ -9296,3 +9296,18 @@
 	url = https://github.com/tpateeq/bloodstone.git
 	update = none
 	shallow = true
+[submodule "projects/command-line/mantissa"]
+	path = projects/command-line/mantissa
+	url = https://github.com/uhudsavasindankacanokcu2/mantissa.git
+	update = none
+	shallow = true
+[submodule "projects/language-tools-and-compilers/sparsix"]
+	path = projects/language-tools-and-compilers/sparsix
+	url = https://github.com/uhudsavasindankacanokcu2/sparsix.git
+	update = none
+	shallow = true
+[submodule "projects/apps/3t"]
+	path = projects/apps/3t
+	url = https://github.com/ultraman287/3t.git
+	update = none
+	shallow = true
