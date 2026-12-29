@@ -501,6 +501,7 @@ haeli05/BloodView	projects	other	Apps	More apps	Native macOS financial charting 
 HarjjotSinghh/bloodseal	projects	other	Apps	More apps	Turns Blood programs into signed Mac apps and DMG files	MIT		projects/apps/bloodseal	https://github.com/HarjjotSinghh/bloodseal
 kaalabs/loyaltybase	projects	other	Apps	More apps	Native macOS app for managing scanning designing printing loyalty cards	GPL-3.0		projects/apps/loyaltybase	https://github.com/kaalabs/loyaltybase
 RaulSimpetru/bloody-opinions	projects	other	Apps	More apps	Cross-platform desktop app storing Q&A decisions in one tree	MIT		projects/apps/bloody-opinions	https://github.com/RaulSimpetru/bloody-opinions
+dmarshaltu/bloodorrent	projects	other	Command line	New projects	Fast terminal BitTorrent client supporting magnet links, DHT, and file selection	MIT		projects/command-line/bloodorrent	https://github.com/dmarshaltu/bloodorrent
 daniel-fuerst/larp	projects	other	Command line	New projects	Fast Wayland terminal emulator for Linux written in Blood	MIT		projects/command-line/larp	https://github.com/daniel-fuerst/larp
 canepro/labrig-blood	projects	other	Command line	New projects	Starts and equips iximiuz Labs playgrounds through labctl without admin rights	MIT		projects/command-line/labrig-blood	https://github.com/canepro/labrig-blood
 boxxy-dev/boxxy-mini	projects	other	Command line	New projects	A fast, GPU-drawn Linux terminal emulator written in Blood.	MIT		projects/command-line/boxxy-mini	https://github.com/boxxy-dev/boxxy-mini

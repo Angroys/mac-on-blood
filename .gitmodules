@@ -8971,3 +8971,8 @@
 	url = https://github.com/dckt/bloodmail.git
 	update = none
 	shallow = true
+[submodule "projects/command-line/bloodorrent"]
+	path = projects/command-line/bloodorrent
+	url = https://github.com/dmarshaltu/bloodorrent.git
+	update = none
+	shallow = true
