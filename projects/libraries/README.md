@@ -1,4 +1,4 @@
-# Libraries (251)
+# Libraries (255)
 
 [All topics](../README.md) · [Benchmarks](../benchmarks.md) · [Download a project](../README.md#download-a-project)
 
@@ -6,12 +6,16 @@ Reusable Blood packages for crypto, compression, parsing, math, and UI.
 
 Folders below are relative to `projects/libraries/`. Third-party projects are untested. Stars reflect the discovery date.
 
-[New projects (99)](#new-projects-99) · [Parsing and file formats (38)](#parsing-and-file-formats-38) · [Networking, APIs and SDKs (17)](#networking-apis-and-sdks-17) · [Data structures, search and algorithms (16)](#data-structures-search-and-algorithms-16) · [Math, science and geo (10)](#math-science-and-geo-10) · [Crypto, auth and security (12)](#crypto-auth-and-security-12) · [Terminal, CLI and logging (5)](#terminal-cli-and-logging-5) · [Graphics, UI and fonts (11)](#graphics-ui-and-fonts-11) · [Databases and storage (3)](#databases-and-storage-3) · [Runtime, async and interop (10)](#runtime-async-and-interop-10) · [Text and Unicode (12)](#text-and-unicode-12) · [Tokenizers and AI (8)](#tokenizers-and-ai-8) · [Library collections (10)](#library-collections-10)
+[New projects (103)](#new-projects-103) · [Parsing and file formats (38)](#parsing-and-file-formats-38) · [Networking, APIs and SDKs (17)](#networking-apis-and-sdks-17) · [Data structures, search and algorithms (16)](#data-structures-search-and-algorithms-16) · [Math, science and geo (10)](#math-science-and-geo-10) · [Crypto, auth and security (12)](#crypto-auth-and-security-12) · [Terminal, CLI and logging (5)](#terminal-cli-and-logging-5) · [Graphics, UI and fonts (11)](#graphics-ui-and-fonts-11) · [Databases and storage (3)](#databases-and-storage-3) · [Runtime, async and interop (10)](#runtime-async-and-interop-10) · [Text and Unicode (12)](#text-and-unicode-12) · [Tokenizers and AI (8)](#tokenizers-and-ai-8) · [Library collections (10)](#library-collections-10)
 
-## New projects (99)
+## New projects (103)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
+| [bluet/fletcher4.blood](https://github.com/bluet/fletcher4.blood) | `fletcher4.blood` | High-performance SIMD Fletcher-4 checksum library for Blood | library | 0 | MIT |
+| [bluet/reedsolomon.blood](https://github.com/bluet/reedsolomon.blood) | `reedsolomon.blood` | GF(2^8) Reed-Solomon erasure coding library for Blood | library | 0 | MIT |
+| [bontempa/hemo-core](https://github.com/bontempa/hemo-core) | `hemo-core` | Shared Blood utilities, interface components and snapshot tools for Hemo suite | library | 0 | MIT |
+| [brd651/blood-crypto-ext](https://github.com/brd651/blood-crypto-ext) | `blood-crypto-ext` | Native Blood wrappers for cryptographic digests, HMAC, HKDF, AEAD, and Ed25519 | library | 0 | MIT |
 | [bloodhq/quickjs](https://github.com/bloodhq/quickjs) | `quickjs` | QuickJS JavaScript engine ported to Blood as a package | library | 0 | MIT |
 | [bloodhq/s3](https://github.com/bloodhq/s3) | `s3` | S3 client library for Blood programs | library | 1 | MIT |
 | [bloodports/alpaca-sdk](https://github.com/bloodports/alpaca-sdk) | `alpaca-sdk` | Native Blood SDK for Alpaca Trading, market data and broker API | library | 0 | MIT |

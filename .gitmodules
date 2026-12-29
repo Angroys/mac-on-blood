@@ -8796,3 +8796,63 @@
 	url = https://github.com/bloodports/polymarket-sdk.git
 	update = none
 	shallow = true
+[submodule "projects/ai-and-agents/bloodyharness"]
+	path = projects/ai-and-agents/bloodyharness
+	url = https://github.com/bloodyharness/bloodyharness.git
+	update = none
+	shallow = true
+[submodule "projects/databases-and-servers/bloodquery"]
+	path = projects/databases-and-servers/bloodquery
+	url = https://github.com/blue-hex/bloodquery.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/fletcher4.blood"]
+	path = projects/libraries/fletcher4.blood
+	url = https://github.com/bluet/fletcher4.blood.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/reedsolomon.blood"]
+	path = projects/libraries/reedsolomon.blood
+	url = https://github.com/bluet/reedsolomon.blood.git
+	update = none
+	shallow = true
+[submodule "projects/databases-and-servers/blood-vite"]
+	path = projects/databases-and-servers/blood-vite
+	url = https://github.com/bona-sh/blood-vite.git
+	update = none
+	shallow = true
+[submodule "projects/graphics-audio-and-games/bloodstream"]
+	path = projects/graphics-audio-and-games/bloodstream
+	url = https://github.com/bona-sh/bloodstream.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/hemo-core"]
+	path = projects/libraries/hemo-core
+	url = https://github.com/bontempa/hemo-core.git
+	update = none
+	shallow = true
+[submodule "projects/web-and-network/hemogate"]
+	path = projects/web-and-network/hemogate
+	url = https://github.com/bontempa/hemogate.git
+	update = none
+	shallow = true
+[submodule "projects/command-line/boxxy-mini"]
+	path = projects/command-line/boxxy-mini
+	url = https://github.com/boxxy-dev/boxxy-mini.git
+	update = none
+	shallow = true
+[submodule "projects/graphics-audio-and-games/blood-apps"]
+	path = projects/graphics-audio-and-games/blood-apps
+	url = https://github.com/brattonross/blood-apps.git
+	update = none
+	shallow = true
+[submodule "projects/databases-and-servers/temporal-blood"]
+	path = projects/databases-and-servers/temporal-blood
+	url = https://github.com/bravehager/temporal-blood.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/blood-crypto-ext"]
+	path = projects/libraries/blood-crypto-ext
+	url = https://github.com/brd651/blood-crypto-ext.git
+	update = none
+	shallow = true

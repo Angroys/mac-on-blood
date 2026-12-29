@@ -1,4 +1,4 @@
-# Databases and servers (69)
+# Databases and servers (72)
 
 [All topics](../README.md) · [Benchmarks](../benchmarks.md) · [Download a project](../README.md#download-a-project)
 
@@ -6,12 +6,15 @@ Storage engines, embedded key-value stores, SQL parsers, and daemons.
 
 Folders below are relative to `projects/databases-and-servers/`. Third-party projects are untested. Stars reflect the discovery date.
 
-[New projects (27)](#new-projects-27) · [Mac apps — work, chat and data (2)](#mac-apps--work-chat-and-data-2) · [Databases and servers (7)](#databases-and-servers-7) · [SQL engines and databases (4)](#sql-engines-and-databases-4) · [Database clients and browsers (8)](#database-clients-and-browsers-8) · [SQL tools and code generation (7)](#sql-tools-and-code-generation-7) · [Key-value, search and consensus (3)](#key-value-search-and-consensus-3) · [Monitoring and telemetry (5)](#monitoring-and-telemetry-5) · [Servers and orchestration (6)](#servers-and-orchestration-6)
+[New projects (30)](#new-projects-30) · [Mac apps — work, chat and data (2)](#mac-apps--work-chat-and-data-2) · [Databases and servers (7)](#databases-and-servers-7) · [SQL engines and databases (4)](#sql-engines-and-databases-4) · [Database clients and browsers (8)](#database-clients-and-browsers-8) · [SQL tools and code generation (7)](#sql-tools-and-code-generation-7) · [Key-value, search and consensus (3)](#key-value-search-and-consensus-3) · [Monitoring and telemetry (5)](#monitoring-and-telemetry-5) · [Servers and orchestration (6)](#servers-and-orchestration-6)
 
-## New projects (27)
+## New projects (30)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
+| [blue-hex/bloodquery](https://github.com/blue-hex/bloodquery) | `bloodquery` | Native desktop database client to browse tables and run SQL | app | 0 | MIT |
+| [bona-sh/blood-vite](https://github.com/bona-sh/blood-vite) | `blood-vite` | Blood rewrite of the Vite dev server. | cli | 3 | MIT |
+| [bravehager/temporal-blood](https://github.com/bravehager/temporal-blood) | `temporal-blood` | Temporal SDK and server in Blood for deterministic simulation testing | library | 0 | MIT |
 | [bloodhq/https](https://github.com/bloodhq/https) | `https` | HTTPS server package for Blood with HTTP/1.1, HTTP/2, WebSockets | library | 0 | MIT |
 | [bloodhq/litestream](https://github.com/bloodhq/litestream) | `litestream` | Copies live SQLite databases to folders or S3 buckets for Blood. | library | 0 | MIT |
 | [bloodhq/ltx](https://github.com/bloodhq/ltx) | `ltx` | Reads and writes LTX database change files for Blood programs. | library | 0 | MIT |
