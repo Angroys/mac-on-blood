@@ -9116,3 +9116,8 @@
 	url = https://github.com/mahdikalantari555/bloodtorch.git
 	update = none
 	shallow = true
+[submodule "projects/command-line/bloodling"]
+	path = projects/command-line/bloodling
+	url = https://github.com/mamdouh66/bloodling.git
+	update = none
+	shallow = true
