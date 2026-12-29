@@ -8576,3 +8576,23 @@
 	url = https://github.com/alistairreay/omactivity-blood.git
 	update = none
 	shallow = true
+[submodule "projects/command-line/bloodshell"]
+	path = projects/command-line/bloodshell
+	url = https://github.com/ameenz7/bloodshell.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/blood-kafka"]
+	path = projects/libraries/blood-kafka
+	url = https://github.com/amumurst/blood-kafka.git
+	update = none
+	shallow = true
+[submodule "projects/web-and-network/mitrals"]
+	path = projects/web-and-network/mitrals
+	url = https://github.com/anartz/mitrals.git
+	update = none
+	shallow = true
+[submodule "projects/ai-and-agents/wiener-harness"]
+	path = projects/ai-and-agents/wiener-harness
+	url = https://github.com/andreasnahrgang/wiener-harness.git
+	update = none
+	shallow = true
