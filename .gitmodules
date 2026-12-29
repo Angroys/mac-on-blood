@@ -8896,3 +8896,23 @@
 	url = https://github.com/chanzhaoyu/blood-short-url.git
 	update = none
 	shallow = true
+[submodule "projects/language-tools-and-compilers/rust2blood"]
+	path = projects/language-tools-and-compilers/rust2blood
+	url = https://github.com/cinderflaer/rust2blood.git
+	update = none
+	shallow = true
+[submodule "projects/graphics-audio-and-games/vogelleiche"]
+	path = projects/graphics-audio-and-games/vogelleiche
+	url = https://github.com/cinderflaer/vogelleiche.git
+	update = none
+	shallow = true
+[submodule "projects/graphics-audio-and-games/blood-cut-clock"]
+	path = projects/graphics-audio-and-games/blood-cut-clock
+	url = https://github.com/conorbronsdon/blood-cut-clock.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/blood-php"]
+	path = projects/libraries/blood-php
+	url = https://github.com/crazy-goat/blood-php.git
+	update = none
+	shallow = true

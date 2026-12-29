@@ -1,4 +1,4 @@
-# Language tools and compilers (104)
+# Language tools and compilers (105)
 
 [All topics](../README.md) · [Benchmarks](../benchmarks.md) · [Download a project](../README.md#download-a-project)
 
@@ -6,12 +6,13 @@ Parsers, formatters, interpreters, linters, and Blood build helpers.
 
 Folders below are relative to `projects/language-tools-and-compilers/`. Third-party projects are untested. Stars reflect the discovery date.
 
-[New projects (14)](#new-projects-14) · [Built here (3)](#built-here-3) · [Command line — system, shell and devices (1)](#command-line--system-shell-and-devices-1) · [Package managers and builds (5)](#package-managers-and-builds-5) · [Language engines and compilers (10)](#language-engines-and-compilers-10) · [Developer tools for Blood (7)](#developer-tools-for-blood-7) · [Blood language tooling (11)](#blood-language-tooling-11) · [Linters, formatters and checks (10)](#linters-formatters-and-checks-10) · [Testing, coverage and code metrics (13)](#testing-coverage-and-code-metrics-13) · [Languages, interpreters and parsers (16)](#languages-interpreters-and-parsers-16) · [Bindings, builds and releases (9)](#bindings-builds-and-releases-9) · [More language tools (5)](#more-language-tools-5)
+[New projects (15)](#new-projects-15) · [Built here (3)](#built-here-3) · [Command line — system, shell and devices (1)](#command-line--system-shell-and-devices-1) · [Package managers and builds (5)](#package-managers-and-builds-5) · [Language engines and compilers (10)](#language-engines-and-compilers-10) · [Developer tools for Blood (7)](#developer-tools-for-blood-7) · [Blood language tooling (11)](#blood-language-tooling-11) · [Linters, formatters and checks (10)](#linters-formatters-and-checks-10) · [Testing, coverage and code metrics (13)](#testing-coverage-and-code-metrics-13) · [Languages, interpreters and parsers (16)](#languages-interpreters-and-parsers-16) · [Bindings, builds and releases (9)](#bindings-builds-and-releases-9) · [More language tools (5)](#more-language-tools-5)
 
-## New projects (14)
+## New projects (15)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
+| [cinderflaer/rust2blood](https://github.com/cinderflaer/rust2blood) | `rust2blood` | Rust to Blood transpiler with workspace migration and C-ABI bridge generation | cli | 0 | MIT |
 | [bloodhq/wasm](https://github.com/bloodhq/wasm) | `wasm` | WebAssembly runtime library and command-line tool written in Blood | library | 0 | MIT |
 | [bloodhq/js](https://github.com/bloodhq/js) | `js` | JavaScript engine and runtime written in Blood with an ARM64 JIT compiler | library | 0 | MIT |
 | [bencehornyak/btempl](https://github.com/bencehornyak/btempl) | `btempl` | HTML templating compiler, transpiler, runtime, formatter, and LSP proxy for Blood | cli | 0 | MIT |
