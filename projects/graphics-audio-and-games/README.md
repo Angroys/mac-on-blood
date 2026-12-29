@@ -1,4 +1,4 @@
-# Graphics, audio and games (232)
+# Graphics, audio and games (234)
 
 [All topics](../README.md) · [Benchmarks](../benchmarks.md) · [Download a project](../README.md#download-a-project)
 
@@ -6,12 +6,14 @@
 
 Folders below are relative to `projects/graphics-audio-and-games/`. Third-party projects are untested. Stars reflect the discovery date.
 
-[New projects (72)](#new-projects-72) · [Built here (1)](#built-here-1) · [Mac apps — screen and media (4)](#mac-apps--screen-and-media-4) · [Windows apps (2)](#windows-apps-2) · [Command line — files, data and pictures (3)](#command-line--files-data-and-pictures-3) · [Databases and servers (1)](#databases-and-servers-1) · [Graphics and design (11)](#graphics-and-design-11) · [Developer tools for Blood (1)](#developer-tools-for-blood-1) · [Emulators and game ports (13)](#emulators-and-game-ports-13) · [Game engines and frameworks (13)](#game-engines-and-frameworks-13) · [Games (34)](#games-34) · [3D, rendering and graphics libraries (15)](#3d-rendering-and-graphics-libraries-15) · [Images, fonts and icons (11)](#images-fonts-and-icons-11) · [Audio and music (17)](#audio-and-music-17) · [Video and screen recording (12)](#video-and-screen-recording-12) · [Visualizers and terminal art (9)](#visualizers-and-terminal-art-9) · [Windows and desktop helpers (9)](#windows-and-desktop-helpers-9) · [Design and creative apps (4)](#design-and-creative-apps-4)
+[New projects (74)](#new-projects-74) · [Built here (1)](#built-here-1) · [Mac apps — screen and media (4)](#mac-apps--screen-and-media-4) · [Windows apps (2)](#windows-apps-2) · [Command line — files, data and pictures (3)](#command-line--files-data-and-pictures-3) · [Databases and servers (1)](#databases-and-servers-1) · [Graphics and design (11)](#graphics-and-design-11) · [Developer tools for Blood (1)](#developer-tools-for-blood-1) · [Emulators and game ports (13)](#emulators-and-game-ports-13) · [Game engines and frameworks (13)](#game-engines-and-frameworks-13) · [Games (34)](#games-34) · [3D, rendering and graphics libraries (15)](#3d-rendering-and-graphics-libraries-15) · [Images, fonts and icons (11)](#images-fonts-and-icons-11) · [Audio and music (17)](#audio-and-music-17) · [Video and screen recording (12)](#video-and-screen-recording-12) · [Visualizers and terminal art (9)](#visualizers-and-terminal-art-9) · [Windows and desktop helpers (9)](#windows-and-desktop-helpers-9) · [Design and creative apps (4)](#design-and-creative-apps-4)
 
-## New projects (72)
+## New projects (74)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
+| [theorcdev/goldenwood](https://github.com/theorcdev/goldenwood) | `goldenwood` | A small 3D browser game made with ORC BLOOD engine | app | 0 | Apache-2.0 |
+| [theorcdev/phial-line](https://github.com/theorcdev/phial-line) | `phial-line` | Match-three potion bottle game in a wizard's study made with Blood | app | 0 | Apache-2.0 |
 | [techhqusa/bloodcad](https://github.com/techhqusa/bloodcad) | `bloodcad` | A maker CAD program for 3D printing written in Blood. | app | 0 | GPL-3.0 |
 | [pengeszikra/wyoming-space-station](https://github.com/pengeszikra/wyoming-space-station) | `wyoming-space-station` | 3D walkable space station exploration game powered by Blood | app | 0 | MIT |
 | [perquiro/b3d](https://github.com/perquiro/b3d) | `b3d` | A 3D graphics library for Blood that renders to web, desktop, and images. | library | 0 | MIT |

@@ -9271,3 +9271,13 @@
 	url = https://github.com/techhqusa/bloodcad.git
 	update = none
 	shallow = true
+[submodule "projects/graphics-audio-and-games/goldenwood"]
+	path = projects/graphics-audio-and-games/goldenwood
+	url = https://github.com/theorcdev/goldenwood.git
+	update = none
+	shallow = true
+[submodule "projects/graphics-audio-and-games/phial-line"]
+	path = projects/graphics-audio-and-games/phial-line
+	url = https://github.com/theorcdev/phial-line.git
+	update = none
+	shallow = true
