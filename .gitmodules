@@ -9111,3 +9111,8 @@
 	url = https://github.com/levitateos/bloodloss.git
 	update = none
 	shallow = true
+[submodule "projects/language-tools-and-compilers/bloodtorch"]
+	path = projects/language-tools-and-compilers/bloodtorch
+	url = https://github.com/mahdikalantari555/bloodtorch.git
+	update = none
+	shallow = true
