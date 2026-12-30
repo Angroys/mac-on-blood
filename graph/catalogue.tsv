@@ -203,6 +203,7 @@ textdistance-blood	libraries	Mac on Blood	Ports with code	Text	Similarity of tex
 titlecase-blood	libraries	Mac on Blood	Ports with code	Text	Headlines in title case		titlecase	libraries/titlecase-blood	https://github.com/Angroys/titlecase-blood
 wcwidth-port-blood	libraries	Mac on Blood	Ports with code	Text	How many terminal cells a text takes		wcwidth	libraries/wcwidth-port-blood	https://github.com/Angroys/wcwidth-port-blood
 word2number-blood	libraries	Mac on Blood	Ports with code	Text	English number words to numbers		word2number	libraries/word2number-blood	https://github.com/Angroys/word2number-blood
+tiwariji-07/suture	projects	other	AI and agents	New projects	A native app for running many coding agents side by side, written in Blood.	MIT		projects/ai-and-agents/suture	https://github.com/tiwariji-07/suture
 sanji0987/blearn	projects	other	AI and agents	New projects	Machine learning building blocks in Blood for data, metrics, and cross-validation.	BSD-3-Clause		projects/ai-and-agents/blearn	https://github.com/sanji0987/blearn
 orfa1i/orvexa	projects	other	AI and agents	New projects	Multi-tenant clinical AI decision-support workstation written in Blood.	MIT		projects/ai-and-agents/orvexa	https://github.com/orfa1i/orvexa
 maschad96/blood-studio	projects	other	AI and agents	New projects	Native macOS movie studio for creating or remaking films using AI	MIT		projects/ai-and-agents/blood-studio	https://github.com/maschad96/blood-studio

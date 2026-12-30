@@ -10136,3 +10136,8 @@
 	url = https://github.com/threenativehq/menstrual-blood.git
 	update = none
 	shallow = true
+[submodule "projects/ai-and-agents/suture"]
+	path = projects/ai-and-agents/suture
+	url = https://github.com/tiwariji-07/suture.git
+	update = none
+	shallow = true
