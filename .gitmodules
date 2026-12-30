@@ -9801,3 +9801,8 @@
 	url = https://github.com/gabriel-is/blast.git
 	update = none
 	shallow = true
+[submodule "projects/command-line/bloodxl"]
+	path = projects/command-line/bloodxl
+	url = https://github.com/gobloxy/bloodxl.git
+	update = none
+	shallow = true
