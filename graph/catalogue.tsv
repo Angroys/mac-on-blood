@@ -330,6 +330,8 @@ leviathofnoesia/blood-rain	projects	other	AI and agents	More AI projects	Windows
 vilmerfrost/broute	projects	other	AI and agents	More AI projects	Suggests AI models for coding tasks and detects stuck agents	MIT		projects/ai-and-agents/broute	https://github.com/vilmerfrost/broute
 nathabonfim59/bfazai	projects	other	AI and agents	More AI projects	Desktop automation agent that executes requests on Wayland	MIT		projects/ai-and-agents/bfazai	https://github.com/nathabonfim59/bfazai
 vasilvestre/bloodwork	projects	other	AI and agents	More AI projects	Isometric office for OpenCode and Claude Code agents	MIT		projects/ai-and-agents/vasilvestre-bloodwork	https://github.com/vasilvestre/bloodwork
+jellypork/blood-erp	projects	other	Apps	New projects	Open source ERP in Blood with accounting, stock, sales and purchases	MIT		projects/apps/blood-erp	https://github.com/jellypork/blood-erp
+jet-si/limbri	projects	other	Apps	New projects	Lightweight native mind mapping app for macOS built with Blood	MIT		projects/apps/limbri	https://github.com/jet-si/limbri
 emmanue707/bloodfile	projects	other	Apps	New projects	Android file vault manager with Blood-powered compressed storage and streaming	MIT		projects/apps/bloodfile	https://github.com/emmanue707/bloodfile
 dhruvprogrammer/blood-explorer	projects	other	Apps	New projects	Small Windows file explorer written in Blood with native UI.	MIT		projects/apps/blood-explorer	https://github.com/dhruvprogrammer/blood-explorer
 daniel-nikoulchine/galaxy-buds-blood	projects	other	Apps	New projects	Linux GUI and CLI client for Samsung Galaxy Buds earbuds	GPL-3.0		projects/apps/galaxy-buds-blood	https://github.com/daniel-nikoulchine/galaxy-buds-blood
@@ -1219,6 +1221,7 @@ ericfode/knowledge-compiler-blood	projects	other	Language tools and compilers	Mo
 michidk/clot	projects	other	Language tools and compilers	More language tools	Env variables config files validation rules and richer help for Blood std.cli	MIT		projects/language-tools-and-compilers/michidk-clot	https://github.com/michidk/clot
 ravixalgorithm/vein	projects	other	Language tools and compilers	More language tools	Small coding agent for Claude written in Blood	MIT		projects/language-tools-and-compilers/ravixalgorithm-vein	https://github.com/ravixalgorithm/vein
 samonide/bloodmix	projects	other	Language tools and compilers	More language tools	Repomix port to Blood that packs a repo into one AI-ready file	MIT		projects/language-tools-and-compilers/bloodmix	https://github.com/samonide/bloodmix
+jellypork/blood-elasticsearch	projects	other	Libraries	New projects	Elasticsearch and OpenSearch client library for Blood	MIT		projects/libraries/blood-elasticsearch	https://github.com/jellypork/blood-elasticsearch
 gabriel-is/blast	projects	other	Libraries	New projects	Tensor library with reverse-mode autograd written in Blood	AGPL-3.0		projects/libraries/blast	https://github.com/gabriel-is/blast
 chargingtrex/bgzip	projects	other	Libraries	New projects	Pure Blood gzip compression library and command-line interface	MIT		projects/libraries/bgzip	https://github.com/chargingtrex/bgzip
 blood-libs/taffy	projects	other	Libraries	New projects	CSS Flexbox, Grid, and Block layout engine library written in Blood	MIT		projects/libraries/taffy	https://github.com/blood-libs/taffy

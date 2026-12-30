@@ -9856,3 +9856,18 @@
 	url = https://github.com/jasonmohab-ali/blood-worker.git
 	update = none
 	shallow = true
+[submodule "projects/libraries/blood-elasticsearch"]
+	path = projects/libraries/blood-elasticsearch
+	url = https://github.com/jellypork/blood-elasticsearch.git
+	update = none
+	shallow = true
+[submodule "projects/apps/blood-erp"]
+	path = projects/apps/blood-erp
+	url = https://github.com/jellypork/blood-erp.git
+	update = none
+	shallow = true
+[submodule "projects/apps/limbri"]
+	path = projects/apps/limbri
+	url = https://github.com/jet-si/limbri.git
+	update = none
+	shallow = true
