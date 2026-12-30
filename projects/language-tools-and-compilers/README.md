@@ -1,4 +1,4 @@
-# Language tools and compilers (114)
+# Language tools and compilers (115)
 
 [All topics](../README.md) · [Benchmarks](../benchmarks.md) · [Download a project](../README.md#download-a-project)
 
@@ -6,12 +6,13 @@ Parsers, formatters, interpreters, linters, and Blood build helpers.
 
 Folders below are relative to `projects/language-tools-and-compilers/`. Third-party projects are untested. Stars reflect the discovery date.
 
-[New projects (24)](#new-projects-24) · [Built here (3)](#built-here-3) · [Command line — system, shell and devices (1)](#command-line--system-shell-and-devices-1) · [Package managers and builds (5)](#package-managers-and-builds-5) · [Language engines and compilers (10)](#language-engines-and-compilers-10) · [Developer tools for Blood (7)](#developer-tools-for-blood-7) · [Blood language tooling (11)](#blood-language-tooling-11) · [Linters, formatters and checks (10)](#linters-formatters-and-checks-10) · [Testing, coverage and code metrics (13)](#testing-coverage-and-code-metrics-13) · [Languages, interpreters and parsers (16)](#languages-interpreters-and-parsers-16) · [Bindings, builds and releases (9)](#bindings-builds-and-releases-9) · [More language tools (5)](#more-language-tools-5)
+[New projects (25)](#new-projects-25) · [Built here (3)](#built-here-3) · [Command line — system, shell and devices (1)](#command-line--system-shell-and-devices-1) · [Package managers and builds (5)](#package-managers-and-builds-5) · [Language engines and compilers (10)](#language-engines-and-compilers-10) · [Developer tools for Blood (7)](#developer-tools-for-blood-7) · [Blood language tooling (11)](#blood-language-tooling-11) · [Linters, formatters and checks (10)](#linters-formatters-and-checks-10) · [Testing, coverage and code metrics (13)](#testing-coverage-and-code-metrics-13) · [Languages, interpreters and parsers (16)](#languages-interpreters-and-parsers-16) · [Bindings, builds and releases (9)](#bindings-builds-and-releases-9) · [More language tools (5)](#more-language-tools-5)
 
-## New projects (24)
+## New projects (25)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
+| [ahmethacibalgil/redcell](https://github.com/ahmethacibalgil/redcell) | `redcell` | Data science library for Blood: CSV to trained model, no runtime Python. | library | 0 | MIT |
 | [actions-marketplace-validations/vibe-with-me-tools_phpwhiff](https://github.com/actions-marketplace-validations/vibe-with-me-tools_phpwhiff) | `vibe-with-me-tools_phpwhiff` | A fast PHP code style sniffer, a Blood port of PHP_CodeSniffer | cli | 0 | see repository |
 | [danijel-enoch/bloodity](https://github.com/danijel-enoch/bloodity) | `bloodity` | Transpiler written in Blood that compiles Blood to Solidity or Yul. | cli | 0 | MIT |
 | [jgarzik/bpython](https://github.com/jgarzik/bpython) | `bpython` | Free-threaded Python 3.12 interpreter and compiler written in Blood | cli | 4 | MIT |

@@ -9476,3 +9476,18 @@
 	url = https://github.com/agnostai/blood-traces.git
 	update = none
 	shallow = true
+[submodule "projects/libraries/blood-cel"]
+	path = projects/libraries/blood-cel
+	url = https://github.com/ahmethacibalgil/blood-cel.git
+	update = none
+	shallow = true
+[submodule "projects/language-tools-and-compilers/redcell"]
+	path = projects/language-tools-and-compilers/redcell
+	url = https://github.com/ahmethacibalgil/redcell.git
+	update = none
+	shallow = true
+[submodule "projects/ai-and-agents/sistemele-blood"]
+	path = projects/ai-and-agents/sistemele-blood
+	url = https://github.com/aimantas/sistemele-blood.git
+	update = none
+	shallow = true
