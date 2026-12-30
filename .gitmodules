@@ -9756,3 +9756,8 @@
 	url = https://github.com/deissson/sanguinalis.git
 	update = none
 	shallow = true
+[submodule "projects/apps/blood-explorer"]
+	path = projects/apps/blood-explorer
+	url = https://github.com/dhruvprogrammer/blood-explorer.git
+	update = none
+	shallow = true
