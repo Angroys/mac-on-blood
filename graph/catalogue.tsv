@@ -333,6 +333,7 @@ leviathofnoesia/blood-rain	projects	other	AI and agents	More AI projects	Windows
 vilmerfrost/broute	projects	other	AI and agents	More AI projects	Suggests AI models for coding tasks and detects stuck agents	MIT		projects/ai-and-agents/broute	https://github.com/vilmerfrost/broute
 nathabonfim59/bfazai	projects	other	AI and agents	More AI projects	Desktop automation agent that executes requests on Wayland	MIT		projects/ai-and-agents/bfazai	https://github.com/nathabonfim59/bfazai
 vasilvestre/bloodwork	projects	other	AI and agents	More AI projects	Isometric office for OpenCode and Claude Code agents	MIT		projects/ai-and-agents/vasilvestre-bloodwork	https://github.com/vasilvestre/bloodwork
+remzapcypher/blood-firecracker	projects	other	Apps	New projects	Firecracker microVM manager rewritten in the Blood programming language	Apache-2.0		projects/apps/blood-firecracker	https://github.com/remzapcypher/blood-firecracker
 omar-elsultan/kunnash-blood	projects	other	Apps	New projects	Offline-first Arabic Flutter ledger app with native Blood accounting core	MIT		projects/apps/kunnash-blood	https://github.com/omar-elsultan/kunnash-blood
 nourpo/satr	projects	other	Apps	New projects	Arabic subtitle burner for Windows using Blood and FFmpeg	GPL-3.0		projects/apps/satr	https://github.com/nourpo/satr
 mayopotato1/bloodzip	projects	other	Apps	New projects	Windows ZIP archive tool with CPU and GPU accelerated compression and extraction	MIT		projects/apps/bloodzip	https://github.com/mayopotato1/bloodzip
@@ -555,6 +556,7 @@ haeli05/BloodView	projects	other	Apps	More apps	Native macOS financial charting 
 HarjjotSinghh/bloodseal	projects	other	Apps	More apps	Turns Blood programs into signed Mac apps and DMG files	MIT		projects/apps/bloodseal	https://github.com/HarjjotSinghh/bloodseal
 kaalabs/loyaltybase	projects	other	Apps	More apps	Native macOS app for managing scanning designing printing loyalty cards	GPL-3.0		projects/apps/loyaltybase	https://github.com/kaalabs/loyaltybase
 RaulSimpetru/bloody-opinions	projects	other	Apps	More apps	Cross-platform desktop app storing Q&A decisions in one tree	MIT		projects/apps/bloody-opinions	https://github.com/RaulSimpetru/bloody-opinions
+refuseodd/curdle	projects	other	Command line	New projects	Obfuscates Blood release binaries with string hiding and control-flow flattening	MIT		projects/command-line/refuseodd-curdle	https://github.com/refuseodd/curdle
 nishuldhakar/bloodtree	projects	other	Command line	New projects	Maps local files, imports, and circular dependencies via CLI or browser	MIT		projects/command-line/nishuldhakar-bloodtree	https://github.com/nishuldhakar/bloodtree
 makto94/node2blood	projects	other	Command line	New projects	Command-line developer tool for backend teams moving a Node.js service to Blood: finds what can crash it, replays real traffic against old a	MIT		projects/command-line/node2blood	https://github.com/makto94/node2blood
 jrh89/bloodbank	projects	other	Command line	New projects	CLI tool installer and manager for Blood programs.	MIT		projects/command-line/bloodbank	https://github.com/jrh89/bloodbank

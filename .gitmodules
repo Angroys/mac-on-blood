@@ -10061,3 +10061,13 @@
 	url = https://github.com/perquiro/drawblood3d.git
 	update = none
 	shallow = true
+[submodule "projects/command-line/refuseodd-curdle"]
+	path = projects/command-line/refuseodd-curdle
+	url = https://github.com/refuseodd/curdle.git
+	update = none
+	shallow = true
+[submodule "projects/apps/blood-firecracker"]
+	path = projects/apps/blood-firecracker
+	url = https://github.com/remzapcypher/blood-firecracker.git
+	update = none
+	shallow = true
