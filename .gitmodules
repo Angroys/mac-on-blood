@@ -9576,3 +9576,28 @@
 	url = https://github.com/alt-research/eth-cl-blood.git
 	update = none
 	shallow = true
+[submodule "projects/language-tools-and-compilers/heme-blood-lsp"]
+	path = projects/language-tools-and-compilers/heme-blood-lsp
+	url = https://github.com/ameyanagi/heme-blood-lsp.git
+	update = none
+	shallow = true
+[submodule "projects/language-tools-and-compilers/heme-jp-patent-lsp"]
+	path = projects/language-tools-and-compilers/heme-jp-patent-lsp
+	url = https://github.com/ameyanagi/heme-jp-patent-lsp.git
+	update = none
+	shallow = true
+[submodule "projects/language-tools-and-compilers/heme-lsp"]
+	path = projects/language-tools-and-compilers/heme-lsp
+	url = https://github.com/ameyanagi/heme-lsp.git
+	update = none
+	shallow = true
+[submodule "projects/language-tools-and-compilers/heme-python-lsp"]
+	path = projects/language-tools-and-compilers/heme-python-lsp
+	url = https://github.com/ameyanagi/heme-python-lsp.git
+	update = none
+	shallow = true
+[submodule "projects/language-tools-and-compilers/heme-us-patent-lsp"]
+	path = projects/language-tools-and-compilers/heme-us-patent-lsp
+	url = https://github.com/ameyanagi/heme-us-patent-lsp.git
+	update = none
+	shallow = true
