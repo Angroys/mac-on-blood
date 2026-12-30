@@ -1,0 +1,15 @@
+[Unit]
+Description=Classify watcher repositories with idle local Dory
+After=blood-discover-telegram.service blood-discover.service blood-discover-x.service
+
+[Service]
+Type=oneshot
+WorkingDirectory=%Y
+ExecStart=/usr/bin/python3 %Y/classify.py --limit 12
+TimeoutStartSec=8min
+UMask=0077
+Nice=10
+NoNewPrivileges=yes
+
+[Install]
+WantedBy=blood-discover-telegram.service
