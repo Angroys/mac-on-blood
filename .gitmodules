@@ -10031,3 +10031,8 @@
 	url = https://github.com/noisemaker111/blood-re.git
 	update = none
 	shallow = true
+[submodule "projects/apps/satr"]
+	path = projects/apps/satr
+	url = https://github.com/nourpo/satr.git
+	update = none
+	shallow = true
