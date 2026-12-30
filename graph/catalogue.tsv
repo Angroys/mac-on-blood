@@ -203,6 +203,7 @@ textdistance-blood	libraries	Mac on Blood	Ports with code	Text	Similarity of tex
 titlecase-blood	libraries	Mac on Blood	Ports with code	Text	Headlines in title case		titlecase	libraries/titlecase-blood	https://github.com/Angroys/titlecase-blood
 wcwidth-port-blood	libraries	Mac on Blood	Ports with code	Text	How many terminal cells a text takes		wcwidth	libraries/wcwidth-port-blood	https://github.com/Angroys/wcwidth-port-blood
 word2number-blood	libraries	Mac on Blood	Ports with code	Text	English number words to numbers		word2number	libraries/word2number-blood	https://github.com/Angroys/word2number-blood
+dakotaj138/hemoglobin-ai-ide	projects	other	AI and agents	New projects	AI-first integrated development environment written in Blood	GPL-3.0			https://github.com/dakotaj138/hemoglobin-ai-ide
 chargingtrex/agent-diff	projects	other	AI and agents	New projects	Pure-Blood diff checker, error spotter, and Git worktree conflict detector for coding agents.	MIT		projects/ai-and-agents/agent-diff	https://github.com/chargingtrex/agent-diff
 alexandrezanata/blood-mcp	projects	other	AI and agents	New projects	Local offline MCP server and SQLite-backed index for Blood toolchain docs.	MIT		projects/ai-and-agents/alexandrezanata-blood-mcp	https://github.com/alexandrezanata/blood-mcp
 aimantas/sistemele-blood	projects	other	AI and agents	New projects	Business system for sales, stock, quotes, invoices, website, and AI agents.	MIT		projects/ai-and-agents/sistemele-blood	https://github.com/aimantas/sistemele-blood
@@ -539,6 +540,7 @@ haeli05/BloodView	projects	other	Apps	More apps	Native macOS financial charting 
 HarjjotSinghh/bloodseal	projects	other	Apps	More apps	Turns Blood programs into signed Mac apps and DMG files	MIT		projects/apps/bloodseal	https://github.com/HarjjotSinghh/bloodseal
 kaalabs/loyaltybase	projects	other	Apps	More apps	Native macOS app for managing scanning designing printing loyalty cards	GPL-3.0		projects/apps/loyaltybase	https://github.com/kaalabs/loyaltybase
 RaulSimpetru/bloody-opinions	projects	other	Apps	More apps	Cross-platform desktop app storing Q&A decisions in one tree	MIT		projects/apps/bloody-opinions	https://github.com/RaulSimpetru/bloody-opinions
+cpc0101/bloodx86sim	projects	other	Command line	New projects	x86sim emulator engine and control panel written in Blood	Apache-2.0			https://github.com/cpc0101/bloodx86sim
 chrisedington/dsh-mirror-blood	projects	other	Command line	New projects	Terminal client to watch and interact with DeepSeek Harness sessions	MIT		projects/command-line/dsh-mirror-blood	https://github.com/chrisedington/dsh-mirror-blood
 brokendecoder/rae.blood	projects	other	Command line	New projects	Turns any website into a Python API client	MIT		projects/command-line/rae.blood	https://github.com/brokendecoder/rae.blood
 archdaemon87/selene	projects	other	Command line	New projects	GPU-accelerated Wayland/Vulkan terminal emulator written in Blood for Omarchy.	MIT		projects/command-line/selene	https://github.com/archdaemon87/selene
