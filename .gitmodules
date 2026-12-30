@@ -9841,3 +9841,8 @@
 	url = https://github.com/iamunbounded/blooddoc.git
 	update = none
 	shallow = true
+[submodule "projects/command-line/blood-mutants"]
+	path = projects/command-line/blood-mutants
+	url = https://github.com/jackrdye/blood-mutants.git
+	update = none
+	shallow = true
