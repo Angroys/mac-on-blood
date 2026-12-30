@@ -9626,3 +9626,13 @@
 	url = https://github.com/anki1kr/blood-pilot.git
 	update = none
 	shallow = true
+[submodule "projects/libraries/bite"]
+	path = projects/libraries/bite
+	url = https://github.com/anttikissa/bite.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/cglib-blood"]
+	path = projects/libraries/cglib-blood
+	url = https://github.com/apollume-labs/cglib-blood.git
+	update = none
+	shallow = true
