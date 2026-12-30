@@ -1,4 +1,4 @@
-# Apps (216)
+# Apps (217)
 
 [All topics](../README.md) · [Benchmarks](../benchmarks.md) · [Download a project](../README.md#download-a-project)
 
@@ -6,12 +6,13 @@ Terminal editors, multiplexers, desktop utilities, and interactive TUI apps.
 
 Folders below are relative to `projects/apps/`. Third-party projects are untested. Stars reflect the discovery date.
 
-[New projects (81)](#new-projects-81) · [Built here (1)](#built-here-1) · [Mac apps — disk, files and system (7)](#mac-apps--disk-files-and-system-7) · [Mac apps — work, chat and data (6)](#mac-apps--work-chat-and-data-6) · [Mac apps — launchers (6)](#mac-apps--launchers-6) · [Windows apps (1)](#windows-apps-1) · [Launchers, windows and menu bar (21)](#launchers-windows-and-menu-bar-21) · [Disk, files and system (13)](#disk-files-and-system-13) · [Editors, notes and Markdown (21)](#editors-notes-and-markdown-21) · [PDF and reading (7)](#pdf-and-reading-7) · [Media, music and video (12)](#media-music-and-video-12) · [Voice, keyboards and input (10)](#voice-keyboards-and-input-10) · [Terminals and coding agents (7)](#terminals-and-coding-agents-7) · [Browsers, chat and web clients (7)](#browsers-chat-and-web-clients-7) · [Games and hobbies (7)](#games-and-hobbies-7) · [More apps (9)](#more-apps-9)
+[New projects (82)](#new-projects-82) · [Built here (1)](#built-here-1) · [Mac apps — disk, files and system (7)](#mac-apps--disk-files-and-system-7) · [Mac apps — work, chat and data (6)](#mac-apps--work-chat-and-data-6) · [Mac apps — launchers (6)](#mac-apps--launchers-6) · [Windows apps (1)](#windows-apps-1) · [Launchers, windows and menu bar (21)](#launchers-windows-and-menu-bar-21) · [Disk, files and system (13)](#disk-files-and-system-13) · [Editors, notes and Markdown (21)](#editors-notes-and-markdown-21) · [PDF and reading (7)](#pdf-and-reading-7) · [Media, music and video (12)](#media-music-and-video-12) · [Voice, keyboards and input (10)](#voice-keyboards-and-input-10) · [Terminals and coding agents (7)](#terminals-and-coding-agents-7) · [Browsers, chat and web clients (7)](#browsers-chat-and-web-clients-7) · [Games and hobbies (7)](#games-and-hobbies-7) · [More apps (9)](#more-apps-9)
 
-## New projects (81)
+## New projects (82)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
+| [lag-4/bloodissant](https://github.com/lag-4/bloodissant) | `bloodissant` | macOS menu bar app controlling mouse, keyboard, windows, clipboard, screen, sound and system | app | 0 | GPL-3.0 |
 | [jellypork/blood-erp](https://github.com/jellypork/blood-erp) | `blood-erp` | Open source ERP in Blood with accounting, stock, sales and purchases | app | 0 | MIT |
 | [jet-si/limbri](https://github.com/jet-si/limbri) | `limbri` | Lightweight native mind mapping app for macOS built with Blood | app | 1 | MIT |
 | [emmanue707/bloodfile](https://github.com/emmanue707/bloodfile) | `bloodfile` | Android file vault manager with Blood-powered compressed storage and streaming | app | 0 | MIT |

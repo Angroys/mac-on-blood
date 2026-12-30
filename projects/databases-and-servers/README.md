@@ -1,4 +1,4 @@
-# Databases and servers (81)
+# Databases and servers (82)
 
 [All topics](../README.md) · [Benchmarks](../benchmarks.md) · [Download a project](../README.md#download-a-project)
 
@@ -6,12 +6,13 @@ Storage engines, embedded key-value stores, SQL parsers, and daemons.
 
 Folders below are relative to `projects/databases-and-servers/`. Third-party projects are untested. Stars reflect the discovery date.
 
-[New projects (39)](#new-projects-39) · [Mac apps — work, chat and data (2)](#mac-apps--work-chat-and-data-2) · [Databases and servers (7)](#databases-and-servers-7) · [SQL engines and databases (4)](#sql-engines-and-databases-4) · [Database clients and browsers (8)](#database-clients-and-browsers-8) · [SQL tools and code generation (7)](#sql-tools-and-code-generation-7) · [Key-value, search and consensus (3)](#key-value-search-and-consensus-3) · [Monitoring and telemetry (5)](#monitoring-and-telemetry-5) · [Servers and orchestration (6)](#servers-and-orchestration-6)
+[New projects (40)](#new-projects-40) · [Mac apps — work, chat and data (2)](#mac-apps--work-chat-and-data-2) · [Databases and servers (7)](#databases-and-servers-7) · [SQL engines and databases (4)](#sql-engines-and-databases-4) · [Database clients and browsers (8)](#database-clients-and-browsers-8) · [SQL tools and code generation (7)](#sql-tools-and-code-generation-7) · [Key-value, search and consensus (3)](#key-value-search-and-consensus-3) · [Monitoring and telemetry (5)](#monitoring-and-telemetry-5) · [Servers and orchestration (6)](#servers-and-orchestration-6)
 
-## New projects (39)
+## New projects (40)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
+| [leanfoundry/bloodgate](https://github.com/leanfoundry/bloodgate) | `bloodgate` | Small, fast web server and reverse proxy for Linux written in Blood | server | 0 | Apache-2.0 |
 | [darthbenro008/moskito](https://github.com/darthbenro008/moskito) | `moskito` | Backend framework for Blood generating typed APIs, databases, migrations and tests. | cli | 11 | MIT |
 | [alexgorbatchev/engine-library-blood](https://github.com/alexgorbatchev/engine-library-blood) | `engine-library-blood` | Library for reading and maintaining Engine DJ SQLite collections in Blood | library | 0 | see repository |
 | [alt-research/eth-blood](https://github.com/alt-research/eth-blood) | `eth-blood` | Ethereum execution client that validates blocks and maintains state | server | 0 | GPL-3.0 |

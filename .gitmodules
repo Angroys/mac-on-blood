@@ -9911,3 +9911,13 @@
 	url = https://github.com/kasimkaizer/human.git
 	update = none
 	shallow = true
+[submodule "projects/apps/bloodissant"]
+	path = projects/apps/bloodissant
+	url = https://github.com/lag-4/bloodissant.git
+	update = none
+	shallow = true
+[submodule "projects/databases-and-servers/bloodgate"]
+	path = projects/databases-and-servers/bloodgate
+	url = https://github.com/leanfoundry/bloodgate.git
+	update = none
+	shallow = true
