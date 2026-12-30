@@ -9506,3 +9506,38 @@
 	url = https://github.com/alekangelov/globin.git
 	update = none
 	shallow = true
+[submodule "projects/ai-and-agents/alexandrezanata-blood-mcp"]
+	path = projects/ai-and-agents/alexandrezanata-blood-mcp
+	url = https://github.com/alexandrezanata/blood-mcp.git
+	update = none
+	shallow = true
+[submodule "projects/graphics-audio-and-games/audio-metadata-blood"]
+	path = projects/graphics-audio-and-games/audio-metadata-blood
+	url = https://github.com/alexgorbatchev/audio-metadata-blood.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/chromaprint-blood"]
+	path = projects/libraries/chromaprint-blood
+	url = https://github.com/alexgorbatchev/chromaprint-blood.git
+	update = none
+	shallow = true
+[submodule "projects/command-line/cli-command-kit-blood"]
+	path = projects/command-line/cli-command-kit-blood
+	url = https://github.com/alexgorbatchev/cli-command-kit-blood.git
+	update = none
+	shallow = true
+[submodule "projects/command-line/cli-deps-blood"]
+	path = projects/command-line/cli-deps-blood
+	url = https://github.com/alexgorbatchev/cli-deps-blood.git
+	update = none
+	shallow = true
+[submodule "projects/command-line/cli-event-stream-blood"]
+	path = projects/command-line/cli-event-stream-blood
+	url = https://github.com/alexgorbatchev/cli-event-stream-blood.git
+	update = none
+	shallow = true
+[submodule "projects/command-line/cobra-help-tree-blood"]
+	path = projects/command-line/cobra-help-tree-blood
+	url = https://github.com/alexgorbatchev/cobra-help-tree-blood.git
+	update = none
+	shallow = true
