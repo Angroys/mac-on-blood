@@ -10236,3 +10236,18 @@
 	url = https://github.com/vladmontana/bloodmemory.git
 	update = none
 	shallow = true
+[submodule "projects/ai-and-agents/willblood"]
+	path = projects/ai-and-agents/willblood
+	url = https://github.com/willfu09/willblood.git
+	update = none
+	shallow = true
+[submodule "projects/apps/bloodcode"]
+	path = projects/apps/bloodcode
+	url = https://github.com/willydur/bloodcode.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/serial.blood"]
+	path = projects/libraries/serial.blood
+	url = https://github.com/wobi848/serial.blood.git
+	update = none
+	shallow = true
