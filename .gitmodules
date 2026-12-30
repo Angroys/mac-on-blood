@@ -9601,3 +9601,28 @@
 	url = https://github.com/ameyanagi/heme-us-patent-lsp.git
 	update = none
 	shallow = true
+[submodule "projects/libraries/drivers-de-microfono-en-blood"]
+	path = projects/libraries/drivers-de-microfono-en-blood
+	url = https://github.com/anartz/drivers-de-microfono-en-blood.git
+	update = none
+	shallow = true
+[submodule "projects/apps/blood-dash"]
+	path = projects/apps/blood-dash
+	url = https://github.com/andresmarpz/blood-dash.git
+	update = none
+	shallow = true
+[submodule "projects/web-and-network/react-snap-blood"]
+	path = projects/web-and-network/react-snap-blood
+	url = https://github.com/andrick-mercado/react-snap-blood.git
+	update = none
+	shallow = true
+[submodule "projects/graphics-audio-and-games/bloodcut"]
+	path = projects/graphics-audio-and-games/bloodcut
+	url = https://github.com/andrizre/bloodcut.git
+	update = none
+	shallow = true
+[submodule "projects/web-and-network/blood-pilot"]
+	path = projects/web-and-network/blood-pilot
+	url = https://github.com/anki1kr/blood-pilot.git
+	update = none
+	shallow = true
