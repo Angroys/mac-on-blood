@@ -10176,3 +10176,58 @@
 	url = https://github.com/vampirichq/nightwire.git
 	update = none
 	shallow = true
+[submodule "projects/libraries/vamp_filters"]
+	path = projects/libraries/vamp_filters
+	url = https://github.com/vampirichq/vamp_filters.git
+	update = none
+	shallow = true
+[submodule "projects/ai-and-agents/vamp_llm"]
+	path = projects/ai-and-agents/vamp_llm
+	url = https://github.com/vampirichq/vamp_llm.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/vamp_markdown"]
+	path = projects/libraries/vamp_markdown
+	url = https://github.com/vampirichq/vamp_markdown.git
+	update = none
+	shallow = true
+[submodule "projects/ai-and-agents/vamp_mcp"]
+	path = projects/ai-and-agents/vamp_mcp
+	url = https://github.com/vampirichq/vamp_mcp.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/vamp_mongodb"]
+	path = projects/libraries/vamp_mongodb
+	url = https://github.com/vampirichq/vamp_mongodb.git
+	update = none
+	shallow = true
+[submodule "projects/databases-and-servers/vamp_mysql"]
+	path = projects/databases-and-servers/vamp_mysql
+	url = https://github.com/vampirichq/vamp_mysql.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/vamp_pagination"]
+	path = projects/libraries/vamp_pagination
+	url = https://github.com/vampirichq/vamp_pagination.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/vamp_s3"]
+	path = projects/libraries/vamp_s3
+	url = https://github.com/vampirichq/vamp_s3.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/vamp_seo"]
+	path = projects/libraries/vamp_seo
+	url = https://github.com/vampirichq/vamp_seo.git
+	update = none
+	shallow = true
+[submodule "projects/databases-and-servers/vamp_sqlite"]
+	path = projects/databases-and-servers/vamp_sqlite
+	url = https://github.com/vampirichq/vamp_sqlite.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/vamp_stripe"]
+	path = projects/libraries/vamp_stripe
+	url = https://github.com/vampirichq/vamp_stripe.git
+	update = none
+	shallow = true

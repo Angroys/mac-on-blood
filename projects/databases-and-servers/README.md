@@ -1,4 +1,4 @@
-# Databases and servers (87)
+# Databases and servers (89)
 
 [All topics](../README.md) · [Benchmarks](../benchmarks.md) · [Download a project](../README.md#download-a-project)
 
@@ -6,12 +6,14 @@ Storage engines, embedded key-value stores, SQL parsers, and daemons.
 
 Folders below are relative to `projects/databases-and-servers/`. Third-party projects are untested. Stars reflect the discovery date.
 
-[New projects (45)](#new-projects-45) · [Mac apps — work, chat and data (2)](#mac-apps--work-chat-and-data-2) · [Databases and servers (7)](#databases-and-servers-7) · [SQL engines and databases (4)](#sql-engines-and-databases-4) · [Database clients and browsers (8)](#database-clients-and-browsers-8) · [SQL tools and code generation (7)](#sql-tools-and-code-generation-7) · [Key-value, search and consensus (3)](#key-value-search-and-consensus-3) · [Monitoring and telemetry (5)](#monitoring-and-telemetry-5) · [Servers and orchestration (6)](#servers-and-orchestration-6)
+[New projects (47)](#new-projects-47) · [Mac apps — work, chat and data (2)](#mac-apps--work-chat-and-data-2) · [Databases and servers (7)](#databases-and-servers-7) · [SQL engines and databases (4)](#sql-engines-and-databases-4) · [Database clients and browsers (8)](#database-clients-and-browsers-8) · [SQL tools and code generation (7)](#sql-tools-and-code-generation-7) · [Key-value, search and consensus (3)](#key-value-search-and-consensus-3) · [Monitoring and telemetry (5)](#monitoring-and-telemetry-5) · [Servers and orchestration (6)](#servers-and-orchestration-6)
 
-## New projects (45)
+## New projects (47)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
+| [vampirichq/vamp_mysql](https://github.com/vampirichq/vamp_mysql) | `vamp_mysql` | MySQL adapter library for Blood with prepared statements and TLS | library | 0 | MIT |
+| [vampirichq/vamp_sqlite](https://github.com/vampirichq/vamp_sqlite) | `vamp_sqlite` | Blood language SQLite adapter implementing sql.Db interface | library | 0 | MIT |
 | [vampirichq/nightwire](https://github.com/vampirichq/nightwire) | `nightwire` | Vampire-themed community forum server-rendered mainly with Blood | app | 0 | MIT |
 | [shard/leyline](https://github.com/shard/leyline) | `leyline` | Lean World of Warcraft 3.3.5a world server written in Blood | server | 0 | GPL-3.0 |
 | [rishikeshnk/bloodway](https://github.com/rishikeshnk/bloodway) | `bloodway` | Run Flyway SQL migrations against PostgreSQL without Java | cli | 0 | Apache-2.0 |

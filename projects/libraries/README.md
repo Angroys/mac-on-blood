@@ -1,4 +1,4 @@
-# Libraries (307)
+# Libraries (314)
 
 [All topics](../README.md) · [Benchmarks](../benchmarks.md) · [Download a project](../README.md#download-a-project)
 
@@ -6,12 +6,19 @@ Reusable Blood packages for crypto, compression, parsing, math, and UI.
 
 Folders below are relative to `projects/libraries/`. Third-party projects are untested. Stars reflect the discovery date.
 
-[New projects (155)](#new-projects-155) · [Parsing and file formats (38)](#parsing-and-file-formats-38) · [Networking, APIs and SDKs (17)](#networking-apis-and-sdks-17) · [Data structures, search and algorithms (16)](#data-structures-search-and-algorithms-16) · [Math, science and geo (10)](#math-science-and-geo-10) · [Crypto, auth and security (12)](#crypto-auth-and-security-12) · [Terminal, CLI and logging (5)](#terminal-cli-and-logging-5) · [Graphics, UI and fonts (11)](#graphics-ui-and-fonts-11) · [Databases and storage (3)](#databases-and-storage-3) · [Runtime, async and interop (10)](#runtime-async-and-interop-10) · [Text and Unicode (12)](#text-and-unicode-12) · [Tokenizers and AI (8)](#tokenizers-and-ai-8) · [Library collections (10)](#library-collections-10)
+[New projects (162)](#new-projects-162) · [Parsing and file formats (38)](#parsing-and-file-formats-38) · [Networking, APIs and SDKs (17)](#networking-apis-and-sdks-17) · [Data structures, search and algorithms (16)](#data-structures-search-and-algorithms-16) · [Math, science and geo (10)](#math-science-and-geo-10) · [Crypto, auth and security (12)](#crypto-auth-and-security-12) · [Terminal, CLI and logging (5)](#terminal-cli-and-logging-5) · [Graphics, UI and fonts (11)](#graphics-ui-and-fonts-11) · [Databases and storage (3)](#databases-and-storage-3) · [Runtime, async and interop (10)](#runtime-async-and-interop-10) · [Text and Unicode (12)](#text-and-unicode-12) · [Tokenizers and AI (8)](#tokenizers-and-ai-8) · [Library collections (10)](#library-collections-10)
 
-## New projects (155)
+## New projects (162)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
+| [vampirichq/vamp_filters](https://github.com/vampirichq/vamp_filters) | `vamp_filters` | Allowlisted typed query filters for Vampiric and Blood | library | 0 | MIT |
+| [vampirichq/vamp_markdown](https://github.com/vampirichq/vamp_markdown) | `vamp_markdown` | Renders GFM markdown into typed escaped HTML fragments for Blood. | library | 0 | MIT |
+| [vampirichq/vamp_mongodb](https://github.com/vampirichq/vamp_mongodb) | `vamp_mongodb` | Blood library for keyed MongoDB document storage, fetch, and queries | library | 0 | MIT |
+| [vampirichq/vamp_pagination](https://github.com/vampirichq/vamp_pagination) | `vamp_pagination` | Pagination library with offset pages and keysets for Blood | library | 0 | MIT |
+| [vampirichq/vamp_s3](https://github.com/vampirichq/vamp_s3) | `vamp_s3` | Blood library for S3-compatible object storage uploads, reads and deletes | library | 0 | MIT |
+| [vampirichq/vamp_seo](https://github.com/vampirichq/vamp_seo) | `vamp_seo` | SEO library for Blood generating canonical links, sitemaps, robots.txt, and social previews | library | 0 | MIT |
+| [vampirichq/vamp_stripe](https://github.com/vampirichq/vamp_stripe) | `vamp_stripe` | Stripe sandbox API client for checkout, portal, refunds and webhooks in Blood | library | 0 | MIT |
 | [vampirichq/blood_aws_credentials](https://github.com/vampirichq/blood_aws_credentials) | `blood_aws_credentials` | Parses and rotates AWS ECS task-role credentials in Blood offline. | library | 0 | MIT |
 | [shelter41/guplet-blood](https://github.com/shelter41/guplet-blood) | `guplet-blood` | Blood SDK client library for guplet microVM sandbox API | library | 0 | Apache-2.0 |
 | [pedrfelip/uci-blood](https://github.com/pedrfelip/uci-blood) | `uci-blood` | A UCI chess engine protocol parser library written in Blood | library | 0 | MIT |

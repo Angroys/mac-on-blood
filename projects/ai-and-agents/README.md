@@ -1,4 +1,4 @@
-# AI and agents (132)
+# AI and agents (134)
 
 [All topics](../README.md) · [Benchmarks](../benchmarks.md) · [Download a project](../README.md#download-a-project)
 
@@ -6,12 +6,14 @@ MCP servers, coding-agent helpers, tokenizers, and local LLM tooling.
 
 Folders below are relative to `projects/ai-and-agents/`. Third-party projects are untested. Stars reflect the discovery date.
 
-[New projects (46)](#new-projects-46) · [Built here (7)](#built-here-7) · [Mac apps — work, chat and data (1)](#mac-apps--work-chat-and-data-1) · [AI and coding agents (16)](#ai-and-coding-agents-16) · [Coding agents and harnesses (9)](#coding-agents-and-harnesses-9) · [Agent frameworks and SDKs (6)](#agent-frameworks-and-sdks-6) · [MCP servers and agent tools (7)](#mcp-servers-and-agent-tools-7) · [Model inference and training (18)](#model-inference-and-training-18) · [Memory, context and search (10)](#memory-context-and-search-10) · [Usage and cost (3)](#usage-and-cost-3) · [Model APIs and clients (4)](#model-apis-and-clients-4) · [More AI projects (5)](#more-ai-projects-5)
+[New projects (48)](#new-projects-48) · [Built here (7)](#built-here-7) · [Mac apps — work, chat and data (1)](#mac-apps--work-chat-and-data-1) · [AI and coding agents (16)](#ai-and-coding-agents-16) · [Coding agents and harnesses (9)](#coding-agents-and-harnesses-9) · [Agent frameworks and SDKs (6)](#agent-frameworks-and-sdks-6) · [MCP servers and agent tools (7)](#mcp-servers-and-agent-tools-7) · [Model inference and training (18)](#model-inference-and-training-18) · [Memory, context and search (10)](#memory-context-and-search-10) · [Usage and cost (3)](#usage-and-cost-3) · [Model APIs and clients (4)](#model-apis-and-clients-4) · [More AI projects (5)](#more-ai-projects-5)
 
-## New projects (46)
+## New projects (48)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
+| [vampirichq/vamp_llm](https://github.com/vampirichq/vamp_llm) | `vamp_llm` | Blood library for typed Ollama text chat in Vampiric apps | library | 0 | MIT |
+| [vampirichq/vamp_mcp](https://github.com/vampirichq/vamp_mcp) | `vamp_mcp` | Typed Model Context Protocol tools for Vampiric websites in Blood | library | 0 | MIT |
 | [tiwariji-07/suture](https://github.com/tiwariji-07/suture) | `suture` | A native app for running many coding agents side by side, written in Blood. | app | 0 | MIT |
 | [sanji0987/blearn](https://github.com/sanji0987/blearn) | `blearn` | Machine learning building blocks in Blood for data, metrics, and cross-validation. | library | 0 | BSD-3-Clause |
 | [orfa1i/orvexa](https://github.com/orfa1i/orvexa) | `orvexa` | Multi-tenant clinical AI decision-support workstation written in Blood. | app | 0 | MIT |
