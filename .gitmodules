@@ -9726,3 +9726,23 @@
 	url = https://github.com/chrisedington/dsh-mirror-blood.git
 	update = none
 	shallow = true
+[submodule "projects/apps/galaxy-buds-blood"]
+	path = projects/apps/galaxy-buds-blood
+	url = https://github.com/daniel-nikoulchine/galaxy-buds-blood.git
+	update = none
+	shallow = true
+[submodule "projects/apps/blood-draw"]
+	path = projects/apps/blood-draw
+	url = https://github.com/danigarridonunez/blood-draw.git
+	update = none
+	shallow = true
+[submodule "projects/web-and-network/blood-wallet"]
+	path = projects/web-and-network/blood-wallet
+	url = https://github.com/danijel-enoch/blood-wallet.git
+	update = none
+	shallow = true
+[submodule "projects/graphics-audio-and-games/darkshadow1107-marrow"]
+	path = projects/graphics-audio-and-games/darkshadow1107-marrow
+	url = https://github.com/darkshadow1107/marrow.git
+	update = none
+	shallow = true
