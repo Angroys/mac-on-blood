@@ -9646,3 +9646,18 @@
 	url = https://github.com/arinborgamer/potato-code.git
 	update = none
 	shallow = true
+[submodule "projects/apps/blooddiff"]
+	path = projects/apps/blooddiff
+	url = https://github.com/artyomza312/blooddiff.git
+	update = none
+	shallow = true
+[submodule "projects/systems-and-hardware/bloodykernel"]
+	path = projects/systems-and-hardware/bloodykernel
+	url = https://github.com/ataraxy-labs/bloodykernel.git
+	update = none
+	shallow = true
+[submodule "projects/web-and-network/akhal"]
+	path = projects/web-and-network/akhal
+	url = https://github.com/atomsprout/akhal.git
+	update = none
+	shallow = true
