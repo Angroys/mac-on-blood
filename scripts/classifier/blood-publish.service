@@ -1,0 +1,15 @@
+[Unit]
+Description=Push newly cleared Blood projects and request a normal fast-forward on main
+After=blood-classify.service network-online.target
+
+[Service]
+Type=oneshot
+WorkingDirectory=%Y
+ExecStart=/usr/bin/python3 %Y/publish.py --push --merge
+TimeoutStartSec=12min
+UMask=0077
+Nice=10
+NoNewPrivileges=yes
+
+[Install]
+WantedBy=blood-classify.service
