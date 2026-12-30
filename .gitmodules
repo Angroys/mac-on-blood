@@ -9901,3 +9901,13 @@
 	url = https://github.com/jrh89/plasma.git
 	update = none
 	shallow = true
+[submodule "projects/graphics-audio-and-games/bloodslop-loader"]
+	path = projects/graphics-audio-and-games/bloodslop-loader
+	url = https://github.com/justfoura/bloodslop-loader.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/human"]
+	path = projects/libraries/human
+	url = https://github.com/kasimkaizer/human.git
+	update = none
+	shallow = true
