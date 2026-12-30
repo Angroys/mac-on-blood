@@ -9721,3 +9721,8 @@
 	url = https://github.com/chargingtrex/bgzip.git
 	update = none
 	shallow = true
+[submodule "projects/command-line/dsh-mirror-blood"]
+	path = projects/command-line/dsh-mirror-blood
+	url = https://github.com/chrisedington/dsh-mirror-blood.git
+	update = none
+	shallow = true

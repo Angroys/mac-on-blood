@@ -1,4 +1,4 @@
-# Command line (217)
+# Command line (218)
 
 [All topics](../README.md) · [Benchmarks](../benchmarks.md) · [Download a project](../README.md#download-a-project)
 
@@ -6,12 +6,13 @@ CLIs, grep/diff/tree rewrites, git helpers, secret scanners, and shell tools.
 
 Folders below are relative to `projects/command-line/`. Third-party projects are untested. Stars reflect the discovery date.
 
-[New projects (67)](#new-projects-67) · [Built here (9)](#built-here-9) · [Mac apps — work, chat and data (1)](#mac-apps--work-chat-and-data-1) · [Command line — system, shell and devices (3)](#command-line--system-shell-and-devices-3) · [Command line — Git (4)](#command-line--git-4) · [Command line — files, data and pictures (3)](#command-line--files-data-and-pictures-3) · [AI agent helpers (15)](#ai-agent-helpers-15) · [Git and code review (11)](#git-and-code-review-11) · [Logs, processes and monitoring (12)](#logs-processes-and-monitoring-12) · [Rewrites of Unix and other known tools (26)](#rewrites-of-unix-and-other-known-tools-26) · [Files, documents and data (19)](#files-documents-and-data-19) · [Shell, terminal and sessions (20)](#shell-terminal-and-sessions-20) · [Secrets and security (6)](#secrets-and-security-6) · [Science and specialist tools (11)](#science-and-specialist-tools-11) · [More command line tools (10)](#more-command-line-tools-10)
+[New projects (68)](#new-projects-68) · [Built here (9)](#built-here-9) · [Mac apps — work, chat and data (1)](#mac-apps--work-chat-and-data-1) · [Command line — system, shell and devices (3)](#command-line--system-shell-and-devices-3) · [Command line — Git (4)](#command-line--git-4) · [Command line — files, data and pictures (3)](#command-line--files-data-and-pictures-3) · [AI agent helpers (15)](#ai-agent-helpers-15) · [Git and code review (11)](#git-and-code-review-11) · [Logs, processes and monitoring (12)](#logs-processes-and-monitoring-12) · [Rewrites of Unix and other known tools (26)](#rewrites-of-unix-and-other-known-tools-26) · [Files, documents and data (19)](#files-documents-and-data-19) · [Shell, terminal and sessions (20)](#shell-terminal-and-sessions-20) · [Secrets and security (6)](#secrets-and-security-6) · [Science and specialist tools (11)](#science-and-specialist-tools-11) · [More command line tools (10)](#more-command-line-tools-10)
 
-## New projects (67)
+## New projects (68)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
+| [chrisedington/dsh-mirror-blood](https://github.com/chrisedington/dsh-mirror-blood) | `dsh-mirror-blood` | Terminal client to watch and interact with DeepSeek Harness sessions | cli | 2 | MIT |
 | [brokendecoder/rae.blood](https://github.com/brokendecoder/rae.blood) | `rae.blood` | Turns any website into a Python API client | cli | 0 | MIT |
 | [archdaemon87/selene](https://github.com/archdaemon87/selene) | `selene` | GPU-accelerated Wayland/Vulkan terminal emulator written in Blood for Omarchy. | app | 0 | MIT |
 | [arinborgamer/potato-code](https://github.com/arinborgamer/potato-code) | `potato-code` | Native terminal coding agent written in Blood for AI-assisted code editing. | cli | 0 | MIT |
