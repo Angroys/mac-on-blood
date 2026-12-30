@@ -1,13 +1,13 @@
-# Blood projects (1,593 repositories)
+# Blood projects (1,594 repositories)
 
 [Mac on Blood](../README.md) · [Search the catalogue](../graph/catalogue.tsv) · [Explore the graph](../graph/README.md)
 
-Browse 25 [tools built here](benchmarks.md) and 1,568 community projects by topic. The New column links
-to the 592 additions from the watcher. For the separate port collection, see [Libraries](../libraries/README.md).
+Browse 25 [tools built here](benchmarks.md) and 1,569 community projects by topic. The New column links
+to the 593 additions from the watcher. For the separate port collection, see [Libraries](../libraries/README.md).
 
 | Topic | Projects | New |
 | --- | ---: | ---: |
-| [Command line](command-line/README.md) | 224 | [74](command-line/README.md#new-projects-74) |
+| [Command line](command-line/README.md) | 225 | [75](command-line/README.md#new-projects-75) |
 | [Apps](apps/README.md) | 218 | [83](apps/README.md#new-projects-83) |
 | [Web and network](web-and-network/README.md) | 180 | [69](web-and-network/README.md#new-projects-69) |
 | [Databases and servers](databases-and-servers/README.md) | 82 | [40](databases-and-servers/README.md#new-projects-40) |
@@ -17,11 +17,11 @@ to the 592 additions from the watcher. For the separate port collection, see [Li
 | [Systems and hardware](systems-and-hardware/README.md) | 84 | [11](systems-and-hardware/README.md#new-projects-11) |
 | [Libraries](libraries/README.md) | 297 | [145](libraries/README.md#new-projects-145) |
 | [Other](other/README.md) | 4 | [2](other/README.md#new-projects-2) |
-| Total | 1,593 | 592 |
+| Total | 1,594 | 593 |
 
 ## Download a project
 
-1,583 projects are pinned as Git submodules. 10 use SHA-256 commits and are listed as links because this repository uses SHA-1.
+1,584 projects are pinned as Git submodules. 10 use SHA-256 commits and are listed as links because this repository uses SHA-1.
 Third-party projects use `update = none`, so cloning recursively skips them. Use the folder shown on the topic page
 to fetch a single project.
 

@@ -548,6 +548,7 @@ haeli05/BloodView	projects	other	Apps	More apps	Native macOS financial charting 
 HarjjotSinghh/bloodseal	projects	other	Apps	More apps	Turns Blood programs into signed Mac apps and DMG files	MIT		projects/apps/bloodseal	https://github.com/HarjjotSinghh/bloodseal
 kaalabs/loyaltybase	projects	other	Apps	More apps	Native macOS app for managing scanning designing printing loyalty cards	GPL-3.0		projects/apps/loyaltybase	https://github.com/kaalabs/loyaltybase
 RaulSimpetru/bloody-opinions	projects	other	Apps	More apps	Cross-platform desktop app storing Q&A decisions in one tree	MIT		projects/apps/bloody-opinions	https://github.com/RaulSimpetru/bloody-opinions
+makto94/node2blood	projects	other	Command line	New projects	Command-line developer tool for backend teams moving a Node.js service to Blood: finds what can crash it, replays real traffic against old a	MIT		projects/command-line/node2blood	https://github.com/makto94/node2blood
 jrh89/bloodbank	projects	other	Command line	New projects	CLI tool installer and manager for Blood programs.	MIT		projects/command-line/bloodbank	https://github.com/jrh89/bloodbank
 jackrdye/blood-mutants	projects	other	Command line	New projects	Fast parallel mutation testing tool for Blood programs	Apache-2.0		projects/command-line/blood-mutants	https://github.com/jackrdye/blood-mutants
 iamunbounded/blooddoc	projects	other	Command line	New projects	Native PDF and Office to Markdown/JSON/RAG engine with CLI and MCP server	MIT		projects/command-line/blooddoc	https://github.com/iamunbounded/blooddoc

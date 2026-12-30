@@ -9941,3 +9941,8 @@
 	url = https://github.com/louwidev/bloody-ide.git
 	update = none
 	shallow = true
+[submodule "projects/command-line/node2blood"]
+	path = projects/command-line/node2blood
+	url = https://github.com/makto94/node2blood.git
+	update = none
+	shallow = true
