@@ -10036,3 +10036,8 @@
 	url = https://github.com/nourpo/satr.git
 	update = none
 	shallow = true
+[submodule "projects/graphics-audio-and-games/nxssie-drawblood"]
+	path = projects/graphics-audio-and-games/nxssie-drawblood
+	url = https://github.com/nxssie/drawblood.git
+	update = none
+	shallow = true
