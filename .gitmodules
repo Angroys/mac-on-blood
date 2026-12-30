@@ -9761,3 +9761,13 @@
 	url = https://github.com/dhruvprogrammer/blood-explorer.git
 	update = none
 	shallow = true
+[submodule "projects/command-line/pincer-blood"]
+	path = projects/command-line/pincer-blood
+	url = https://github.com/dmytro-kopylov-personal/pincer-blood.git
+	update = none
+	shallow = true
+[submodule "projects/web-and-network/bloodtls"]
+	path = projects/web-and-network/bloodtls
+	url = https://github.com/doganaydindev/bloodtls.git
+	update = none
+	shallow = true
