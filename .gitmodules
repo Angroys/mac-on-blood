@@ -10016,3 +10016,18 @@
 	url = https://github.com/mylesborins/bloodpact.git
 	update = none
 	shallow = true
+[submodule "projects/command-line/nishuldhakar-bloodtree"]
+	path = projects/command-line/nishuldhakar-bloodtree
+	url = https://github.com/nishuldhakar/bloodtree.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/blood-native-flow"]
+	path = projects/libraries/blood-native-flow
+	url = https://github.com/noisemaker111/blood-native-flow.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/blood-re"]
+	path = projects/libraries/blood-re
+	url = https://github.com/noisemaker111/blood-re.git
+	update = none
+	shallow = true
