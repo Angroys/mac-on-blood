@@ -10071,3 +10071,13 @@
 	url = https://github.com/remzapcypher/blood-firecracker.git
 	update = none
 	shallow = true
+[submodule "projects/databases-and-servers/bloodway"]
+	path = projects/databases-and-servers/bloodway
+	url = https://github.com/rishikeshnk/bloodway.git
+	update = none
+	shallow = true
+[submodule "projects/apps/ichr"]
+	path = projects/apps/ichr
+	url = https://github.com/robby56962354/ichr.git
+	update = none
+	shallow = true
