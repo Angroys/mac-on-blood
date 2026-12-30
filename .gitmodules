@@ -9666,3 +9666,33 @@
 	url = https://github.com/azrielthehellrazor/ferrocal-blood.git
 	update = none
 	shallow = true
+[submodule "projects/language-tools-and-compilers/cel"]
+	path = projects/language-tools-and-compilers/cel
+	url = https://github.com/blood-libs/cel.git
+	update = none
+	shallow = true
+[submodule "projects/language-tools-and-compilers/mail-parser"]
+	path = projects/language-tools-and-compilers/mail-parser
+	url = https://github.com/blood-libs/mail-parser.git
+	update = none
+	shallow = true
+[submodule "projects/language-tools-and-compilers/sqlparser"]
+	path = projects/language-tools-and-compilers/sqlparser
+	url = https://github.com/blood-libs/sqlparser.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/taffy"]
+	path = projects/libraries/taffy
+	url = https://github.com/blood-libs/taffy.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/web-feeds"]
+	path = projects/libraries/web-feeds
+	url = https://github.com/blood-libs/web-feeds.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/xlsx"]
+	path = projects/libraries/xlsx
+	url = https://github.com/blood-libs/xlsx.git
+	update = none
+	shallow = true

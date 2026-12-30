@@ -1,4 +1,4 @@
-# Language tools and compilers (120)
+# Language tools and compilers (123)
 
 [All topics](../README.md) · [Benchmarks](../benchmarks.md) · [Download a project](../README.md#download-a-project)
 
@@ -6,12 +6,15 @@ Parsers, formatters, interpreters, linters, and Blood build helpers.
 
 Folders below are relative to `projects/language-tools-and-compilers/`. Third-party projects are untested. Stars reflect the discovery date.
 
-[New projects (30)](#new-projects-30) · [Built here (3)](#built-here-3) · [Command line — system, shell and devices (1)](#command-line--system-shell-and-devices-1) · [Package managers and builds (5)](#package-managers-and-builds-5) · [Language engines and compilers (10)](#language-engines-and-compilers-10) · [Developer tools for Blood (7)](#developer-tools-for-blood-7) · [Blood language tooling (11)](#blood-language-tooling-11) · [Linters, formatters and checks (10)](#linters-formatters-and-checks-10) · [Testing, coverage and code metrics (13)](#testing-coverage-and-code-metrics-13) · [Languages, interpreters and parsers (16)](#languages-interpreters-and-parsers-16) · [Bindings, builds and releases (9)](#bindings-builds-and-releases-9) · [More language tools (5)](#more-language-tools-5)
+[New projects (33)](#new-projects-33) · [Built here (3)](#built-here-3) · [Command line — system, shell and devices (1)](#command-line--system-shell-and-devices-1) · [Package managers and builds (5)](#package-managers-and-builds-5) · [Language engines and compilers (10)](#language-engines-and-compilers-10) · [Developer tools for Blood (7)](#developer-tools-for-blood-7) · [Blood language tooling (11)](#blood-language-tooling-11) · [Linters, formatters and checks (10)](#linters-formatters-and-checks-10) · [Testing, coverage and code metrics (13)](#testing-coverage-and-code-metrics-13) · [Languages, interpreters and parsers (16)](#languages-interpreters-and-parsers-16) · [Bindings, builds and releases (9)](#bindings-builds-and-releases-9) · [More language tools (5)](#more-language-tools-5)
 
-## New projects (30)
+## New projects (33)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
+| [blood-libs/cel](https://github.com/blood-libs/cel) | `cel` | Google Common Expression Language parser and evaluator written in Blood | library | 0 | see repository |
+| [blood-libs/mail-parser](https://github.com/blood-libs/mail-parser) | `mail-parser` | Fault-tolerant RFC 5322 MIME Multipart email parser in Blood | library | 0 | Apache-2.0 |
+| [blood-libs/sqlparser](https://github.com/blood-libs/sqlparser) | `sqlparser` | Multi-dialect SQL lexer, parser, AST, formatter, and analyzer library | library | 0 | Apache-2.0 |
 | [ameyanagi/heme-blood-lsp](https://github.com/ameyanagi/heme-blood-lsp) | `heme-blood-lsp` | Independent Blood language server for VS Code built with Heme framework | cli | 0 | Apache-2.0 |
 | [ameyanagi/heme-jp-patent-lsp](https://github.com/ameyanagi/heme-jp-patent-lsp) | `heme-jp-patent-lsp` | VS Code language server for Japanese patent claim drafts in Blood | app | 0 | Apache-2.0 |
 | [ameyanagi/heme-lsp](https://github.com/ameyanagi/heme-lsp) | `heme-lsp` | Language server framework for building LSP servers in Blood | library | 0 | Apache-2.0 |
