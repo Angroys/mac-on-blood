@@ -10001,3 +10001,8 @@
 	url = https://github.com/miskoto/blood-web.git
 	update = none
 	shallow = true
+[submodule "projects/databases-and-servers/blood-on-the-leaves"]
+	path = projects/databases-and-servers/blood-on-the-leaves
+	url = https://github.com/mrpeker/blood-on-the-leaves.git
+	update = none
+	shallow = true
