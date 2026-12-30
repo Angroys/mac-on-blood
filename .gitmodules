@@ -9786,3 +9786,13 @@
 	url = https://github.com/felsilva15/blood-form.git
 	update = none
 	shallow = true
+[submodule "projects/graphics-audio-and-games/marrow-crops-love-rain"]
+	path = projects/graphics-audio-and-games/marrow-crops-love-rain
+	url = https://github.com/floorisground/marrow-crops-love-rain.git
+	update = none
+	shallow = true
+[submodule "projects/graphics-audio-and-games/blood-fluid"]
+	path = projects/graphics-audio-and-games/blood-fluid
+	url = https://github.com/francescoxx/blood-fluid.git
+	update = none
+	shallow = true
