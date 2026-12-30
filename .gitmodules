@@ -9961,3 +9961,13 @@
 	url = https://github.com/martinmikusat/hw_blood_tracing.git
 	update = none
 	shallow = true
+[submodule "projects/ai-and-agents/blood-studio"]
+	path = projects/ai-and-agents/blood-studio
+	url = https://github.com/maschad96/blood-studio.git
+	update = none
+	shallow = true
+[submodule "projects/apps/bloodzip"]
+	path = projects/apps/bloodzip
+	url = https://github.com/mayopotato1/bloodzip.git
+	update = none
+	shallow = true
