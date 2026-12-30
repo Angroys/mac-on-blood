@@ -9451,3 +9451,28 @@
 	url = https://github.com/actions-marketplace-validations/vibe-with-me-tools_phpwhiff.git
 	update = none
 	shallow = true
+[submodule "projects/ai-and-agents/ios-cua"]
+	path = projects/ai-and-agents/ios-cua
+	url = https://github.com/adityuhkapoor/ios-cua.git
+	update = none
+	shallow = true
+[submodule "projects/command-line/parcelas-blood"]
+	path = projects/command-line/parcelas-blood
+	url = https://github.com/admnwk/parcelas-blood.git
+	update = none
+	shallow = true
+[submodule "projects/web-and-network/blood-floci"]
+	path = projects/web-and-network/blood-floci
+	url = https://github.com/adonm/blood-floci.git
+	update = none
+	shallow = true
+[submodule "projects/command-line/bloodstream"]
+	path = projects/command-line/bloodstream
+	url = https://github.com/adonm/bloodstream.git
+	update = none
+	shallow = true
+[submodule "projects/ai-and-agents/blood-traces"]
+	path = projects/ai-and-agents/blood-traces
+	url = https://github.com/agnostai/blood-traces.git
+	update = none
+	shallow = true

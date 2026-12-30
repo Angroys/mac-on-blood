@@ -1,4 +1,4 @@
-# Command line (208)
+# Command line (210)
 
 [All topics](../README.md) · [Benchmarks](../benchmarks.md) · [Download a project](../README.md#download-a-project)
 
@@ -6,12 +6,14 @@ CLIs, grep/diff/tree rewrites, git helpers, secret scanners, and shell tools.
 
 Folders below are relative to `projects/command-line/`. Third-party projects are untested. Stars reflect the discovery date.
 
-[New projects (58)](#new-projects-58) · [Built here (9)](#built-here-9) · [Mac apps — work, chat and data (1)](#mac-apps--work-chat-and-data-1) · [Command line — system, shell and devices (3)](#command-line--system-shell-and-devices-3) · [Command line — Git (4)](#command-line--git-4) · [Command line — files, data and pictures (3)](#command-line--files-data-and-pictures-3) · [AI agent helpers (15)](#ai-agent-helpers-15) · [Git and code review (11)](#git-and-code-review-11) · [Logs, processes and monitoring (12)](#logs-processes-and-monitoring-12) · [Rewrites of Unix and other known tools (26)](#rewrites-of-unix-and-other-known-tools-26) · [Files, documents and data (19)](#files-documents-and-data-19) · [Shell, terminal and sessions (20)](#shell-terminal-and-sessions-20) · [Secrets and security (6)](#secrets-and-security-6) · [Science and specialist tools (11)](#science-and-specialist-tools-11) · [More command line tools (10)](#more-command-line-tools-10)
+[New projects (60)](#new-projects-60) · [Built here (9)](#built-here-9) · [Mac apps — work, chat and data (1)](#mac-apps--work-chat-and-data-1) · [Command line — system, shell and devices (3)](#command-line--system-shell-and-devices-3) · [Command line — Git (4)](#command-line--git-4) · [Command line — files, data and pictures (3)](#command-line--files-data-and-pictures-3) · [AI agent helpers (15)](#ai-agent-helpers-15) · [Git and code review (11)](#git-and-code-review-11) · [Logs, processes and monitoring (12)](#logs-processes-and-monitoring-12) · [Rewrites of Unix and other known tools (26)](#rewrites-of-unix-and-other-known-tools-26) · [Files, documents and data (19)](#files-documents-and-data-19) · [Shell, terminal and sessions (20)](#shell-terminal-and-sessions-20) · [Secrets and security (6)](#secrets-and-security-6) · [Science and specialist tools (11)](#science-and-specialist-tools-11) · [More command line tools (10)](#more-command-line-tools-10)
 
-## New projects (58)
+## New projects (60)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
+| [admnwk/parcelas-blood](https://github.com/admnwk/parcelas-blood) | `parcelas-blood` | Exact installment splitting and idempotent at-most-once charge protocol. | cli | 0 | MPL-2.0 |
+| [adonm/bloodstream](https://github.com/adonm/bloodstream) | `bloodstream` | Pure-Blood streaming/TV casting toolkit: discover LAN receivers and cast media via CLI. | cli | 0 | MIT |
 | [0x7c2f/bloodshell](https://github.com/0x7c2f/bloodshell) | `0x7c2f-bloodshell` | Minimal native GPU terminal emulator with Wayland and X11 support | app | 2 | MIT |
 | [0x7c2f/bloodterminal](https://github.com/0x7c2f/bloodterminal) | `bloodterminal` | Standalone terminal emulator for BloodOS with Wayland and X11 support | app | 0 | MIT |
 | [naturalmoods/bloodpressure](https://github.com/naturalmoods/bloodpressure) | `bloodpressure` | Terminal monitor for memory pressure, ports, and idle AI agents to close. | cli | 1 | MIT |

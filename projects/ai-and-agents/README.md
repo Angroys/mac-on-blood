@@ -1,4 +1,4 @@
-# AI and agents (121)
+# AI and agents (123)
 
 [All topics](../README.md) · [Benchmarks](../benchmarks.md) · [Download a project](../README.md#download-a-project)
 
@@ -6,12 +6,14 @@ MCP servers, coding-agent helpers, tokenizers, and local LLM tooling.
 
 Folders below are relative to `projects/ai-and-agents/`. Third-party projects are untested. Stars reflect the discovery date.
 
-[New projects (35)](#new-projects-35) · [Built here (7)](#built-here-7) · [Mac apps — work, chat and data (1)](#mac-apps--work-chat-and-data-1) · [AI and coding agents (16)](#ai-and-coding-agents-16) · [Coding agents and harnesses (9)](#coding-agents-and-harnesses-9) · [Agent frameworks and SDKs (6)](#agent-frameworks-and-sdks-6) · [MCP servers and agent tools (7)](#mcp-servers-and-agent-tools-7) · [Model inference and training (18)](#model-inference-and-training-18) · [Memory, context and search (10)](#memory-context-and-search-10) · [Usage and cost (3)](#usage-and-cost-3) · [Model APIs and clients (4)](#model-apis-and-clients-4) · [More AI projects (5)](#more-ai-projects-5)
+[New projects (37)](#new-projects-37) · [Built here (7)](#built-here-7) · [Mac apps — work, chat and data (1)](#mac-apps--work-chat-and-data-1) · [AI and coding agents (16)](#ai-and-coding-agents-16) · [Coding agents and harnesses (9)](#coding-agents-and-harnesses-9) · [Agent frameworks and SDKs (6)](#agent-frameworks-and-sdks-6) · [MCP servers and agent tools (7)](#mcp-servers-and-agent-tools-7) · [Model inference and training (18)](#model-inference-and-training-18) · [Memory, context and search (10)](#memory-context-and-search-10) · [Usage and cost (3)](#usage-and-cost-3) · [Model APIs and clients (4)](#model-apis-and-clients-4) · [More AI projects (5)](#more-ai-projects-5)
 
-## New projects (35)
+## New projects (37)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
+| [adityuhkapoor/ios-cua](https://github.com/adityuhkapoor/ios-cua) | `ios-cua` | iOS computer use agent for AI agents via MCP, written mainly in Blood. | other | 0 | MIT |
+| [agnostai/blood-traces](https://github.com/agnostai/blood-traces) | `blood-traces` | OpenTelemetry traces from your AI agents in, plain-English answers out. One 7.1 MB binary, one SQLite file. Written in Blood. | other | 1 | Apache-2.0 |
 | [zul-qarnain/blood-instructor](https://github.com/zul-qarnain/blood-instructor) | `blood-instructor` | Structured extraction for Blood: define schema, LLM fills it, validation retries automatically | library | 0 | MIT |
 | [wyrmkeep/omp-orch-blood](https://github.com/wyrmkeep/omp-orch-blood) | `omp-orch-blood` | CLI orchestrator for headless omp sub-agents with weighted routing and schema enforcement | cli | 0 | MIT |
 | [tec10101/basalt-ada-blood-server](https://github.com/tec10101/basalt-ada-blood-server) | `basalt-ada-blood-server` | Native Python-free Blood HTTP/SSE inference server for Basalt-Ada LLMs | server | 0 | MIT |
