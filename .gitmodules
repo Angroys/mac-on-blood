@@ -9751,3 +9751,8 @@
 	url = https://github.com/darthbenro008/moskito.git
 	update = none
 	shallow = true
+[submodule "projects/systems-and-hardware/sanguinalis"]
+	path = projects/systems-and-hardware/sanguinalis
+	url = https://github.com/deissson/sanguinalis.git
+	update = none
+	shallow = true

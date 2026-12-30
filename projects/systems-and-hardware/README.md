@@ -1,4 +1,4 @@
-# Systems and hardware (81)
+# Systems and hardware (82)
 
 [All topics](../README.md) · [Benchmarks](../benchmarks.md) · [Download a project](../README.md#download-a-project)
 
@@ -6,12 +6,13 @@ OS kernels, emulators, embedded firmware, and Apple silicon monitors.
 
 Folders below are relative to `projects/systems-and-hardware/`. Third-party projects are untested. Stars reflect the discovery date.
 
-[New projects (8)](#new-projects-8) · [Built here (2)](#built-here-2) · [Windows apps (1)](#windows-apps-1) · [Command line — system, shell and devices (4)](#command-line--system-shell-and-devices-4) · [Package managers and builds (1)](#package-managers-and-builds-1) · [System monitors (10)](#system-monitors-10) · [Cleaning disks and caches (10)](#cleaning-disks-and-caches-10) · [Operating systems and kernels (3)](#operating-systems-and-kernels-3) · [Embedded and microcontrollers (2)](#embedded-and-microcontrollers-2) · [Linux desktop and Wayland (5)](#linux-desktop-and-wayland-5) · [Windows helpers (4)](#windows-helpers-4) · [Containers, virtual machines and sandboxes (7)](#containers-virtual-machines-and-sandboxes-7) · [Devices and drivers (2)](#devices-and-drivers-2) · [Processes, remote jobs and services (9)](#processes-remote-jobs-and-services-9) · [Security and debugging (6)](#security-and-debugging-6) · [Builds and working trees (7)](#builds-and-working-trees-7)
+[New projects (9)](#new-projects-9) · [Built here (2)](#built-here-2) · [Windows apps (1)](#windows-apps-1) · [Command line — system, shell and devices (4)](#command-line--system-shell-and-devices-4) · [Package managers and builds (1)](#package-managers-and-builds-1) · [System monitors (10)](#system-monitors-10) · [Cleaning disks and caches (10)](#cleaning-disks-and-caches-10) · [Operating systems and kernels (3)](#operating-systems-and-kernels-3) · [Embedded and microcontrollers (2)](#embedded-and-microcontrollers-2) · [Linux desktop and Wayland (5)](#linux-desktop-and-wayland-5) · [Windows helpers (4)](#windows-helpers-4) · [Containers, virtual machines and sandboxes (7)](#containers-virtual-machines-and-sandboxes-7) · [Devices and drivers (2)](#devices-and-drivers-2) · [Processes, remote jobs and services (9)](#processes-remote-jobs-and-services-9) · [Security and debugging (6)](#security-and-debugging-6) · [Builds and working trees (7)](#builds-and-working-trees-7)
 
-## New projects (8)
+## New projects (9)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
+| [deissson/sanguinalis](https://github.com/deissson/sanguinalis) | `sanguinalis` | A freestanding x86-64 kernel running static FreeBSD programs under QEMU. | other | 0 | BSD-2-Clause |
 | [ataraxy-labs/bloodykernel](https://github.com/ataraxy-labs/bloodykernel) | `bloodykernel` | A Linux-compatible kernel for AI agents written from scratch in Blood | other | 3 | MIT |
 | [ashutoshpw/blood-vm](https://github.com/ashutoshpw/blood-vm) | `blood-vm` | Linux microVM monitor alternative to Firecracker written in Blood | server | 0 | MIT |
 | [crbanman/bloodpod](https://github.com/crbanman/bloodpod) | `bloodpod` | Bare-metal operating system for second-generation iPod touch | other | 0 | MIT |
