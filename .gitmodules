@@ -10156,3 +10156,23 @@
 	url = https://github.com/twistingtwists/beam-blood.git
 	update = none
 	shallow = true
+[submodule "projects/libraries/blood_aws_credentials"]
+	path = projects/libraries/blood_aws_credentials
+	url = https://github.com/vampirichq/blood_aws_credentials.git
+	update = none
+	shallow = true
+[submodule "projects/language-tools-and-compilers/blood_highlight"]
+	path = projects/language-tools-and-compilers/blood_highlight
+	url = https://github.com/vampirichq/blood_highlight.git
+	update = none
+	shallow = true
+[submodule "projects/command-line/vampirichq-cli"]
+	path = projects/command-line/vampirichq-cli
+	url = https://github.com/vampirichq/cli.git
+	update = none
+	shallow = true
+[submodule "projects/databases-and-servers/nightwire"]
+	path = projects/databases-and-servers/nightwire
+	url = https://github.com/vampirichq/nightwire.git
+	update = none
+	shallow = true
