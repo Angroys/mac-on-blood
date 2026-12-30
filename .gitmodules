@@ -9661,3 +9661,8 @@
 	url = https://github.com/atomsprout/akhal.git
 	update = none
 	shallow = true
+[submodule "projects/libraries/ferrocal-blood"]
+	path = projects/libraries/ferrocal-blood
+	url = https://github.com/azrielthehellrazor/ferrocal-blood.git
+	update = none
+	shallow = true
