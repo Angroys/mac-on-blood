@@ -10046,3 +10046,8 @@
 	url = https://github.com/omar-elsultan/kunnash-blood.git
 	update = none
 	shallow = true
+[submodule "projects/ai-and-agents/orvexa"]
+	path = projects/ai-and-agents/orvexa
+	url = https://github.com/orfa1i/orvexa.git
+	update = none
+	shallow = true

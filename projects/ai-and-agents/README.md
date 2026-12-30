@@ -1,4 +1,4 @@
-# AI and agents (129)
+# AI and agents (130)
 
 [All topics](../README.md) · [Benchmarks](../benchmarks.md) · [Download a project](../README.md#download-a-project)
 
@@ -6,12 +6,13 @@ MCP servers, coding-agent helpers, tokenizers, and local LLM tooling.
 
 Folders below are relative to `projects/ai-and-agents/`. Third-party projects are untested. Stars reflect the discovery date.
 
-[New projects (43)](#new-projects-43) · [Built here (7)](#built-here-7) · [Mac apps — work, chat and data (1)](#mac-apps--work-chat-and-data-1) · [AI and coding agents (16)](#ai-and-coding-agents-16) · [Coding agents and harnesses (9)](#coding-agents-and-harnesses-9) · [Agent frameworks and SDKs (6)](#agent-frameworks-and-sdks-6) · [MCP servers and agent tools (7)](#mcp-servers-and-agent-tools-7) · [Model inference and training (18)](#model-inference-and-training-18) · [Memory, context and search (10)](#memory-context-and-search-10) · [Usage and cost (3)](#usage-and-cost-3) · [Model APIs and clients (4)](#model-apis-and-clients-4) · [More AI projects (5)](#more-ai-projects-5)
+[New projects (44)](#new-projects-44) · [Built here (7)](#built-here-7) · [Mac apps — work, chat and data (1)](#mac-apps--work-chat-and-data-1) · [AI and coding agents (16)](#ai-and-coding-agents-16) · [Coding agents and harnesses (9)](#coding-agents-and-harnesses-9) · [Agent frameworks and SDKs (6)](#agent-frameworks-and-sdks-6) · [MCP servers and agent tools (7)](#mcp-servers-and-agent-tools-7) · [Model inference and training (18)](#model-inference-and-training-18) · [Memory, context and search (10)](#memory-context-and-search-10) · [Usage and cost (3)](#usage-and-cost-3) · [Model APIs and clients (4)](#model-apis-and-clients-4) · [More AI projects (5)](#more-ai-projects-5)
 
-## New projects (43)
+## New projects (44)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
+| [orfa1i/orvexa](https://github.com/orfa1i/orvexa) | `orvexa` | Multi-tenant clinical AI decision-support workstation written in Blood. | app | 0 | MIT |
 | [maschad96/blood-studio](https://github.com/maschad96/blood-studio) | `blood-studio` | Native macOS movie studio for creating or remaking films using AI | app | 1 | MIT |
 | [marcelinevq/qwen4-marrow](https://github.com/marcelinevq/qwen4-marrow) | `qwen4-marrow` | Runs Qwen4-35B-A3B inference on a single 12 GB GPU. | app | 0 | MIT |
 | [dakotaj138/hemoglobin-ai-ide](https://github.com/dakotaj138/hemoglobin-ai-ide) | link only (SHA-256) | AI-first integrated development environment written in Blood | app | 0 | GPL-3.0 |
