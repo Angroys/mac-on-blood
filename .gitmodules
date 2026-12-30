@@ -10101,3 +10101,8 @@
 	url = https://github.com/seankuipers/bloodfin.git
 	update = none
 	shallow = true
+[submodule "projects/command-line/decant"]
+	path = projects/command-line/decant
+	url = https://github.com/sergiom16sb/decant.git
+	update = none
+	shallow = true
