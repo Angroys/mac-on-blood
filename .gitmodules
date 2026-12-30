@@ -9636,3 +9636,13 @@
 	url = https://github.com/apollume-labs/cglib-blood.git
 	update = none
 	shallow = true
+[submodule "projects/command-line/selene"]
+	path = projects/command-line/selene
+	url = https://github.com/archdaemon87/selene.git
+	update = none
+	shallow = true
+[submodule "projects/command-line/potato-code"]
+	path = projects/command-line/potato-code
+	url = https://github.com/arinborgamer/potato-code.git
+	update = none
+	shallow = true
