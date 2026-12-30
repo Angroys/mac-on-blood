@@ -9441,3 +9441,13 @@
 	url = https://github.com/1337hero/1337-engine-blood.git
 	update = none
 	shallow = true
+[submodule "projects/apps/blood-mp"]
+	path = projects/apps/blood-mp
+	url = https://github.com/abeb021/blood-mp.git
+	update = none
+	shallow = true
+[submodule "projects/language-tools-and-compilers/vibe-with-me-tools_phpwhiff"]
+	path = projects/language-tools-and-compilers/vibe-with-me-tools_phpwhiff
+	url = https://github.com/actions-marketplace-validations/vibe-with-me-tools_phpwhiff.git
+	update = none
+	shallow = true
