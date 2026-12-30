@@ -10096,3 +10096,8 @@
 	url = https://github.com/sanji0987/blearn.git
 	update = none
 	shallow = true
+[submodule "projects/apps/seankuipers-bloodfin"]
+	path = projects/apps/seankuipers-bloodfin
+	url = https://github.com/seankuipers/bloodfin.git
+	update = none
+	shallow = true
