@@ -9871,3 +9871,8 @@
 	url = https://github.com/jet-si/limbri.git
 	update = none
 	shallow = true
+[submodule "projects/graphics-audio-and-games/the-cavern"]
+	path = projects/graphics-audio-and-games/the-cavern
+	url = https://github.com/johnnygreco/the-cavern.git
+	update = none
+	shallow = true
