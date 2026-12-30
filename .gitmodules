@@ -9876,3 +9876,28 @@
 	url = https://github.com/johnnygreco/the-cavern.git
 	update = none
 	shallow = true
+[submodule "projects/web-and-network/jrh89-aorta"]
+	path = projects/web-and-network/jrh89-aorta
+	url = https://github.com/jrh89/aorta.git
+	update = none
+	shallow = true
+[submodule "projects/command-line/bloodbank"]
+	path = projects/command-line/bloodbank
+	url = https://github.com/jrh89/bloodbank.git
+	update = none
+	shallow = true
+[submodule "projects/language-tools-and-compilers/coagulate"]
+	path = projects/language-tools-and-compilers/coagulate
+	url = https://github.com/jrh89/coagulate.git
+	update = none
+	shallow = true
+[submodule "projects/systems-and-hardware/hemos"]
+	path = projects/systems-and-hardware/hemos
+	url = https://github.com/jrh89/hemos.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/plasma"]
+	path = projects/libraries/plasma
+	url = https://github.com/jrh89/plasma.git
+	update = none
+	shallow = true

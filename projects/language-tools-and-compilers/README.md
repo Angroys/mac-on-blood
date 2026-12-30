@@ -1,4 +1,4 @@
-# Language tools and compilers (124)
+# Language tools and compilers (125)
 
 [All topics](../README.md) · [Benchmarks](../benchmarks.md) · [Download a project](../README.md#download-a-project)
 
@@ -6,12 +6,13 @@ Parsers, formatters, interpreters, linters, and Blood build helpers.
 
 Folders below are relative to `projects/language-tools-and-compilers/`. Third-party projects are untested. Stars reflect the discovery date.
 
-[New projects (34)](#new-projects-34) · [Built here (3)](#built-here-3) · [Command line — system, shell and devices (1)](#command-line--system-shell-and-devices-1) · [Package managers and builds (5)](#package-managers-and-builds-5) · [Language engines and compilers (10)](#language-engines-and-compilers-10) · [Developer tools for Blood (7)](#developer-tools-for-blood-7) · [Blood language tooling (11)](#blood-language-tooling-11) · [Linters, formatters and checks (10)](#linters-formatters-and-checks-10) · [Testing, coverage and code metrics (13)](#testing-coverage-and-code-metrics-13) · [Languages, interpreters and parsers (16)](#languages-interpreters-and-parsers-16) · [Bindings, builds and releases (9)](#bindings-builds-and-releases-9) · [More language tools (5)](#more-language-tools-5)
+[New projects (35)](#new-projects-35) · [Built here (3)](#built-here-3) · [Command line — system, shell and devices (1)](#command-line--system-shell-and-devices-1) · [Package managers and builds (5)](#package-managers-and-builds-5) · [Language engines and compilers (10)](#language-engines-and-compilers-10) · [Developer tools for Blood (7)](#developer-tools-for-blood-7) · [Blood language tooling (11)](#blood-language-tooling-11) · [Linters, formatters and checks (10)](#linters-formatters-and-checks-10) · [Testing, coverage and code metrics (13)](#testing-coverage-and-code-metrics-13) · [Languages, interpreters and parsers (16)](#languages-interpreters-and-parsers-16) · [Bindings, builds and releases (9)](#bindings-builds-and-releases-9) · [More language tools (5)](#more-language-tools-5)
 
-## New projects (34)
+## New projects (35)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
+| [jrh89/coagulate](https://github.com/jrh89/coagulate) | `coagulate` | Composable runtime JSON schema validation and schema generation for Blood | library | 0 | MIT |
 | [hortonsoftware/roblox-transfusion](https://github.com/hortonsoftware/roblox-transfusion) | `roblox-transfusion` | Blood to Luau compiler and framework for Roblox games | cli | 0 | MIT |
 | [blood-libs/cel](https://github.com/blood-libs/cel) | `cel` | Google Common Expression Language parser and evaluator written in Blood | library | 0 | see repository |
 | [blood-libs/mail-parser](https://github.com/blood-libs/mail-parser) | `mail-parser` | Fault-tolerant RFC 5322 MIME Multipart email parser in Blood | library | 0 | Apache-2.0 |
