@@ -9806,3 +9806,23 @@
 	url = https://github.com/gobloxy/bloodxl.git
 	update = none
 	shallow = true
+[submodule "projects/systems-and-hardware/bloodkernel"]
+	path = projects/systems-and-hardware/bloodkernel
+	url = https://github.com/grammercy/bloodkernel.git
+	update = none
+	shallow = true
+[submodule "projects/graphics-audio-and-games/bloodsurvivor"]
+	path = projects/graphics-audio-and-games/bloodsurvivor
+	url = https://github.com/gtdev87/bloodsurvivor.git
+	update = none
+	shallow = true
+[submodule "projects/web-and-network/antibiotic"]
+	path = projects/web-and-network/antibiotic
+	url = https://github.com/guneshraj/antibiotic.git
+	update = none
+	shallow = true
+[submodule "projects/graphics-audio-and-games/bloodym"]
+	path = projects/graphics-audio-and-games/bloodym
+	url = https://github.com/gusquadri/bloodym.git
+	update = none
+	shallow = true
