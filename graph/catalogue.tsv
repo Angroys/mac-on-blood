@@ -203,6 +203,7 @@ textdistance-blood	libraries	Mac on Blood	Ports with code	Text	Similarity of tex
 titlecase-blood	libraries	Mac on Blood	Ports with code	Text	Headlines in title case		titlecase	libraries/titlecase-blood	https://github.com/Angroys/titlecase-blood
 wcwidth-port-blood	libraries	Mac on Blood	Ports with code	Text	How many terminal cells a text takes		wcwidth	libraries/wcwidth-port-blood	https://github.com/Angroys/wcwidth-port-blood
 word2number-blood	libraries	Mac on Blood	Ports with code	Text	English number words to numbers		word2number	libraries/word2number-blood	https://github.com/Angroys/word2number-blood
+vladmontana/bloodmemory	projects	other	AI and agents	New projects	Local-first long-term memory and knowledge consolidation engine for AI coding agents	Apache-2.0		projects/ai-and-agents/bloodmemory	https://github.com/vladmontana/bloodmemory
 vampirichq/vamp_llm	projects	other	AI and agents	New projects	Blood library for typed Ollama text chat in Vampiric apps	MIT		projects/ai-and-agents/vamp_llm	https://github.com/vampirichq/vamp_llm
 vampirichq/vamp_mcp	projects	other	AI and agents	New projects	Typed Model Context Protocol tools for Vampiric websites in Blood	MIT		projects/ai-and-agents/vamp_mcp	https://github.com/vampirichq/vamp_mcp
 tiwariji-07/suture	projects	other	AI and agents	New projects	A native app for running many coding agents side by side, written in Blood.	MIT		projects/ai-and-agents/suture	https://github.com/tiwariji-07/suture

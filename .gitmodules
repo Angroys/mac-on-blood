@@ -10231,3 +10231,8 @@
 	url = https://github.com/vampirichq/vamp_stripe.git
 	update = none
 	shallow = true
+[submodule "projects/ai-and-agents/bloodmemory"]
+	path = projects/ai-and-agents/bloodmemory
+	url = https://github.com/vladmontana/bloodmemory.git
+	update = none
+	shallow = true
