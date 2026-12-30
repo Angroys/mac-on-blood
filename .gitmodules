@@ -9921,3 +9921,23 @@
 	url = https://github.com/leanfoundry/bloodgate.git
 	update = none
 	shallow = true
+[submodule "projects/apps/microblood"]
+	path = projects/apps/microblood
+	url = https://github.com/loml-1989/microblood.git
+	update = none
+	shallow = true
+[submodule "projects/graphics-audio-and-games/bloodsynth"]
+	path = projects/graphics-audio-and-games/bloodsynth
+	url = https://github.com/lordemonad/bloodsynth.git
+	update = none
+	shallow = true
+[submodule "projects/graphics-audio-and-games/blood-racer"]
+	path = projects/graphics-audio-and-games/blood-racer
+	url = https://github.com/loserdenji/blood-racer.git
+	update = none
+	shallow = true
+[submodule "projects/graphics-audio-and-games/bloody-ide"]
+	path = projects/graphics-audio-and-games/bloody-ide
+	url = https://github.com/louwidev/bloody-ide.git
+	update = none
+	shallow = true
