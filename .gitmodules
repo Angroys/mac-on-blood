@@ -10131,3 +10131,8 @@
 	url = https://github.com/stringnick/zrowui-fluidkit.git
 	update = none
 	shallow = true
+[submodule "projects/graphics-audio-and-games/menstrual-blood"]
+	path = projects/graphics-audio-and-games/menstrual-blood
+	url = https://github.com/threenativehq/menstrual-blood.git
+	update = none
+	shallow = true

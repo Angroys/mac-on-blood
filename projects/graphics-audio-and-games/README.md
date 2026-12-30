@@ -1,4 +1,4 @@
-# Graphics, audio and games (254)
+# Graphics, audio and games (255)
 
 [All topics](../README.md) · [Benchmarks](../benchmarks.md) · [Download a project](../README.md#download-a-project)
 
@@ -6,12 +6,13 @@
 
 Folders below are relative to `projects/graphics-audio-and-games/`. Third-party projects are untested. Stars reflect the discovery date.
 
-[New projects (94)](#new-projects-94) · [Built here (1)](#built-here-1) · [Mac apps — screen and media (4)](#mac-apps--screen-and-media-4) · [Windows apps (2)](#windows-apps-2) · [Command line — files, data and pictures (3)](#command-line--files-data-and-pictures-3) · [Databases and servers (1)](#databases-and-servers-1) · [Graphics and design (11)](#graphics-and-design-11) · [Developer tools for Blood (1)](#developer-tools-for-blood-1) · [Emulators and game ports (13)](#emulators-and-game-ports-13) · [Game engines and frameworks (13)](#game-engines-and-frameworks-13) · [Games (34)](#games-34) · [3D, rendering and graphics libraries (15)](#3d-rendering-and-graphics-libraries-15) · [Images, fonts and icons (11)](#images-fonts-and-icons-11) · [Audio and music (17)](#audio-and-music-17) · [Video and screen recording (12)](#video-and-screen-recording-12) · [Visualizers and terminal art (9)](#visualizers-and-terminal-art-9) · [Windows and desktop helpers (9)](#windows-and-desktop-helpers-9) · [Design and creative apps (4)](#design-and-creative-apps-4)
+[New projects (95)](#new-projects-95) · [Built here (1)](#built-here-1) · [Mac apps — screen and media (4)](#mac-apps--screen-and-media-4) · [Windows apps (2)](#windows-apps-2) · [Command line — files, data and pictures (3)](#command-line--files-data-and-pictures-3) · [Databases and servers (1)](#databases-and-servers-1) · [Graphics and design (11)](#graphics-and-design-11) · [Developer tools for Blood (1)](#developer-tools-for-blood-1) · [Emulators and game ports (13)](#emulators-and-game-ports-13) · [Game engines and frameworks (13)](#game-engines-and-frameworks-13) · [Games (34)](#games-34) · [3D, rendering and graphics libraries (15)](#3d-rendering-and-graphics-libraries-15) · [Images, fonts and icons (11)](#images-fonts-and-icons-11) · [Audio and music (17)](#audio-and-music-17) · [Video and screen recording (12)](#video-and-screen-recording-12) · [Visualizers and terminal art (9)](#visualizers-and-terminal-art-9) · [Windows and desktop helpers (9)](#windows-and-desktop-helpers-9) · [Design and creative apps (4)](#design-and-creative-apps-4)
 
-## New projects (94)
+## New projects (95)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
+| [threenativehq/menstrual-blood](https://github.com/threenativehq/menstrual-blood) | `menstrual-blood` | Unity scripting API reimplemented in Blood for browser and Linux games | library | 1 | MIT |
 | [perquiro/drawblood3d](https://github.com/perquiro/drawblood3d) | `drawblood3d` | Real-time 3D graphics library for Blood on web and desktop. | library | 0 | MIT |
 | [nxssie/drawblood](https://github.com/nxssie/drawblood) | `nxssie-drawblood` | Native Linux digital audio workstation with MIDI, VST3, and WAV export. | app | 0 | GPL-3.0 |
 | [lordemonad/bloodsynth](https://github.com/lordemonad/bloodsynth) | `bloodsynth` | Sound design studio and instruments for Apple silicon Macs | app | 22 | MIT |
