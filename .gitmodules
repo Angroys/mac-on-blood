@@ -9491,3 +9491,18 @@
 	url = https://github.com/aimantas/sistemele-blood.git
 	update = none
 	shallow = true
+[submodule "projects/apps/bloodcord"]
+	path = projects/apps/bloodcord
+	url = https://github.com/akrothschild/bloodcord.git
+	update = none
+	shallow = true
+[submodule "projects/graphics-audio-and-games/bloodify-android"]
+	path = projects/graphics-audio-and-games/bloodify-android
+	url = https://github.com/alejj4/bloodify-android.git
+	update = none
+	shallow = true
+[submodule "projects/web-and-network/globin"]
+	path = projects/web-and-network/globin
+	url = https://github.com/alekangelov/globin.git
+	update = none
+	shallow = true
