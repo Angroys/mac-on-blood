@@ -10106,3 +10106,13 @@
 	url = https://github.com/sergiom16sb/decant.git
 	update = none
 	shallow = true
+[submodule "projects/command-line/colab-blood"]
+	path = projects/command-line/colab-blood
+	url = https://github.com/shamanicarts/colab-blood.git
+	update = none
+	shallow = true
+[submodule "projects/databases-and-servers/leyline"]
+	path = projects/databases-and-servers/leyline
+	url = https://github.com/shard/leyline.git
+	update = none
+	shallow = true
