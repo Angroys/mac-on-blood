@@ -10051,3 +10051,8 @@
 	url = https://github.com/orfa1i/orvexa.git
 	update = none
 	shallow = true
+[submodule "projects/libraries/uci-blood"]
+	path = projects/libraries/uci-blood
+	url = https://github.com/pedrfelip/uci-blood.git
+	update = none
+	shallow = true
