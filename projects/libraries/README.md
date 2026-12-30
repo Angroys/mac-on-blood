@@ -1,4 +1,4 @@
-# Libraries (283)
+# Libraries (285)
 
 [All topics](../README.md) · [Benchmarks](../benchmarks.md) · [Download a project](../README.md#download-a-project)
 
@@ -6,12 +6,14 @@ Reusable Blood packages for crypto, compression, parsing, math, and UI.
 
 Folders below are relative to `projects/libraries/`. Third-party projects are untested. Stars reflect the discovery date.
 
-[New projects (131)](#new-projects-131) · [Parsing and file formats (38)](#parsing-and-file-formats-38) · [Networking, APIs and SDKs (17)](#networking-apis-and-sdks-17) · [Data structures, search and algorithms (16)](#data-structures-search-and-algorithms-16) · [Math, science and geo (10)](#math-science-and-geo-10) · [Crypto, auth and security (12)](#crypto-auth-and-security-12) · [Terminal, CLI and logging (5)](#terminal-cli-and-logging-5) · [Graphics, UI and fonts (11)](#graphics-ui-and-fonts-11) · [Databases and storage (3)](#databases-and-storage-3) · [Runtime, async and interop (10)](#runtime-async-and-interop-10) · [Text and Unicode (12)](#text-and-unicode-12) · [Tokenizers and AI (8)](#tokenizers-and-ai-8) · [Library collections (10)](#library-collections-10)
+[New projects (133)](#new-projects-133) · [Parsing and file formats (38)](#parsing-and-file-formats-38) · [Networking, APIs and SDKs (17)](#networking-apis-and-sdks-17) · [Data structures, search and algorithms (16)](#data-structures-search-and-algorithms-16) · [Math, science and geo (10)](#math-science-and-geo-10) · [Crypto, auth and security (12)](#crypto-auth-and-security-12) · [Terminal, CLI and logging (5)](#terminal-cli-and-logging-5) · [Graphics, UI and fonts (11)](#graphics-ui-and-fonts-11) · [Databases and storage (3)](#databases-and-storage-3) · [Runtime, async and interop (10)](#runtime-async-and-interop-10) · [Text and Unicode (12)](#text-and-unicode-12) · [Tokenizers and AI (8)](#tokenizers-and-ai-8) · [Library collections (10)](#library-collections-10)
 
-## New projects (131)
+## New projects (133)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
+| [alexgorbatchev/djtools-blood](https://github.com/alexgorbatchev/djtools-blood) | `djtools-blood` | Library for reading and writing DJ collection data in Blood | library | 0 | MIT |
+| [alexgorbatchev/engine-stems-blood](https://github.com/alexgorbatchev/engine-stems-blood) | `engine-stems-blood` | Inspects Engine DJ stem container metadata from Blood programs. | library | 0 | MIT |
 | [alexgorbatchev/chromaprint-blood](https://github.com/alexgorbatchev/chromaprint-blood) | `chromaprint-blood` | Generates AcoustID-compatible audio fingerprints and matches segments | library | 0 | MIT |
 | [ahmethacibalgil/blood-cel](https://github.com/ahmethacibalgil/blood-cel) | `blood-cel` | CEL expression engine library in pure Blood with optional static type checking | library | 0 | MIT |
 | [wobi848/bacnet.blood](https://github.com/wobi848/bacnet.blood) | `bacnet.blood` | BACnet/IP client library for Blood to search devices and read values | library | 0 | MIT |

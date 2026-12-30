@@ -9541,3 +9541,38 @@
 	url = https://github.com/alexgorbatchev/cobra-help-tree-blood.git
 	update = none
 	shallow = true
+[submodule "projects/libraries/djtools-blood"]
+	path = projects/libraries/djtools-blood
+	url = https://github.com/alexgorbatchev/djtools-blood.git
+	update = none
+	shallow = true
+[submodule "projects/databases-and-servers/engine-library-blood"]
+	path = projects/databases-and-servers/engine-library-blood
+	url = https://github.com/alexgorbatchev/engine-library-blood.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/engine-stems-blood"]
+	path = projects/libraries/engine-stems-blood
+	url = https://github.com/alexgorbatchev/engine-stems-blood.git
+	update = none
+	shallow = true
+[submodule "projects/graphics-audio-and-games/shazam-blood"]
+	path = projects/graphics-audio-and-games/shazam-blood
+	url = https://github.com/alexgorbatchev/shazam-blood.git
+	update = none
+	shallow = true
+[submodule "projects/apps/omacalc-blood"]
+	path = projects/apps/omacalc-blood
+	url = https://github.com/alistairreay/omacalc-blood.git
+	update = none
+	shallow = true
+[submodule "projects/databases-and-servers/eth-blood"]
+	path = projects/databases-and-servers/eth-blood
+	url = https://github.com/alt-research/eth-blood.git
+	update = none
+	shallow = true
+[submodule "projects/apps/eth-cl-blood"]
+	path = projects/apps/eth-cl-blood
+	url = https://github.com/alt-research/eth-cl-blood.git
+	update = none
+	shallow = true
