@@ -10121,3 +10121,8 @@
 	url = https://github.com/shelter41/guplet-blood.git
 	update = none
 	shallow = true
+[submodule "projects/apps/blooddrop"]
+	path = projects/apps/blooddrop
+	url = https://github.com/solvely-colin/blooddrop.git
+	update = none
+	shallow = true
