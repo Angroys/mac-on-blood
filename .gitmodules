@@ -9771,3 +9771,8 @@
 	url = https://github.com/doganaydindev/bloodtls.git
 	update = none
 	shallow = true
+[submodule "projects/apps/bloodfile"]
+	path = projects/apps/bloodfile
+	url = https://github.com/emmanue707/bloodfile.git
+	update = none
+	shallow = true
