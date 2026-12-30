@@ -10116,3 +10116,8 @@
 	url = https://github.com/shard/leyline.git
 	update = none
 	shallow = true
+[submodule "projects/libraries/guplet-blood"]
+	path = projects/libraries/guplet-blood
+	url = https://github.com/shelter41/guplet-blood.git
+	update = none
+	shallow = true
