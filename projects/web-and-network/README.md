@@ -1,4 +1,4 @@
-# Web and network (177)
+# Web and network (178)
 
 [All topics](../README.md) · [Benchmarks](../benchmarks.md) · [Download a project](../README.md#download-a-project)
 
@@ -6,12 +6,13 @@ HTTP servers, proxies, Matrix clients, DNS tools, and protocol parsers.
 
 Folders below are relative to `projects/web-and-network/`. Third-party projects are untested. Stars reflect the discovery date.
 
-[New projects (66)](#new-projects-66) · [Built here (2)](#built-here-2) · [Mac apps — work, chat and data (1)](#mac-apps--work-chat-and-data-1) · [Mac apps — screen and media (1)](#mac-apps--screen-and-media-1) · [Browsers and web (5)](#browsers-and-web-5) · [Command line — files, data and pictures (1)](#command-line--files-data-and-pictures-1) · [Web frameworks and UI (19)](#web-frameworks-and-ui-19) · [Static sites and publishing (7)](#static-sites-and-publishing-7) · [Servers, gateways and MCP servers (17)](#servers-gateways-and-mcp-servers-17) · [HTTP, API clients and SDKs (14)](#http-api-clients-and-sdks-14) · [Protocols and networking (14)](#protocols-and-networking-14) · [Search, feeds and downloads (4)](#search-feeds-and-downloads-4) · [Chat and messaging (7)](#chat-and-messaging-7) · [Browsers, engines and automation (6)](#browsers-engines-and-automation-6) · [Streaming, sharing and remote access (8)](#streaming-sharing-and-remote-access-8) · [Sign-in and security (5)](#sign-in-and-security-5)
+[New projects (67)](#new-projects-67) · [Built here (2)](#built-here-2) · [Mac apps — work, chat and data (1)](#mac-apps--work-chat-and-data-1) · [Mac apps — screen and media (1)](#mac-apps--screen-and-media-1) · [Browsers and web (5)](#browsers-and-web-5) · [Command line — files, data and pictures (1)](#command-line--files-data-and-pictures-1) · [Web frameworks and UI (19)](#web-frameworks-and-ui-19) · [Static sites and publishing (7)](#static-sites-and-publishing-7) · [Servers, gateways and MCP servers (17)](#servers-gateways-and-mcp-servers-17) · [HTTP, API clients and SDKs (14)](#http-api-clients-and-sdks-14) · [Protocols and networking (14)](#protocols-and-networking-14) · [Search, feeds and downloads (4)](#search-feeds-and-downloads-4) · [Chat and messaging (7)](#chat-and-messaging-7) · [Browsers, engines and automation (6)](#browsers-engines-and-automation-6) · [Streaming, sharing and remote access (8)](#streaming-sharing-and-remote-access-8) · [Sign-in and security (5)](#sign-in-and-security-5)
 
-## New projects (66)
+## New projects (67)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
+| [henrymarks1/blood-proxy](https://github.com/henrymarks1/blood-proxy) | `blood-proxy` | Experimental forward proxy library inspired by goproxy | library | 0 | BSD-3-Clause |
 | [guneshraj/antibiotic](https://github.com/guneshraj/antibiotic) | `antibiotic` | Compiles ASP-style web pages into native Blood programs for servers or Lambda. | cli | 0 | MIT |
 | [felsilva15/blood-form](https://github.com/felsilva15/blood-form) | `blood-form` | Parametric CAD workbench running locally in browser | app | 0 | MIT |
 | [everyday-workflows/bloodgate](https://github.com/everyday-workflows/bloodgate) | `bloodgate` | Native Streamable HTTP MCP gateway and OAuth 2.1 bridge | server | 1 | MIT |

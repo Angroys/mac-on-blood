@@ -9826,3 +9826,8 @@
 	url = https://github.com/gusquadri/bloodym.git
 	update = none
 	shallow = true
+[submodule "projects/web-and-network/blood-proxy"]
+	path = projects/web-and-network/blood-proxy
+	url = https://github.com/henrymarks1/blood-proxy.git
+	update = none
+	shallow = true
