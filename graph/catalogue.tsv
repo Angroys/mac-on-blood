@@ -339,6 +339,7 @@ leviathofnoesia/blood-rain	projects	other	AI and agents	More AI projects	Windows
 vilmerfrost/broute	projects	other	AI and agents	More AI projects	Suggests AI models for coding tasks and detects stuck agents	MIT		projects/ai-and-agents/broute	https://github.com/vilmerfrost/broute
 nathabonfim59/bfazai	projects	other	AI and agents	More AI projects	Desktop automation agent that executes requests on Wayland	MIT		projects/ai-and-agents/bfazai	https://github.com/nathabonfim59/bfazai
 vasilvestre/bloodwork	projects	other	AI and agents	More AI projects	Isometric office for OpenCode and Claude Code agents	MIT		projects/ai-and-agents/vasilvestre-bloodwork	https://github.com/vasilvestre/bloodwork
+yan-xbt/bloodtrail	projects	other	Apps	New projects	CCleaner alternative showing app memory, CPU, servers, microphone, junk, and startup activity.	MIT		projects/apps/bloodtrail	https://github.com/yan-xbt/bloodtrail
 willydur/bloodcode	projects	other	Apps	New projects	A small, fast macOS window to read, compare, search and edit code.	MIT		projects/apps/bloodcode	https://github.com/willydur/bloodcode
 stringnick/zrowui-fluidkit	projects	other	Apps	New projects	Fluid Functionalism UI components ported to Blood for zrowui native apps	MIT		projects/apps/zrowui-fluidkit	https://github.com/stringnick/zrowui-fluidkit
 solvely-colin/blooddrop	projects	other	Apps	New projects	Self-hosted file transfers, one-way folder sync, headless Linux inbox via WebRTC	MIT		projects/apps/blooddrop	https://github.com/solvely-colin/blooddrop
@@ -1273,6 +1274,8 @@ ericfode/knowledge-compiler-blood	projects	other	Language tools and compilers	Mo
 michidk/clot	projects	other	Language tools and compilers	More language tools	Env variables config files validation rules and richer help for Blood std.cli	MIT		projects/language-tools-and-compilers/michidk-clot	https://github.com/michidk/clot
 ravixalgorithm/vein	projects	other	Language tools and compilers	More language tools	Small coding agent for Claude written in Blood	MIT		projects/language-tools-and-compilers/ravixalgorithm-vein	https://github.com/ravixalgorithm/vein
 samonide/bloodmix	projects	other	Language tools and compilers	More language tools	Repomix port to Blood that packs a repo into one AI-ready file	MIT		projects/language-tools-and-compilers/bloodmix	https://github.com/samonide/bloodmix
+xxcreepz/blood-bm25	projects	other	Libraries	New projects	Finds passages in texts that best answer a query using BM25	MIT		projects/libraries/xxcreepz-blood-bm25	https://github.com/xxcreepz/blood-bm25
+xxcreepz/blood-qr	projects	other	Libraries	New projects	Pure Blood library for reading QR codes from images	MIT		projects/libraries/xxcreepz-blood-qr	https://github.com/xxcreepz/blood-qr
 wobi848/serial.blood	projects	other	Libraries	New projects	Serial port library for Blood on Linux: open, read, write, list	MIT		projects/libraries/serial.blood	https://github.com/wobi848/serial.blood
 vampirichq/vamp_filters	projects	other	Libraries	New projects	Allowlisted typed query filters for Vampiric and Blood	MIT		projects/libraries/vamp_filters	https://github.com/vampirichq/vamp_filters
 vampirichq/vamp_markdown	projects	other	Libraries	New projects	Renders GFM markdown into typed escaped HTML fragments for Blood.	MIT		projects/libraries/vamp_markdown	https://github.com/vampirichq/vamp_markdown

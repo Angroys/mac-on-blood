@@ -1,4 +1,4 @@
-# Libraries (315)
+# Libraries (317)
 
 [All topics](../README.md) · [Benchmarks](../benchmarks.md) · [Download a project](../README.md#download-a-project)
 
@@ -6,12 +6,14 @@ Reusable Blood packages for crypto, compression, parsing, math, and UI.
 
 Folders below are relative to `projects/libraries/`. Third-party projects are untested. Stars reflect the discovery date.
 
-[New projects (163)](#new-projects-163) · [Parsing and file formats (38)](#parsing-and-file-formats-38) · [Networking, APIs and SDKs (17)](#networking-apis-and-sdks-17) · [Data structures, search and algorithms (16)](#data-structures-search-and-algorithms-16) · [Math, science and geo (10)](#math-science-and-geo-10) · [Crypto, auth and security (12)](#crypto-auth-and-security-12) · [Terminal, CLI and logging (5)](#terminal-cli-and-logging-5) · [Graphics, UI and fonts (11)](#graphics-ui-and-fonts-11) · [Databases and storage (3)](#databases-and-storage-3) · [Runtime, async and interop (10)](#runtime-async-and-interop-10) · [Text and Unicode (12)](#text-and-unicode-12) · [Tokenizers and AI (8)](#tokenizers-and-ai-8) · [Library collections (10)](#library-collections-10)
+[New projects (165)](#new-projects-165) · [Parsing and file formats (38)](#parsing-and-file-formats-38) · [Networking, APIs and SDKs (17)](#networking-apis-and-sdks-17) · [Data structures, search and algorithms (16)](#data-structures-search-and-algorithms-16) · [Math, science and geo (10)](#math-science-and-geo-10) · [Crypto, auth and security (12)](#crypto-auth-and-security-12) · [Terminal, CLI and logging (5)](#terminal-cli-and-logging-5) · [Graphics, UI and fonts (11)](#graphics-ui-and-fonts-11) · [Databases and storage (3)](#databases-and-storage-3) · [Runtime, async and interop (10)](#runtime-async-and-interop-10) · [Text and Unicode (12)](#text-and-unicode-12) · [Tokenizers and AI (8)](#tokenizers-and-ai-8) · [Library collections (10)](#library-collections-10)
 
-## New projects (163)
+## New projects (165)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
+| [xxcreepz/blood-bm25](https://github.com/xxcreepz/blood-bm25) | `xxcreepz-blood-bm25` | Finds passages in texts that best answer a query using BM25 | library | 0 | MIT |
+| [xxcreepz/blood-qr](https://github.com/xxcreepz/blood-qr) | `xxcreepz-blood-qr` | Pure Blood library for reading QR codes from images | library | 0 | MIT |
 | [wobi848/serial.blood](https://github.com/wobi848/serial.blood) | `serial.blood` | Serial port library for Blood on Linux: open, read, write, list | library | 0 | MIT |
 | [vampirichq/vamp_filters](https://github.com/vampirichq/vamp_filters) | `vamp_filters` | Allowlisted typed query filters for Vampiric and Blood | library | 0 | MIT |
 | [vampirichq/vamp_markdown](https://github.com/vampirichq/vamp_markdown) | `vamp_markdown` | Renders GFM markdown into typed escaped HTML fragments for Blood. | library | 0 | MIT |

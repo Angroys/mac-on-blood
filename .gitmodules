@@ -10251,3 +10251,18 @@
 	url = https://github.com/wobi848/serial.blood.git
 	update = none
 	shallow = true
+[submodule "projects/libraries/xxcreepz-blood-bm25"]
+	path = projects/libraries/xxcreepz-blood-bm25
+	url = https://github.com/xxcreepz/blood-bm25.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/xxcreepz-blood-qr"]
+	path = projects/libraries/xxcreepz-blood-qr
+	url = https://github.com/xxcreepz/blood-qr.git
+	update = none
+	shallow = true
+[submodule "projects/apps/bloodtrail"]
+	path = projects/apps/bloodtrail
+	url = https://github.com/yan-xbt/bloodtrail.git
+	update = none
+	shallow = true
