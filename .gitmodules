@@ -9846,3 +9846,13 @@
 	url = https://github.com/jackrdye/blood-mutants.git
 	update = none
 	shallow = true
+[submodule "projects/graphics-audio-and-games/dynamic-island-blood"]
+	path = projects/graphics-audio-and-games/dynamic-island-blood
+	url = https://github.com/jasmin-patel-2110/dynamic-island-blood.git
+	update = none
+	shallow = true
+[submodule "projects/web-and-network/blood-worker"]
+	path = projects/web-and-network/blood-worker
+	url = https://github.com/jasonmohab-ali/blood-worker.git
+	update = none
+	shallow = true
