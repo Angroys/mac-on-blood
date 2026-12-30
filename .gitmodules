@@ -9776,3 +9776,8 @@
 	url = https://github.com/emmanue707/bloodfile.git
 	update = none
 	shallow = true
+[submodule "projects/web-and-network/bloodgate"]
+	path = projects/web-and-network/bloodgate
+	url = https://github.com/everyday-workflows/bloodgate.git
+	update = none
+	shallow = true
