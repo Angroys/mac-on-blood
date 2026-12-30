@@ -203,6 +203,7 @@ textdistance-blood	libraries	Mac on Blood	Ports with code	Text	Similarity of tex
 titlecase-blood	libraries	Mac on Blood	Ports with code	Text	Headlines in title case		titlecase	libraries/titlecase-blood	https://github.com/Angroys/titlecase-blood
 wcwidth-port-blood	libraries	Mac on Blood	Ports with code	Text	How many terminal cells a text takes		wcwidth	libraries/wcwidth-port-blood	https://github.com/Angroys/wcwidth-port-blood
 word2number-blood	libraries	Mac on Blood	Ports with code	Text	English number words to numbers		word2number	libraries/word2number-blood	https://github.com/Angroys/word2number-blood
+sanji0987/blearn	projects	other	AI and agents	New projects	Machine learning building blocks in Blood for data, metrics, and cross-validation.	BSD-3-Clause		projects/ai-and-agents/blearn	https://github.com/sanji0987/blearn
 orfa1i/orvexa	projects	other	AI and agents	New projects	Multi-tenant clinical AI decision-support workstation written in Blood.	MIT		projects/ai-and-agents/orvexa	https://github.com/orfa1i/orvexa
 maschad96/blood-studio	projects	other	AI and agents	New projects	Native macOS movie studio for creating or remaking films using AI	MIT		projects/ai-and-agents/blood-studio	https://github.com/maschad96/blood-studio
 marcelinevq/qwen4-marrow	projects	other	AI and agents	New projects	Runs Qwen4-35B-A3B inference on a single 12 GB GPU.	MIT		projects/ai-and-agents/qwen4-marrow	https://github.com/marcelinevq/qwen4-marrow
@@ -333,6 +334,7 @@ leviathofnoesia/blood-rain	projects	other	AI and agents	More AI projects	Windows
 vilmerfrost/broute	projects	other	AI and agents	More AI projects	Suggests AI models for coding tasks and detects stuck agents	MIT		projects/ai-and-agents/broute	https://github.com/vilmerfrost/broute
 nathabonfim59/bfazai	projects	other	AI and agents	More AI projects	Desktop automation agent that executes requests on Wayland	MIT		projects/ai-and-agents/bfazai	https://github.com/nathabonfim59/bfazai
 vasilvestre/bloodwork	projects	other	AI and agents	More AI projects	Isometric office for OpenCode and Claude Code agents	MIT		projects/ai-and-agents/vasilvestre-bloodwork	https://github.com/vasilvestre/bloodwork
+salahthabet1/ardia-companion	projects	other	Apps	New projects	Floating native desktop companion for Ardia browser built in Blood	MIT		projects/apps/ardia-companion	https://github.com/salahthabet1/ardia-companion
 robby56962354/ichr	projects	other	Apps	New projects	A cross-platform code editor for the Blood programming language	MIT		projects/apps/ichr	https://github.com/robby56962354/ichr
 remzapcypher/blood-firecracker	projects	other	Apps	New projects	Firecracker microVM manager rewritten in the Blood programming language	Apache-2.0		projects/apps/blood-firecracker	https://github.com/remzapcypher/blood-firecracker
 omar-elsultan/kunnash-blood	projects	other	Apps	New projects	Offline-first Arabic Flutter ledger app with native Blood accounting core	MIT		projects/apps/kunnash-blood	https://github.com/omar-elsultan/kunnash-blood
@@ -1643,6 +1645,7 @@ grisetio/iced-t3	projects	other	Systems and hardware	Builds and working trees	De
 henriquemeireles7/bloodgate	projects	other	Systems and hardware	Builds and working trees	Local CI gate anti-cheat linter and serialized merge queue for AI repos	MIT		projects/systems-and-hardware/henriquemeireles7-bloodgate	https://github.com/henriquemeireles7/bloodgate
 maximilianpw/shakedown	projects	other	Systems and hardware	Builds and working trees	Verifies builds work on throwaway stages and remembers progress	MIT		projects/systems-and-hardware/shakedown	https://github.com/maximilianpw/shakedown
 sanguine-blood/blood-checkpoint	projects	other	Systems and hardware	Builds and working trees	Snapshots and restores a working tree without touching .git	MIT		projects/systems-and-hardware/blood-checkpoint	https://github.com/sanguine-blood/blood-checkpoint
+saddexrnx/boha	projects	other	Web and network	New projects	A fast HTTP load tester written in Blood.	MIT		projects/web-and-network/boha	https://github.com/saddexrnx/boha
 miskoto/blood-web	projects	other	Web and network	New projects	Blood web library: JSON schemas, file uploads, Mustache pages, CSRF protection	MIT		projects/web-and-network/miskoto-blood-web	https://github.com/miskoto/blood-web
 jrh89/aorta	projects	other	Web and network	New projects	Pure Blood HTTP router, middleware pipeline, OpenAPI framework, CLI, and MCP server	MIT		projects/web-and-network/jrh89-aorta	https://github.com/jrh89/aorta
 jasonmohab-ali/blood-worker	projects	other	Web and network	New projects	Open-source web scraper and crawler for Vercel using Blood Browser.	MIT		projects/web-and-network/blood-worker	https://github.com/jasonmohab-ali/blood-worker

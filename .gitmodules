@@ -10081,3 +10081,18 @@
 	url = https://github.com/robby56962354/ichr.git
 	update = none
 	shallow = true
+[submodule "projects/web-and-network/boha"]
+	path = projects/web-and-network/boha
+	url = https://github.com/saddexrnx/boha.git
+	update = none
+	shallow = true
+[submodule "projects/apps/ardia-companion"]
+	path = projects/apps/ardia-companion
+	url = https://github.com/salahthabet1/ardia-companion.git
+	update = none
+	shallow = true
+[submodule "projects/ai-and-agents/blearn"]
+	path = projects/ai-and-agents/blearn
+	url = https://github.com/sanji0987/blearn.git
+	update = none
+	shallow = true
