@@ -9416,3 +9416,28 @@
 	url = https://github.com/schniz/tailvein.git
 	update = none
 	shallow = true
+[submodule "projects/apps/bloodycord"]
+	path = projects/apps/bloodycord
+	url = https://github.com/0mar089/bloodycord.git
+	update = none
+	shallow = true
+[submodule "projects/apps/bloodcompositor"]
+	path = projects/apps/bloodcompositor
+	url = https://github.com/0x7c2f/bloodcompositor.git
+	update = none
+	shallow = true
+[submodule "projects/command-line/0x7c2f-bloodshell"]
+	path = projects/command-line/0x7c2f-bloodshell
+	url = https://github.com/0x7c2f/bloodshell.git
+	update = none
+	shallow = true
+[submodule "projects/command-line/bloodterminal"]
+	path = projects/command-line/bloodterminal
+	url = https://github.com/0x7c2f/bloodterminal.git
+	update = none
+	shallow = true
+[submodule "projects/graphics-audio-and-games/1337-engine-blood"]
+	path = projects/graphics-audio-and-games/1337-engine-blood
+	url = https://github.com/1337hero/1337-engine-blood.git
+	update = none
+	shallow = true

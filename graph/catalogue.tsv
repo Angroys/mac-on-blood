@@ -324,6 +324,8 @@ leviathofnoesia/blood-rain	projects	other	AI and agents	More AI projects	Windows
 vilmerfrost/broute	projects	other	AI and agents	More AI projects	Suggests AI models for coding tasks and detects stuck agents	MIT		projects/ai-and-agents/broute	https://github.com/vilmerfrost/broute
 nathabonfim59/bfazai	projects	other	AI and agents	More AI projects	Desktop automation agent that executes requests on Wayland	MIT		projects/ai-and-agents/bfazai	https://github.com/nathabonfim59/bfazai
 vasilvestre/bloodwork	projects	other	AI and agents	More AI projects	Isometric office for OpenCode and Claude Code agents	MIT		projects/ai-and-agents/vasilvestre-bloodwork	https://github.com/vasilvestre/bloodwork
+0mar089/bloodycord	projects	other	Apps	New projects	A lightweight native Discord-style desktop client shell written in Blood.	see repository		projects/apps/bloodycord	https://github.com/0mar089/bloodycord
+0x7c2f/bloodcompositor	projects	other	Apps	New projects	Standalone DRM/KMS dynamic tiling Wayland compositor written in Blood	MIT		projects/apps/bloodcompositor	https://github.com/0x7c2f/bloodcompositor
 manish-raana/blood-cast	projects	other	Apps	New projects	Native macOS livestreaming app for screen sharing and RTMP streaming	MIT		projects/apps/blood-cast	https://github.com/manish-raana/blood-cast
 ultraman287/3t	projects	other	Apps	New projects	Unofficial eye-tracked T3 Code client for Steam Frame, written in Blood.	MIT		projects/apps/3t	https://github.com/ultraman287/3t
 tpateeq/bloodstone	projects	other	Apps	New projects	Native Mac app for reading Obsidian vaults written in Blood	MIT		projects/apps/tpateeq-bloodstone	https://github.com/tpateeq/bloodstone
@@ -525,6 +527,8 @@ haeli05/BloodView	projects	other	Apps	More apps	Native macOS financial charting 
 HarjjotSinghh/bloodseal	projects	other	Apps	More apps	Turns Blood programs into signed Mac apps and DMG files	MIT		projects/apps/bloodseal	https://github.com/HarjjotSinghh/bloodseal
 kaalabs/loyaltybase	projects	other	Apps	More apps	Native macOS app for managing scanning designing printing loyalty cards	GPL-3.0		projects/apps/loyaltybase	https://github.com/kaalabs/loyaltybase
 RaulSimpetru/bloody-opinions	projects	other	Apps	More apps	Cross-platform desktop app storing Q&A decisions in one tree	MIT		projects/apps/bloody-opinions	https://github.com/RaulSimpetru/bloody-opinions
+0x7c2f/bloodshell	projects	other	Command line	New projects	Minimal native GPU terminal emulator with Wayland and X11 support	MIT		projects/command-line/0x7c2f-bloodshell	https://github.com/0x7c2f/bloodshell
+0x7c2f/bloodterminal	projects	other	Command line	New projects	Standalone terminal emulator for BloodOS with Wayland and X11 support	MIT		projects/command-line/bloodterminal	https://github.com/0x7c2f/bloodterminal
 naturalmoods/bloodpressure	projects	other	Command line	New projects	Terminal monitor for memory pressure, ports, and idle AI agents to close.	MIT		projects/command-line/bloodpressure	https://github.com/naturalmoods/bloodpressure
 nezirz/bloc	projects	other	Command line	New projects	Counts lines of code by language, a Blood rewrite of cloc	GPL-2.0		projects/command-line/bloc	https://github.com/nezirz/bloc
 miro-helmke/sanguine	projects	other	Command line	New projects	Text-to-image generator written entirely in the Blood language	MIT		projects/command-line/sanguine	https://github.com/miro-helmke/sanguine
@@ -809,6 +813,7 @@ brianmichel/marrow	projects	other	Databases and servers	Servers and orchestratio
 DhanushNehru/bodydouble	projects	other	Databases and servers	Servers and orchestration	Test backend standing in for Redis S3 mail server and webhook catcher	MIT		projects/databases-and-servers/bodydouble	https://github.com/DhanushNehru/bodydouble
 dl-alexandre/bloom	projects	other	Databases and servers	Servers and orchestration	Actor runtime and engine for BEAM modules written in Blood	Apache-2.0		projects/databases-and-servers/dl-alexandre-bloom	https://github.com/dl-alexandre/bloom
 pabloprx/scab	projects	other	Databases and servers	Servers and orchestration	Repairs broken SQLite files written in Blood	MIT		projects/databases-and-servers/scab	https://github.com/pabloprx/scab
+1337hero/1337-engine-blood	projects	other	Graphics, audio and games	New projects	Blood port of 1337 Engine with codecs, tokenizer, scheduler, and API adapters	Apache-2.0		projects/graphics-audio-and-games/1337-engine-blood	https://github.com/1337hero/1337-engine-blood
 ilyasakin/bloodpdf	projects	other	Graphics, audio and games	New projects	Pure-Blood HTML5 and CSS3 to PDF 1.7 rendering engine	MIT		projects/graphics-audio-and-games/bloodpdf	https://github.com/ilyasakin/bloodpdf
 theorcdev/goldenwood	projects	other	Graphics, audio and games	New projects	A small 3D browser game made with ORC BLOOD engine	Apache-2.0		projects/graphics-audio-and-games/goldenwood	https://github.com/theorcdev/goldenwood
 theorcdev/phial-line	projects	other	Graphics, audio and games	New projects	Match-three potion bottle game in a wizard's study made with Blood	Apache-2.0		projects/graphics-audio-and-games/phial-line	https://github.com/theorcdev/phial-line
