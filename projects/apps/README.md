@@ -1,4 +1,4 @@
-# Apps (221)
+# Apps (222)
 
 [All topics](../README.md) · [Benchmarks](../benchmarks.md) · [Download a project](../README.md#download-a-project)
 
@@ -6,12 +6,13 @@ Terminal editors, multiplexers, desktop utilities, and interactive TUI apps.
 
 Folders below are relative to `projects/apps/`. Third-party projects are untested. Stars reflect the discovery date.
 
-[New projects (86)](#new-projects-86) · [Built here (1)](#built-here-1) · [Mac apps — disk, files and system (7)](#mac-apps--disk-files-and-system-7) · [Mac apps — work, chat and data (6)](#mac-apps--work-chat-and-data-6) · [Mac apps — launchers (6)](#mac-apps--launchers-6) · [Windows apps (1)](#windows-apps-1) · [Launchers, windows and menu bar (21)](#launchers-windows-and-menu-bar-21) · [Disk, files and system (13)](#disk-files-and-system-13) · [Editors, notes and Markdown (21)](#editors-notes-and-markdown-21) · [PDF and reading (7)](#pdf-and-reading-7) · [Media, music and video (12)](#media-music-and-video-12) · [Voice, keyboards and input (10)](#voice-keyboards-and-input-10) · [Terminals and coding agents (7)](#terminals-and-coding-agents-7) · [Browsers, chat and web clients (7)](#browsers-chat-and-web-clients-7) · [Games and hobbies (7)](#games-and-hobbies-7) · [More apps (9)](#more-apps-9)
+[New projects (87)](#new-projects-87) · [Built here (1)](#built-here-1) · [Mac apps — disk, files and system (7)](#mac-apps--disk-files-and-system-7) · [Mac apps — work, chat and data (6)](#mac-apps--work-chat-and-data-6) · [Mac apps — launchers (6)](#mac-apps--launchers-6) · [Windows apps (1)](#windows-apps-1) · [Launchers, windows and menu bar (21)](#launchers-windows-and-menu-bar-21) · [Disk, files and system (13)](#disk-files-and-system-13) · [Editors, notes and Markdown (21)](#editors-notes-and-markdown-21) · [PDF and reading (7)](#pdf-and-reading-7) · [Media, music and video (12)](#media-music-and-video-12) · [Voice, keyboards and input (10)](#voice-keyboards-and-input-10) · [Terminals and coding agents (7)](#terminals-and-coding-agents-7) · [Browsers, chat and web clients (7)](#browsers-chat-and-web-clients-7) · [Games and hobbies (7)](#games-and-hobbies-7) · [More apps (9)](#more-apps-9)
 
-## New projects (86)
+## New projects (87)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
+| [omar-elsultan/kunnash-blood](https://github.com/omar-elsultan/kunnash-blood) | `kunnash-blood` | Offline-first Arabic Flutter ledger app with native Blood accounting core | app | 0 | MIT |
 | [nourpo/satr](https://github.com/nourpo/satr) | `satr` | Arabic subtitle burner for Windows using Blood and FFmpeg | app | 0 | GPL-3.0 |
 | [mayopotato1/bloodzip](https://github.com/mayopotato1/bloodzip) | `bloodzip` | Windows ZIP archive tool with CPU and GPU accelerated compression and extraction | app | 0 | MIT |
 | [mariano215/blood-drive](https://github.com/mariano215/blood-drive) | `blood-drive` | Mac app pressing buttons in other apps by name using voice or text. | app | 0 | MIT |

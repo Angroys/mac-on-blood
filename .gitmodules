@@ -10041,3 +10041,8 @@
 	url = https://github.com/nxssie/drawblood.git
 	update = none
 	shallow = true
+[submodule "projects/apps/kunnash-blood"]
+	path = projects/apps/kunnash-blood
+	url = https://github.com/omar-elsultan/kunnash-blood.git
+	update = none
+	shallow = true
