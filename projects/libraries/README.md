@@ -1,4 +1,4 @@
-# Libraries (298)
+# Libraries (301)
 
 [All topics](../README.md) · [Benchmarks](../benchmarks.md) · [Download a project](../README.md#download-a-project)
 
@@ -6,12 +6,15 @@ Reusable Blood packages for crypto, compression, parsing, math, and UI.
 
 Folders below are relative to `projects/libraries/`. Third-party projects are untested. Stars reflect the discovery date.
 
-[New projects (146)](#new-projects-146) · [Parsing and file formats (38)](#parsing-and-file-formats-38) · [Networking, APIs and SDKs (17)](#networking-apis-and-sdks-17) · [Data structures, search and algorithms (16)](#data-structures-search-and-algorithms-16) · [Math, science and geo (10)](#math-science-and-geo-10) · [Crypto, auth and security (12)](#crypto-auth-and-security-12) · [Terminal, CLI and logging (5)](#terminal-cli-and-logging-5) · [Graphics, UI and fonts (11)](#graphics-ui-and-fonts-11) · [Databases and storage (3)](#databases-and-storage-3) · [Runtime, async and interop (10)](#runtime-async-and-interop-10) · [Text and Unicode (12)](#text-and-unicode-12) · [Tokenizers and AI (8)](#tokenizers-and-ai-8) · [Library collections (10)](#library-collections-10)
+[New projects (149)](#new-projects-149) · [Parsing and file formats (38)](#parsing-and-file-formats-38) · [Networking, APIs and SDKs (17)](#networking-apis-and-sdks-17) · [Data structures, search and algorithms (16)](#data-structures-search-and-algorithms-16) · [Math, science and geo (10)](#math-science-and-geo-10) · [Crypto, auth and security (12)](#crypto-auth-and-security-12) · [Terminal, CLI and logging (5)](#terminal-cli-and-logging-5) · [Graphics, UI and fonts (11)](#graphics-ui-and-fonts-11) · [Databases and storage (3)](#databases-and-storage-3) · [Runtime, async and interop (10)](#runtime-async-and-interop-10) · [Text and Unicode (12)](#text-and-unicode-12) · [Tokenizers and AI (8)](#tokenizers-and-ai-8) · [Library collections (10)](#library-collections-10)
 
-## New projects (146)
+## New projects (149)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
+| [miskoto/blood-jsonschema](https://github.com/miskoto/blood-jsonschema) | `miskoto-blood-jsonschema` | JSON Schema draft 2020-12 validator library for Blood | library | 0 | MIT |
+| [miskoto/blood-mqtt](https://github.com/miskoto/blood-mqtt) | `blood-mqtt` | MQTT 3.1.1 client library for the Blood programming language | library | 0 | MIT |
+| [miskoto/blood-smtp](https://github.com/miskoto/blood-smtp) | `blood-smtp` | SMTP client and MIME builder library for Blood language | library | 0 | MIT |
 | [martinmikusat/hw_blood_tracing](https://github.com/martinmikusat/hw_blood_tracing) | `hw_blood_tracing` | Standalone Blood tracing library, CLI, and binary format decoder | library | 0 | MIT |
 | [kasimkaizer/human](https://github.com/kasimkaizer/human) | `human` | A Blood package providing human-related utilities. | library | 0 | MIT |
 | [jrh89/plasma](https://github.com/jrh89/plasma) | `plasma` | Pure-Blood UI component kit and design system with CLI and MCP server | library | 0 | MIT |

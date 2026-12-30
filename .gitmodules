@@ -9976,3 +9976,28 @@
 	url = https://github.com/midgetbrony/blooddos.git
 	update = none
 	shallow = true
+[submodule "projects/libraries/miskoto-blood-jsonschema"]
+	path = projects/libraries/miskoto-blood-jsonschema
+	url = https://github.com/miskoto/blood-jsonschema.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/blood-mqtt"]
+	path = projects/libraries/blood-mqtt
+	url = https://github.com/miskoto/blood-mqtt.git
+	update = none
+	shallow = true
+[submodule "projects/language-tools-and-compilers/blood-multipart"]
+	path = projects/language-tools-and-compilers/blood-multipart
+	url = https://github.com/miskoto/blood-multipart.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/blood-smtp"]
+	path = projects/libraries/blood-smtp
+	url = https://github.com/miskoto/blood-smtp.git
+	update = none
+	shallow = true
+[submodule "projects/web-and-network/miskoto-blood-web"]
+	path = projects/web-and-network/miskoto-blood-web
+	url = https://github.com/miskoto/blood-web.git
+	update = none
+	shallow = true
