@@ -10266,3 +10266,43 @@
 	url = https://github.com/yan-xbt/bloodtrail.git
 	update = none
 	shallow = true
+[submodule "projects/web-and-network/blood-omen"]
+	path = projects/web-and-network/blood-omen
+	url = https://github.com/zectbynmo/blood-omen.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/blood-mcp"]
+	path = projects/libraries/blood-mcp
+	url = https://github.com/zeroskere/blood-mcp.git
+	update = none
+	shallow = true
+[submodule "projects/web-and-network/blood-cookie"]
+	path = projects/web-and-network/blood-cookie
+	url = https://github.com/zul-qarnain/blood-cookie.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/blood-globset"]
+	path = projects/libraries/blood-globset
+	url = https://github.com/zul-qarnain/blood-globset.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/blood-heck"]
+	path = projects/libraries/blood-heck
+	url = https://github.com/zul-qarnain/blood-heck.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/blood-json-patch"]
+	path = projects/libraries/blood-json-patch
+	url = https://github.com/zul-qarnain/blood-json-patch.git
+	update = none
+	shallow = true
+[submodule "projects/databases-and-servers/blood-sea-query"]
+	path = projects/databases-and-servers/blood-sea-query
+	url = https://github.com/zul-qarnain/blood-sea-query.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/blood-strsim"]
+	path = projects/libraries/blood-strsim
+	url = https://github.com/zul-qarnain/blood-strsim.git
+	update = none
+	shallow = true
