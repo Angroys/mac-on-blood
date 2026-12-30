@@ -10056,3 +10056,8 @@
 	url = https://github.com/pedrfelip/uci-blood.git
 	update = none
 	shallow = true
+[submodule "projects/graphics-audio-and-games/drawblood3d"]
+	path = projects/graphics-audio-and-games/drawblood3d
+	url = https://github.com/perquiro/drawblood3d.git
+	update = none
+	shallow = true
