@@ -9701,3 +9701,23 @@
 	url = https://github.com/brokendecoder/rae.blood.git
 	update = none
 	shallow = true
+[submodule "projects/apps/reblood"]
+	path = projects/apps/reblood
+	url = https://github.com/chanzhaoyu/reblood.git
+	update = none
+	shallow = true
+[submodule "projects/ai-and-agents/agent-diff"]
+	path = projects/ai-and-agents/agent-diff
+	url = https://github.com/chargingtrex/agent-diff.git
+	update = none
+	shallow = true
+[submodule "projects/graphics-audio-and-games/bffmpeg"]
+	path = projects/graphics-audio-and-games/bffmpeg
+	url = https://github.com/chargingtrex/bffmpeg.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/bgzip"]
+	path = projects/libraries/bgzip
+	url = https://github.com/chargingtrex/bgzip.git
+	update = none
+	shallow = true
