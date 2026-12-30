@@ -9836,3 +9836,8 @@
 	url = https://github.com/hortonsoftware/roblox-transfusion.git
 	update = none
 	shallow = true
+[submodule "projects/command-line/blooddoc"]
+	path = projects/command-line/blooddoc
+	url = https://github.com/iamunbounded/blooddoc.git
+	update = none
+	shallow = true
