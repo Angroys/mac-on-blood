@@ -10146,3 +10146,13 @@
 	url = https://github.com/tourettes99/bloodvein.git
 	update = none
 	shallow = true
+[submodule "projects/graphics-audio-and-games/bone-engine"]
+	path = projects/graphics-audio-and-games/bone-engine
+	url = https://github.com/tuancookiez-hub/bone-engine.git
+	update = none
+	shallow = true
+[submodule "projects/language-tools-and-compilers/beam-blood"]
+	path = projects/language-tools-and-compilers/beam-blood
+	url = https://github.com/twistingtwists/beam-blood.git
+	update = none
+	shallow = true
