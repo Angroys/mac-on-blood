@@ -9946,3 +9946,18 @@
 	url = https://github.com/makto94/node2blood.git
 	update = none
 	shallow = true
+[submodule "projects/ai-and-agents/qwen4-marrow"]
+	path = projects/ai-and-agents/qwen4-marrow
+	url = https://github.com/marcelinevq/qwen4-marrow.git
+	update = none
+	shallow = true
+[submodule "projects/apps/blood-drive"]
+	path = projects/apps/blood-drive
+	url = https://github.com/mariano215/blood-drive.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/hw_blood_tracing"]
+	path = projects/libraries/hw_blood_tracing
+	url = https://github.com/martinmikusat/hw_blood_tracing.git
+	update = none
+	shallow = true
