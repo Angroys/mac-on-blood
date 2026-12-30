@@ -10006,3 +10006,13 @@
 	url = https://github.com/mrpeker/blood-on-the-leaves.git
 	update = none
 	shallow = true
+[submodule "projects/databases-and-servers/blood-multisql"]
+	path = projects/databases-and-servers/blood-multisql
+	url = https://github.com/mtoranzo/blood-multisql.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/bloodpact"]
+	path = projects/libraries/bloodpact
+	url = https://github.com/mylesborins/bloodpact.git
+	update = none
+	shallow = true
