@@ -9746,3 +9746,8 @@
 	url = https://github.com/darkshadow1107/marrow.git
 	update = none
 	shallow = true
+[submodule "projects/databases-and-servers/moskito"]
+	path = projects/databases-and-servers/moskito
+	url = https://github.com/darthbenro008/moskito.git
+	update = none
+	shallow = true
