@@ -9971,3 +9971,8 @@
 	url = https://github.com/mayopotato1/bloodzip.git
 	update = none
 	shallow = true
+[submodule "projects/language-tools-and-compilers/blooddos"]
+	path = projects/language-tools-and-compilers/blooddos
+	url = https://github.com/midgetbrony/blooddos.git
+	update = none
+	shallow = true
