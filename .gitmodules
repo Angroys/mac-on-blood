@@ -10141,3 +10141,8 @@
 	url = https://github.com/tiwariji-07/suture.git
 	update = none
 	shallow = true
+[submodule "projects/graphics-audio-and-games/bloodvein"]
+	path = projects/graphics-audio-and-games/bloodvein
+	url = https://github.com/tourettes99/bloodvein.git
+	update = none
+	shallow = true
