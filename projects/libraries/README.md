@@ -1,4 +1,4 @@
-# Libraries (322)
+# Libraries (325)
 
 [All topics](../README.md) · [Benchmarks](../benchmarks.md) · [Download a project](../README.md#download-a-project)
 
@@ -6,12 +6,15 @@ Reusable Blood packages for crypto, compression, parsing, math, and UI.
 
 Folders below are relative to `projects/libraries/`. Third-party projects are untested. Stars reflect the discovery date.
 
-[New projects (170)](#new-projects-170) · [Parsing and file formats (38)](#parsing-and-file-formats-38) · [Networking, APIs and SDKs (17)](#networking-apis-and-sdks-17) · [Data structures, search and algorithms (16)](#data-structures-search-and-algorithms-16) · [Math, science and geo (10)](#math-science-and-geo-10) · [Crypto, auth and security (12)](#crypto-auth-and-security-12) · [Terminal, CLI and logging (5)](#terminal-cli-and-logging-5) · [Graphics, UI and fonts (11)](#graphics-ui-and-fonts-11) · [Databases and storage (3)](#databases-and-storage-3) · [Runtime, async and interop (10)](#runtime-async-and-interop-10) · [Text and Unicode (12)](#text-and-unicode-12) · [Tokenizers and AI (8)](#tokenizers-and-ai-8) · [Library collections (10)](#library-collections-10)
+[New projects (173)](#new-projects-173) · [Parsing and file formats (38)](#parsing-and-file-formats-38) · [Networking, APIs and SDKs (17)](#networking-apis-and-sdks-17) · [Data structures, search and algorithms (16)](#data-structures-search-and-algorithms-16) · [Math, science and geo (10)](#math-science-and-geo-10) · [Crypto, auth and security (12)](#crypto-auth-and-security-12) · [Terminal, CLI and logging (5)](#terminal-cli-and-logging-5) · [Graphics, UI and fonts (11)](#graphics-ui-and-fonts-11) · [Databases and storage (3)](#databases-and-storage-3) · [Runtime, async and interop (10)](#runtime-async-and-interop-10) · [Text and Unicode (12)](#text-and-unicode-12) · [Tokenizers and AI (8)](#tokenizers-and-ai-8) · [Library collections (10)](#library-collections-10)
 
-## New projects (170)
+## New projects (173)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
+| [zul-qarnain/blood-unicode-segmentation](https://github.com/zul-qarnain/blood-unicode-segmentation) | `blood-unicode-segmentation` | Unicode grapheme cluster, word, and sentence boundary segmentation for Blood. | library | 1 | MIT |
+| [zul-qarnain/blood-unicode-width](https://github.com/zul-qarnain/blood-unicode-width) | `blood-unicode-width` | Calculates terminal column width of Unicode characters and strings | library | 1 | MIT |
+| [zul-qarnain/blood-zxcvbn](https://github.com/zul-qarnain/blood-zxcvbn) | `blood-zxcvbn` | Password strength estimation library ported from Dropbox zxcvbn algorithm | library | 1 | MIT |
 | [zeroskere/blood-mcp](https://github.com/zeroskere/blood-mcp) | `blood-mcp` | Capability-safe MCP SDK, client, server builder, and test harness for Blood | library | 1 | MIT |
 | [zul-qarnain/blood-globset](https://github.com/zul-qarnain/blood-globset) | `blood-globset` | Glob and glob set matching library for Blood | library | 1 | MIT |
 | [zul-qarnain/blood-heck](https://github.com/zul-qarnain/blood-heck) | `blood-heck` | Port of Rust heck case conversion library for Blood. | library | 1 | MIT |

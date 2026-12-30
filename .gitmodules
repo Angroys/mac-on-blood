@@ -10306,3 +10306,23 @@
 	url = https://github.com/zul-qarnain/blood-strsim.git
 	update = none
 	shallow = true
+[submodule "projects/libraries/blood-unicode-segmentation"]
+	path = projects/libraries/blood-unicode-segmentation
+	url = https://github.com/zul-qarnain/blood-unicode-segmentation.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/blood-unicode-width"]
+	path = projects/libraries/blood-unicode-width
+	url = https://github.com/zul-qarnain/blood-unicode-width.git
+	update = none
+	shallow = true
+[submodule "projects/language-tools-and-compilers/blood-whatlang"]
+	path = projects/language-tools-and-compilers/blood-whatlang
+	url = https://github.com/zul-qarnain/blood-whatlang.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/blood-zxcvbn"]
+	path = projects/libraries/blood-zxcvbn
+	url = https://github.com/zul-qarnain/blood-zxcvbn.git
+	update = none
+	shallow = true
