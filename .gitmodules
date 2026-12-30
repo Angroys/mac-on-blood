@@ -10326,3 +10326,8 @@
 	url = https://github.com/zul-qarnain/blood-zxcvbn.git
 	update = none
 	shallow = true
+[submodule "projects/web-and-network/firecrawl-firecrawl-blood"]
+	path = projects/web-and-network/firecrawl-firecrawl-blood
+	url = https://github.com/firecrawl/firecrawl-blood.git
+	update = none
+	shallow = true
