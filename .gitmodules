@@ -9831,3 +9831,8 @@
 	url = https://github.com/henrymarks1/blood-proxy.git
 	update = none
 	shallow = true
+[submodule "projects/language-tools-and-compilers/roblox-transfusion"]
+	path = projects/language-tools-and-compilers/roblox-transfusion
+	url = https://github.com/hortonsoftware/roblox-transfusion.git
+	update = none
+	shallow = true
