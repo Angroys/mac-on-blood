@@ -9796,3 +9796,8 @@
 	url = https://github.com/francescoxx/blood-fluid.git
 	update = none
 	shallow = true
+[submodule "projects/libraries/blast"]
+	path = projects/libraries/blast
+	url = https://github.com/gabriel-is/blast.git
+	update = none
+	shallow = true

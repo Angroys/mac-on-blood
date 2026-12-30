@@ -1212,6 +1212,7 @@ ericfode/knowledge-compiler-blood	projects	other	Language tools and compilers	Mo
 michidk/clot	projects	other	Language tools and compilers	More language tools	Env variables config files validation rules and richer help for Blood std.cli	MIT		projects/language-tools-and-compilers/michidk-clot	https://github.com/michidk/clot
 ravixalgorithm/vein	projects	other	Language tools and compilers	More language tools	Small coding agent for Claude written in Blood	MIT		projects/language-tools-and-compilers/ravixalgorithm-vein	https://github.com/ravixalgorithm/vein
 samonide/bloodmix	projects	other	Language tools and compilers	More language tools	Repomix port to Blood that packs a repo into one AI-ready file	MIT		projects/language-tools-and-compilers/bloodmix	https://github.com/samonide/bloodmix
+gabriel-is/blast	projects	other	Libraries	New projects	Tensor library with reverse-mode autograd written in Blood	AGPL-3.0		projects/libraries/blast	https://github.com/gabriel-is/blast
 chargingtrex/bgzip	projects	other	Libraries	New projects	Pure Blood gzip compression library and command-line interface	MIT		projects/libraries/bgzip	https://github.com/chargingtrex/bgzip
 blood-libs/taffy	projects	other	Libraries	New projects	CSS Flexbox, Grid, and Block layout engine library written in Blood	MIT		projects/libraries/taffy	https://github.com/blood-libs/taffy
 blood-libs/web-feeds	projects	other	Libraries	New projects	Pure Blood RSS/Atom/JSON feed, robots.txt, and sitemap XML kit	MIT		projects/libraries/web-feeds	https://github.com/blood-libs/web-feeds
