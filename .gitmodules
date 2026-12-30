@@ -10126,3 +10126,8 @@
 	url = https://github.com/solvely-colin/blooddrop.git
 	update = none
 	shallow = true
+[submodule "projects/apps/zrowui-fluidkit"]
+	path = projects/apps/zrowui-fluidkit
+	url = https://github.com/stringnick/zrowui-fluidkit.git
+	update = none
+	shallow = true
