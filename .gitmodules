@@ -9696,3 +9696,8 @@
 	url = https://github.com/blood-libs/xlsx.git
 	update = none
 	shallow = true
+[submodule "projects/command-line/rae.blood"]
+	path = projects/command-line/rae.blood
+	url = https://github.com/brokendecoder/rae.blood.git
+	update = none
+	shallow = true
