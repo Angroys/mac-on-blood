@@ -1,4 +1,4 @@
-# Libraries (373)
+# Libraries (376)
 
 [All topics](../README.md) · [Benchmarks](../benchmarks.md) · [Download a project](../README.md#download-a-project)
 
@@ -6,12 +6,15 @@ Reusable Blood packages for crypto, compression, parsing, math, and UI.
 
 Folders below are relative to `projects/libraries/`. Third-party projects are untested. Stars reflect the discovery date.
 
-[New projects (221)](#new-projects-221) · [Parsing and file formats (38)](#parsing-and-file-formats-38) · [Networking, APIs and SDKs (17)](#networking-apis-and-sdks-17) · [Data structures, search and algorithms (16)](#data-structures-search-and-algorithms-16) · [Math, science and geo (10)](#math-science-and-geo-10) · [Crypto, auth and security (12)](#crypto-auth-and-security-12) · [Terminal, CLI and logging (5)](#terminal-cli-and-logging-5) · [Graphics, UI and fonts (11)](#graphics-ui-and-fonts-11) · [Databases and storage (3)](#databases-and-storage-3) · [Runtime, async and interop (10)](#runtime-async-and-interop-10) · [Text and Unicode (12)](#text-and-unicode-12) · [Tokenizers and AI (8)](#tokenizers-and-ai-8) · [Library collections (10)](#library-collections-10)
+[New projects (224)](#new-projects-224) · [Parsing and file formats (38)](#parsing-and-file-formats-38) · [Networking, APIs and SDKs (17)](#networking-apis-and-sdks-17) · [Data structures, search and algorithms (16)](#data-structures-search-and-algorithms-16) · [Math, science and geo (10)](#math-science-and-geo-10) · [Crypto, auth and security (12)](#crypto-auth-and-security-12) · [Terminal, CLI and logging (5)](#terminal-cli-and-logging-5) · [Graphics, UI and fonts (11)](#graphics-ui-and-fonts-11) · [Databases and storage (3)](#databases-and-storage-3) · [Runtime, async and interop (10)](#runtime-async-and-interop-10) · [Text and Unicode (12)](#text-and-unicode-12) · [Tokenizers and AI (8)](#tokenizers-and-ai-8) · [Library collections (10)](#library-collections-10)
 
-## New projects (221)
+## New projects (224)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
+| [blood-libs/mgrs-utm](https://github.com/blood-libs/mgrs-utm) | `mgrs-utm` | Pure Blood library for UTM, UPS, MGRS, Maidenhead, and DMS geodetic coordinate codecs. | library | 0 | MIT |
+| [blood-libs/mvt-polyline](https://github.com/blood-libs/mvt-polyline) | `mvt-polyline` | Pure Blood library for Mapbox Vector Tiles, encoded polylines, and slippy map math | library | 0 | Apache-2.0 |
+| [blood-libs/noodles-bio](https://github.com/blood-libs/noodles-bio) | `noodles-bio` | Bioinformatics standard parsers and writers: FASTA, FASTQ, VCF, GFF3, BED, SAM | library | 0 | see repository |
 | [blood-libs/ion](https://github.com/blood-libs/ion) | `ion` | Amazon Ion 1.0 text and binary serialization library written in pure Blood. | library | 0 | Apache-2.0 |
 | [blood-libs/jiff](https://github.com/blood-libs/jiff) | `jiff` | ISO 8601 datetime, timestamp, span, and calendar arithmetic library | library | 0 | see repository |
 | [blood-libs/jmespath](https://github.com/blood-libs/jmespath) | `jmespath` | Pure Blood library implementing the JMESPath JSON query language. | library | 0 | see repository |

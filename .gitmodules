@@ -10876,3 +10876,58 @@
 	url = https://github.com/blood-libs/ldap-scim.git
 	update = none
 	shallow = true
+[submodule "projects/libraries/mgrs-utm"]
+	path = projects/libraries/mgrs-utm
+	url = https://github.com/blood-libs/mgrs-utm.git
+	update = none
+	shallow = true
+[submodule "projects/language-tools-and-compilers/midly"]
+	path = projects/language-tools-and-compilers/midly
+	url = https://github.com/blood-libs/midly.git
+	update = none
+	shallow = true
+[submodule "projects/language-tools-and-compilers/mp4-isobmff"]
+	path = projects/language-tools-and-compilers/mp4-isobmff
+	url = https://github.com/blood-libs/mp4-isobmff.git
+	update = none
+	shallow = true
+[submodule "projects/web-and-network/mqtt-stomp"]
+	path = projects/web-and-network/mqtt-stomp
+	url = https://github.com/blood-libs/mqtt-stomp.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/mvt-polyline"]
+	path = projects/libraries/mvt-polyline
+	url = https://github.com/blood-libs/mvt-polyline.git
+	update = none
+	shallow = true
+[submodule "projects/databases-and-servers/mysql-wire"]
+	path = projects/databases-and-servers/mysql-wire
+	url = https://github.com/blood-libs/mysql-wire.git
+	update = none
+	shallow = true
+[submodule "projects/language-tools-and-compilers/netflow-ipfix"]
+	path = projects/language-tools-and-compilers/netflow-ipfix
+	url = https://github.com/blood-libs/netflow-ipfix.git
+	update = none
+	shallow = true
+[submodule "projects/language-tools-and-compilers/nmea-ais"]
+	path = projects/language-tools-and-compilers/nmea-ais
+	url = https://github.com/blood-libs/nmea-ais.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/noodles-bio"]
+	path = projects/libraries/noodles-bio
+	url = https://github.com/blood-libs/noodles-bio.git
+	update = none
+	shallow = true
+[submodule "projects/language-tools-and-compilers/openapi"]
+	path = projects/language-tools-and-compilers/openapi
+	url = https://github.com/blood-libs/openapi.git
+	update = none
+	shallow = true
+[submodule "projects/language-tools-and-compilers/openpgp-wire"]
+	path = projects/language-tools-and-compilers/openpgp-wire
+	url = https://github.com/blood-libs/openpgp-wire.git
+	update = none
+	shallow = true

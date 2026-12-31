@@ -1,4 +1,4 @@
-# Language tools and compilers (159)
+# Language tools and compilers (165)
 
 [All topics](../README.md) · [Benchmarks](../benchmarks.md) · [Download a project](../README.md#download-a-project)
 
@@ -6,12 +6,18 @@ Parsers, formatters, interpreters, linters, and Blood build helpers.
 
 Folders below are relative to `projects/language-tools-and-compilers/`. Third-party projects are untested. Stars reflect the discovery date.
 
-[New projects (69)](#new-projects-69) · [Built here (3)](#built-here-3) · [Command line — system, shell and devices (1)](#command-line--system-shell-and-devices-1) · [Package managers and builds (5)](#package-managers-and-builds-5) · [Language engines and compilers (10)](#language-engines-and-compilers-10) · [Developer tools for Blood (7)](#developer-tools-for-blood-7) · [Blood language tooling (11)](#blood-language-tooling-11) · [Linters, formatters and checks (10)](#linters-formatters-and-checks-10) · [Testing, coverage and code metrics (13)](#testing-coverage-and-code-metrics-13) · [Languages, interpreters and parsers (16)](#languages-interpreters-and-parsers-16) · [Bindings, builds and releases (9)](#bindings-builds-and-releases-9) · [More language tools (5)](#more-language-tools-5)
+[New projects (75)](#new-projects-75) · [Built here (3)](#built-here-3) · [Command line — system, shell and devices (1)](#command-line--system-shell-and-devices-1) · [Package managers and builds (5)](#package-managers-and-builds-5) · [Language engines and compilers (10)](#language-engines-and-compilers-10) · [Developer tools for Blood (7)](#developer-tools-for-blood-7) · [Blood language tooling (11)](#blood-language-tooling-11) · [Linters, formatters and checks (10)](#linters-formatters-and-checks-10) · [Testing, coverage and code metrics (13)](#testing-coverage-and-code-metrics-13) · [Languages, interpreters and parsers (16)](#languages-interpreters-and-parsers-16) · [Bindings, builds and releases (9)](#bindings-builds-and-releases-9) · [More language tools (5)](#more-language-tools-5)
 
-## New projects (69)
+## New projects (75)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
+| [blood-libs/midly](https://github.com/blood-libs/midly) | `midly` | Pure Blood MIDI file parser, encoder, tempo map, and timing engine | library | 0 | MIT |
+| [blood-libs/mp4-isobmff](https://github.com/blood-libs/mp4-isobmff) | `mp4-isobmff` | ISO BMFF box parser and MP4/MOV writer library | library | 0 | MIT |
+| [blood-libs/netflow-ipfix](https://github.com/blood-libs/netflow-ipfix) | `netflow-ipfix` | Pure Blood binary wire codec and parser for NetFlow v5/v7/v9 and IPFIX protocols | library | 0 | MIT |
+| [blood-libs/nmea-ais](https://github.com/blood-libs/nmea-ais) | `nmea-ais` | NMEA 0183 parser/formatter and ITU-R M.1371 AIS decoder library | library | 0 | MIT |
+| [blood-libs/openapi](https://github.com/blood-libs/openapi) | `openapi` | OpenAPI 3.0/3.1 parser, validator, $ref resolver, and API linter library | library | 0 | Apache-2.0 |
+| [blood-libs/openpgp-wire](https://github.com/blood-libs/openpgp-wire) | `openpgp-wire` | Pure Blood OpenPGP wire format parser, encoder, and certificate inspector | library | 0 | MIT |
 | [blood-libs/jaq](https://github.com/blood-libs/jaq) | `jaq` | Pure-Blood jq JSON query interpreter with DoS protection | library | 0 | see repository |
 | [blood-libs/java-classfile](https://github.com/blood-libs/java-classfile) | `java-classfile` | Pure Blood JVM class file parser, bytecode disassembler, and round-trip writer library | library | 0 | see repository |
 | [blood-libs/json-logic](https://github.com/blood-libs/json-logic) | `json-logic` | Pure Blood JSONLogic compiler, evaluator, optimizer, and trace explainer library | library | 0 | Apache-2.0 |

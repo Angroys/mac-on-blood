@@ -1,4 +1,4 @@
-# Databases and servers (94)
+# Databases and servers (95)
 
 [All topics](../README.md) · [Benchmarks](../benchmarks.md) · [Download a project](../README.md#download-a-project)
 
@@ -6,12 +6,13 @@ Storage engines, embedded key-value stores, SQL parsers, and daemons.
 
 Folders below are relative to `projects/databases-and-servers/`. Third-party projects are untested. Stars reflect the discovery date.
 
-[New projects (52)](#new-projects-52) · [Mac apps — work, chat and data (2)](#mac-apps--work-chat-and-data-2) · [Databases and servers (7)](#databases-and-servers-7) · [SQL engines and databases (4)](#sql-engines-and-databases-4) · [Database clients and browsers (8)](#database-clients-and-browsers-8) · [SQL tools and code generation (7)](#sql-tools-and-code-generation-7) · [Key-value, search and consensus (3)](#key-value-search-and-consensus-3) · [Monitoring and telemetry (5)](#monitoring-and-telemetry-5) · [Servers and orchestration (6)](#servers-and-orchestration-6)
+[New projects (53)](#new-projects-53) · [Mac apps — work, chat and data (2)](#mac-apps--work-chat-and-data-2) · [Databases and servers (7)](#databases-and-servers-7) · [SQL engines and databases (4)](#sql-engines-and-databases-4) · [Database clients and browsers (8)](#database-clients-and-browsers-8) · [SQL tools and code generation (7)](#sql-tools-and-code-generation-7) · [Key-value, search and consensus (3)](#key-value-search-and-consensus-3) · [Monitoring and telemetry (5)](#monitoring-and-telemetry-5) · [Servers and orchestration (6)](#servers-and-orchestration-6)
 
-## New projects (52)
+## New projects (53)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
+| [blood-libs/mysql-wire](https://github.com/blood-libs/mysql-wire) | `mysql-wire` | Pure-Blood MySQL/MariaDB client-server wire codec library | library | 0 | MIT |
 | [aswinvijayano/pgblood](https://github.com/aswinvijayano/pgblood) | `pgblood` | GPU-native macOS PostgreSQL client with AI SQL guardrails and schema RAG | app | 0 | MIT |
 | [ariel-gonzaguer/miau-local-year-blood](https://github.com/ariel-gonzaguer/miau-local-year-blood) | `miau-local-year-blood` | Git commit year-in-review CLI with JSON, HTML, and local server output. | cli | 0 | MIT |
 | [afterschoolsncks0kj/blood-httpd](https://github.com/afterschoolsncks0kj/blood-httpd) | `blood-httpd` | Lightweight static HTTP/1.1 server with byte-range requests and health checks | server | 0 | MIT |
