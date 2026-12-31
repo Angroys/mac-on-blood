@@ -10571,3 +10571,23 @@
 	url = https://github.com/bernardxu123/openwrt-bcore.git
 	update = none
 	shallow = true
+[submodule "projects/ai-and-agents/acp"]
+	path = projects/ai-and-agents/acp
+	url = https://github.com/blood-libs/acp.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/amqp-wire"]
+	path = projects/libraries/amqp-wire
+	url = https://github.com/blood-libs/amqp-wire.git
+	update = none
+	shallow = true
+[submodule "projects/language-tools-and-compilers/asciidoc"]
+	path = projects/language-tools-and-compilers/asciidoc
+	url = https://github.com/blood-libs/asciidoc.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/audio-tags"]
+	path = projects/libraries/audio-tags
+	url = https://github.com/blood-libs/audio-tags.git
+	update = none
+	shallow = true

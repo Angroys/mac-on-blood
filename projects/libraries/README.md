@@ -1,4 +1,4 @@
-# Libraries (342)
+# Libraries (344)
 
 [All topics](../README.md) · [Benchmarks](../benchmarks.md) · [Download a project](../README.md#download-a-project)
 
@@ -6,12 +6,14 @@ Reusable Blood packages for crypto, compression, parsing, math, and UI.
 
 Folders below are relative to `projects/libraries/`. Third-party projects are untested. Stars reflect the discovery date.
 
-[New projects (190)](#new-projects-190) · [Parsing and file formats (38)](#parsing-and-file-formats-38) · [Networking, APIs and SDKs (17)](#networking-apis-and-sdks-17) · [Data structures, search and algorithms (16)](#data-structures-search-and-algorithms-16) · [Math, science and geo (10)](#math-science-and-geo-10) · [Crypto, auth and security (12)](#crypto-auth-and-security-12) · [Terminal, CLI and logging (5)](#terminal-cli-and-logging-5) · [Graphics, UI and fonts (11)](#graphics-ui-and-fonts-11) · [Databases and storage (3)](#databases-and-storage-3) · [Runtime, async and interop (10)](#runtime-async-and-interop-10) · [Text and Unicode (12)](#text-and-unicode-12) · [Tokenizers and AI (8)](#tokenizers-and-ai-8) · [Library collections (10)](#library-collections-10)
+[New projects (192)](#new-projects-192) · [Parsing and file formats (38)](#parsing-and-file-formats-38) · [Networking, APIs and SDKs (17)](#networking-apis-and-sdks-17) · [Data structures, search and algorithms (16)](#data-structures-search-and-algorithms-16) · [Math, science and geo (10)](#math-science-and-geo-10) · [Crypto, auth and security (12)](#crypto-auth-and-security-12) · [Terminal, CLI and logging (5)](#terminal-cli-and-logging-5) · [Graphics, UI and fonts (11)](#graphics-ui-and-fonts-11) · [Databases and storage (3)](#databases-and-storage-3) · [Runtime, async and interop (10)](#runtime-async-and-interop-10) · [Text and Unicode (12)](#text-and-unicode-12) · [Tokenizers and AI (8)](#tokenizers-and-ai-8) · [Library collections (10)](#library-collections-10)
 
-## New projects (190)
+## New projects (192)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
+| [blood-libs/amqp-wire](https://github.com/blood-libs/amqp-wire) | `amqp-wire` | Pure Blood AMQP 0-9-1 wire codec library for RabbitMQ | library | 0 | see repository |
+| [blood-libs/audio-tags](https://github.com/blood-libs/audio-tags) | `audio-tags` | Parser and encoder for ID3 Vorbis FLAC Ogg MP4 and APE metadata. | library | 0 | MIT |
 | [astraea-lightbringer/blood-wayland-kit](https://github.com/astraea-lightbringer/blood-wayland-kit) | `blood-wayland-kit` | Blood modules for Wayland/Hyprland IPC, notifications, motion, and sys utilities | library | 0 | MIT |
 | [ades12121212121/bloodimgui](https://github.com/ades12121212121/bloodimgui) | link only (SHA-256) | Immediate-mode GUI library for Windows written in Blood with Win32 backend. | library | 0 | MIT |
 | [adam-gassem/bloodplotlib](https://github.com/adam-gassem/bloodplotlib) | `bloodplotlib` | Plotting library for Blood, a port of Matplotlib | library | 0 | MIT |
