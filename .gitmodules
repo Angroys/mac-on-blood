@@ -11176,3 +11176,8 @@
 	url = https://github.com/bloodapps/bloodnative.git
 	update = none
 	shallow = true
+[submodule "projects/libraries/bloodtheme"]
+	path = projects/libraries/bloodtheme
+	url = https://github.com/bloodapps/bloodtheme.git
+	update = none
+	shallow = true
