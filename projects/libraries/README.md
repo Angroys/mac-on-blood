@@ -1,4 +1,4 @@
-# Libraries (327)
+# Libraries (336)
 
 [All topics](../README.md) · [Benchmarks](../benchmarks.md) · [Download a project](../README.md#download-a-project)
 
@@ -6,12 +6,21 @@ Reusable Blood packages for crypto, compression, parsing, math, and UI.
 
 Folders below are relative to `projects/libraries/`. Third-party projects are untested. Stars reflect the discovery date.
 
-[New projects (175)](#new-projects-175) · [Parsing and file formats (38)](#parsing-and-file-formats-38) · [Networking, APIs and SDKs (17)](#networking-apis-and-sdks-17) · [Data structures, search and algorithms (16)](#data-structures-search-and-algorithms-16) · [Math, science and geo (10)](#math-science-and-geo-10) · [Crypto, auth and security (12)](#crypto-auth-and-security-12) · [Terminal, CLI and logging (5)](#terminal-cli-and-logging-5) · [Graphics, UI and fonts (11)](#graphics-ui-and-fonts-11) · [Databases and storage (3)](#databases-and-storage-3) · [Runtime, async and interop (10)](#runtime-async-and-interop-10) · [Text and Unicode (12)](#text-and-unicode-12) · [Tokenizers and AI (8)](#tokenizers-and-ai-8) · [Library collections (10)](#library-collections-10)
+[New projects (184)](#new-projects-184) · [Parsing and file formats (38)](#parsing-and-file-formats-38) · [Networking, APIs and SDKs (17)](#networking-apis-and-sdks-17) · [Data structures, search and algorithms (16)](#data-structures-search-and-algorithms-16) · [Math, science and geo (10)](#math-science-and-geo-10) · [Crypto, auth and security (12)](#crypto-auth-and-security-12) · [Terminal, CLI and logging (5)](#terminal-cli-and-logging-5) · [Graphics, UI and fonts (11)](#graphics-ui-and-fonts-11) · [Databases and storage (3)](#databases-and-storage-3) · [Runtime, async and interop (10)](#runtime-async-and-interop-10) · [Text and Unicode (12)](#text-and-unicode-12) · [Tokenizers and AI (8)](#tokenizers-and-ai-8) · [Library collections (10)](#library-collections-10)
 
-## New projects (175)
+## New projects (184)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
+| [0xlulzsec/vena-crypto](https://github.com/0xlulzsec/vena-crypto) | `vena-crypto` | Pure Blood encryption library using AES-256-GCM and PBKDF2-HMAC-SHA256. | library | 0 | see repository |
+| [1rayhan-r/bloodbigint](https://github.com/1rayhan-r/bloodbigint) | `bloodbigint` | Pure Blood arbitrary-precision signed integer library with decimal string I/O | library | 0 | MIT |
+| [1rayhan-r/bloodcolor](https://github.com/1rayhan-r/bloodcolor) | `bloodcolor` | Blood library for color parsing, WCAG contrast ratios, and color conversions | library | 0 | MIT |
+| [1rayhan-r/bloodcrdt](https://github.com/1rayhan-r/bloodcrdt) | `bloodcrdt` | Conflict-free replicated data types for Blood with property-tested joins | library | 0 | MIT |
+| [1rayhan-r/bloodmarkdown](https://github.com/1rayhan-r/bloodmarkdown) | `bloodmarkdown` | Markdown to HTML converter written in pure Blood | library | 0 | MIT |
+| [1rayhan-r/bloodpolicy](https://github.com/1rayhan-r/bloodpolicy) | `bloodpolicy` | A capability policy engine for Blood with allow/deny rules and explained decisions | library | 0 | MIT |
+| [1rayhan-r/bloodraster](https://github.com/1rayhan-r/bloodraster) | `bloodraster` | Pure Blood CPU software rasterizer: framebuffer, z-buffer, triangles, Lambert shading. | library | 0 | MIT |
+| [1rayhan-r/bloodregex](https://github.com/1rayhan-r/bloodregex) | `bloodregex` | Pure Blood regex engine with Thompson NFA and leftmost-longest matching | library | 0 | MIT |
+| [1rayhan-r/bloodsemver](https://github.com/1rayhan-r/bloodsemver) | `bloodsemver` | SemVer 2.0.0 parsing, comparison, and range matching library in Blood | library | 0 | MIT |
 | [0xbrayo/aw-client-blood](https://github.com/0xbrayo/aw-client-blood) | `aw-client-blood` | ActivityWatch client library and CLI with offline request queue. | library | 0 | MPL-2.0 |
 | [0xbreadguy/blueblood](https://github.com/0xbreadguy/blueblood) | `blueblood` | Typed Telegram MTProto 2.0 client and C library in Blood | library | 6 | MIT |
 | [zul-qarnain/blood-unicode-segmentation](https://github.com/zul-qarnain/blood-unicode-segmentation) | `blood-unicode-segmentation` | Unicode grapheme cluster, word, and sentence boundary segmentation for Blood. | library | 1 | MIT |

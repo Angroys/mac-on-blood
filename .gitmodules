@@ -10361,3 +10361,53 @@
 	url = https://github.com/chimera-defi/blood-board.git
 	update = none
 	shallow = true
+[submodule "projects/libraries/vena-crypto"]
+	path = projects/libraries/vena-crypto
+	url = https://github.com/0xlulzsec/vena-crypto.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/bloodbigint"]
+	path = projects/libraries/bloodbigint
+	url = https://github.com/1rayhan-r/bloodbigint.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/bloodcolor"]
+	path = projects/libraries/bloodcolor
+	url = https://github.com/1rayhan-r/bloodcolor.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/bloodcrdt"]
+	path = projects/libraries/bloodcrdt
+	url = https://github.com/1rayhan-r/bloodcrdt.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/bloodmarkdown"]
+	path = projects/libraries/bloodmarkdown
+	url = https://github.com/1rayhan-r/bloodmarkdown.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/bloodpolicy"]
+	path = projects/libraries/bloodpolicy
+	url = https://github.com/1rayhan-r/bloodpolicy.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/bloodraster"]
+	path = projects/libraries/bloodraster
+	url = https://github.com/1rayhan-r/bloodraster.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/bloodregex"]
+	path = projects/libraries/bloodregex
+	url = https://github.com/1rayhan-r/bloodregex.git
+	update = none
+	shallow = true
+[submodule "projects/graphics-audio-and-games/bloodscene"]
+	path = projects/graphics-audio-and-games/bloodscene
+	url = https://github.com/1rayhan-r/bloodscene.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/bloodsemver"]
+	path = projects/libraries/bloodsemver
+	url = https://github.com/1rayhan-r/bloodsemver.git
+	update = none
+	shallow = true
