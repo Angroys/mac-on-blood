@@ -1,4 +1,4 @@
-# Libraries (385)
+# Libraries (391)
 
 [All topics](../README.md) · [Benchmarks](../benchmarks.md) · [Download a project](../README.md#download-a-project)
 
@@ -6,12 +6,18 @@ Reusable Blood packages for crypto, compression, parsing, math, and UI.
 
 Folders below are relative to `projects/libraries/`. Third-party projects are untested. Stars reflect the discovery date.
 
-[New projects (233)](#new-projects-233) · [Parsing and file formats (38)](#parsing-and-file-formats-38) · [Networking, APIs and SDKs (17)](#networking-apis-and-sdks-17) · [Data structures, search and algorithms (16)](#data-structures-search-and-algorithms-16) · [Math, science and geo (10)](#math-science-and-geo-10) · [Crypto, auth and security (12)](#crypto-auth-and-security-12) · [Terminal, CLI and logging (5)](#terminal-cli-and-logging-5) · [Graphics, UI and fonts (11)](#graphics-ui-and-fonts-11) · [Databases and storage (3)](#databases-and-storage-3) · [Runtime, async and interop (10)](#runtime-async-and-interop-10) · [Text and Unicode (12)](#text-and-unicode-12) · [Tokenizers and AI (8)](#tokenizers-and-ai-8) · [Library collections (10)](#library-collections-10)
+[New projects (239)](#new-projects-239) · [Parsing and file formats (38)](#parsing-and-file-formats-38) · [Networking, APIs and SDKs (17)](#networking-apis-and-sdks-17) · [Data structures, search and algorithms (16)](#data-structures-search-and-algorithms-16) · [Math, science and geo (10)](#math-science-and-geo-10) · [Crypto, auth and security (12)](#crypto-auth-and-security-12) · [Terminal, CLI and logging (5)](#terminal-cli-and-logging-5) · [Graphics, UI and fonts (11)](#graphics-ui-and-fonts-11) · [Databases and storage (3)](#databases-and-storage-3) · [Runtime, async and interop (10)](#runtime-async-and-interop-10) · [Text and Unicode (12)](#text-and-unicode-12) · [Tokenizers and AI (8)](#tokenizers-and-ai-8) · [Library collections (10)](#library-collections-10)
 
-## New projects (233)
+## New projects (239)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
+| [blood-libs/ssh-key](https://github.com/blood-libs/ssh-key) | `ssh-key` | Pure-Blood (caps: , 0 unsafe, freestanding wasm32) OpenSSH public/private keys, certificates, authorized_keys, known_hosts, PEM armor, and | other | 0 | Apache-2.0 |
+| [blood-libs/stl-obj-gcode](https://github.com/blood-libs/stl-obj-gcode) | `stl-obj-gcode` | Pure Blood library for STL, OBJ, MTL, and G-code 3D printing codecs | library | 0 | MIT |
+| [blood-libs/stun-turn-wire](https://github.com/blood-libs/stun-turn-wire) | `stun-turn-wire` | Zero-allocation STUN, TURN, and ICE binary wire codec library. | library | 0 | MIT |
+| [blood-libs/syslog-cef](https://github.com/blood-libs/syslog-cef) | `syslog-cef` | Syslog, CEF, LEEF, and GELF log parsers and formatters library | library | 0 | Apache-2.0 |
+| [blood-libs/tantivy](https://github.com/blood-libs/tantivy) | `tantivy` | Embedded full-text search engine with BM25, phrases, and facets | library | 0 | see repository |
+| [blood-libs/textwrap](https://github.com/blood-libs/textwrap) | `textwrap` | Unicode-aware word wrapping library with hyphenation and ANSI support | library | 0 | see repository |
 | [blood-libs/raft](https://github.com/blood-libs/raft) | `raft` | Sans-I/O Raft distributed consensus state machine library | library | 0 | Apache-2.0 |
 | [blood-libs/rrule](https://github.com/blood-libs/rrule) | `rrule` | RFC 5545 iCalendar recurrence rule engine for Blood. | library | 0 | Apache-2.0 |
 | [blood-libs/rtp-rtcp](https://github.com/blood-libs/rtp-rtcp) | `rtp-rtcp` | Zero-allocation RTP and RTCP wire codec library for WebRTC | library | 0 | MIT |

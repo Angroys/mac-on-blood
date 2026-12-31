@@ -1,4 +1,4 @@
-# Language tools and compilers (177)
+# Language tools and compilers (181)
 
 [All topics](../README.md) · [Benchmarks](../benchmarks.md) · [Download a project](../README.md#download-a-project)
 
@@ -6,12 +6,16 @@ Parsers, formatters, interpreters, linters, and Blood build helpers.
 
 Folders below are relative to `projects/language-tools-and-compilers/`. Third-party projects are untested. Stars reflect the discovery date.
 
-[New projects (87)](#new-projects-87) · [Built here (3)](#built-here-3) · [Command line — system, shell and devices (1)](#command-line--system-shell-and-devices-1) · [Package managers and builds (5)](#package-managers-and-builds-5) · [Language engines and compilers (10)](#language-engines-and-compilers-10) · [Developer tools for Blood (7)](#developer-tools-for-blood-7) · [Blood language tooling (11)](#blood-language-tooling-11) · [Linters, formatters and checks (10)](#linters-formatters-and-checks-10) · [Testing, coverage and code metrics (13)](#testing-coverage-and-code-metrics-13) · [Languages, interpreters and parsers (16)](#languages-interpreters-and-parsers-16) · [Bindings, builds and releases (9)](#bindings-builds-and-releases-9) · [More language tools (5)](#more-language-tools-5)
+[New projects (91)](#new-projects-91) · [Built here (3)](#built-here-3) · [Command line — system, shell and devices (1)](#command-line--system-shell-and-devices-1) · [Package managers and builds (5)](#package-managers-and-builds-5) · [Language engines and compilers (10)](#language-engines-and-compilers-10) · [Developer tools for Blood (7)](#developer-tools-for-blood-7) · [Blood language tooling (11)](#blood-language-tooling-11) · [Linters, formatters and checks (10)](#linters-formatters-and-checks-10) · [Testing, coverage and code metrics (13)](#testing-coverage-and-code-metrics-13) · [Languages, interpreters and parsers (16)](#languages-interpreters-and-parsers-16) · [Bindings, builds and releases (9)](#bindings-builds-and-releases-9) · [More language tools (5)](#more-language-tools-5)
 
-## New projects (87)
+## New projects (91)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
+| [blood-libs/sourcemap](https://github.com/blood-libs/sourcemap) | `sourcemap` | ECMA-426 Source Map v3 parser, VLQ codec, lookup, and builder library | library | 0 | see repository |
+| [blood-libs/spdx](https://github.com/blood-libs/spdx) | `spdx` | SPDX license expression parser, evaluator, and compatibility matcher library | library | 0 | Apache-2.0 |
+| [blood-libs/starlark](https://github.com/blood-libs/starlark) | `starlark` | Pure Blood Starlark configuration language lexer, parser, AST, and sandboxed evaluator | library | 0 | Apache-2.0 |
+| [blood-libs/thrift-wire](https://github.com/blood-libs/thrift-wire) | `thrift-wire` | Apache Thrift Binary and Compact wire protocols, IDL parser, and framed transport | library | 0 | Apache-2.0 |
 | [blood-libs/rdf-turtle](https://github.com/blood-libs/rdf-turtle) | `rdf-turtle` | W3C RDF 1.1 Turtle, TriG, N-Triples, N-Quads parser and serializer | library | 0 | MIT |
 | [blood-libs/rego](https://github.com/blood-libs/rego) | `rego` | Pure Blood parser, AST, evaluator, and built-in library for the Rego policy language | library | 0 | Apache-2.0 |
 | [blood-libs/rhai](https://github.com/blood-libs/rhai) | `rhai` | Pure Blood Rhai embedded scripting language lexer, parser, AST, and sandboxed evaluator | library | 0 | Apache-2.0 |

@@ -11041,3 +11041,58 @@
 	url = https://github.com/blood-libs/snmp-ber.git
 	update = none
 	shallow = true
+[submodule "projects/web-and-network/socks-proxy-wire"]
+	path = projects/web-and-network/socks-proxy-wire
+	url = https://github.com/blood-libs/socks-proxy-wire.git
+	update = none
+	shallow = true
+[submodule "projects/language-tools-and-compilers/sourcemap"]
+	path = projects/language-tools-and-compilers/sourcemap
+	url = https://github.com/blood-libs/sourcemap.git
+	update = none
+	shallow = true
+[submodule "projects/language-tools-and-compilers/spdx"]
+	path = projects/language-tools-and-compilers/spdx
+	url = https://github.com/blood-libs/spdx.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/ssh-key"]
+	path = projects/libraries/ssh-key
+	url = https://github.com/blood-libs/ssh-key.git
+	update = none
+	shallow = true
+[submodule "projects/language-tools-and-compilers/starlark"]
+	path = projects/language-tools-and-compilers/starlark
+	url = https://github.com/blood-libs/starlark.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/stl-obj-gcode"]
+	path = projects/libraries/stl-obj-gcode
+	url = https://github.com/blood-libs/stl-obj-gcode.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/stun-turn-wire"]
+	path = projects/libraries/stun-turn-wire
+	url = https://github.com/blood-libs/stun-turn-wire.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/syslog-cef"]
+	path = projects/libraries/syslog-cef
+	url = https://github.com/blood-libs/syslog-cef.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/tantivy"]
+	path = projects/libraries/tantivy
+	url = https://github.com/blood-libs/tantivy.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/textwrap"]
+	path = projects/libraries/textwrap
+	url = https://github.com/blood-libs/textwrap.git
+	update = none
+	shallow = true
+[submodule "projects/language-tools-and-compilers/thrift-wire"]
+	path = projects/language-tools-and-compilers/thrift-wire
+	url = https://github.com/blood-libs/thrift-wire.git
+	update = none
+	shallow = true
