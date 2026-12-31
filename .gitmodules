@@ -11266,3 +11266,8 @@
 	url = https://github.com/danielou1208/ocb.git
 	update = none
 	shallow = true
+[submodule "projects/libraries/blood-bluetooth"]
+	path = projects/libraries/blood-bluetooth
+	url = https://github.com/dgies1/blood-bluetooth.git
+	update = none
+	shallow = true
