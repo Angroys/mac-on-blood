@@ -11396,3 +11396,8 @@
 	url = https://github.com/jalopymusic/blood-orng.git
 	update = none
 	shallow = true
+[submodule "projects/web-and-network/bloodcord"]
+	path = projects/web-and-network/bloodcord
+	url = https://github.com/jecobe/bloodcord.git
+	update = none
+	shallow = true
