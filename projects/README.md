@@ -1,15 +1,15 @@
-# Blood projects (1,718 repositories)
+# Blood projects (1,719 repositories)
 
 [Mac on Blood](../README.md) · [Search the catalogue](../graph/catalogue.tsv) · [Explore the graph](../graph/README.md)
 
-Browse 25 [tools built here](benchmarks.md) and 1,693 community projects by topic. The New column links
-to the 717 additions from the watcher. For the separate port collection, see [Libraries](../libraries/README.md).
+Browse 25 [tools built here](benchmarks.md) and 1,694 community projects by topic. The New column links
+to the 718 additions from the watcher. For the separate port collection, see [Libraries](../libraries/README.md).
 
 | Topic | Projects | New |
 | --- | ---: | ---: |
 | [Command line](command-line/README.md) | 236 | [86](command-line/README.md#new-projects-86) |
 | [Apps](apps/README.md) | 233 | [98](apps/README.md#new-projects-98) |
-| [Web and network](web-and-network/README.md) | 190 | [79](web-and-network/README.md#new-projects-79) |
+| [Web and network](web-and-network/README.md) | 191 | [80](web-and-network/README.md#new-projects-80) |
 | [Databases and servers](databases-and-servers/README.md) | 94 | [52](databases-and-servers/README.md#new-projects-52) |
 | [AI and agents](ai-and-agents/README.md) | 139 | [53](ai-and-agents/README.md#new-projects-53) |
 | [Graphics, audio and games](graphics-audio-and-games/README.md) | 263 | [103](graphics-audio-and-games/README.md#new-projects-103) |
@@ -17,11 +17,11 @@ to the 717 additions from the watcher. For the separate port collection, see [Li
 | [Systems and hardware](systems-and-hardware/README.md) | 84 | [11](systems-and-hardware/README.md#new-projects-11) |
 | [Libraries](libraries/README.md) | 342 | [190](libraries/README.md#new-projects-190) |
 | [Other](other/README.md) | 4 | [2](other/README.md#new-projects-2) |
-| Total | 1,718 | 717 |
+| Total | 1,719 | 718 |
 
 ## Download a project
 
-1,707 projects are pinned as Git submodules. 11 use SHA-256 commits and are listed as links because this repository uses SHA-1.
+1,708 projects are pinned as Git submodules. 11 use SHA-256 commits and are listed as links because this repository uses SHA-1.
 Third-party projects use `update = none`, so cloning recursively skips them. Use the folder shown on the topic page
 to fetch a single project.
 

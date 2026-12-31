@@ -10561,3 +10561,8 @@
 	url = https://github.com/axion-au/bloodscape.git
 	update = none
 	shallow = true
+[submodule "projects/web-and-network/blood"]
+	path = projects/web-and-network/blood
+	url = https://github.com/ayush-e4/blood.git
+	update = none
+	shallow = true
