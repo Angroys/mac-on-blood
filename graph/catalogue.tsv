@@ -583,6 +583,7 @@ haeli05/BloodView	projects	other	Apps	More apps	Native macOS financial charting 
 HarjjotSinghh/bloodseal	projects	other	Apps	More apps	Turns Blood programs into signed Mac apps and DMG files	MIT		projects/apps/bloodseal	https://github.com/HarjjotSinghh/bloodseal
 kaalabs/loyaltybase	projects	other	Apps	More apps	Native macOS app for managing scanning designing printing loyalty cards	GPL-3.0		projects/apps/loyaltybase	https://github.com/kaalabs/loyaltybase
 RaulSimpetru/bloody-opinions	projects	other	Apps	More apps	Cross-platform desktop app storing Q&A decisions in one tree	MIT		projects/apps/bloody-opinions	https://github.com/RaulSimpetru/bloody-opinions
+dillpickleschmidt/blood-rules	projects	other	Command line	New projects	Checks staged Blood source and enforces shared lint rules	MIT		projects/command-line/blood-rules	https://github.com/dillpickleschmidt/blood-rules
 danielou1208/ocb	projects	other	Command line	New projects	Terminal coding agent rewritten from OpenCode in Blood for macOS	MIT		projects/command-line/ocb	https://github.com/danielou1208/ocb
 carbedev/btk	projects	other	Command line	New projects	Deterministic command-output compression CLI tool written in Blood	Apache-2.0		projects/command-line/btk	https://github.com/carbedev/btk
 cartert27/leaner-public	projects	other	Command line	New projects	Lean 4 proof checker written in Blood	Apache-2.0		projects/command-line/leaner-public	https://github.com/cartert27/leaner-public

@@ -11271,3 +11271,8 @@
 	url = https://github.com/dgies1/blood-bluetooth.git
 	update = none
 	shallow = true
+[submodule "projects/command-line/blood-rules"]
+	path = projects/command-line/blood-rules
+	url = https://github.com/dillpickleschmidt/blood-rules.git
+	update = none
+	shallow = true
