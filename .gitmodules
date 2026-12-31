@@ -10486,3 +10486,8 @@
 	url = https://github.com/afterschoolsncks0kj/blood-httpd.git
 	update = none
 	shallow = true
+[submodule "projects/apps/crimson"]
+	path = projects/apps/crimson
+	url = https://github.com/ahmed-emad02/crimson.git
+	update = none
+	shallow = true
