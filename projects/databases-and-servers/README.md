@@ -1,4 +1,4 @@
-# Databases and servers (96)
+# Databases and servers (97)
 
 [All topics](../README.md) · [Benchmarks](../benchmarks.md) · [Download a project](../README.md#download-a-project)
 
@@ -6,12 +6,13 @@ Storage engines, embedded key-value stores, SQL parsers, and daemons.
 
 Folders below are relative to `projects/databases-and-servers/`. Third-party projects are untested. Stars reflect the discovery date.
 
-[New projects (54)](#new-projects-54) · [Mac apps — work, chat and data (2)](#mac-apps--work-chat-and-data-2) · [Databases and servers (7)](#databases-and-servers-7) · [SQL engines and databases (4)](#sql-engines-and-databases-4) · [Database clients and browsers (8)](#database-clients-and-browsers-8) · [SQL tools and code generation (7)](#sql-tools-and-code-generation-7) · [Key-value, search and consensus (3)](#key-value-search-and-consensus-3) · [Monitoring and telemetry (5)](#monitoring-and-telemetry-5) · [Servers and orchestration (6)](#servers-and-orchestration-6)
+[New projects (55)](#new-projects-55) · [Mac apps — work, chat and data (2)](#mac-apps--work-chat-and-data-2) · [Databases and servers (7)](#databases-and-servers-7) · [SQL engines and databases (4)](#sql-engines-and-databases-4) · [Database clients and browsers (8)](#database-clients-and-browsers-8) · [SQL tools and code generation (7)](#sql-tools-and-code-generation-7) · [Key-value, search and consensus (3)](#key-value-search-and-consensus-3) · [Monitoring and telemetry (5)](#monitoring-and-telemetry-5) · [Servers and orchestration (6)](#servers-and-orchestration-6)
 
-## New projects (54)
+## New projects (55)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
+| [bloodstride-labs/bloodkv](https://github.com/bloodstride-labs/bloodkv) | `bloodkv` | Redis-compatible RESP2 key-value server and CLI written in Blood | server | 0 | MIT |
 | [blood-libs/shapefile-dbf](https://github.com/blood-libs/shapefile-dbf) | `shapefile-dbf` | ESRI Shapefile and dBASE database reader and writer library | library | 0 | MIT |
 | [blood-libs/mysql-wire](https://github.com/blood-libs/mysql-wire) | `mysql-wire` | Pure-Blood MySQL/MariaDB client-server wire codec library | library | 0 | MIT |
 | [aswinvijayano/pgblood](https://github.com/aswinvijayano/pgblood) | `pgblood` | GPU-native macOS PostgreSQL client with AI SQL guardrails and schema RAG | app | 0 | MIT |

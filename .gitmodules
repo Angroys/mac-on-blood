@@ -11181,3 +11181,13 @@
 	url = https://github.com/bloodapps/bloodtheme.git
 	update = none
 	shallow = true
+[submodule "projects/command-line/blooddocker"]
+	path = projects/command-line/blooddocker
+	url = https://github.com/bloodstride-labs/blooddocker.git
+	update = none
+	shallow = true
+[submodule "projects/databases-and-servers/bloodkv"]
+	path = projects/databases-and-servers/bloodkv
+	url = https://github.com/bloodstride-labs/bloodkv.git
+	update = none
+	shallow = true
