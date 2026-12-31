@@ -1,4 +1,4 @@
-# AI and agents (136)
+# AI and agents (137)
 
 [All topics](../README.md) · [Benchmarks](../benchmarks.md) · [Download a project](../README.md#download-a-project)
 
@@ -6,12 +6,13 @@ MCP servers, coding-agent helpers, tokenizers, and local LLM tooling.
 
 Folders below are relative to `projects/ai-and-agents/`. Third-party projects are untested. Stars reflect the discovery date.
 
-[New projects (50)](#new-projects-50) · [Built here (7)](#built-here-7) · [Mac apps — work, chat and data (1)](#mac-apps--work-chat-and-data-1) · [AI and coding agents (16)](#ai-and-coding-agents-16) · [Coding agents and harnesses (9)](#coding-agents-and-harnesses-9) · [Agent frameworks and SDKs (6)](#agent-frameworks-and-sdks-6) · [MCP servers and agent tools (7)](#mcp-servers-and-agent-tools-7) · [Model inference and training (18)](#model-inference-and-training-18) · [Memory, context and search (10)](#memory-context-and-search-10) · [Usage and cost (3)](#usage-and-cost-3) · [Model APIs and clients (4)](#model-apis-and-clients-4) · [More AI projects (5)](#more-ai-projects-5)
+[New projects (51)](#new-projects-51) · [Built here (7)](#built-here-7) · [Mac apps — work, chat and data (1)](#mac-apps--work-chat-and-data-1) · [AI and coding agents (16)](#ai-and-coding-agents-16) · [Coding agents and harnesses (9)](#coding-agents-and-harnesses-9) · [Agent frameworks and SDKs (6)](#agent-frameworks-and-sdks-6) · [MCP servers and agent tools (7)](#mcp-servers-and-agent-tools-7) · [Model inference and training (18)](#model-inference-and-training-18) · [Memory, context and search (10)](#memory-context-and-search-10) · [Usage and cost (3)](#usage-and-cost-3) · [Model APIs and clients (4)](#model-apis-and-clients-4) · [More AI projects (5)](#more-ai-projects-5)
 
-## New projects (50)
+## New projects (51)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
+| [abdelghanidjedidi2001/blood-memory](https://github.com/abdelghanidjedidi2001/blood-memory) | `blood-memory` | Saves and searches AI assistant notes in a local file via MCP | server | 0 | MIT |
 | [willfu09/willblood](https://github.com/willfu09/willblood) | `willblood` | AI agent workbench written in Blood with TUI, MCP, and LLM support | cli | 0 | MIT |
 | [vladmontana/bloodmemory](https://github.com/vladmontana/bloodmemory) | `bloodmemory` | Local-first long-term memory and knowledge consolidation engine for AI coding agents | server | 0 | Apache-2.0 |
 | [vampirichq/vamp_llm](https://github.com/vampirichq/vamp_llm) | `vamp_llm` | Blood library for typed Ollama text chat in Vampiric apps | library | 0 | MIT |

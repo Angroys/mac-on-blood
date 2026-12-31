@@ -203,6 +203,7 @@ textdistance-blood	libraries	Mac on Blood	Ports with code	Text	Similarity of tex
 titlecase-blood	libraries	Mac on Blood	Ports with code	Text	Headlines in title case		titlecase	libraries/titlecase-blood	https://github.com/Angroys/titlecase-blood
 wcwidth-port-blood	libraries	Mac on Blood	Ports with code	Text	How many terminal cells a text takes		wcwidth	libraries/wcwidth-port-blood	https://github.com/Angroys/wcwidth-port-blood
 word2number-blood	libraries	Mac on Blood	Ports with code	Text	English number words to numbers		word2number	libraries/word2number-blood	https://github.com/Angroys/word2number-blood
+abdelghanidjedidi2001/blood-memory	projects	other	AI and agents	New projects	Saves and searches AI assistant notes in a local file via MCP	MIT		projects/ai-and-agents/blood-memory	https://github.com/abdelghanidjedidi2001/blood-memory
 willfu09/willblood	projects	other	AI and agents	New projects	AI agent workbench written in Blood with TUI, MCP, and LLM support	MIT		projects/ai-and-agents/willblood	https://github.com/willfu09/willblood
 vladmontana/bloodmemory	projects	other	AI and agents	New projects	Local-first long-term memory and knowledge consolidation engine for AI coding agents	Apache-2.0		projects/ai-and-agents/bloodmemory	https://github.com/vladmontana/bloodmemory
 vampirichq/vamp_llm	projects	other	AI and agents	New projects	Blood library for typed Ollama text chat in Vampiric apps	MIT		projects/ai-and-agents/vamp_llm	https://github.com/vampirichq/vamp_llm
@@ -569,6 +570,8 @@ haeli05/BloodView	projects	other	Apps	More apps	Native macOS financial charting 
 HarjjotSinghh/bloodseal	projects	other	Apps	More apps	Turns Blood programs into signed Mac apps and DMG files	MIT		projects/apps/bloodseal	https://github.com/HarjjotSinghh/bloodseal
 kaalabs/loyaltybase	projects	other	Apps	More apps	Native macOS app for managing scanning designing printing loyalty cards	GPL-3.0		projects/apps/loyaltybase	https://github.com/kaalabs/loyaltybase
 RaulSimpetru/bloody-opinions	projects	other	Apps	More apps	Cross-platform desktop app storing Q&A decisions in one tree	MIT		projects/apps/bloody-opinions	https://github.com/RaulSimpetru/bloody-opinions
+abaans/hemoglyph	projects	other	Command line	New projects	Native icon maker CLI and Mac app written in Blood	MIT		projects/command-line/hemoglyph	https://github.com/abaans/hemoglyph
+abdelstark/bloodline	projects	other	Command line	New projects	Deterministic simulation testing for distributed protocols in Blood	MIT		projects/command-line/bloodline	https://github.com/abdelstark/bloodline
 499apps/bloodtest	projects	other	Command line	New projects	Local-first open-source anti-malware and security tool with dashboard and CLI.	MIT		projects/command-line/bloodtest	https://github.com/499apps/bloodtest
 vampirichq/cli	projects	other	Command line	New projects	Standalone command-line toolkit for creating, testing, and packaging Blood web apps	MIT		projects/command-line/vampirichq-cli	https://github.com/vampirichq/cli
 shamanicarts/colab-blood	projects	other	Command line	New projects	Native Google Colab command-line interface written in Blood	MIT		projects/command-line/colab-blood	https://github.com/shamanicarts/colab-blood
@@ -891,6 +894,7 @@ brianmichel/marrow	projects	other	Databases and servers	Servers and orchestratio
 DhanushNehru/bodydouble	projects	other	Databases and servers	Servers and orchestration	Test backend standing in for Redis S3 mail server and webhook catcher	MIT		projects/databases-and-servers/bodydouble	https://github.com/DhanushNehru/bodydouble
 dl-alexandre/bloom	projects	other	Databases and servers	Servers and orchestration	Actor runtime and engine for BEAM modules written in Blood	Apache-2.0		projects/databases-and-servers/dl-alexandre-bloom	https://github.com/dl-alexandre/bloom
 pabloprx/scab	projects	other	Databases and servers	Servers and orchestration	Repairs broken SQLite files written in Blood	MIT		projects/databases-and-servers/scab	https://github.com/pabloprx/scab
+abdellah-haffout/rome	projects	other	Graphics, audio and games	New projects	Open-world game engine in Blood with Vulkan 1.3 and GLFW bridge	MIT		projects/graphics-audio-and-games/rome	https://github.com/abdellah-haffout/rome
 1rayhan-r/bloodscene	projects	other	Graphics, audio and games	New projects	A 3D scene graph and math library for the Blood language	MIT		projects/graphics-audio-and-games/bloodscene	https://github.com/1rayhan-r/bloodscene
 tuancookiez-hub/bone-engine	projects	other	Graphics, audio and games	New projects	A 2D and 3D engine for making phone games in Blood	MIT		projects/graphics-audio-and-games/bone-engine	https://github.com/tuancookiez-hub/bone-engine
 tourettes99/bloodvein	projects	other	Graphics, audio and games	New projects	Blood-written audio-reactive title-bar overlay with beat-synced caption buttons	MIT		projects/graphics-audio-and-games/bloodvein	https://github.com/tourettes99/bloodvein

@@ -10436,3 +10436,23 @@
 	url = https://github.com/499apps/bloodtest.git
 	update = none
 	shallow = true
+[submodule "projects/command-line/hemoglyph"]
+	path = projects/command-line/hemoglyph
+	url = https://github.com/abaans/hemoglyph.git
+	update = none
+	shallow = true
+[submodule "projects/ai-and-agents/blood-memory"]
+	path = projects/ai-and-agents/blood-memory
+	url = https://github.com/abdelghanidjedidi2001/blood-memory.git
+	update = none
+	shallow = true
+[submodule "projects/graphics-audio-and-games/rome"]
+	path = projects/graphics-audio-and-games/rome
+	url = https://github.com/abdellah-haffout/rome.git
+	update = none
+	shallow = true
+[submodule "projects/command-line/bloodline"]
+	path = projects/command-line/bloodline
+	url = https://github.com/abdelstark/bloodline.git
+	update = none
+	shallow = true
