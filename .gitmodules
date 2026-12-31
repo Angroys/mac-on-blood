@@ -11306,3 +11306,18 @@
 	url = https://github.com/eliasdevai/bloodrig.git
 	update = none
 	shallow = true
+[submodule "projects/web-and-network/blood-libp2p"]
+	path = projects/web-and-network/blood-libp2p
+	url = https://github.com/faolain/blood-libp2p.git
+	update = none
+	shallow = true
+[submodule "projects/web-and-network/bloodstream"]
+	path = projects/web-and-network/bloodstream
+	url = https://github.com/fayazara/bloodstream.git
+	update = none
+	shallow = true
+[submodule "projects/apps/felipemartz-bloodline"]
+	path = projects/apps/felipemartz-bloodline
+	url = https://github.com/felipemartz/bloodline.git
+	update = none
+	shallow = true
