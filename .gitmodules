@@ -10531,3 +10531,8 @@
 	url = https://github.com/amrmohamed090/hunspell-blood.git
 	update = none
 	shallow = true
+[submodule "projects/command-line/blood-marketplace"]
+	path = projects/command-line/blood-marketplace
+	url = https://github.com/anigunda/blood-marketplace.git
+	update = none
+	shallow = true
