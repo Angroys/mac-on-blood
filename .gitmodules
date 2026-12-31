@@ -10771,3 +10771,53 @@
 	url = https://github.com/blood-libs/gpx-kml.git
 	update = none
 	shallow = true
+[submodule "projects/language-tools-and-compilers/graphql-parser"]
+	path = projects/language-tools-and-compilers/graphql-parser
+	url = https://github.com/blood-libs/graphql-parser.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/h3-hex"]
+	path = projects/libraries/h3-hex
+	url = https://github.com/blood-libs/h3-hex.git
+	update = none
+	shallow = true
+[submodule "projects/language-tools-and-compilers/hcl"]
+	path = projects/language-tools-and-compilers/hcl
+	url = https://github.com/blood-libs/hcl.git
+	update = none
+	shallow = true
+[submodule "projects/language-tools-and-compilers/hl7-v2"]
+	path = projects/language-tools-and-compilers/hl7-v2
+	url = https://github.com/blood-libs/hl7-v2.git
+	update = none
+	shallow = true
+[submodule "projects/language-tools-and-compilers/hocon"]
+	path = projects/language-tools-and-compilers/hocon
+	url = https://github.com/blood-libs/hocon.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/html5"]
+	path = projects/libraries/html5
+	url = https://github.com/blood-libs/html5.git
+	update = none
+	shallow = true
+[submodule "projects/language-tools-and-compilers/http-sfv"]
+	path = projects/language-tools-and-compilers/http-sfv
+	url = https://github.com/blood-libs/http-sfv.git
+	update = none
+	shallow = true
+[submodule "projects/systems-and-hardware/ihex-srec"]
+	path = projects/systems-and-hardware/ihex-srec
+	url = https://github.com/blood-libs/ihex-srec.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/imap-smtp-wire"]
+	path = projects/libraries/imap-smtp-wire
+	url = https://github.com/blood-libs/imap-smtp-wire.git
+	update = none
+	shallow = true
+[submodule "projects/language-tools-and-compilers/ini"]
+	path = projects/language-tools-and-compilers/ini
+	url = https://github.com/blood-libs/ini.git
+	update = none
+	shallow = true

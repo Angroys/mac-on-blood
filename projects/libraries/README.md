@@ -1,4 +1,4 @@
-# Libraries (363)
+# Libraries (366)
 
 [All topics](../README.md) · [Benchmarks](../benchmarks.md) · [Download a project](../README.md#download-a-project)
 
@@ -6,12 +6,15 @@ Reusable Blood packages for crypto, compression, parsing, math, and UI.
 
 Folders below are relative to `projects/libraries/`. Third-party projects are untested. Stars reflect the discovery date.
 
-[New projects (211)](#new-projects-211) · [Parsing and file formats (38)](#parsing-and-file-formats-38) · [Networking, APIs and SDKs (17)](#networking-apis-and-sdks-17) · [Data structures, search and algorithms (16)](#data-structures-search-and-algorithms-16) · [Math, science and geo (10)](#math-science-and-geo-10) · [Crypto, auth and security (12)](#crypto-auth-and-security-12) · [Terminal, CLI and logging (5)](#terminal-cli-and-logging-5) · [Graphics, UI and fonts (11)](#graphics-ui-and-fonts-11) · [Databases and storage (3)](#databases-and-storage-3) · [Runtime, async and interop (10)](#runtime-async-and-interop-10) · [Text and Unicode (12)](#text-and-unicode-12) · [Tokenizers and AI (8)](#tokenizers-and-ai-8) · [Library collections (10)](#library-collections-10)
+[New projects (214)](#new-projects-214) · [Parsing and file formats (38)](#parsing-and-file-formats-38) · [Networking, APIs and SDKs (17)](#networking-apis-and-sdks-17) · [Data structures, search and algorithms (16)](#data-structures-search-and-algorithms-16) · [Math, science and geo (10)](#math-science-and-geo-10) · [Crypto, auth and security (12)](#crypto-auth-and-security-12) · [Terminal, CLI and logging (5)](#terminal-cli-and-logging-5) · [Graphics, UI and fonts (11)](#graphics-ui-and-fonts-11) · [Databases and storage (3)](#databases-and-storage-3) · [Runtime, async and interop (10)](#runtime-async-and-interop-10) · [Text and Unicode (12)](#text-and-unicode-12) · [Tokenizers and AI (8)](#tokenizers-and-ai-8) · [Library collections (10)](#library-collections-10)
 
-## New projects (211)
+## New projects (214)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
+| [blood-libs/h3-hex](https://github.com/blood-libs/h3-hex) | `h3-hex` | Zero-allocation hexagonal hierarchical spatial index port of Uber H3 v4 | library | 0 | Apache-2.0 |
+| [blood-libs/html5](https://github.com/blood-libs/html5) | `html5` | HTML5 tokenizer, tree builder, DOM arena, serializer, and CSS selector matcher library | library | 0 | see repository |
+| [blood-libs/imap-smtp-wire](https://github.com/blood-libs/imap-smtp-wire) | `imap-smtp-wire` | IMAP and SMTP wire protocol codec library written in Blood. | library | 0 | MIT |
 | [blood-libs/exif-tiff](https://github.com/blood-libs/exif-tiff) | `exif-tiff` | Pure Blood EXIF, TIFF, GPS, and IPTC metadata extraction and encoding library | library | 0 | MIT |
 | [blood-libs/fin-ids](https://github.com/blood-libs/fin-ids) | `fin-ids` | Zero-allocation library validating IBAN, BIC, ISBN, CPF, CNPJ and other IDs | library | 0 | MIT |
 | [blood-libs/flexbuffers](https://github.com/blood-libs/flexbuffers) | `flexbuffers` | Schema-less zero-copy FlexBuffers binary reader, builder, and JSON bridge | library | 0 | Apache-2.0 |
