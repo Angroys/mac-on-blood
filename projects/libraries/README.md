@@ -1,4 +1,4 @@
-# Libraries (344)
+# Libraries (350)
 
 [All topics](../README.md) · [Benchmarks](../benchmarks.md) · [Download a project](../README.md#download-a-project)
 
@@ -6,12 +6,18 @@ Reusable Blood packages for crypto, compression, parsing, math, and UI.
 
 Folders below are relative to `projects/libraries/`. Third-party projects are untested. Stars reflect the discovery date.
 
-[New projects (192)](#new-projects-192) · [Parsing and file formats (38)](#parsing-and-file-formats-38) · [Networking, APIs and SDKs (17)](#networking-apis-and-sdks-17) · [Data structures, search and algorithms (16)](#data-structures-search-and-algorithms-16) · [Math, science and geo (10)](#math-science-and-geo-10) · [Crypto, auth and security (12)](#crypto-auth-and-security-12) · [Terminal, CLI and logging (5)](#terminal-cli-and-logging-5) · [Graphics, UI and fonts (11)](#graphics-ui-and-fonts-11) · [Databases and storage (3)](#databases-and-storage-3) · [Runtime, async and interop (10)](#runtime-async-and-interop-10) · [Text and Unicode (12)](#text-and-unicode-12) · [Tokenizers and AI (8)](#tokenizers-and-ai-8) · [Library collections (10)](#library-collections-10)
+[New projects (198)](#new-projects-198) · [Parsing and file formats (38)](#parsing-and-file-formats-38) · [Networking, APIs and SDKs (17)](#networking-apis-and-sdks-17) · [Data structures, search and algorithms (16)](#data-structures-search-and-algorithms-16) · [Math, science and geo (10)](#math-science-and-geo-10) · [Crypto, auth and security (12)](#crypto-auth-and-security-12) · [Terminal, CLI and logging (5)](#terminal-cli-and-logging-5) · [Graphics, UI and fonts (11)](#graphics-ui-and-fonts-11) · [Databases and storage (3)](#databases-and-storage-3) · [Runtime, async and interop (10)](#runtime-async-and-interop-10) · [Text and Unicode (12)](#text-and-unicode-12) · [Tokenizers and AI (8)](#tokenizers-and-ai-8) · [Library collections (10)](#library-collections-10)
 
-## New projects (192)
+## New projects (198)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
+| [blood-libs/avro](https://github.com/blood-libs/avro) | `avro` | Pure Blood Apache Avro 1.11 data serialization and codec library | library | 0 | Apache-2.0 |
+| [blood-libs/base58-bech32](https://github.com/blood-libs/base58-bech32) | `base58-bech32` | Pure Blood library for Base58, Bech32, Crockford, Z85, and Ascii85 encodings | library | 0 | see repository |
+| [blood-libs/bincode](https://github.com/blood-libs/bincode) | `bincode` | Pure Blood binary serialization codec compatible with Bincode v1 and v2 | library | 0 | see repository |
+| [blood-libs/bson](https://github.com/blood-libs/bson) | `bson` | Pure Blood BSON 1.1 codec with Decimal128 and Extended JSON support | library | 0 | see repository |
+| [blood-libs/bzip2](https://github.com/blood-libs/bzip2) | `bzip2` | Pure Blood BZip2 decoder and encoder library | library | 0 | MIT |
+| [blood-libs/capnp](https://github.com/blood-libs/capnp) | `capnp` | Pure Blood Cap'n Proto zero-copy binary wire format library | library | 0 | see repository |
 | [blood-libs/amqp-wire](https://github.com/blood-libs/amqp-wire) | `amqp-wire` | Pure Blood AMQP 0-9-1 wire codec library for RabbitMQ | library | 0 | see repository |
 | [blood-libs/audio-tags](https://github.com/blood-libs/audio-tags) | `audio-tags` | Parser and encoder for ID3 Vorbis FLAC Ogg MP4 and APE metadata. | library | 0 | MIT |
 | [astraea-lightbringer/blood-wayland-kit](https://github.com/astraea-lightbringer/blood-wayland-kit) | `blood-wayland-kit` | Blood modules for Wayland/Hyprland IPC, notifications, motion, and sys utilities | library | 0 | MIT |

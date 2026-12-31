@@ -10591,3 +10591,58 @@
 	url = https://github.com/blood-libs/audio-tags.git
 	update = none
 	shallow = true
+[submodule "projects/libraries/avro"]
+	path = projects/libraries/avro
+	url = https://github.com/blood-libs/avro.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/base58-bech32"]
+	path = projects/libraries/base58-bech32
+	url = https://github.com/blood-libs/base58-bech32.git
+	update = none
+	shallow = true
+[submodule "projects/language-tools-and-compilers/bencode-torrent"]
+	path = projects/language-tools-and-compilers/bencode-torrent
+	url = https://github.com/blood-libs/bencode-torrent.git
+	update = none
+	shallow = true
+[submodule "projects/language-tools-and-compilers/bgp-mrt-wire"]
+	path = projects/language-tools-and-compilers/bgp-mrt-wire
+	url = https://github.com/blood-libs/bgp-mrt-wire.git
+	update = none
+	shallow = true
+[submodule "projects/language-tools-and-compilers/biblatex"]
+	path = projects/language-tools-and-compilers/biblatex
+	url = https://github.com/blood-libs/biblatex.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/bincode"]
+	path = projects/libraries/bincode
+	url = https://github.com/blood-libs/bincode.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/bson"]
+	path = projects/libraries/bson
+	url = https://github.com/blood-libs/bson.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/bzip2"]
+	path = projects/libraries/bzip2
+	url = https://github.com/blood-libs/bzip2.git
+	update = none
+	shallow = true
+[submodule "projects/language-tools-and-compilers/calcard"]
+	path = projects/language-tools-and-compilers/calcard
+	url = https://github.com/blood-libs/calcard.git
+	update = none
+	shallow = true
+[submodule "projects/language-tools-and-compilers/can-dbc"]
+	path = projects/language-tools-and-compilers/can-dbc
+	url = https://github.com/blood-libs/can-dbc.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/capnp"]
+	path = projects/libraries/capnp
+	url = https://github.com/blood-libs/capnp.git
+	update = none
+	shallow = true
