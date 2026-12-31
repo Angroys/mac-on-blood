@@ -11401,3 +11401,13 @@
 	url = https://github.com/jecobe/bloodcord.git
 	update = none
 	shallow = true
+[submodule "projects/apps/procedural-blood"]
+	path = projects/apps/procedural-blood
+	url = https://github.com/jlg-wocfr-dev/procedural-blood.git
+	update = none
+	shallow = true
+[submodule "projects/apps/sangbird"]
+	path = projects/apps/sangbird
+	url = https://github.com/joaz111/sangbird.git
+	update = none
+	shallow = true
