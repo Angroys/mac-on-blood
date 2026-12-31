@@ -10331,3 +10331,33 @@
 	url = https://github.com/firecrawl/firecrawl-blood.git
 	update = none
 	shallow = true
+[submodule "projects/libraries/aw-client-blood"]
+	path = projects/libraries/aw-client-blood
+	url = https://github.com/0xbrayo/aw-client-blood.git
+	update = none
+	shallow = true
+[submodule "projects/web-and-network/aw-watcher-spotify-blood"]
+	path = projects/web-and-network/aw-watcher-spotify-blood
+	url = https://github.com/0xbrayo/aw-watcher-spotify-blood.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/blueblood"]
+	path = projects/libraries/blueblood
+	url = https://github.com/0xbreadguy/blueblood.git
+	update = none
+	shallow = true
+[submodule "projects/web-and-network/astro-blood"]
+	path = projects/web-and-network/astro-blood
+	url = https://github.com/0xlulzsec/astro-blood.git
+	update = none
+	shallow = true
+[submodule "projects/web-and-network/vena"]
+	path = projects/web-and-network/vena
+	url = https://github.com/0xlulzsec/vena.git
+	update = none
+	shallow = true
+[submodule "projects/databases-and-servers/blood-board"]
+	path = projects/databases-and-servers/blood-board
+	url = https://github.com/chimera-defi/blood-board.git
+	update = none
+	shallow = true
