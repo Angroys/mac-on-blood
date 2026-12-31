@@ -11216,3 +11216,8 @@
 	url = https://github.com/charchergit/bloodto.git
 	update = none
 	shallow = true
+[submodule "projects/apps/rigpilot-lite-blood"]
+	path = projects/apps/rigpilot-lite-blood
+	url = https://github.com/cloutchann/rigpilot-lite-blood.git
+	update = none
+	shallow = true
