@@ -10511,3 +10511,18 @@
 	url = https://github.com/alekseybeketov/open-zvuk.git
 	update = none
 	shallow = true
+[submodule "projects/web-and-network/zazap"]
+	path = projects/web-and-network/zazap
+	url = https://github.com/alexandrezanata/zazap.git
+	update = none
+	shallow = true
+[submodule "projects/apps/pkvault-blood"]
+	path = projects/apps/pkvault-blood
+	url = https://github.com/ali-f-harandi/pkvault-blood.git
+	update = none
+	shallow = true
+[submodule "projects/ai-and-agents/bloodshield"]
+	path = projects/ai-and-agents/bloodshield
+	url = https://github.com/alinaghinezhad/bloodshield.git
+	update = none
+	shallow = true

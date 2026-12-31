@@ -203,6 +203,7 @@ textdistance-blood	libraries	Mac on Blood	Ports with code	Text	Similarity of tex
 titlecase-blood	libraries	Mac on Blood	Ports with code	Text	Headlines in title case		titlecase	libraries/titlecase-blood	https://github.com/Angroys/titlecase-blood
 wcwidth-port-blood	libraries	Mac on Blood	Ports with code	Text	How many terminal cells a text takes		wcwidth	libraries/wcwidth-port-blood	https://github.com/Angroys/wcwidth-port-blood
 word2number-blood	libraries	Mac on Blood	Ports with code	Text	English number words to numbers		word2number	libraries/word2number-blood	https://github.com/Angroys/word2number-blood
+alinaghinezhad/bloodshield	projects	other	AI and agents	New projects	WebAssembly neural ad and tracker detector trained in Blood	MIT		projects/ai-and-agents/bloodshield	https://github.com/alinaghinezhad/bloodshield
 abdelstark/bloodtorch	projects	other	AI and agents	New projects	PyTorch-like tensor and autograd library for language model inference in Blood	Apache-2.0		projects/ai-and-agents/bloodtorch	https://github.com/abdelstark/bloodtorch
 abdelghanidjedidi2001/blood-memory	projects	other	AI and agents	New projects	Saves and searches AI assistant notes in a local file via MCP	MIT		projects/ai-and-agents/blood-memory	https://github.com/abdelghanidjedidi2001/blood-memory
 willfu09/willblood	projects	other	AI and agents	New projects	AI agent workbench written in Blood with TUI, MCP, and LLM support	MIT		projects/ai-and-agents/willblood	https://github.com/willfu09/willblood
@@ -341,6 +342,7 @@ leviathofnoesia/blood-rain	projects	other	AI and agents	More AI projects	Windows
 vilmerfrost/broute	projects	other	AI and agents	More AI projects	Suggests AI models for coding tasks and detects stuck agents	MIT		projects/ai-and-agents/broute	https://github.com/vilmerfrost/broute
 nathabonfim59/bfazai	projects	other	AI and agents	More AI projects	Desktop automation agent that executes requests on Wayland	MIT		projects/ai-and-agents/bfazai	https://github.com/nathabonfim59/bfazai
 vasilvestre/bloodwork	projects	other	AI and agents	More AI projects	Isometric office for OpenCode and Claude Code agents	MIT		projects/ai-and-agents/vasilvestre-bloodwork	https://github.com/vasilvestre/bloodwork
+ali-f-harandi/pkvault-blood	projects	other	Apps	New projects	Pokemon save editor managing boxes, moving Pokemon, and custom sprite settings across platforms	see repository		projects/apps/pkvault-blood	https://github.com/ali-f-harandi/pkvault-blood
 airanschez/loglens	projects	other	Apps	New projects	Local-first log analyzer powered by Blood and WebAssembly	MIT		projects/apps/loglens	https://github.com/airanschez/loglens
 ahmed-emad02/crimson	projects	other	Apps	New projects	Fast front end for KDE System Settings written in Blood	MIT		projects/apps/crimson	https://github.com/ahmed-emad02/crimson
 yan-xbt/bloodtrail	projects	other	Apps	New projects	CCleaner alternative showing app memory, CPU, servers, microphone, junk, and startup activity.	MIT		projects/apps/bloodtrail	https://github.com/yan-xbt/bloodtrail
@@ -1723,6 +1725,7 @@ grisetio/iced-t3	projects	other	Systems and hardware	Builds and working trees	De
 henriquemeireles7/bloodgate	projects	other	Systems and hardware	Builds and working trees	Local CI gate anti-cheat linter and serialized merge queue for AI repos	MIT		projects/systems-and-hardware/henriquemeireles7-bloodgate	https://github.com/henriquemeireles7/bloodgate
 maximilianpw/shakedown	projects	other	Systems and hardware	Builds and working trees	Verifies builds work on throwaway stages and remembers progress	MIT		projects/systems-and-hardware/shakedown	https://github.com/maximilianpw/shakedown
 sanguine-blood/blood-checkpoint	projects	other	Systems and hardware	Builds and working trees	Snapshots and restores a working tree without touching .git	MIT		projects/systems-and-hardware/blood-checkpoint	https://github.com/sanguine-blood/blood-checkpoint
+alexandrezanata/zazap	projects	other	Web and network	New projects	Open-source WhatsApp Web multi-device client written in Blood.	MIT		projects/web-and-network/zazap	https://github.com/alexandrezanata/zazap
 0xbrayo/aw-watcher-spotify-blood	projects	other	Web and network	New projects	Spotify Web API client and ActivityWatch watcher	MIT		projects/web-and-network/aw-watcher-spotify-blood	https://github.com/0xbrayo/aw-watcher-spotify-blood
 0xlulzsec/astro-blood	projects	other	Web and network	New projects	Astro-like static site generator and web framework in Blood.	MIT		projects/web-and-network/astro-blood	https://github.com/0xlulzsec/astro-blood
 0xlulzsec/vena	projects	other	Web and network	New projects	Full-stack web framework in Blood compiling to one native binary.	see repository		projects/web-and-network/vena	https://github.com/0xlulzsec/vena
