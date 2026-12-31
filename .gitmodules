@@ -11466,3 +11466,13 @@
 	url = https://github.com/k-z89/blood-gallery.git
 	update = none
 	shallow = true
+[submodule "projects/graphics-audio-and-games/bloody-snake"]
+	path = projects/graphics-audio-and-games/bloody-snake
+	url = https://github.com/k2oumais/bloody-snake.git
+	update = none
+	shallow = true
+[submodule "projects/ai-and-agents/blood-llm"]
+	path = projects/ai-and-agents/blood-llm
+	url = https://github.com/kalpakbaba/blood-llm.git
+	update = none
+	shallow = true
