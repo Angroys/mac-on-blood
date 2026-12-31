@@ -344,6 +344,8 @@ leviathofnoesia/blood-rain	projects	other	AI and agents	More AI projects	Windows
 vilmerfrost/broute	projects	other	AI and agents	More AI projects	Suggests AI models for coding tasks and detects stuck agents	MIT		projects/ai-and-agents/broute	https://github.com/vilmerfrost/broute
 nathabonfim59/bfazai	projects	other	AI and agents	More AI projects	Desktop automation agent that executes requests on Wayland	MIT		projects/ai-and-agents/bfazai	https://github.com/nathabonfim59/bfazai
 vasilvestre/bloodwork	projects	other	AI and agents	More AI projects	Isometric office for OpenCode and Claude Code agents	MIT		projects/ai-and-agents/vasilvestre-bloodwork	https://github.com/vasilvestre/bloodwork
+d35p4c1t0/ownfoil-blood	projects	other	Apps	New projects	Multifunctional application with auth, catalog, shopping, and streaming features	MIT		projects/apps/ownfoil-blood	https://github.com/d35p4c1t0/ownfoil-blood
+danielbrisch/blood-finance	projects	other	Apps	New projects	High-volume Pix instant payment simulator written in Blood	MIT		projects/apps/blood-finance	https://github.com/danielbrisch/blood-finance
 cloutchann/rigpilot-lite-blood	projects	other	Apps	New projects	Zero-auth local LM Studio chat wrapper with embedded dark-glass UI	MIT		projects/apps/rigpilot-lite-blood	https://github.com/cloutchann/rigpilot-lite-blood
 charchergit/bloodto	projects	other	Apps	New projects	Local universal file converter for audio, video, images, documents and data	MIT		projects/apps/bloodto	https://github.com/charchergit/bloodto
 charanreddy-08/bloodgraph	projects	other	Apps	New projects	Local-first tool for exploring JavaScript/TypeScript codebases and analyzing architecture.	MIT		projects/apps/bloodgraph	https://github.com/charanreddy-08/bloodgraph
@@ -581,6 +583,7 @@ haeli05/BloodView	projects	other	Apps	More apps	Native macOS financial charting 
 HarjjotSinghh/bloodseal	projects	other	Apps	More apps	Turns Blood programs into signed Mac apps and DMG files	MIT		projects/apps/bloodseal	https://github.com/HarjjotSinghh/bloodseal
 kaalabs/loyaltybase	projects	other	Apps	More apps	Native macOS app for managing scanning designing printing loyalty cards	GPL-3.0		projects/apps/loyaltybase	https://github.com/kaalabs/loyaltybase
 RaulSimpetru/bloody-opinions	projects	other	Apps	More apps	Cross-platform desktop app storing Q&A decisions in one tree	MIT		projects/apps/bloody-opinions	https://github.com/RaulSimpetru/bloody-opinions
+danielou1208/ocb	projects	other	Command line	New projects	Terminal coding agent rewritten from OpenCode in Blood for macOS	MIT		projects/command-line/ocb	https://github.com/danielou1208/ocb
 carbedev/btk	projects	other	Command line	New projects	Deterministic command-output compression CLI tool written in Blood	Apache-2.0		projects/command-line/btk	https://github.com/carbedev/btk
 cartert27/leaner-public	projects	other	Command line	New projects	Lean 4 proof checker written in Blood	Apache-2.0		projects/command-line/leaner-public	https://github.com/cartert27/leaner-public
 bloodstride-labs/blooddocker	projects	other	Command line	New projects	Linux container engine with Docker-compatible CLI and isolated process execution	MIT		projects/command-line/blooddocker	https://github.com/bloodstride-labs/blooddocker
@@ -918,6 +921,8 @@ brianmichel/marrow	projects	other	Databases and servers	Servers and orchestratio
 DhanushNehru/bodydouble	projects	other	Databases and servers	Servers and orchestration	Test backend standing in for Redis S3 mail server and webhook catcher	MIT		projects/databases-and-servers/bodydouble	https://github.com/DhanushNehru/bodydouble
 dl-alexandre/bloom	projects	other	Databases and servers	Servers and orchestration	Actor runtime and engine for BEAM modules written in Blood	Apache-2.0		projects/databases-and-servers/dl-alexandre-bloom	https://github.com/dl-alexandre/bloom
 pabloprx/scab	projects	other	Databases and servers	Servers and orchestration	Repairs broken SQLite files written in Blood	MIT		projects/databases-and-servers/scab	https://github.com/pabloprx/scab
+d35p4c1t0/crimsonboy	projects	other	Graphics, audio and games	New projects	Cycle-accurate Game Boy and Game Boy Color emulator	MIT		projects/graphics-audio-and-games/crimsonboy	https://github.com/d35p4c1t0/crimsonboy
+dailyxplorer/bloodflow	projects	other	Graphics, audio and games	New projects	Native Deezer music player for Mac and Linux desktops	MIT		projects/graphics-audio-and-games/bloodflow	https://github.com/dailyxplorer/bloodflow
 coobyk/bloodmca	projects	other	Graphics, audio and games	New projects	Minecraft region and chunk map editor for Anvil files and world editing.	MIT		projects/graphics-audio-and-games/bloodmca	https://github.com/coobyk/bloodmca
 blood-libs/gltf-glb	projects	other	Graphics, audio and games	New projects	Pure Blood glTF 2.0 and GLB 3D scene parser and writer	MIT		projects/graphics-audio-and-games/gltf-glb	https://github.com/blood-libs/gltf-glb
 astridmotilla/modelita	projects	other	Graphics, audio and games	New projects	A small language for 3D models with block editor and web interface	MIT		projects/graphics-audio-and-games/modelita	https://github.com/astridmotilla/modelita

@@ -11241,3 +11241,28 @@
 	url = https://github.com/crowdersoup/septum.git
 	update = none
 	shallow = true
+[submodule "projects/graphics-audio-and-games/crimsonboy"]
+	path = projects/graphics-audio-and-games/crimsonboy
+	url = https://github.com/d35p4c1t0/crimsonboy.git
+	update = none
+	shallow = true
+[submodule "projects/apps/ownfoil-blood"]
+	path = projects/apps/ownfoil-blood
+	url = https://github.com/d35p4c1t0/ownfoil-blood.git
+	update = none
+	shallow = true
+[submodule "projects/graphics-audio-and-games/bloodflow"]
+	path = projects/graphics-audio-and-games/bloodflow
+	url = https://github.com/dailyxplorer/bloodflow.git
+	update = none
+	shallow = true
+[submodule "projects/apps/blood-finance"]
+	path = projects/apps/blood-finance
+	url = https://github.com/danielbrisch/blood-finance.git
+	update = none
+	shallow = true
+[submodule "projects/command-line/ocb"]
+	path = projects/command-line/ocb
+	url = https://github.com/danielou1208/ocb.git
+	update = none
+	shallow = true
