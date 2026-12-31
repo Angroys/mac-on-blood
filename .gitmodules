@@ -11221,3 +11221,13 @@
 	url = https://github.com/cloutchann/rigpilot-lite-blood.git
 	update = none
 	shallow = true
+[submodule "projects/databases-and-servers/ichor"]
+	path = projects/databases-and-servers/ichor
+	url = https://github.com/collide/ichor.git
+	update = none
+	shallow = true
+[submodule "projects/graphics-audio-and-games/bloodmca"]
+	path = projects/graphics-audio-and-games/bloodmca
+	url = https://github.com/coobyk/bloodmca.git
+	update = none
+	shallow = true
