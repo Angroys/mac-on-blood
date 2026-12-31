@@ -10456,3 +10456,18 @@
 	url = https://github.com/abdelstark/bloodline.git
 	update = none
 	shallow = true
+[submodule "projects/ai-and-agents/bloodtorch"]
+	path = projects/ai-and-agents/bloodtorch
+	url = https://github.com/abdelstark/bloodtorch.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/hematome"]
+	path = projects/libraries/hematome
+	url = https://github.com/abdelstark/hematome.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/sanguine"]
+	path = projects/libraries/sanguine
+	url = https://github.com/abdelstark/sanguine.git
+	update = none
+	shallow = true
