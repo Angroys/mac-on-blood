@@ -1,4 +1,4 @@
-# Libraries (405)
+# Libraries (410)
 
 [All topics](../README.md) · [Benchmarks](../benchmarks.md) · [Download a project](../README.md#download-a-project)
 
@@ -6,12 +6,17 @@ Reusable Blood packages for crypto, compression, parsing, math, and UI.
 
 Folders below are relative to `projects/libraries/`. Third-party projects are untested. Stars reflect the discovery date.
 
-[New projects (253)](#new-projects-253) · [Parsing and file formats (38)](#parsing-and-file-formats-38) · [Networking, APIs and SDKs (17)](#networking-apis-and-sdks-17) · [Data structures, search and algorithms (16)](#data-structures-search-and-algorithms-16) · [Math, science and geo (10)](#math-science-and-geo-10) · [Crypto, auth and security (12)](#crypto-auth-and-security-12) · [Terminal, CLI and logging (5)](#terminal-cli-and-logging-5) · [Graphics, UI and fonts (11)](#graphics-ui-and-fonts-11) · [Databases and storage (3)](#databases-and-storage-3) · [Runtime, async and interop (10)](#runtime-async-and-interop-10) · [Text and Unicode (12)](#text-and-unicode-12) · [Tokenizers and AI (8)](#tokenizers-and-ai-8) · [Library collections (10)](#library-collections-10)
+[New projects (258)](#new-projects-258) · [Parsing and file formats (38)](#parsing-and-file-formats-38) · [Networking, APIs and SDKs (17)](#networking-apis-and-sdks-17) · [Data structures, search and algorithms (16)](#data-structures-search-and-algorithms-16) · [Math, science and geo (10)](#math-science-and-geo-10) · [Crypto, auth and security (12)](#crypto-auth-and-security-12) · [Terminal, CLI and logging (5)](#terminal-cli-and-logging-5) · [Graphics, UI and fonts (11)](#graphics-ui-and-fonts-11) · [Databases and storage (3)](#databases-and-storage-3) · [Runtime, async and interop (10)](#runtime-async-and-interop-10) · [Text and Unicode (12)](#text-and-unicode-12) · [Tokenizers and AI (8)](#tokenizers-and-ai-8) · [Library collections (10)](#library-collections-10)
 
-## New projects (253)
+## New projects (258)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
+| [justaguy3103/blood-gpio](https://github.com/justaguy3103/blood-gpio) | `blood-gpio` | GPIO pin access library for Blood on Raspberry Pi and Linux boards | library | 0 | MIT |
+| [justaguy3103/blood-i2c](https://github.com/justaguy3103/blood-i2c) | `blood-i2c` | I2C sensors and displays library for Blood on Linux boards | library | 0 | MIT |
+| [justaguy3103/blood-knuckle](https://github.com/justaguy3103/blood-knuckle) | `blood-knuckle` | Controls mouse, keyboard, and screen from Blood on Linux X11. | library | 0 | MIT |
+| [justaguy3103/blood-osm](https://github.com/justaguy3103/blood-osm) | `blood-osm` | Library and CLI to read and query OpenStreetMap PBF files in Blood | library | 0 | MIT |
+| [justaguy3103/blood-sepa](https://github.com/justaguy3103/blood-sepa) | `blood-sepa` | Write SEPA credit transfers and direct debits in Blood | library | 0 | MIT |
 | [justaguy3103/blood-bank](https://github.com/justaguy3103/blood-bank) | `blood-bank` | Reads bank statements CAMT MT940 MT942 in Blood | library | 0 | MIT |
 | [justaguy3103/blood-contacts](https://github.com/justaguy3103/blood-contacts) | `blood-contacts` | Reads, cleans, merges, and converts vCard address books in Blood. | library | 0 | MIT |
 | [justaguy3103/blood-gamepad](https://github.com/justaguy3103/blood-gamepad) | `blood-gamepad` | Linux gamepad library for Blood: buttons, sticks, triggers, vibration | library | 0 | MIT |

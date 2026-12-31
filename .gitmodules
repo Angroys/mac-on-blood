@@ -11431,3 +11431,38 @@
 	url = https://github.com/justaguy3103/blood-gamepad.git
 	update = none
 	shallow = true
+[submodule "projects/libraries/blood-gpio"]
+	path = projects/libraries/blood-gpio
+	url = https://github.com/justaguy3103/blood-gpio.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/blood-i2c"]
+	path = projects/libraries/blood-i2c
+	url = https://github.com/justaguy3103/blood-i2c.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/blood-knuckle"]
+	path = projects/libraries/blood-knuckle
+	url = https://github.com/justaguy3103/blood-knuckle.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/blood-osm"]
+	path = projects/libraries/blood-osm
+	url = https://github.com/justaguy3103/blood-osm.git
+	update = none
+	shallow = true
+[submodule "projects/web-and-network/blood-print"]
+	path = projects/web-and-network/blood-print
+	url = https://github.com/justaguy3103/blood-print.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/blood-sepa"]
+	path = projects/libraries/blood-sepa
+	url = https://github.com/justaguy3103/blood-sepa.git
+	update = none
+	shallow = true
+[submodule "projects/apps/blood-gallery"]
+	path = projects/apps/blood-gallery
+	url = https://github.com/k-z89/blood-gallery.git
+	update = none
+	shallow = true
