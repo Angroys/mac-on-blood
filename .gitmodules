@@ -11391,3 +11391,8 @@
 	url = https://github.com/islambaraka90/bloodchart.git
 	update = none
 	shallow = true
+[submodule "projects/graphics-audio-and-games/blood-orng"]
+	path = projects/graphics-audio-and-games/blood-orng
+	url = https://github.com/jalopymusic/blood-orng.git
+	update = none
+	shallow = true
