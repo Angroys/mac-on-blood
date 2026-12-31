@@ -1,4 +1,4 @@
-# Language tools and compilers (191)
+# Language tools and compilers (192)
 
 [All topics](../README.md) · [Benchmarks](../benchmarks.md) · [Download a project](../README.md#download-a-project)
 
@@ -6,12 +6,13 @@ Parsers, formatters, interpreters, linters, and Blood build helpers.
 
 Folders below are relative to `projects/language-tools-and-compilers/`. Third-party projects are untested. Stars reflect the discovery date.
 
-[New projects (101)](#new-projects-101) · [Built here (3)](#built-here-3) · [Command line — system, shell and devices (1)](#command-line--system-shell-and-devices-1) · [Package managers and builds (5)](#package-managers-and-builds-5) · [Language engines and compilers (10)](#language-engines-and-compilers-10) · [Developer tools for Blood (7)](#developer-tools-for-blood-7) · [Blood language tooling (11)](#blood-language-tooling-11) · [Linters, formatters and checks (10)](#linters-formatters-and-checks-10) · [Testing, coverage and code metrics (13)](#testing-coverage-and-code-metrics-13) · [Languages, interpreters and parsers (16)](#languages-interpreters-and-parsers-16) · [Bindings, builds and releases (9)](#bindings-builds-and-releases-9) · [More language tools (5)](#more-language-tools-5)
+[New projects (102)](#new-projects-102) · [Built here (3)](#built-here-3) · [Command line — system, shell and devices (1)](#command-line--system-shell-and-devices-1) · [Package managers and builds (5)](#package-managers-and-builds-5) · [Language engines and compilers (10)](#language-engines-and-compilers-10) · [Developer tools for Blood (7)](#developer-tools-for-blood-7) · [Blood language tooling (11)](#blood-language-tooling-11) · [Linters, formatters and checks (10)](#linters-formatters-and-checks-10) · [Testing, coverage and code metrics (13)](#testing-coverage-and-code-metrics-13) · [Languages, interpreters and parsers (16)](#languages-interpreters-and-parsers-16) · [Bindings, builds and releases (9)](#bindings-builds-and-releases-9) · [More language tools (5)](#more-language-tools-5)
 
-## New projects (101)
+## New projects (102)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
+| [knightshadows/bloodport](https://github.com/knightshadows/bloodport) | `bloodport` | CLI and MCP server for porting codebases into Blood. | cli | 10 | MIT |
 | [indosaram/bloodscript](https://github.com/indosaram/bloodscript) | `bloodscript` | Independent web language and compiler written in Blood | cli | 1 | see repository |
 | [donadnan2002/bloodpad](https://github.com/donadnan2002/bloodpad) | `bloodpad` | GPU-accelerated native text editor written in Blood with syntax highlighting | app | 0 | see repository |
 | [blood-libs/wit-parser](https://github.com/blood-libs/wit-parser) | `wit-parser` | Pure Blood WIT IDL lexer, parser, resolver, and validator library | library | 0 | Apache-2.0 |

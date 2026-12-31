@@ -11481,3 +11481,8 @@
 	url = https://github.com/keremvona/blood-mem.git
 	update = none
 	shallow = true
+[submodule "projects/language-tools-and-compilers/bloodport"]
+	path = projects/language-tools-and-compilers/bloodport
+	url = https://github.com/knightshadows/bloodport.git
+	update = none
+	shallow = true
