@@ -10491,3 +10491,18 @@
 	url = https://github.com/ahmed-emad02/crimson.git
 	update = none
 	shallow = true
+[submodule "projects/command-line/2wheeh-bloodbank"]
+	path = projects/command-line/2wheeh-bloodbank
+	url = https://github.com/2wheeh/bloodbank.git
+	update = none
+	shallow = true
+[submodule "projects/graphics-audio-and-games/bl00dtype"]
+	path = projects/graphics-audio-and-games/bl00dtype
+	url = https://github.com/ahorts/bl00dtype.git
+	update = none
+	shallow = true
+[submodule "projects/apps/loglens"]
+	path = projects/apps/loglens
+	url = https://github.com/airanschez/loglens.git
+	update = none
+	shallow = true

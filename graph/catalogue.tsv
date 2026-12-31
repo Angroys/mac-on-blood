@@ -341,6 +341,7 @@ leviathofnoesia/blood-rain	projects	other	AI and agents	More AI projects	Windows
 vilmerfrost/broute	projects	other	AI and agents	More AI projects	Suggests AI models for coding tasks and detects stuck agents	MIT		projects/ai-and-agents/broute	https://github.com/vilmerfrost/broute
 nathabonfim59/bfazai	projects	other	AI and agents	More AI projects	Desktop automation agent that executes requests on Wayland	MIT		projects/ai-and-agents/bfazai	https://github.com/nathabonfim59/bfazai
 vasilvestre/bloodwork	projects	other	AI and agents	More AI projects	Isometric office for OpenCode and Claude Code agents	MIT		projects/ai-and-agents/vasilvestre-bloodwork	https://github.com/vasilvestre/bloodwork
+airanschez/loglens	projects	other	Apps	New projects	Local-first log analyzer powered by Blood and WebAssembly	MIT		projects/apps/loglens	https://github.com/airanschez/loglens
 ahmed-emad02/crimson	projects	other	Apps	New projects	Fast front end for KDE System Settings written in Blood	MIT		projects/apps/crimson	https://github.com/ahmed-emad02/crimson
 yan-xbt/bloodtrail	projects	other	Apps	New projects	CCleaner alternative showing app memory, CPU, servers, microphone, junk, and startup activity.	MIT		projects/apps/bloodtrail	https://github.com/yan-xbt/bloodtrail
 willydur/bloodcode	projects	other	Apps	New projects	A small, fast macOS window to read, compare, search and edit code.	MIT		projects/apps/bloodcode	https://github.com/willydur/bloodcode
@@ -572,6 +573,7 @@ haeli05/BloodView	projects	other	Apps	More apps	Native macOS financial charting 
 HarjjotSinghh/bloodseal	projects	other	Apps	More apps	Turns Blood programs into signed Mac apps and DMG files	MIT		projects/apps/bloodseal	https://github.com/HarjjotSinghh/bloodseal
 kaalabs/loyaltybase	projects	other	Apps	More apps	Native macOS app for managing scanning designing printing loyalty cards	GPL-3.0		projects/apps/loyaltybase	https://github.com/kaalabs/loyaltybase
 RaulSimpetru/bloody-opinions	projects	other	Apps	More apps	Cross-platform desktop app storing Q&A decisions in one tree	MIT		projects/apps/bloody-opinions	https://github.com/RaulSimpetru/bloody-opinions
+2wheeh/bloodbank	projects	other	Command line	New projects	Terminal pruner for linked Git worktrees and build artifacts	MIT		projects/command-line/2wheeh-bloodbank	https://github.com/2wheeh/bloodbank
 abaans/hemoglyph	projects	other	Command line	New projects	Native icon maker CLI and Mac app written in Blood	MIT		projects/command-line/hemoglyph	https://github.com/abaans/hemoglyph
 abdelstark/bloodline	projects	other	Command line	New projects	Deterministic simulation testing for distributed protocols in Blood	MIT		projects/command-line/bloodline	https://github.com/abdelstark/bloodline
 499apps/bloodtest	projects	other	Command line	New projects	Local-first open-source anti-malware and security tool with dashboard and CLI.	MIT		projects/command-line/bloodtest	https://github.com/499apps/bloodtest
@@ -897,6 +899,7 @@ brianmichel/marrow	projects	other	Databases and servers	Servers and orchestratio
 DhanushNehru/bodydouble	projects	other	Databases and servers	Servers and orchestration	Test backend standing in for Redis S3 mail server and webhook catcher	MIT		projects/databases-and-servers/bodydouble	https://github.com/DhanushNehru/bodydouble
 dl-alexandre/bloom	projects	other	Databases and servers	Servers and orchestration	Actor runtime and engine for BEAM modules written in Blood	Apache-2.0		projects/databases-and-servers/dl-alexandre-bloom	https://github.com/dl-alexandre/bloom
 pabloprx/scab	projects	other	Databases and servers	Servers and orchestration	Repairs broken SQLite files written in Blood	MIT		projects/databases-and-servers/scab	https://github.com/pabloprx/scab
+ahorts/bl00dtype	projects	other	Graphics, audio and games	New projects	Terminal typing game that uses typing speed as heart rate.	MIT		projects/graphics-audio-and-games/bl00dtype	https://github.com/ahorts/bl00dtype
 aethertenshi-playgrounds/bleed-engine	projects	other	Graphics, audio and games	New projects	A modular 2D and low-poly 3D game engine written in Blood.	MPL-2.0		projects/graphics-audio-and-games/bleed-engine	https://github.com/aethertenshi-playgrounds/bleed-engine
 abdellah-haffout/rome	projects	other	Graphics, audio and games	New projects	Open-world game engine in Blood with Vulkan 1.3 and GLFW bridge	MIT		projects/graphics-audio-and-games/rome	https://github.com/abdellah-haffout/rome
 1rayhan-r/bloodscene	projects	other	Graphics, audio and games	New projects	A 3D scene graph and math library for the Blood language	MIT		projects/graphics-audio-and-games/bloodscene	https://github.com/1rayhan-r/bloodscene
