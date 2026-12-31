@@ -10476,3 +10476,13 @@
 	url = https://github.com/adam-gassem/bloodplotlib.git
 	update = none
 	shallow = true
+[submodule "projects/graphics-audio-and-games/bleed-engine"]
+	path = projects/graphics-audio-and-games/bleed-engine
+	url = https://github.com/aethertenshi-playgrounds/bleed-engine.git
+	update = none
+	shallow = true
+[submodule "projects/databases-and-servers/blood-httpd"]
+	path = projects/databases-and-servers/blood-httpd
+	url = https://github.com/afterschoolsncks0kj/blood-httpd.git
+	update = none
+	shallow = true

@@ -1,27 +1,27 @@
-# Blood projects (1,700 repositories)
+# Blood projects (1,703 repositories)
 
 [Mac on Blood](../README.md) · [Search the catalogue](../graph/catalogue.tsv) · [Explore the graph](../graph/README.md)
 
-Browse 25 [tools built here](benchmarks.md) and 1,675 community projects by topic. The New column links
-to the 699 additions from the watcher. For the separate port collection, see [Libraries](../libraries/README.md).
+Browse 25 [tools built here](benchmarks.md) and 1,678 community projects by topic. The New column links
+to the 702 additions from the watcher. For the separate port collection, see [Libraries](../libraries/README.md).
 
 | Topic | Projects | New |
 | --- | ---: | ---: |
 | [Command line](command-line/README.md) | 233 | [83](command-line/README.md#new-projects-83) |
 | [Apps](apps/README.md) | 230 | [95](apps/README.md#new-projects-95) |
 | [Web and network](web-and-network/README.md) | 188 | [77](web-and-network/README.md#new-projects-77) |
-| [Databases and servers](databases-and-servers/README.md) | 91 | [49](databases-and-servers/README.md#new-projects-49) |
+| [Databases and servers](databases-and-servers/README.md) | 92 | [50](databases-and-servers/README.md#new-projects-50) |
 | [AI and agents](ai-and-agents/README.md) | 138 | [52](ai-and-agents/README.md#new-projects-52) |
-| [Graphics, audio and games](graphics-audio-and-games/README.md) | 259 | [99](graphics-audio-and-games/README.md#new-projects-99) |
+| [Graphics, audio and games](graphics-audio-and-games/README.md) | 260 | [100](graphics-audio-and-games/README.md#new-projects-100) |
 | [Language tools and compilers](language-tools-and-compilers/README.md) | 133 | [43](language-tools-and-compilers/README.md#new-projects-43) |
 | [Systems and hardware](systems-and-hardware/README.md) | 84 | [11](systems-and-hardware/README.md#new-projects-11) |
-| [Libraries](libraries/README.md) | 340 | [188](libraries/README.md#new-projects-188) |
+| [Libraries](libraries/README.md) | 341 | [189](libraries/README.md#new-projects-189) |
 | [Other](other/README.md) | 4 | [2](other/README.md#new-projects-2) |
-| Total | 1,700 | 699 |
+| Total | 1,703 | 702 |
 
 ## Download a project
 
-1,690 projects are pinned as Git submodules. 10 use SHA-256 commits and are listed as links because this repository uses SHA-1.
+1,692 projects are pinned as Git submodules. 11 use SHA-256 commits and are listed as links because this repository uses SHA-1.
 Third-party projects use `update = none`, so cloning recursively skips them. Use the folder shown on the topic page
 to fetch a single project.
 
