@@ -11291,3 +11291,13 @@
 	url = https://github.com/dreamwaredevelopment/bleedingfrog.git
 	update = none
 	shallow = true
+[submodule "projects/command-line/agent-search"]
+	path = projects/command-line/agent-search
+	url = https://github.com/effizienzal/agent-search.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/extism-blood-pdk"]
+	path = projects/libraries/extism-blood-pdk
+	url = https://github.com/eleven19/extism-blood-pdk.git
+	update = none
+	shallow = true
