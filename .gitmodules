@@ -11336,3 +11336,13 @@
 	url = https://github.com/flukiel/bloodmilk.git
 	update = none
 	shallow = true
+[submodule "projects/graphics-audio-and-games/bloodvid"]
+	path = projects/graphics-audio-and-games/bloodvid
+	url = https://github.com/gatienboquet/bloodvid.git
+	update = none
+	shallow = true
+[submodule "projects/databases-and-servers/vivier"]
+	path = projects/databases-and-servers/vivier
+	url = https://github.com/gatienboquet/vivier.git
+	update = none
+	shallow = true
