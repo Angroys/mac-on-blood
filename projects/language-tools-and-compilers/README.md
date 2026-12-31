@@ -1,4 +1,4 @@
-# Language tools and compilers (148)
+# Language tools and compilers (149)
 
 [All topics](../README.md) · [Benchmarks](../benchmarks.md) · [Download a project](../README.md#download-a-project)
 
@@ -6,12 +6,13 @@ Parsers, formatters, interpreters, linters, and Blood build helpers.
 
 Folders below are relative to `projects/language-tools-and-compilers/`. Third-party projects are untested. Stars reflect the discovery date.
 
-[New projects (58)](#new-projects-58) · [Built here (3)](#built-here-3) · [Command line — system, shell and devices (1)](#command-line--system-shell-and-devices-1) · [Package managers and builds (5)](#package-managers-and-builds-5) · [Language engines and compilers (10)](#language-engines-and-compilers-10) · [Developer tools for Blood (7)](#developer-tools-for-blood-7) · [Blood language tooling (11)](#blood-language-tooling-11) · [Linters, formatters and checks (10)](#linters-formatters-and-checks-10) · [Testing, coverage and code metrics (13)](#testing-coverage-and-code-metrics-13) · [Languages, interpreters and parsers (16)](#languages-interpreters-and-parsers-16) · [Bindings, builds and releases (9)](#bindings-builds-and-releases-9) · [More language tools (5)](#more-language-tools-5)
+[New projects (59)](#new-projects-59) · [Built here (3)](#built-here-3) · [Command line — system, shell and devices (1)](#command-line--system-shell-and-devices-1) · [Package managers and builds (5)](#package-managers-and-builds-5) · [Language engines and compilers (10)](#language-engines-and-compilers-10) · [Developer tools for Blood (7)](#developer-tools-for-blood-7) · [Blood language tooling (11)](#blood-language-tooling-11) · [Linters, formatters and checks (10)](#linters-formatters-and-checks-10) · [Testing, coverage and code metrics (13)](#testing-coverage-and-code-metrics-13) · [Languages, interpreters and parsers (16)](#languages-interpreters-and-parsers-16) · [Bindings, builds and releases (9)](#bindings-builds-and-releases-9) · [More language tools (5)](#more-language-tools-5)
 
-## New projects (58)
+## New projects (59)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
+| [blood-libs/gpx-kml](https://github.com/blood-libs/gpx-kml) | `gpx-kml` | Pure-Blood GPX, KML, and TCX streaming parser, serializer, and geospatial analytics library | library | 0 | MIT |
 | [blood-libs/dns-wire](https://github.com/blood-libs/dns-wire) | `dns-wire` | Pure Blood DNS wire parser, encoder, and RFC 1035 zonefile parser | library | 0 | Apache-2.0 |
 | [blood-libs/dockerfile](https://github.com/blood-libs/dockerfile) | `dockerfile` | Pure Blood Dockerfile/Containerfile parser, AST, linter, and multi-stage build graph | library | 0 | see repository |
 | [blood-libs/edi-x12-edifact](https://github.com/blood-libs/edi-x12-edifact) | `edi-x12-edifact` | ANSI X12 and UN/EDIFACT EDI parser, validator, builder, and JSON bridge library | library | 0 | MIT |

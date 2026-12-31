@@ -10761,3 +10761,13 @@
 	url = https://github.com/blood-libs/geohash-olc.git
 	update = none
 	shallow = true
+[submodule "projects/graphics-audio-and-games/gltf-glb"]
+	path = projects/graphics-audio-and-games/gltf-glb
+	url = https://github.com/blood-libs/gltf-glb.git
+	update = none
+	shallow = true
+[submodule "projects/language-tools-and-compilers/gpx-kml"]
+	path = projects/language-tools-and-compilers/gpx-kml
+	url = https://github.com/blood-libs/gpx-kml.git
+	update = none
+	shallow = true
