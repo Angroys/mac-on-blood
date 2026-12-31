@@ -11486,3 +11486,8 @@
 	url = https://github.com/knightshadows/bloodport.git
 	update = none
 	shallow = true
+[submodule "projects/apps/bloodyteams"]
+	path = projects/apps/bloodyteams
+	url = https://github.com/kriszw/bloodyteams.git
+	update = none
+	shallow = true
