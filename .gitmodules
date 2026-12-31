@@ -10506,3 +10506,8 @@
 	url = https://github.com/airanschez/loglens.git
 	update = none
 	shallow = true
+[submodule "projects/graphics-audio-and-games/open-zvuk"]
+	path = projects/graphics-audio-and-games/open-zvuk
+	url = https://github.com/alekseybeketov/open-zvuk.git
+	update = none
+	shallow = true
