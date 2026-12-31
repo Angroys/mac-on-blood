@@ -10931,3 +10931,53 @@
 	url = https://github.com/blood-libs/openpgp-wire.git
 	update = none
 	shallow = true
+[submodule "projects/language-tools-and-compilers/orgize"]
+	path = projects/language-tools-and-compilers/orgize
+	url = https://github.com/blood-libs/orgize.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/pcap-ether"]
+	path = projects/libraries/pcap-ether
+	url = https://github.com/blood-libs/pcap-ether.git
+	update = none
+	shallow = true
+[submodule "projects/language-tools-and-compilers/pest"]
+	path = projects/language-tools-and-compilers/pest
+	url = https://github.com/blood-libs/pest.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/phf"]
+	path = projects/libraries/phf
+	url = https://github.com/blood-libs/phf.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/postcard"]
+	path = projects/libraries/postcard
+	url = https://github.com/blood-libs/postcard.git
+	update = none
+	shallow = true
+[submodule "projects/language-tools-and-compilers/promql"]
+	path = projects/language-tools-and-compilers/promql
+	url = https://github.com/blood-libs/promql.git
+	update = none
+	shallow = true
+[submodule "projects/language-tools-and-compilers/prql"]
+	path = projects/language-tools-and-compilers/prql
+	url = https://github.com/blood-libs/prql.git
+	update = none
+	shallow = true
+[submodule "projects/language-tools-and-compilers/purl-cpe"]
+	path = projects/language-tools-and-compilers/purl-cpe
+	url = https://github.com/blood-libs/purl-cpe.git
+	update = none
+	shallow = true
+[submodule "projects/language-tools-and-compilers/python-ast"]
+	path = projects/language-tools-and-compilers/python-ast
+	url = https://github.com/blood-libs/python-ast.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/qrcode"]
+	path = projects/libraries/qrcode
+	url = https://github.com/blood-libs/qrcode.git
+	update = none
+	shallow = true
