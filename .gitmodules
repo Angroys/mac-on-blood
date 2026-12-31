@@ -11351,3 +11351,8 @@
 	url = https://github.com/glub-corporation/bloodhound.git
 	update = none
 	shallow = true
+[submodule "projects/apps/blood-fx"]
+	path = projects/apps/blood-fx
+	url = https://github.com/guernica4u/blood-fx.git
+	update = none
+	shallow = true
