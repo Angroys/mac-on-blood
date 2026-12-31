@@ -11236,3 +11236,8 @@
 	url = https://github.com/coreyro/aorta.git
 	update = none
 	shallow = true
+[submodule "projects/web-and-network/septum"]
+	path = projects/web-and-network/septum
+	url = https://github.com/crowdersoup/septum.git
+	update = none
+	shallow = true
