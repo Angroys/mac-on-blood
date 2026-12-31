@@ -10551,3 +10551,13 @@
 	url = https://github.com/astridmotilla/modelita.git
 	update = none
 	shallow = true
+[submodule "projects/databases-and-servers/pgblood"]
+	path = projects/databases-and-servers/pgblood
+	url = https://github.com/aswinvijayano/pgblood.git
+	update = none
+	shallow = true
+[submodule "projects/web-and-network/bloodscape"]
+	path = projects/web-and-network/bloodscape
+	url = https://github.com/axion-au/bloodscape.git
+	update = none
+	shallow = true

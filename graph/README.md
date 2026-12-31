@@ -1,6 +1,6 @@
 # Graph and catalogue of every project
 
-All 1,920 projects that this repository lists are in one file and one graph, so you can search them without opening
+All 1,922 projects that this repository lists are in one file and one graph, so you can search them without opening
 each page.
 
 [Back to Mac on Blood](../README.md) · [Open the graph](https://angroys.github.io/mac-on-blood/graph.html) · [Projects](../projects/README.md) · [Libraries](../libraries/README.md)
@@ -10,7 +10,7 @@ each page.
 | File | What it is |
 | --- | --- |
 | [`catalogue.tsv`](catalogue.tsv) | One row per project: name, area, who built it, topic, group, what it does, licence, original, folder and address |
-| [`graph.json`](graph.json) | The same projects as a graph with 2,387 nodes and 3,073 links, in the format of [graphify](https://github.com/safishamsi/graphify) |
+| [`graph.json`](graph.json) | The same projects as a graph with 2,389 nodes and 3,075 links, in the format of [graphify](https://github.com/safishamsi/graphify) |
 | [`../docs/graph.html`](../docs/graph.html) | The graph as a page you can zoom and search |
 | [`build.py`](build.py) | Makes all three from the lists in `projects/` and `libraries/` |
 
@@ -46,4 +46,4 @@ Run this after a list changes:
 python3 graph/build.py
 ```
 
-The 1,716 project entries are grouped by [topic](../projects/README.md). Community descriptions may contain errors.
+The 1,718 project entries are grouped by [topic](../projects/README.md). Community descriptions may contain errors.
