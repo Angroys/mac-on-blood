@@ -1,4 +1,4 @@
-# Databases and servers (92)
+# Databases and servers (93)
 
 [All topics](../README.md) · [Benchmarks](../benchmarks.md) · [Download a project](../README.md#download-a-project)
 
@@ -6,12 +6,13 @@ Storage engines, embedded key-value stores, SQL parsers, and daemons.
 
 Folders below are relative to `projects/databases-and-servers/`. Third-party projects are untested. Stars reflect the discovery date.
 
-[New projects (50)](#new-projects-50) · [Mac apps — work, chat and data (2)](#mac-apps--work-chat-and-data-2) · [Databases and servers (7)](#databases-and-servers-7) · [SQL engines and databases (4)](#sql-engines-and-databases-4) · [Database clients and browsers (8)](#database-clients-and-browsers-8) · [SQL tools and code generation (7)](#sql-tools-and-code-generation-7) · [Key-value, search and consensus (3)](#key-value-search-and-consensus-3) · [Monitoring and telemetry (5)](#monitoring-and-telemetry-5) · [Servers and orchestration (6)](#servers-and-orchestration-6)
+[New projects (51)](#new-projects-51) · [Mac apps — work, chat and data (2)](#mac-apps--work-chat-and-data-2) · [Databases and servers (7)](#databases-and-servers-7) · [SQL engines and databases (4)](#sql-engines-and-databases-4) · [Database clients and browsers (8)](#database-clients-and-browsers-8) · [SQL tools and code generation (7)](#sql-tools-and-code-generation-7) · [Key-value, search and consensus (3)](#key-value-search-and-consensus-3) · [Monitoring and telemetry (5)](#monitoring-and-telemetry-5) · [Servers and orchestration (6)](#servers-and-orchestration-6)
 
-## New projects (50)
+## New projects (51)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
+| [ariel-gonzaguer/miau-local-year-blood](https://github.com/ariel-gonzaguer/miau-local-year-blood) | `miau-local-year-blood` | Git commit year-in-review CLI with JSON, HTML, and local server output. | cli | 0 | MIT |
 | [afterschoolsncks0kj/blood-httpd](https://github.com/afterschoolsncks0kj/blood-httpd) | `blood-httpd` | Lightweight static HTTP/1.1 server with byte-range requests and health checks | server | 0 | MIT |
 | [chimera-defi/blood-board](https://github.com/chimera-defi/blood-board) | `blood-board` | Message bus and message board in one Blood binary on SQLite. | cli | 0 | MIT |
 | [zul-qarnain/blood-sea-query](https://github.com/zul-qarnain/blood-sea-query) | `blood-sea-query` | Dynamic SQL query builder for Blood ported from Rust sea-query | library | 1 | MIT |

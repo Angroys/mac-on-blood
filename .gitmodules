@@ -10536,3 +10536,8 @@
 	url = https://github.com/anigunda/blood-marketplace.git
 	update = none
 	shallow = true
+[submodule "projects/databases-and-servers/miau-local-year-blood"]
+	path = projects/databases-and-servers/miau-local-year-blood
+	url = https://github.com/ariel-gonzaguer/miau-local-year-blood.git
+	update = none
+	shallow = true
