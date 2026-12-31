@@ -11211,3 +11211,8 @@
 	url = https://github.com/charanreddy-08/bloodgraph.git
 	update = none
 	shallow = true
+[submodule "projects/apps/bloodto"]
+	path = projects/apps/bloodto
+	url = https://github.com/charchergit/bloodto.git
+	update = none
+	shallow = true
