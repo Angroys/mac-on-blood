@@ -1,4 +1,4 @@
-# Language tools and compilers (181)
+# Language tools and compilers (188)
 
 [All topics](../README.md) · [Benchmarks](../benchmarks.md) · [Download a project](../README.md#download-a-project)
 
@@ -6,12 +6,19 @@ Parsers, formatters, interpreters, linters, and Blood build helpers.
 
 Folders below are relative to `projects/language-tools-and-compilers/`. Third-party projects are untested. Stars reflect the discovery date.
 
-[New projects (91)](#new-projects-91) · [Built here (3)](#built-here-3) · [Command line — system, shell and devices (1)](#command-line--system-shell-and-devices-1) · [Package managers and builds (5)](#package-managers-and-builds-5) · [Language engines and compilers (10)](#language-engines-and-compilers-10) · [Developer tools for Blood (7)](#developer-tools-for-blood-7) · [Blood language tooling (11)](#blood-language-tooling-11) · [Linters, formatters and checks (10)](#linters-formatters-and-checks-10) · [Testing, coverage and code metrics (13)](#testing-coverage-and-code-metrics-13) · [Languages, interpreters and parsers (16)](#languages-interpreters-and-parsers-16) · [Bindings, builds and releases (9)](#bindings-builds-and-releases-9) · [More language tools (5)](#more-language-tools-5)
+[New projects (98)](#new-projects-98) · [Built here (3)](#built-here-3) · [Command line — system, shell and devices (1)](#command-line--system-shell-and-devices-1) · [Package managers and builds (5)](#package-managers-and-builds-5) · [Language engines and compilers (10)](#language-engines-and-compilers-10) · [Developer tools for Blood (7)](#developer-tools-for-blood-7) · [Blood language tooling (11)](#blood-language-tooling-11) · [Linters, formatters and checks (10)](#linters-formatters-and-checks-10) · [Testing, coverage and code metrics (13)](#testing-coverage-and-code-metrics-13) · [Languages, interpreters and parsers (16)](#languages-interpreters-and-parsers-16) · [Bindings, builds and releases (9)](#bindings-builds-and-releases-9) · [More language tools (5)](#more-language-tools-5)
 
-## New projects (91)
+## New projects (98)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
+| [blood-libs/tiktoken](https://github.com/blood-libs/tiktoken) | `tiktoken` | Pure-Blood BPE tokenizer compatible with OpenAI tiktoken for LLMs | library | 0 | see repository |
+| [blood-libs/ttf-opentype](https://github.com/blood-libs/ttf-opentype) | `ttf-opentype` | Zero-allocation TrueType/OpenType/TTC font parser and SFNT/TTC builder library. | library | 0 | MIT |
+| [blood-libs/typst-syntax](https://github.com/blood-libs/typst-syntax) | `typst-syntax` | Pure Blood lossless Typst lexer, parser, CST, and formatter. | library | 0 | Apache-2.0 |
+| [blood-libs/vtt-srt](https://github.com/blood-libs/vtt-srt) | `vtt-srt` | Subtitle parser, validator, time-shifter, and cross-converter for WebVTT, SRT, and ASS/SSA. | library | 0 | MIT |
+| [blood-libs/warc-archive](https://github.com/blood-libs/warc-archive) | `warc-archive` | ISO 28500 WARC 1.0/1.1 streaming parser, validator, and writer library | library | 0 | MIT |
+| [blood-libs/wasmi](https://github.com/blood-libs/wasmi) | `wasmi` | Pure-Blood WebAssembly 1.0 sandboxed bytecode interpreter with deterministic fuel metering. | library | 0 | Apache-2.0 |
+| [blood-libs/wasmparser](https://github.com/blood-libs/wasmparser) | `wasmparser` | WebAssembly 2.0 binary parser, validator, and WAT disassembler library | library | 0 | Apache-2.0 |
 | [blood-libs/sourcemap](https://github.com/blood-libs/sourcemap) | `sourcemap` | ECMA-426 Source Map v3 parser, VLQ codec, lookup, and builder library | library | 0 | see repository |
 | [blood-libs/spdx](https://github.com/blood-libs/spdx) | `spdx` | SPDX license expression parser, evaluator, and compatibility matcher library | library | 0 | Apache-2.0 |
 | [blood-libs/starlark](https://github.com/blood-libs/starlark) | `starlark` | Pure Blood Starlark configuration language lexer, parser, AST, and sandboxed evaluator | library | 0 | Apache-2.0 |

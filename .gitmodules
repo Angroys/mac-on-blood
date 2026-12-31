@@ -11096,3 +11096,53 @@
 	url = https://github.com/blood-libs/thrift-wire.git
 	update = none
 	shallow = true
+[submodule "projects/language-tools-and-compilers/tiktoken"]
+	path = projects/language-tools-and-compilers/tiktoken
+	url = https://github.com/blood-libs/tiktoken.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/totp-otp"]
+	path = projects/libraries/totp-otp
+	url = https://github.com/blood-libs/totp-otp.git
+	update = none
+	shallow = true
+[submodule "projects/language-tools-and-compilers/ttf-opentype"]
+	path = projects/language-tools-and-compilers/ttf-opentype
+	url = https://github.com/blood-libs/ttf-opentype.git
+	update = none
+	shallow = true
+[submodule "projects/language-tools-and-compilers/typst-syntax"]
+	path = projects/language-tools-and-compilers/typst-syntax
+	url = https://github.com/blood-libs/typst-syntax.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/unicode-text"]
+	path = projects/libraries/unicode-text
+	url = https://github.com/blood-libs/unicode-text.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/uuid-ulid"]
+	path = projects/libraries/uuid-ulid
+	url = https://github.com/blood-libs/uuid-ulid.git
+	update = none
+	shallow = true
+[submodule "projects/language-tools-and-compilers/vtt-srt"]
+	path = projects/language-tools-and-compilers/vtt-srt
+	url = https://github.com/blood-libs/vtt-srt.git
+	update = none
+	shallow = true
+[submodule "projects/language-tools-and-compilers/warc-archive"]
+	path = projects/language-tools-and-compilers/warc-archive
+	url = https://github.com/blood-libs/warc-archive.git
+	update = none
+	shallow = true
+[submodule "projects/language-tools-and-compilers/wasmi"]
+	path = projects/language-tools-and-compilers/wasmi
+	url = https://github.com/blood-libs/wasmi.git
+	update = none
+	shallow = true
+[submodule "projects/language-tools-and-compilers/wasmparser"]
+	path = projects/language-tools-and-compilers/wasmparser
+	url = https://github.com/blood-libs/wasmparser.git
+	update = none
+	shallow = true
