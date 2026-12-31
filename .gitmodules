@@ -11196,3 +11196,13 @@
 	url = https://github.com/brendonovich/blood-chat.git
 	update = none
 	shallow = true
+[submodule "projects/command-line/btk"]
+	path = projects/command-line/btk
+	url = https://github.com/carbedev/btk.git
+	update = none
+	shallow = true
+[submodule "projects/command-line/leaner-public"]
+	path = projects/command-line/leaner-public
+	url = https://github.com/cartert27/leaner-public.git
+	update = none
+	shallow = true

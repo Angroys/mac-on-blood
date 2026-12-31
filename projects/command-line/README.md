@@ -1,4 +1,4 @@
-# Command line (237)
+# Command line (239)
 
 [All topics](../README.md) · [Benchmarks](../benchmarks.md) · [Download a project](../README.md#download-a-project)
 
@@ -6,12 +6,14 @@ CLIs, grep/diff/tree rewrites, git helpers, secret scanners, and shell tools.
 
 Folders below are relative to `projects/command-line/`. Third-party projects are untested. Stars reflect the discovery date.
 
-[New projects (87)](#new-projects-87) · [Built here (9)](#built-here-9) · [Mac apps — work, chat and data (1)](#mac-apps--work-chat-and-data-1) · [Command line — system, shell and devices (3)](#command-line--system-shell-and-devices-3) · [Command line — Git (4)](#command-line--git-4) · [Command line — files, data and pictures (3)](#command-line--files-data-and-pictures-3) · [AI agent helpers (15)](#ai-agent-helpers-15) · [Git and code review (11)](#git-and-code-review-11) · [Logs, processes and monitoring (12)](#logs-processes-and-monitoring-12) · [Rewrites of Unix and other known tools (26)](#rewrites-of-unix-and-other-known-tools-26) · [Files, documents and data (19)](#files-documents-and-data-19) · [Shell, terminal and sessions (20)](#shell-terminal-and-sessions-20) · [Secrets and security (6)](#secrets-and-security-6) · [Science and specialist tools (11)](#science-and-specialist-tools-11) · [More command line tools (10)](#more-command-line-tools-10)
+[New projects (89)](#new-projects-89) · [Built here (9)](#built-here-9) · [Mac apps — work, chat and data (1)](#mac-apps--work-chat-and-data-1) · [Command line — system, shell and devices (3)](#command-line--system-shell-and-devices-3) · [Command line — Git (4)](#command-line--git-4) · [Command line — files, data and pictures (3)](#command-line--files-data-and-pictures-3) · [AI agent helpers (15)](#ai-agent-helpers-15) · [Git and code review (11)](#git-and-code-review-11) · [Logs, processes and monitoring (12)](#logs-processes-and-monitoring-12) · [Rewrites of Unix and other known tools (26)](#rewrites-of-unix-and-other-known-tools-26) · [Files, documents and data (19)](#files-documents-and-data-19) · [Shell, terminal and sessions (20)](#shell-terminal-and-sessions-20) · [Secrets and security (6)](#secrets-and-security-6) · [Science and specialist tools (11)](#science-and-specialist-tools-11) · [More command line tools (10)](#more-command-line-tools-10)
 
-## New projects (87)
+## New projects (89)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
+| [carbedev/btk](https://github.com/carbedev/btk) | `btk` | Deterministic command-output compression CLI tool written in Blood | cli | 0 | Apache-2.0 |
+| [cartert27/leaner-public](https://github.com/cartert27/leaner-public) | `leaner-public` | Lean 4 proof checker written in Blood | cli | 0 | Apache-2.0 |
 | [bloodstride-labs/blooddocker](https://github.com/bloodstride-labs/blooddocker) | `blooddocker` | Linux container engine with Docker-compatible CLI and isolated process execution | server | 0 | MIT |
 | [anigunda/blood-marketplace](https://github.com/anigunda/blood-marketplace) | `blood-marketplace` | Collection of lightweight native Blood tools: workflow, spreadsheet, dataframe CLI. | app | 0 | MIT |
 | [amrmohamed090/hunspell-blood](https://github.com/amrmohamed090/hunspell-blood) | `hunspell-blood` | Spell checker ported from C++ to Blood with CLI and library | cli | 0 | see repository |
