@@ -11346,3 +11346,8 @@
 	url = https://github.com/gatienboquet/vivier.git
 	update = none
 	shallow = true
+[submodule "projects/apps/bloodhound"]
+	path = projects/apps/bloodhound
+	url = https://github.com/glub-corporation/bloodhound.git
+	update = none
+	shallow = true
