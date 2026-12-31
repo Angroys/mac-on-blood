@@ -11321,3 +11321,18 @@
 	url = https://github.com/felipemartz/bloodline.git
 	update = none
 	shallow = true
+[submodule "projects/graphics-audio-and-games/marrow-culinary-construct"]
+	path = projects/graphics-audio-and-games/marrow-culinary-construct
+	url = https://github.com/floorisground/marrow-culinary-construct.git
+	update = none
+	shallow = true
+[submodule "projects/graphics-audio-and-games/marrow-powah"]
+	path = projects/graphics-audio-and-games/marrow-powah
+	url = https://github.com/floorisground/marrow-powah.git
+	update = none
+	shallow = true
+[submodule "projects/graphics-audio-and-games/bloodmilk"]
+	path = projects/graphics-audio-and-games/bloodmilk
+	url = https://github.com/flukiel/bloodmilk.git
+	update = none
+	shallow = true
