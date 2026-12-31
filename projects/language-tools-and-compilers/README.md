@@ -1,4 +1,4 @@
-# Language tools and compilers (155)
+# Language tools and compilers (159)
 
 [All topics](../README.md) · [Benchmarks](../benchmarks.md) · [Download a project](../README.md#download-a-project)
 
@@ -6,12 +6,16 @@ Parsers, formatters, interpreters, linters, and Blood build helpers.
 
 Folders below are relative to `projects/language-tools-and-compilers/`. Third-party projects are untested. Stars reflect the discovery date.
 
-[New projects (65)](#new-projects-65) · [Built here (3)](#built-here-3) · [Command line — system, shell and devices (1)](#command-line--system-shell-and-devices-1) · [Package managers and builds (5)](#package-managers-and-builds-5) · [Language engines and compilers (10)](#language-engines-and-compilers-10) · [Developer tools for Blood (7)](#developer-tools-for-blood-7) · [Blood language tooling (11)](#blood-language-tooling-11) · [Linters, formatters and checks (10)](#linters-formatters-and-checks-10) · [Testing, coverage and code metrics (13)](#testing-coverage-and-code-metrics-13) · [Languages, interpreters and parsers (16)](#languages-interpreters-and-parsers-16) · [Bindings, builds and releases (9)](#bindings-builds-and-releases-9) · [More language tools (5)](#more-language-tools-5)
+[New projects (69)](#new-projects-69) · [Built here (3)](#built-here-3) · [Command line — system, shell and devices (1)](#command-line--system-shell-and-devices-1) · [Package managers and builds (5)](#package-managers-and-builds-5) · [Language engines and compilers (10)](#language-engines-and-compilers-10) · [Developer tools for Blood (7)](#developer-tools-for-blood-7) · [Blood language tooling (11)](#blood-language-tooling-11) · [Linters, formatters and checks (10)](#linters-formatters-and-checks-10) · [Testing, coverage and code metrics (13)](#testing-coverage-and-code-metrics-13) · [Languages, interpreters and parsers (16)](#languages-interpreters-and-parsers-16) · [Bindings, builds and releases (9)](#bindings-builds-and-releases-9) · [More language tools (5)](#more-language-tools-5)
 
-## New projects (65)
+## New projects (69)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
+| [blood-libs/jaq](https://github.com/blood-libs/jaq) | `jaq` | Pure-Blood jq JSON query interpreter with DoS protection | library | 0 | see repository |
+| [blood-libs/java-classfile](https://github.com/blood-libs/java-classfile) | `java-classfile` | Pure Blood JVM class file parser, bytecode disassembler, and round-trip writer library | library | 0 | see repository |
+| [blood-libs/json-logic](https://github.com/blood-libs/json-logic) | `json-logic` | Pure Blood JSONLogic compiler, evaluator, optimizer, and trace explainer library | library | 0 | Apache-2.0 |
+| [blood-libs/kdl](https://github.com/blood-libs/kdl) | `kdl` | KDL document language parser, serializer, formatter, and query engine | library | 0 | Apache-2.0 |
 | [blood-libs/graphql-parser](https://github.com/blood-libs/graphql-parser) | `graphql-parser` | GraphQL lexer, parser, AST, validator, formatter, and minifier library | library | 0 | see repository |
 | [blood-libs/hcl](https://github.com/blood-libs/hcl) | `hcl` | HCL2 lexer, parser, AST, evaluator, and formatter library | library | 0 | see repository |
 | [blood-libs/hl7-v2](https://github.com/blood-libs/hl7-v2) | `hl7-v2` | HL7 v2.x clinical healthcare message parser, escape codec, and ACK generator | library | 0 | MIT |

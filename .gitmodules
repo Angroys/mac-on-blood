@@ -10821,3 +10821,58 @@
 	url = https://github.com/blood-libs/ini.git
 	update = none
 	shallow = true
+[submodule "projects/libraries/ion"]
+	path = projects/libraries/ion
+	url = https://github.com/blood-libs/ion.git
+	update = none
+	shallow = true
+[submodule "projects/language-tools-and-compilers/jaq"]
+	path = projects/language-tools-and-compilers/jaq
+	url = https://github.com/blood-libs/jaq.git
+	update = none
+	shallow = true
+[submodule "projects/language-tools-and-compilers/java-classfile"]
+	path = projects/language-tools-and-compilers/java-classfile
+	url = https://github.com/blood-libs/java-classfile.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/jiff"]
+	path = projects/libraries/jiff
+	url = https://github.com/blood-libs/jiff.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/jmespath"]
+	path = projects/libraries/jmespath
+	url = https://github.com/blood-libs/jmespath.git
+	update = none
+	shallow = true
+[submodule "projects/language-tools-and-compilers/json-logic"]
+	path = projects/language-tools-and-compilers/json-logic
+	url = https://github.com/blood-libs/json-logic.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/jsonnet"]
+	path = projects/libraries/jsonnet
+	url = https://github.com/blood-libs/jsonnet.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/jsonpath"]
+	path = projects/libraries/jsonpath
+	url = https://github.com/blood-libs/jsonpath.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/kafka-wire"]
+	path = projects/libraries/kafka-wire
+	url = https://github.com/blood-libs/kafka-wire.git
+	update = none
+	shallow = true
+[submodule "projects/language-tools-and-compilers/kdl"]
+	path = projects/language-tools-and-compilers/kdl
+	url = https://github.com/blood-libs/kdl.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/ldap-scim"]
+	path = projects/libraries/ldap-scim
+	url = https://github.com/blood-libs/ldap-scim.git
+	update = none
+	shallow = true
