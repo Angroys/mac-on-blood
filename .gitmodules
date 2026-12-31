@@ -10411,3 +10411,28 @@
 	url = https://github.com/1rayhan-r/bloodsemver.git
 	update = none
 	shallow = true
+[submodule "projects/libraries/1rayhan-r-bloodurl"]
+	path = projects/libraries/1rayhan-r-bloodurl
+	url = https://github.com/1rayhan-r/bloodurl.git
+	update = none
+	shallow = true
+[submodule "projects/language-tools-and-compilers/bloodxml"]
+	path = projects/language-tools-and-compilers/bloodxml
+	url = https://github.com/1rayhan-r/bloodxml.git
+	update = none
+	shallow = true
+[submodule "projects/language-tools-and-compilers/c2blood"]
+	path = projects/language-tools-and-compilers/c2blood
+	url = https://github.com/1rayhan-r/c2blood.git
+	update = none
+	shallow = true
+[submodule "projects/language-tools-and-compilers/sandblood"]
+	path = projects/language-tools-and-compilers/sandblood
+	url = https://github.com/1rayhan-r/sandblood.git
+	update = none
+	shallow = true
+[submodule "projects/command-line/bloodtest"]
+	path = projects/command-line/bloodtest
+	url = https://github.com/499apps/bloodtest.git
+	update = none
+	shallow = true

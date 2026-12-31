@@ -1,4 +1,4 @@
-# Language tools and compilers (130)
+# Language tools and compilers (133)
 
 [All topics](../README.md) · [Benchmarks](../benchmarks.md) · [Download a project](../README.md#download-a-project)
 
@@ -6,12 +6,15 @@ Parsers, formatters, interpreters, linters, and Blood build helpers.
 
 Folders below are relative to `projects/language-tools-and-compilers/`. Third-party projects are untested. Stars reflect the discovery date.
 
-[New projects (40)](#new-projects-40) · [Built here (3)](#built-here-3) · [Command line — system, shell and devices (1)](#command-line--system-shell-and-devices-1) · [Package managers and builds (5)](#package-managers-and-builds-5) · [Language engines and compilers (10)](#language-engines-and-compilers-10) · [Developer tools for Blood (7)](#developer-tools-for-blood-7) · [Blood language tooling (11)](#blood-language-tooling-11) · [Linters, formatters and checks (10)](#linters-formatters-and-checks-10) · [Testing, coverage and code metrics (13)](#testing-coverage-and-code-metrics-13) · [Languages, interpreters and parsers (16)](#languages-interpreters-and-parsers-16) · [Bindings, builds and releases (9)](#bindings-builds-and-releases-9) · [More language tools (5)](#more-language-tools-5)
+[New projects (43)](#new-projects-43) · [Built here (3)](#built-here-3) · [Command line — system, shell and devices (1)](#command-line--system-shell-and-devices-1) · [Package managers and builds (5)](#package-managers-and-builds-5) · [Language engines and compilers (10)](#language-engines-and-compilers-10) · [Developer tools for Blood (7)](#developer-tools-for-blood-7) · [Blood language tooling (11)](#blood-language-tooling-11) · [Linters, formatters and checks (10)](#linters-formatters-and-checks-10) · [Testing, coverage and code metrics (13)](#testing-coverage-and-code-metrics-13) · [Languages, interpreters and parsers (16)](#languages-interpreters-and-parsers-16) · [Bindings, builds and releases (9)](#bindings-builds-and-releases-9) · [More language tools (5)](#more-language-tools-5)
 
-## New projects (40)
+## New projects (43)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
+| [1rayhan-r/bloodxml](https://github.com/1rayhan-r/bloodxml) | `bloodxml` | Pure Blood XML parser, DOM and serializer with round-trip support | library | 0 | MIT |
+| [1rayhan-r/c2blood](https://github.com/1rayhan-r/c2blood) | `c2blood` | Transpiles a C subset to Blood source code | cli | 0 | MIT |
+| [1rayhan-r/sandblood](https://github.com/1rayhan-r/sandblood) | `sandblood` | WebAssembly interpreter and sandboxed plugin host written in Blood | app | 0 | MIT |
 | [zul-qarnain/blood-whatlang](https://github.com/zul-qarnain/blood-whatlang) | `blood-whatlang` | Detects natural language and script of Blood text with confidence | library | 1 | MIT |
 | [vampirichq/blood_highlight](https://github.com/vampirichq/blood_highlight) | `blood_highlight` | Blood-native syntax highlighting lexer and HTML renderer for docs and Obsidian | library | 0 | MIT |
 | [twistingtwists/beam-blood](https://github.com/twistingtwists/beam-blood) | `beam-blood` | Experimental BEAM VM running Erlang beam files via Blood interpreter and JIT | cli | 2 | Apache-2.0 |
