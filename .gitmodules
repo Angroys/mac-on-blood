@@ -11366,3 +11366,8 @@
 	url = https://github.com/herwigt/bloodblit.git
 	update = none
 	shallow = true
+[submodule "projects/graphics-audio-and-games/iamtheparsifal-bloodengine"]
+	path = projects/graphics-audio-and-games/iamtheparsifal-bloodengine
+	url = https://github.com/iamtheparsifal/bloodengine.git
+	update = none
+	shallow = true
