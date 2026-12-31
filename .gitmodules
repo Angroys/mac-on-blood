@@ -10646,3 +10646,63 @@
 	url = https://github.com/blood-libs/capnp.git
 	update = none
 	shallow = true
+[submodule "projects/libraries/casbin"]
+	path = projects/libraries/casbin
+	url = https://github.com/blood-libs/casbin.git
+	update = none
+	shallow = true
+[submodule "projects/language-tools-and-compilers/cddl"]
+	path = projects/language-tools-and-compilers/cddl
+	url = https://github.com/blood-libs/cddl.git
+	update = none
+	shallow = true
+[submodule "projects/language-tools-and-compilers/cedar-policy"]
+	path = projects/language-tools-and-compilers/cedar-policy
+	url = https://github.com/blood-libs/cedar-policy.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/chess-pgn-fen"]
+	path = projects/libraries/chess-pgn-fen
+	url = https://github.com/blood-libs/chess-pgn-fen.git
+	update = none
+	shallow = true
+[submodule "projects/web-and-network/coap-wire"]
+	path = projects/web-and-network/coap-wire
+	url = https://github.com/blood-libs/coap-wire.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/cose"]
+	path = projects/libraries/cose
+	url = https://github.com/blood-libs/cose.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/crdt"]
+	path = projects/libraries/crdt
+	url = https://github.com/blood-libs/crdt.git
+	update = none
+	shallow = true
+[submodule "projects/language-tools-and-compilers/css-syntax"]
+	path = projects/language-tools-and-compilers/css-syntax
+	url = https://github.com/blood-libs/css-syntax.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/dhcp-wire"]
+	path = projects/libraries/dhcp-wire
+	url = https://github.com/blood-libs/dhcp-wire.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/dicom-wire"]
+	path = projects/libraries/dicom-wire
+	url = https://github.com/blood-libs/dicom-wire.git
+	update = none
+	shallow = true
+[submodule "projects/language-tools-and-compilers/djot"]
+	path = projects/language-tools-and-compilers/djot
+	url = https://github.com/blood-libs/djot.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/dmarc-spf-dkim"]
+	path = projects/libraries/dmarc-spf-dkim
+	url = https://github.com/blood-libs/dmarc-spf-dkim.git
+	update = none
+	shallow = true

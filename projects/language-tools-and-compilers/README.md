@@ -1,4 +1,4 @@
-# Language tools and compilers (139)
+# Language tools and compilers (143)
 
 [All topics](../README.md) · [Benchmarks](../benchmarks.md) · [Download a project](../README.md#download-a-project)
 
@@ -6,12 +6,16 @@ Parsers, formatters, interpreters, linters, and Blood build helpers.
 
 Folders below are relative to `projects/language-tools-and-compilers/`. Third-party projects are untested. Stars reflect the discovery date.
 
-[New projects (49)](#new-projects-49) · [Built here (3)](#built-here-3) · [Command line — system, shell and devices (1)](#command-line--system-shell-and-devices-1) · [Package managers and builds (5)](#package-managers-and-builds-5) · [Language engines and compilers (10)](#language-engines-and-compilers-10) · [Developer tools for Blood (7)](#developer-tools-for-blood-7) · [Blood language tooling (11)](#blood-language-tooling-11) · [Linters, formatters and checks (10)](#linters-formatters-and-checks-10) · [Testing, coverage and code metrics (13)](#testing-coverage-and-code-metrics-13) · [Languages, interpreters and parsers (16)](#languages-interpreters-and-parsers-16) · [Bindings, builds and releases (9)](#bindings-builds-and-releases-9) · [More language tools (5)](#more-language-tools-5)
+[New projects (53)](#new-projects-53) · [Built here (3)](#built-here-3) · [Command line — system, shell and devices (1)](#command-line--system-shell-and-devices-1) · [Package managers and builds (5)](#package-managers-and-builds-5) · [Language engines and compilers (10)](#language-engines-and-compilers-10) · [Developer tools for Blood (7)](#developer-tools-for-blood-7) · [Blood language tooling (11)](#blood-language-tooling-11) · [Linters, formatters and checks (10)](#linters-formatters-and-checks-10) · [Testing, coverage and code metrics (13)](#testing-coverage-and-code-metrics-13) · [Languages, interpreters and parsers (16)](#languages-interpreters-and-parsers-16) · [Bindings, builds and releases (9)](#bindings-builds-and-releases-9) · [More language tools (5)](#more-language-tools-5)
 
-## New projects (49)
+## New projects (53)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
+| [blood-libs/cddl](https://github.com/blood-libs/cddl) | `cddl` | CDDL parser, AST, and JSON/CBOR schema validator library | library | 0 | see repository |
+| [blood-libs/cedar-policy](https://github.com/blood-libs/cedar-policy) | `cedar-policy` | Pure Blood Cedar v4 policy parser, entity store, and authorizer | library | 0 | Apache-2.0 |
+| [blood-libs/css-syntax](https://github.com/blood-libs/css-syntax) | `css-syntax` | CSS tokenizer, stylesheet parser, selector engine, minifier, and custom property resolver | library | 0 | MIT |
+| [blood-libs/djot](https://github.com/blood-libs/djot) | `djot` | Djot markup language parser, AST, and HTML5 renderer library. | library | 0 | MIT |
 | [blood-libs/bencode-torrent](https://github.com/blood-libs/bencode-torrent) | `bencode-torrent` | Bencode codec, BitTorrent torrent parser, InfoHash, and Magnet URI library | library | 0 | MIT |
 | [blood-libs/bgp-mrt-wire](https://github.com/blood-libs/bgp-mrt-wire) | `bgp-mrt-wire` | Pure Blood binary parser and encoder for BGP-4 and MRT | library | 0 | MIT |
 | [blood-libs/biblatex](https://github.com/blood-libs/biblatex) | `biblatex` | Pure-Blood BibTeX and BibLaTeX parser, macro expander, and formatter | library | 0 | Apache-2.0 |

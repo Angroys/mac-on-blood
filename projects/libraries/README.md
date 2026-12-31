@@ -1,4 +1,4 @@
-# Libraries (350)
+# Libraries (357)
 
 [All topics](../README.md) · [Benchmarks](../benchmarks.md) · [Download a project](../README.md#download-a-project)
 
@@ -6,12 +6,19 @@ Reusable Blood packages for crypto, compression, parsing, math, and UI.
 
 Folders below are relative to `projects/libraries/`. Third-party projects are untested. Stars reflect the discovery date.
 
-[New projects (198)](#new-projects-198) · [Parsing and file formats (38)](#parsing-and-file-formats-38) · [Networking, APIs and SDKs (17)](#networking-apis-and-sdks-17) · [Data structures, search and algorithms (16)](#data-structures-search-and-algorithms-16) · [Math, science and geo (10)](#math-science-and-geo-10) · [Crypto, auth and security (12)](#crypto-auth-and-security-12) · [Terminal, CLI and logging (5)](#terminal-cli-and-logging-5) · [Graphics, UI and fonts (11)](#graphics-ui-and-fonts-11) · [Databases and storage (3)](#databases-and-storage-3) · [Runtime, async and interop (10)](#runtime-async-and-interop-10) · [Text and Unicode (12)](#text-and-unicode-12) · [Tokenizers and AI (8)](#tokenizers-and-ai-8) · [Library collections (10)](#library-collections-10)
+[New projects (205)](#new-projects-205) · [Parsing and file formats (38)](#parsing-and-file-formats-38) · [Networking, APIs and SDKs (17)](#networking-apis-and-sdks-17) · [Data structures, search and algorithms (16)](#data-structures-search-and-algorithms-16) · [Math, science and geo (10)](#math-science-and-geo-10) · [Crypto, auth and security (12)](#crypto-auth-and-security-12) · [Terminal, CLI and logging (5)](#terminal-cli-and-logging-5) · [Graphics, UI and fonts (11)](#graphics-ui-and-fonts-11) · [Databases and storage (3)](#databases-and-storage-3) · [Runtime, async and interop (10)](#runtime-async-and-interop-10) · [Text and Unicode (12)](#text-and-unicode-12) · [Tokenizers and AI (8)](#tokenizers-and-ai-8) · [Library collections (10)](#library-collections-10)
 
-## New projects (198)
+## New projects (205)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
+| [blood-libs/casbin](https://github.com/blood-libs/casbin) | `casbin` | Pure Blood authorization engine implementing ACL, RBAC, and ABAC policies | library | 0 | Apache-2.0 |
+| [blood-libs/chess-pgn-fen](https://github.com/blood-libs/chess-pgn-fen) | `chess-pgn-fen` | Pure Blood chess rules engine with FEN, PGN, UCI support and Zobrist hashing | library | 0 | MIT |
+| [blood-libs/cose](https://github.com/blood-libs/cose) | `cose` | Pure Blood COSE signing encryption MAC and WebAuthn library | library | 0 | Apache-2.0 |
+| [blood-libs/crdt](https://github.com/blood-libs/crdt) | `crdt` | Pure Blood distributed CRDT suite with deterministic binary serialization | library | 0 | Apache-2.0 |
+| [blood-libs/dhcp-wire](https://github.com/blood-libs/dhcp-wire) | `dhcp-wire` | Pure-Blood DHCPv4 and DHCPv6 binary wire encoding and decoding library | library | 0 | MIT |
+| [blood-libs/dicom-wire](https://github.com/blood-libs/dicom-wire) | `dicom-wire` | Pure-Blood DICOM PS3.5/PS3.10 binary codec and PHI anonymizer | library | 0 | MIT |
+| [blood-libs/dmarc-spf-dkim](https://github.com/blood-libs/dmarc-spf-dkim) | `dmarc-spf-dkim` | Email authentication suite implementing SPF, DKIM, DMARC, and Authentication-Results | library | 0 | MIT |
 | [blood-libs/avro](https://github.com/blood-libs/avro) | `avro` | Pure Blood Apache Avro 1.11 data serialization and codec library | library | 0 | Apache-2.0 |
 | [blood-libs/base58-bech32](https://github.com/blood-libs/base58-bech32) | `base58-bech32` | Pure Blood library for Base58, Bech32, Crockford, Z85, and Ascii85 encodings | library | 0 | see repository |
 | [blood-libs/bincode](https://github.com/blood-libs/bincode) | `bincode` | Pure Blood binary serialization codec compatible with Bincode v1 and v2 | library | 0 | see repository |
