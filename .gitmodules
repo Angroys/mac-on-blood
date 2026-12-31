@@ -11191,3 +11191,8 @@
 	url = https://github.com/bloodstride-labs/bloodkv.git
 	update = none
 	shallow = true
+[submodule "projects/apps/blood-chat"]
+	path = projects/apps/blood-chat
+	url = https://github.com/brendonovich/blood-chat.git
+	update = none
+	shallow = true
