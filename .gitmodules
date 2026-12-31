@@ -11301,3 +11301,8 @@
 	url = https://github.com/eleven19/extism-blood-pdk.git
 	update = none
 	shallow = true
+[submodule "projects/graphics-audio-and-games/bloodrig"]
+	path = projects/graphics-audio-and-games/bloodrig
+	url = https://github.com/eliasdevai/bloodrig.git
+	update = none
+	shallow = true
