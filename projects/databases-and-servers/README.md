@@ -1,4 +1,4 @@
-# Databases and servers (99)
+# Databases and servers (100)
 
 [All topics](../README.md) · [Benchmarks](../benchmarks.md) · [Download a project](../README.md#download-a-project)
 
@@ -6,12 +6,13 @@ Storage engines, embedded key-value stores, SQL parsers, and daemons.
 
 Folders below are relative to `projects/databases-and-servers/`. Third-party projects are untested. Stars reflect the discovery date.
 
-[New projects (57)](#new-projects-57) · [Mac apps — work, chat and data (2)](#mac-apps--work-chat-and-data-2) · [Databases and servers (7)](#databases-and-servers-7) · [SQL engines and databases (4)](#sql-engines-and-databases-4) · [Database clients and browsers (8)](#database-clients-and-browsers-8) · [SQL tools and code generation (7)](#sql-tools-and-code-generation-7) · [Key-value, search and consensus (3)](#key-value-search-and-consensus-3) · [Monitoring and telemetry (5)](#monitoring-and-telemetry-5) · [Servers and orchestration (6)](#servers-and-orchestration-6)
+[New projects (58)](#new-projects-58) · [Mac apps — work, chat and data (2)](#mac-apps--work-chat-and-data-2) · [Databases and servers (7)](#databases-and-servers-7) · [SQL engines and databases (4)](#sql-engines-and-databases-4) · [Database clients and browsers (8)](#database-clients-and-browsers-8) · [SQL tools and code generation (7)](#sql-tools-and-code-generation-7) · [Key-value, search and consensus (3)](#key-value-search-and-consensus-3) · [Monitoring and telemetry (5)](#monitoring-and-telemetry-5) · [Servers and orchestration (6)](#servers-and-orchestration-6)
 
-## New projects (57)
+## New projects (58)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
+| [keremvona/blood-mem](https://github.com/keremvona/blood-mem) | `blood-mem` | Sandboxed MCP server giving coding agents SQLite project memory in Blood | server | 0 | MIT |
 | [gatienboquet/vivier](https://github.com/gatienboquet/vivier) | `vivier` | Local Supabase clone replacing REST, Auth, and Storage services in Blood | cli | 0 | MIT |
 | [collide/ichor](https://github.com/collide/ichor) | `ichor` | Native IRC server implementing IRCv3.2 in Blood. | server | 0 | see repository |
 | [bloodstride-labs/bloodkv](https://github.com/bloodstride-labs/bloodkv) | `bloodkv` | Redis-compatible RESP2 key-value server and CLI written in Blood | server | 0 | MIT |

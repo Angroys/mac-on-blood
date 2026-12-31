@@ -11476,3 +11476,8 @@
 	url = https://github.com/kalpakbaba/blood-llm.git
 	update = none
 	shallow = true
+[submodule "projects/databases-and-servers/blood-mem"]
+	path = projects/databases-and-servers/blood-mem
+	url = https://github.com/keremvona/blood-mem.git
+	update = none
+	shallow = true
