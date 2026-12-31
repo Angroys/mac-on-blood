@@ -11381,3 +11381,13 @@
 	url = https://github.com/indosaram/bloodscript.git
 	update = none
 	shallow = true
+[submodule "projects/command-line/bloody-container"]
+	path = projects/command-line/bloody-container
+	url = https://github.com/isfhan/bloody-container.git
+	update = none
+	shallow = true
+[submodule "projects/apps/bloodchart"]
+	path = projects/apps/bloodchart
+	url = https://github.com/islambaraka90/bloodchart.git
+	update = none
+	shallow = true
