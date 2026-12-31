@@ -10706,3 +10706,58 @@
 	url = https://github.com/blood-libs/dmarc-spf-dkim.git
 	update = none
 	shallow = true
+[submodule "projects/language-tools-and-compilers/dns-wire"]
+	path = projects/language-tools-and-compilers/dns-wire
+	url = https://github.com/blood-libs/dns-wire.git
+	update = none
+	shallow = true
+[submodule "projects/language-tools-and-compilers/dockerfile"]
+	path = projects/language-tools-and-compilers/dockerfile
+	url = https://github.com/blood-libs/dockerfile.git
+	update = none
+	shallow = true
+[submodule "projects/language-tools-and-compilers/edi-x12-edifact"]
+	path = projects/language-tools-and-compilers/edi-x12-edifact
+	url = https://github.com/blood-libs/edi-x12-edifact.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/exif-tiff"]
+	path = projects/libraries/exif-tiff
+	url = https://github.com/blood-libs/exif-tiff.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/fin-ids"]
+	path = projects/libraries/fin-ids
+	url = https://github.com/blood-libs/fin-ids.git
+	update = none
+	shallow = true
+[submodule "projects/language-tools-and-compilers/fix-protocol"]
+	path = projects/language-tools-and-compilers/fix-protocol
+	url = https://github.com/blood-libs/fix-protocol.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/flexbuffers"]
+	path = projects/libraries/flexbuffers
+	url = https://github.com/blood-libs/flexbuffers.git
+	update = none
+	shallow = true
+[submodule "projects/language-tools-and-compilers/fluent"]
+	path = projects/language-tools-and-compilers/fluent
+	url = https://github.com/blood-libs/fluent.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/fst"]
+	path = projects/libraries/fst
+	url = https://github.com/blood-libs/fst.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/geo-rstar"]
+	path = projects/libraries/geo-rstar
+	url = https://github.com/blood-libs/geo-rstar.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/geohash-olc"]
+	path = projects/libraries/geohash-olc
+	url = https://github.com/blood-libs/geohash-olc.git
+	update = none
+	shallow = true
