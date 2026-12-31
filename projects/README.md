@@ -1,9 +1,9 @@
-# Blood projects (1,699 repositories)
+# Blood projects (1,700 repositories)
 
 [Mac on Blood](../README.md) · [Search the catalogue](../graph/catalogue.tsv) · [Explore the graph](../graph/README.md)
 
-Browse 25 [tools built here](benchmarks.md) and 1,674 community projects by topic. The New column links
-to the 698 additions from the watcher. For the separate port collection, see [Libraries](../libraries/README.md).
+Browse 25 [tools built here](benchmarks.md) and 1,675 community projects by topic. The New column links
+to the 699 additions from the watcher. For the separate port collection, see [Libraries](../libraries/README.md).
 
 | Topic | Projects | New |
 | --- | ---: | ---: |
@@ -15,13 +15,13 @@ to the 698 additions from the watcher. For the separate port collection, see [Li
 | [Graphics, audio and games](graphics-audio-and-games/README.md) | 259 | [99](graphics-audio-and-games/README.md#new-projects-99) |
 | [Language tools and compilers](language-tools-and-compilers/README.md) | 133 | [43](language-tools-and-compilers/README.md#new-projects-43) |
 | [Systems and hardware](systems-and-hardware/README.md) | 84 | [11](systems-and-hardware/README.md#new-projects-11) |
-| [Libraries](libraries/README.md) | 339 | [187](libraries/README.md#new-projects-187) |
+| [Libraries](libraries/README.md) | 340 | [188](libraries/README.md#new-projects-188) |
 | [Other](other/README.md) | 4 | [2](other/README.md#new-projects-2) |
-| Total | 1,699 | 698 |
+| Total | 1,700 | 699 |
 
 ## Download a project
 
-1,689 projects are pinned as Git submodules. 10 use SHA-256 commits and are listed as links because this repository uses SHA-1.
+1,690 projects are pinned as Git submodules. 10 use SHA-256 commits and are listed as links because this repository uses SHA-1.
 Third-party projects use `update = none`, so cloning recursively skips them. Use the folder shown on the topic page
 to fetch a single project.
 

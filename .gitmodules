@@ -10471,3 +10471,8 @@
 	url = https://github.com/abdelstark/sanguine.git
 	update = none
 	shallow = true
+[submodule "projects/libraries/bloodplotlib"]
+	path = projects/libraries/bloodplotlib
+	url = https://github.com/adam-gassem/bloodplotlib.git
+	update = none
+	shallow = true
