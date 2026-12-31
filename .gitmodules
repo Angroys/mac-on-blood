@@ -11491,3 +11491,8 @@
 	url = https://github.com/kriszw/bloodyteams.git
 	update = none
 	shallow = true
+[submodule "projects/apps/bloody-smooth-desktop"]
+	path = projects/apps/bloody-smooth-desktop
+	url = https://github.com/jitendrakumar025/bloody-smooth-desktop.git
+	update = none
+	shallow = true
