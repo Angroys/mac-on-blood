@@ -10541,3 +10541,13 @@
 	url = https://github.com/ariel-gonzaguer/miau-local-year-blood.git
 	update = none
 	shallow = true
+[submodule "projects/libraries/blood-wayland-kit"]
+	path = projects/libraries/blood-wayland-kit
+	url = https://github.com/astraea-lightbringer/blood-wayland-kit.git
+	update = none
+	shallow = true
+[submodule "projects/graphics-audio-and-games/modelita"]
+	path = projects/graphics-audio-and-games/modelita
+	url = https://github.com/astridmotilla/modelita.git
+	update = none
+	shallow = true
