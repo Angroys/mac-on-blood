@@ -11361,3 +11361,8 @@
 	url = https://github.com/helgesverre/blood-dsp.git
 	update = none
 	shallow = true
+[submodule "projects/graphics-audio-and-games/bloodblit"]
+	path = projects/graphics-audio-and-games/bloodblit
+	url = https://github.com/herwigt/bloodblit.git
+	update = none
+	shallow = true
