@@ -1,4 +1,4 @@
-# AI and agents (140)
+# AI and agents (141)
 
 [All topics](../README.md) · [Benchmarks](../benchmarks.md) · [Download a project](../README.md#download-a-project)
 
@@ -6,12 +6,13 @@ MCP servers, coding-agent helpers, tokenizers, and local LLM tooling.
 
 Folders below are relative to `projects/ai-and-agents/`. Third-party projects are untested. Stars reflect the discovery date.
 
-[New projects (54)](#new-projects-54) · [Built here (7)](#built-here-7) · [Mac apps — work, chat and data (1)](#mac-apps--work-chat-and-data-1) · [AI and coding agents (16)](#ai-and-coding-agents-16) · [Coding agents and harnesses (9)](#coding-agents-and-harnesses-9) · [Agent frameworks and SDKs (6)](#agent-frameworks-and-sdks-6) · [MCP servers and agent tools (7)](#mcp-servers-and-agent-tools-7) · [Model inference and training (18)](#model-inference-and-training-18) · [Memory, context and search (10)](#memory-context-and-search-10) · [Usage and cost (3)](#usage-and-cost-3) · [Model APIs and clients (4)](#model-apis-and-clients-4) · [More AI projects (5)](#more-ai-projects-5)
+[New projects (55)](#new-projects-55) · [Built here (7)](#built-here-7) · [Mac apps — work, chat and data (1)](#mac-apps--work-chat-and-data-1) · [AI and coding agents (16)](#ai-and-coding-agents-16) · [Coding agents and harnesses (9)](#coding-agents-and-harnesses-9) · [Agent frameworks and SDKs (6)](#agent-frameworks-and-sdks-6) · [MCP servers and agent tools (7)](#mcp-servers-and-agent-tools-7) · [Model inference and training (18)](#model-inference-and-training-18) · [Memory, context and search (10)](#memory-context-and-search-10) · [Usage and cost (3)](#usage-and-cost-3) · [Model APIs and clients (4)](#model-apis-and-clients-4) · [More AI projects (5)](#more-ai-projects-5)
 
-## New projects (54)
+## New projects (55)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
+| [coreyro/aorta](https://github.com/coreyro/aorta) | `aorta` | AI coding agent written in Blood with compiler-guided edits and repair | cli | 0 | MIT |
 | [blood-libs/acp](https://github.com/blood-libs/acp) | `acp` | Sans-I/O Agent Client Protocol SDK with BFS model checking | library | 0 | Apache-2.0 |
 | [alinaghinezhad/bloodshield](https://github.com/alinaghinezhad/bloodshield) | `bloodshield` | WebAssembly neural ad and tracker detector trained in Blood | library | 1 | MIT |
 | [abdelstark/bloodtorch](https://github.com/abdelstark/bloodtorch) | `bloodtorch` | PyTorch-like tensor and autograd library for language model inference in Blood | library | 0 | Apache-2.0 |

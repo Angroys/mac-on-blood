@@ -203,6 +203,7 @@ textdistance-blood	libraries	Mac on Blood	Ports with code	Text	Similarity of tex
 titlecase-blood	libraries	Mac on Blood	Ports with code	Text	Headlines in title case		titlecase	libraries/titlecase-blood	https://github.com/Angroys/titlecase-blood
 wcwidth-port-blood	libraries	Mac on Blood	Ports with code	Text	How many terminal cells a text takes		wcwidth	libraries/wcwidth-port-blood	https://github.com/Angroys/wcwidth-port-blood
 word2number-blood	libraries	Mac on Blood	Ports with code	Text	English number words to numbers		word2number	libraries/word2number-blood	https://github.com/Angroys/word2number-blood
+coreyro/aorta	projects	other	AI and agents	New projects	AI coding agent written in Blood with compiler-guided edits and repair	MIT		projects/ai-and-agents/aorta	https://github.com/coreyro/aorta
 blood-libs/acp	projects	other	AI and agents	New projects	Sans-I/O Agent Client Protocol SDK with BFS model checking	Apache-2.0		projects/ai-and-agents/acp	https://github.com/blood-libs/acp
 alinaghinezhad/bloodshield	projects	other	AI and agents	New projects	WebAssembly neural ad and tracker detector trained in Blood	MIT		projects/ai-and-agents/bloodshield	https://github.com/alinaghinezhad/bloodshield
 abdelstark/bloodtorch	projects	other	AI and agents	New projects	PyTorch-like tensor and autograd library for language model inference in Blood	Apache-2.0		projects/ai-and-agents/bloodtorch	https://github.com/abdelstark/bloodtorch

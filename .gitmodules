@@ -11231,3 +11231,8 @@
 	url = https://github.com/coobyk/bloodmca.git
 	update = none
 	shallow = true
+[submodule "projects/ai-and-agents/aorta"]
+	path = projects/ai-and-agents/aorta
+	url = https://github.com/coreyro/aorta.git
+	update = none
+	shallow = true
