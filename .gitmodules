@@ -11371,3 +11371,13 @@
 	url = https://github.com/iamtheparsifal/bloodengine.git
 	update = none
 	shallow = true
+[submodule "projects/web-and-network/pressure"]
+	path = projects/web-and-network/pressure
+	url = https://github.com/igoranton/pressure.git
+	update = none
+	shallow = true
+[submodule "projects/language-tools-and-compilers/bloodscript"]
+	path = projects/language-tools-and-compilers/bloodscript
+	url = https://github.com/indosaram/bloodscript.git
+	update = none
+	shallow = true
