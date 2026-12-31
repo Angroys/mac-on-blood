@@ -1,4 +1,4 @@
-# Libraries (394)
+# Libraries (399)
 
 [All topics](../README.md) · [Benchmarks](../benchmarks.md) · [Download a project](../README.md#download-a-project)
 
@@ -6,12 +6,17 @@ Reusable Blood packages for crypto, compression, parsing, math, and UI.
 
 Folders below are relative to `projects/libraries/`. Third-party projects are untested. Stars reflect the discovery date.
 
-[New projects (242)](#new-projects-242) · [Parsing and file formats (38)](#parsing-and-file-formats-38) · [Networking, APIs and SDKs (17)](#networking-apis-and-sdks-17) · [Data structures, search and algorithms (16)](#data-structures-search-and-algorithms-16) · [Math, science and geo (10)](#math-science-and-geo-10) · [Crypto, auth and security (12)](#crypto-auth-and-security-12) · [Terminal, CLI and logging (5)](#terminal-cli-and-logging-5) · [Graphics, UI and fonts (11)](#graphics-ui-and-fonts-11) · [Databases and storage (3)](#databases-and-storage-3) · [Runtime, async and interop (10)](#runtime-async-and-interop-10) · [Text and Unicode (12)](#text-and-unicode-12) · [Tokenizers and AI (8)](#tokenizers-and-ai-8) · [Library collections (10)](#library-collections-10)
+[New projects (247)](#new-projects-247) · [Parsing and file formats (38)](#parsing-and-file-formats-38) · [Networking, APIs and SDKs (17)](#networking-apis-and-sdks-17) · [Data structures, search and algorithms (16)](#data-structures-search-and-algorithms-16) · [Math, science and geo (10)](#math-science-and-geo-10) · [Crypto, auth and security (12)](#crypto-auth-and-security-12) · [Terminal, CLI and logging (5)](#terminal-cli-and-logging-5) · [Graphics, UI and fonts (11)](#graphics-ui-and-fonts-11) · [Databases and storage (3)](#databases-and-storage-3) · [Runtime, async and interop (10)](#runtime-async-and-interop-10) · [Text and Unicode (12)](#text-and-unicode-12) · [Tokenizers and AI (8)](#tokenizers-and-ai-8) · [Library collections (10)](#library-collections-10)
 
-## New projects (242)
+## New projects (247)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
+| [blood-libs/whatwg-url](https://github.com/blood-libs/whatwg-url) | `whatwg-url` | Pure Blood implementation of WHATWG URL parsing, percent-encoding, and IDNA/Punycode. | library | 0 | see repository |
+| [blood-libs/wkt-wkb](https://github.com/blood-libs/wkt-wkb) | `wkt-wkb` | Pure Blood geospatial WKT/WKB codecs with GeoJSON bridge | library | 0 | Apache-2.0 |
+| [blood-libs/xml-encoding](https://github.com/blood-libs/xml-encoding) | `xml-encoding` | Immutable XML 1.0 DOM with XPath 1.0 and WHATWG encoding | library | 0 | Apache-2.0 |
+| [blood-libs/zstd](https://github.com/blood-libs/zstd) | `zstd` | Pure Blood RFC 8878 Zstandard decoder and encoder library | library | 0 | see repository |
+| [bloodapps/bloodnative](https://github.com/bloodapps/bloodnative) | `bloodnative` | Blood library packages for sound, secrets, browser, files and system access. | library | 0 | MIT |
 | [blood-libs/totp-otp](https://github.com/blood-libs/totp-otp) | `totp-otp` | Pure Blood library for HOTP, TOTP, Steam Guard, and OTPAuth URIs | library | 0 | MIT |
 | [blood-libs/unicode-text](https://github.com/blood-libs/unicode-text) | `unicode-text` | Pure Blood Unicode segmentation, normalization, and terminal display width library | library | 0 | see repository |
 | [blood-libs/uuid-ulid](https://github.com/blood-libs/uuid-ulid) | `uuid-ulid` | Library for UUID, ULID, KSUID, Snowflake, and NanoID generation and parsing | library | 0 | see repository |

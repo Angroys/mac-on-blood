@@ -1,4 +1,4 @@
-# Language tools and compilers (188)
+# Language tools and compilers (189)
 
 [All topics](../README.md) · [Benchmarks](../benchmarks.md) · [Download a project](../README.md#download-a-project)
 
@@ -6,12 +6,13 @@ Parsers, formatters, interpreters, linters, and Blood build helpers.
 
 Folders below are relative to `projects/language-tools-and-compilers/`. Third-party projects are untested. Stars reflect the discovery date.
 
-[New projects (98)](#new-projects-98) · [Built here (3)](#built-here-3) · [Command line — system, shell and devices (1)](#command-line--system-shell-and-devices-1) · [Package managers and builds (5)](#package-managers-and-builds-5) · [Language engines and compilers (10)](#language-engines-and-compilers-10) · [Developer tools for Blood (7)](#developer-tools-for-blood-7) · [Blood language tooling (11)](#blood-language-tooling-11) · [Linters, formatters and checks (10)](#linters-formatters-and-checks-10) · [Testing, coverage and code metrics (13)](#testing-coverage-and-code-metrics-13) · [Languages, interpreters and parsers (16)](#languages-interpreters-and-parsers-16) · [Bindings, builds and releases (9)](#bindings-builds-and-releases-9) · [More language tools (5)](#more-language-tools-5)
+[New projects (99)](#new-projects-99) · [Built here (3)](#built-here-3) · [Command line — system, shell and devices (1)](#command-line--system-shell-and-devices-1) · [Package managers and builds (5)](#package-managers-and-builds-5) · [Language engines and compilers (10)](#language-engines-and-compilers-10) · [Developer tools for Blood (7)](#developer-tools-for-blood-7) · [Blood language tooling (11)](#blood-language-tooling-11) · [Linters, formatters and checks (10)](#linters-formatters-and-checks-10) · [Testing, coverage and code metrics (13)](#testing-coverage-and-code-metrics-13) · [Languages, interpreters and parsers (16)](#languages-interpreters-and-parsers-16) · [Bindings, builds and releases (9)](#bindings-builds-and-releases-9) · [More language tools (5)](#more-language-tools-5)
 
-## New projects (98)
+## New projects (99)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
+| [blood-libs/wit-parser](https://github.com/blood-libs/wit-parser) | `wit-parser` | Pure Blood WIT IDL lexer, parser, resolver, and validator library | library | 0 | Apache-2.0 |
 | [blood-libs/tiktoken](https://github.com/blood-libs/tiktoken) | `tiktoken` | Pure-Blood BPE tokenizer compatible with OpenAI tiktoken for LLMs | library | 0 | see repository |
 | [blood-libs/ttf-opentype](https://github.com/blood-libs/ttf-opentype) | `ttf-opentype` | Zero-allocation TrueType/OpenType/TTC font parser and SFNT/TTC builder library. | library | 0 | MIT |
 | [blood-libs/typst-syntax](https://github.com/blood-libs/typst-syntax) | `typst-syntax` | Pure Blood lossless Typst lexer, parser, CST, and formatter. | library | 0 | Apache-2.0 |

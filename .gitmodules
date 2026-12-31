@@ -11146,3 +11146,33 @@
 	url = https://github.com/blood-libs/wasmparser.git
 	update = none
 	shallow = true
+[submodule "projects/libraries/whatwg-url"]
+	path = projects/libraries/whatwg-url
+	url = https://github.com/blood-libs/whatwg-url.git
+	update = none
+	shallow = true
+[submodule "projects/language-tools-and-compilers/wit-parser"]
+	path = projects/language-tools-and-compilers/wit-parser
+	url = https://github.com/blood-libs/wit-parser.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/wkt-wkb"]
+	path = projects/libraries/wkt-wkb
+	url = https://github.com/blood-libs/wkt-wkb.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/xml-encoding"]
+	path = projects/libraries/xml-encoding
+	url = https://github.com/blood-libs/xml-encoding.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/zstd"]
+	path = projects/libraries/zstd
+	url = https://github.com/blood-libs/zstd.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/bloodnative"]
+	path = projects/libraries/bloodnative
+	url = https://github.com/bloodapps/bloodnative.git
+	update = none
+	shallow = true
