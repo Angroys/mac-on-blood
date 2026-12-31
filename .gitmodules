@@ -10981,3 +10981,63 @@
 	url = https://github.com/blood-libs/qrcode.git
 	update = none
 	shallow = true
+[submodule "projects/libraries/raft"]
+	path = projects/libraries/raft
+	url = https://github.com/blood-libs/raft.git
+	update = none
+	shallow = true
+[submodule "projects/language-tools-and-compilers/rdf-turtle"]
+	path = projects/language-tools-and-compilers/rdf-turtle
+	url = https://github.com/blood-libs/rdf-turtle.git
+	update = none
+	shallow = true
+[submodule "projects/language-tools-and-compilers/rego"]
+	path = projects/language-tools-and-compilers/rego
+	url = https://github.com/blood-libs/rego.git
+	update = none
+	shallow = true
+[submodule "projects/language-tools-and-compilers/rhai"]
+	path = projects/language-tools-and-compilers/rhai
+	url = https://github.com/blood-libs/rhai.git
+	update = none
+	shallow = true
+[submodule "projects/language-tools-and-compilers/rnix"]
+	path = projects/language-tools-and-compilers/rnix
+	url = https://github.com/blood-libs/rnix.git
+	update = none
+	shallow = true
+[submodule "projects/language-tools-and-compilers/ron"]
+	path = projects/language-tools-and-compilers/ron
+	url = https://github.com/blood-libs/ron.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/rrule"]
+	path = projects/libraries/rrule
+	url = https://github.com/blood-libs/rrule.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/rtp-rtcp"]
+	path = projects/libraries/rtp-rtcp
+	url = https://github.com/blood-libs/rtp-rtcp.git
+	update = none
+	shallow = true
+[submodule "projects/language-tools-and-compilers/sexpr-edn"]
+	path = projects/language-tools-and-compilers/sexpr-edn
+	url = https://github.com/blood-libs/sexpr-edn.git
+	update = none
+	shallow = true
+[submodule "projects/databases-and-servers/shapefile-dbf"]
+	path = projects/databases-and-servers/shapefile-dbf
+	url = https://github.com/blood-libs/shapefile-dbf.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/sip-sdp"]
+	path = projects/libraries/sip-sdp
+	url = https://github.com/blood-libs/sip-sdp.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/snmp-ber"]
+	path = projects/libraries/snmp-ber
+	url = https://github.com/blood-libs/snmp-ber.git
+	update = none
+	shallow = true
