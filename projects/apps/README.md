@@ -1,4 +1,4 @@
-# Apps (234)
+# Apps (235)
 
 [All topics](../README.md) · [Benchmarks](../benchmarks.md) · [Download a project](../README.md#download-a-project)
 
@@ -6,12 +6,13 @@ Terminal editors, multiplexers, desktop utilities, and interactive TUI apps.
 
 Folders below are relative to `projects/apps/`. Third-party projects are untested. Stars reflect the discovery date.
 
-[New projects (99)](#new-projects-99) · [Built here (1)](#built-here-1) · [Mac apps — disk, files and system (7)](#mac-apps--disk-files-and-system-7) · [Mac apps — work, chat and data (6)](#mac-apps--work-chat-and-data-6) · [Mac apps — launchers (6)](#mac-apps--launchers-6) · [Windows apps (1)](#windows-apps-1) · [Launchers, windows and menu bar (21)](#launchers-windows-and-menu-bar-21) · [Disk, files and system (13)](#disk-files-and-system-13) · [Editors, notes and Markdown (21)](#editors-notes-and-markdown-21) · [PDF and reading (7)](#pdf-and-reading-7) · [Media, music and video (12)](#media-music-and-video-12) · [Voice, keyboards and input (10)](#voice-keyboards-and-input-10) · [Terminals and coding agents (7)](#terminals-and-coding-agents-7) · [Browsers, chat and web clients (7)](#browsers-chat-and-web-clients-7) · [Games and hobbies (7)](#games-and-hobbies-7) · [More apps (9)](#more-apps-9)
+[New projects (100)](#new-projects-100) · [Built here (1)](#built-here-1) · [Mac apps — disk, files and system (7)](#mac-apps--disk-files-and-system-7) · [Mac apps — work, chat and data (6)](#mac-apps--work-chat-and-data-6) · [Mac apps — launchers (6)](#mac-apps--launchers-6) · [Windows apps (1)](#windows-apps-1) · [Launchers, windows and menu bar (21)](#launchers-windows-and-menu-bar-21) · [Disk, files and system (13)](#disk-files-and-system-13) · [Editors, notes and Markdown (21)](#editors-notes-and-markdown-21) · [PDF and reading (7)](#pdf-and-reading-7) · [Media, music and video (12)](#media-music-and-video-12) · [Voice, keyboards and input (10)](#voice-keyboards-and-input-10) · [Terminals and coding agents (7)](#terminals-and-coding-agents-7) · [Browsers, chat and web clients (7)](#browsers-chat-and-web-clients-7) · [Games and hobbies (7)](#games-and-hobbies-7) · [More apps (9)](#more-apps-9)
 
-## New projects (99)
+## New projects (100)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
+| [charanreddy-08/bloodgraph](https://github.com/charanreddy-08/bloodgraph) | `bloodgraph` | Local-first tool for exploring JavaScript/TypeScript codebases and analyzing architecture. | app | 0 | MIT |
 | [brendonovich/blood-chat](https://github.com/brendonovich/blood-chat) | `blood-chat` | Native Twitch chat client written in Blood with emotes and highlights | app | 0 | MIT |
 | [ali-f-harandi/pkvault-blood](https://github.com/ali-f-harandi/pkvault-blood) | `pkvault-blood` | Pokemon save editor managing boxes, moving Pokemon, and custom sprite settings across platforms | app | 0 | see repository |
 | [airanschez/loglens](https://github.com/airanschez/loglens) | `loglens` | Local-first log analyzer powered by Blood and WebAssembly | app | 0 | MIT |

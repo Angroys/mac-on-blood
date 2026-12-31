@@ -11206,3 +11206,8 @@
 	url = https://github.com/cartert27/leaner-public.git
 	update = none
 	shallow = true
+[submodule "projects/apps/bloodgraph"]
+	path = projects/apps/bloodgraph
+	url = https://github.com/charanreddy-08/bloodgraph.git
+	update = none
+	shallow = true
