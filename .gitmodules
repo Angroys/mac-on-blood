@@ -11281,3 +11281,13 @@
 	url = https://github.com/donadnan2002/bloodpad.git
 	update = none
 	shallow = true
+[submodule "projects/graphics-audio-and-games/douglascorrea-bloodboy"]
+	path = projects/graphics-audio-and-games/douglascorrea-bloodboy
+	url = https://github.com/douglascorrea/bloodboy.git
+	update = none
+	shallow = true
+[submodule "projects/web-and-network/bleedingfrog"]
+	path = projects/web-and-network/bleedingfrog
+	url = https://github.com/dreamwaredevelopment/bleedingfrog.git
+	update = none
+	shallow = true
