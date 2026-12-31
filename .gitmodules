@@ -11356,3 +11356,8 @@
 	url = https://github.com/guernica4u/blood-fx.git
 	update = none
 	shallow = true
+[submodule "projects/graphics-audio-and-games/blood-dsp"]
+	path = projects/graphics-audio-and-games/blood-dsp
+	url = https://github.com/helgesverre/blood-dsp.git
+	update = none
+	shallow = true
