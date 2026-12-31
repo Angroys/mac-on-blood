@@ -11411,3 +11411,23 @@
 	url = https://github.com/joaz111/sangbird.git
 	update = none
 	shallow = true
+[submodule "projects/libraries/blood-bank"]
+	path = projects/libraries/blood-bank
+	url = https://github.com/justaguy3103/blood-bank.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/blood-contacts"]
+	path = projects/libraries/blood-contacts
+	url = https://github.com/justaguy3103/blood-contacts.git
+	update = none
+	shallow = true
+[submodule "projects/command-line/blood-einvoice"]
+	path = projects/command-line/blood-einvoice
+	url = https://github.com/justaguy3103/blood-einvoice.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/blood-gamepad"]
+	path = projects/libraries/blood-gamepad
+	url = https://github.com/justaguy3103/blood-gamepad.git
+	update = none
+	shallow = true
