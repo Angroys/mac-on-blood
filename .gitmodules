@@ -10566,3 +10566,8 @@
 	url = https://github.com/ayush-e4/blood.git
 	update = none
 	shallow = true
+[submodule "projects/systems-and-hardware/openwrt-bcore"]
+	path = projects/systems-and-hardware/openwrt-bcore
+	url = https://github.com/bernardxu123/openwrt-bcore.git
+	update = none
+	shallow = true
