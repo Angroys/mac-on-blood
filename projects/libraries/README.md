@@ -1,4 +1,4 @@
-# Libraries (531)
+# Libraries (539)
 
 [All topics](../README.md) · [Benchmarks](../benchmarks.md) · [Download a project](../README.md#download-a-project)
 
@@ -6,12 +6,20 @@ Reusable Blood packages for crypto, compression, parsing, math, and UI.
 
 Folders below are relative to `projects/libraries/`. Third-party projects are untested. Stars reflect the discovery date.
 
-[New projects (379)](#new-projects-379) · [Parsing and file formats (38)](#parsing-and-file-formats-38) · [Networking, APIs and SDKs (17)](#networking-apis-and-sdks-17) · [Data structures, search and algorithms (16)](#data-structures-search-and-algorithms-16) · [Math, science and geo (10)](#math-science-and-geo-10) · [Crypto, auth and security (12)](#crypto-auth-and-security-12) · [Terminal, CLI and logging (5)](#terminal-cli-and-logging-5) · [Graphics, UI and fonts (11)](#graphics-ui-and-fonts-11) · [Databases and storage (3)](#databases-and-storage-3) · [Runtime, async and interop (10)](#runtime-async-and-interop-10) · [Text and Unicode (12)](#text-and-unicode-12) · [Tokenizers and AI (8)](#tokenizers-and-ai-8) · [Library collections (10)](#library-collections-10)
+[New projects (387)](#new-projects-387) · [Parsing and file formats (38)](#parsing-and-file-formats-38) · [Networking, APIs and SDKs (17)](#networking-apis-and-sdks-17) · [Data structures, search and algorithms (16)](#data-structures-search-and-algorithms-16) · [Math, science and geo (10)](#math-science-and-geo-10) · [Crypto, auth and security (12)](#crypto-auth-and-security-12) · [Terminal, CLI and logging (5)](#terminal-cli-and-logging-5) · [Graphics, UI and fonts (11)](#graphics-ui-and-fonts-11) · [Databases and storage (3)](#databases-and-storage-3) · [Runtime, async and interop (10)](#runtime-async-and-interop-10) · [Text and Unicode (12)](#text-and-unicode-12) · [Tokenizers and AI (8)](#tokenizers-and-ai-8) · [Library collections (10)](#library-collections-10)
 
-## New projects (379)
+## New projects (387)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
+| [blood-libs/ptp-ieee1588](https://github.com/blood-libs/ptp-ieee1588) | `ptp-ieee1588` | Zero-allocation IEEE 1588 PTP wire codec and BMCA engine | library | 0 | Apache-2.0 |
+| [blood-libs/public-suffix](https://github.com/blood-libs/public-suffix) | `public-suffix` | Zero-alloc Blood library for Mozilla Public Suffix List and cookie domain validation | library | 0 | see repository |
+| [blood-libs/python-pickle](https://github.com/blood-libs/python-pickle) | `python-pickle` | Pure Blood safe Python Pickle v0-v5 decoder and serializer library | library | 0 | MIT |
+| [blood-libs/radius-wire](https://github.com/blood-libs/radius-wire) | `radius-wire` | Zero-allocation RADIUS AAA protocol wire codec and cryptographic library | library | 0 | MIT |
+| [blood-libs/rdap-wire](https://github.com/blood-libs/rdap-wire) | `rdap-wire` | RDAP and jCard codec library for ICANN registration data protocol | library | 0 | Apache-2.0 |
+| [blood-libs/reed-solomon](https://github.com/blood-libs/reed-solomon) | `reed-solomon` | GF(2^8) Reed-Solomon erasure coding library | library | 0 | MIT |
+| [blood-libs/rpm-package](https://github.com/blood-libs/rpm-package) | `rpm-package` | Zero-allocation binary codec for Linux RPM v3/v4 packages | library | 0 | Apache-2.0 |
+| [blood-libs/rtmp-wire](https://github.com/blood-libs/rtmp-wire) | `rtmp-wire` | Zero-allocation Adobe RTMP 1.0 and AMF0/AMF3 wire codec library. | library | 0 | MIT |
 | [blood-libs/osc-wire](https://github.com/blood-libs/osc-wire) | `osc-wire` | Zero-allocation Open Sound Control binary wire codec and address pattern matcher | library | 0 | MIT |
 | [blood-libs/osmpbf](https://github.com/blood-libs/osmpbf) | `osmpbf` | Pure Blood zero-allocation OpenStreetMap PBF binary map format codec library | library | 0 | Apache-2.0 |
 | [blood-libs/paseto](https://github.com/blood-libs/paseto) | `paseto` | PASETO v4/v2 token library with PASERK keys and claims validation | library | 0 | MIT |

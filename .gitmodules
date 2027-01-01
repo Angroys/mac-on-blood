@@ -12501,3 +12501,58 @@
 	url = https://github.com/blood-libs/psd-image.git
 	update = none
 	shallow = true
+[submodule "projects/libraries/ptp-ieee1588"]
+	path = projects/libraries/ptp-ieee1588
+	url = https://github.com/blood-libs/ptp-ieee1588.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/public-suffix"]
+	path = projects/libraries/public-suffix
+	url = https://github.com/blood-libs/public-suffix.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/python-pickle"]
+	path = projects/libraries/python-pickle
+	url = https://github.com/blood-libs/python-pickle.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/radius-wire"]
+	path = projects/libraries/radius-wire
+	url = https://github.com/blood-libs/radius-wire.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/rdap-wire"]
+	path = projects/libraries/rdap-wire
+	url = https://github.com/blood-libs/rdap-wire.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/reed-solomon"]
+	path = projects/libraries/reed-solomon
+	url = https://github.com/blood-libs/reed-solomon.git
+	update = none
+	shallow = true
+[submodule "projects/language-tools-and-compilers/resolv-conf"]
+	path = projects/language-tools-and-compilers/resolv-conf
+	url = https://github.com/blood-libs/resolv-conf.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/rpm-package"]
+	path = projects/libraries/rpm-package
+	url = https://github.com/blood-libs/rpm-package.git
+	update = none
+	shallow = true
+[submodule "projects/language-tools-and-compilers/rtf-doc"]
+	path = projects/language-tools-and-compilers/rtf-doc
+	url = https://github.com/blood-libs/rtf-doc.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/rtmp-wire"]
+	path = projects/libraries/rtmp-wire
+	url = https://github.com/blood-libs/rtmp-wire.git
+	update = none
+	shallow = true
+[submodule "projects/language-tools-and-compilers/rtsp-wire"]
+	path = projects/language-tools-and-compilers/rtsp-wire
+	url = https://github.com/blood-libs/rtsp-wire.git
+	update = none
+	shallow = true

@@ -1,4 +1,4 @@
-# Language tools and compilers (231)
+# Language tools and compilers (234)
 
 [All topics](../README.md) · [Benchmarks](../benchmarks.md) · [Download a project](../README.md#download-a-project)
 
@@ -6,12 +6,15 @@ Parsers, formatters, interpreters, linters, and Blood build helpers.
 
 Folders below are relative to `projects/language-tools-and-compilers/`. Third-party projects are untested. Stars reflect the discovery date.
 
-[New projects (141)](#new-projects-141) · [Built here (3)](#built-here-3) · [Command line — system, shell and devices (1)](#command-line--system-shell-and-devices-1) · [Package managers and builds (5)](#package-managers-and-builds-5) · [Language engines and compilers (10)](#language-engines-and-compilers-10) · [Developer tools for Blood (7)](#developer-tools-for-blood-7) · [Blood language tooling (11)](#blood-language-tooling-11) · [Linters, formatters and checks (10)](#linters-formatters-and-checks-10) · [Testing, coverage and code metrics (13)](#testing-coverage-and-code-metrics-13) · [Languages, interpreters and parsers (16)](#languages-interpreters-and-parsers-16) · [Bindings, builds and releases (9)](#bindings-builds-and-releases-9) · [More language tools (5)](#more-language-tools-5)
+[New projects (144)](#new-projects-144) · [Built here (3)](#built-here-3) · [Command line — system, shell and devices (1)](#command-line--system-shell-and-devices-1) · [Package managers and builds (5)](#package-managers-and-builds-5) · [Language engines and compilers (10)](#language-engines-and-compilers-10) · [Developer tools for Blood (7)](#developer-tools-for-blood-7) · [Blood language tooling (11)](#blood-language-tooling-11) · [Linters, formatters and checks (10)](#linters-formatters-and-checks-10) · [Testing, coverage and code metrics (13)](#testing-coverage-and-code-metrics-13) · [Languages, interpreters and parsers (16)](#languages-interpreters-and-parsers-16) · [Bindings, builds and releases (9)](#bindings-builds-and-releases-9) · [More language tools (5)](#more-language-tools-5)
 
-## New projects (141)
+## New projects (144)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
+| [blood-libs/resolv-conf](https://github.com/blood-libs/resolv-conf) | `resolv-conf` | Zero-allocation /etc/resolv.conf parser, writer, and streaming codec in Blood. | library | 0 | see repository |
+| [blood-libs/rtf-doc](https://github.com/blood-libs/rtf-doc) | `rtf-doc` | Pure Blood RTF 1.9.1 lexer parser plain-text extractor and writer | library | 0 | MIT |
+| [blood-libs/rtsp-wire](https://github.com/blood-libs/rtsp-wire) | `rtsp-wire` | Zero-allocation RTSP 1.0/2.0 wire codec with streaming parser | library | 0 | MIT |
 | [blood-libs/proguard-map](https://github.com/blood-libs/proguard-map) | `proguard-map` | Zero-allocation ProGuard and R8 mapping parser and stack trace deobfuscator | library | 0 | see repository |
 | [blood-libs/node-semver](https://github.com/blood-libs/node-semver) | `node-semver` | SemVer 2.0.0 parser and range algebra library for Blood | library | 0 | Apache-2.0 |
 | [blood-libs/oci-spec](https://github.com/blood-libs/oci-spec) | `oci-spec` | Pure Blood OCI Image Runtime and Distribution specification codec library | library | 0 | Apache-2.0 |
