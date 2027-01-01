@@ -1,14 +1,14 @@
-# Blood projects (1,950 repositories)
+# Blood projects (1,951 repositories)
 
 [Mac on Blood](../README.md) · [Search the catalogue](../graph/catalogue.tsv) · [Explore the graph](../graph/README.md)
 
-Browse 25 [tools built here](benchmarks.md) and 1,925 community projects by topic. The New column links
-to the 949 additions from the watcher. For the separate port collection, see [Libraries](../libraries/README.md).
+Browse 25 [tools built here](benchmarks.md) and 1,926 community projects by topic. The New column links
+to the 950 additions from the watcher. For the separate port collection, see [Libraries](../libraries/README.md).
 
 | Topic | Projects | New |
 | --- | ---: | ---: |
 | [Command line](command-line/README.md) | 247 | [97](command-line/README.md#new-projects-97) |
-| [Apps](apps/README.md) | 249 | [114](apps/README.md#new-projects-114) |
+| [Apps](apps/README.md) | 250 | [115](apps/README.md#new-projects-115) |
 | [Web and network](web-and-network/README.md) | 203 | [92](web-and-network/README.md#new-projects-92) |
 | [Databases and servers](databases-and-servers/README.md) | 104 | [62](databases-and-servers/README.md#new-projects-62) |
 | [AI and agents](ai-and-agents/README.md) | 145 | [59](ai-and-agents/README.md#new-projects-59) |
@@ -17,11 +17,11 @@ to the 949 additions from the watcher. For the separate port collection, see [Li
 | [Systems and hardware](systems-and-hardware/README.md) | 87 | [14](systems-and-hardware/README.md#new-projects-14) |
 | [Libraries](libraries/README.md) | 436 | [284](libraries/README.md#new-projects-284) |
 | [Other](other/README.md) | 4 | [2](other/README.md#new-projects-2) |
-| Total | 1,950 | 949 |
+| Total | 1,951 | 950 |
 
 ## Download a project
 
-1,939 projects are pinned as Git submodules. 11 use SHA-256 commits and are listed as links because this repository uses SHA-1.
+1,940 projects are pinned as Git submodules. 11 use SHA-256 commits and are listed as links because this repository uses SHA-1.
 Third-party projects use `update = none`, so cloning recursively skips them. Use the folder shown on the topic page
 to fetch a single project.
 

@@ -11721,3 +11721,8 @@
 	url = https://github.com/aclevo/bloodpress.git
 	update = none
 	shallow = true
+[submodule "projects/apps/adetxt-bloodmark"]
+	path = projects/apps/adetxt-bloodmark
+	url = https://github.com/adetxt/bloodmark.git
+	update = none
+	shallow = true
