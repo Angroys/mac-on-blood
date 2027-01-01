@@ -1,4 +1,4 @@
-# Libraries (500)
+# Libraries (508)
 
 [All topics](../README.md) · [Benchmarks](../benchmarks.md) · [Download a project](../README.md#download-a-project)
 
@@ -6,12 +6,20 @@ Reusable Blood packages for crypto, compression, parsing, math, and UI.
 
 Folders below are relative to `projects/libraries/`. Third-party projects are untested. Stars reflect the discovery date.
 
-[New projects (348)](#new-projects-348) · [Parsing and file formats (38)](#parsing-and-file-formats-38) · [Networking, APIs and SDKs (17)](#networking-apis-and-sdks-17) · [Data structures, search and algorithms (16)](#data-structures-search-and-algorithms-16) · [Math, science and geo (10)](#math-science-and-geo-10) · [Crypto, auth and security (12)](#crypto-auth-and-security-12) · [Terminal, CLI and logging (5)](#terminal-cli-and-logging-5) · [Graphics, UI and fonts (11)](#graphics-ui-and-fonts-11) · [Databases and storage (3)](#databases-and-storage-3) · [Runtime, async and interop (10)](#runtime-async-and-interop-10) · [Text and Unicode (12)](#text-and-unicode-12) · [Tokenizers and AI (8)](#tokenizers-and-ai-8) · [Library collections (10)](#library-collections-10)
+[New projects (356)](#new-projects-356) · [Parsing and file formats (38)](#parsing-and-file-formats-38) · [Networking, APIs and SDKs (17)](#networking-apis-and-sdks-17) · [Data structures, search and algorithms (16)](#data-structures-search-and-algorithms-16) · [Math, science and geo (10)](#math-science-and-geo-10) · [Crypto, auth and security (12)](#crypto-auth-and-security-12) · [Terminal, CLI and logging (5)](#terminal-cli-and-logging-5) · [Graphics, UI and fonts (11)](#graphics-ui-and-fonts-11) · [Databases and storage (3)](#databases-and-storage-3) · [Runtime, async and interop (10)](#runtime-async-and-interop-10) · [Text and Unicode (12)](#text-and-unicode-12) · [Tokenizers and AI (8)](#tokenizers-and-ai-8) · [Library collections (10)](#library-collections-10)
 
-## New projects (348)
+## New projects (356)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
+| [blood-libs/lzfse-lzss](https://github.com/blood-libs/lzfse-lzss) | `lzfse-lzss` | Apple LZFSE and LZVN lossless compression codec library | library | 0 | MIT |
+| [blood-libs/magic-infer](https://github.com/blood-libs/magic-infer) | `magic-infer` | Zero-allocation magic-byte file type and MIME detector for 98 binary formats | library | 0 | MIT |
+| [blood-libs/matlab-mat](https://github.com/blood-libs/matlab-mat) | `matlab-mat` | Pure Blood codec for MATLAB Level 5 .mat scientific N-D arrays | library | 0 | MIT |
+| [blood-libs/mavlink-wire](https://github.com/blood-libs/mavlink-wire) | `mavlink-wire` | Zero-allocation MAVLink v1 and v2 binary telemetry wire codec library. | library | 0 | see repository |
+| [blood-libs/mcap-robotics](https://github.com/blood-libs/mcap-robotics) | `mcap-robotics` | Zero-allocation MCAP v0 robotics and ROS2 sensor-log container codec in Blood | library | 0 | MIT |
+| [blood-libs/memchr](https://github.com/blood-libs/memchr) | `memchr` | SIMD-accelerated byte and substring search library for Blood | library | 0 | MIT |
+| [blood-libs/mime-guess](https://github.com/blood-libs/mime-guess) | `mime-guess` | Zero-allocation file extension to MIME type lookup library | library | 0 | MIT |
+| [blood-libs/mobi-ebook](https://github.com/blood-libs/mobi-ebook) | `mobi-ebook` | Zero-allocation Mobipocket and PalmDOC e-book codec library | library | 0 | MIT |
 | [blood-libs/ipp-print](https://github.com/blood-libs/ipp-print) | `ipp-print` | Zero-allocation IPP wire codec library for RFC 8010/8011 and CUPS | library | 0 | MIT |
 | [blood-libs/json-patch](https://github.com/blood-libs/json-patch) | `json-patch` | JSON Patch, Pointer, Merge Patch, and Diff library for Blood | library | 0 | MIT |
 | [blood-libs/kerberos-wire](https://github.com/blood-libs/kerberos-wire) | `kerberos-wire` | Pure Blood Kerberos v5 ASN.1 DER binary wire codec library | library | 0 | Apache-2.0 |

@@ -12276,3 +12276,58 @@
 	url = https://github.com/blood-libs/linkify.git
 	update = none
 	shallow = true
+[submodule "projects/language-tools-and-compilers/logfmt-kv"]
+	path = projects/language-tools-and-compilers/logfmt-kv
+	url = https://github.com/blood-libs/logfmt-kv.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/lzfse-lzss"]
+	path = projects/libraries/lzfse-lzss
+	url = https://github.com/blood-libs/lzfse-lzss.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/magic-infer"]
+	path = projects/libraries/magic-infer
+	url = https://github.com/blood-libs/magic-infer.git
+	update = none
+	shallow = true
+[submodule "projects/language-tools-and-compilers/makefile-ninja"]
+	path = projects/language-tools-and-compilers/makefile-ninja
+	url = https://github.com/blood-libs/makefile-ninja.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/matlab-mat"]
+	path = projects/libraries/matlab-mat
+	url = https://github.com/blood-libs/matlab-mat.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/mavlink-wire"]
+	path = projects/libraries/mavlink-wire
+	url = https://github.com/blood-libs/mavlink-wire.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/mcap-robotics"]
+	path = projects/libraries/mcap-robotics
+	url = https://github.com/blood-libs/mcap-robotics.git
+	update = none
+	shallow = true
+[submodule "projects/language-tools-and-compilers/mediatype"]
+	path = projects/language-tools-and-compilers/mediatype
+	url = https://github.com/blood-libs/mediatype.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/memchr"]
+	path = projects/libraries/memchr
+	url = https://github.com/blood-libs/memchr.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/mime-guess"]
+	path = projects/libraries/mime-guess
+	url = https://github.com/blood-libs/mime-guess.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/mobi-ebook"]
+	path = projects/libraries/mobi-ebook
+	url = https://github.com/blood-libs/mobi-ebook.git
+	update = none
+	shallow = true
