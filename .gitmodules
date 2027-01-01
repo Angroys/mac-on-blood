@@ -11766,3 +11766,8 @@
 	url = https://github.com/aryainguz/chvein.git
 	update = none
 	shallow = true
+[submodule "projects/graphics-audio-and-games/codydietz.com"]
+	path = projects/graphics-audio-and-games/codydietz.com
+	url = https://github.com/autocaptureai/codydietz.com.git
+	update = none
+	shallow = true
