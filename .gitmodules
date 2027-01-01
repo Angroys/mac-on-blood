@@ -11786,3 +11786,8 @@
 	url = https://github.com/battleroid/blood-mesh.git
 	update = none
 	shallow = true
+[submodule "projects/command-line/bloodscii"]
+	path = projects/command-line/bloodscii
+	url = https://github.com/becerrahector/bloodscii.git
+	update = none
+	shallow = true
