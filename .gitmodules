@@ -11926,3 +11926,63 @@
 	url = https://github.com/blood-libs/cid-multihash.git
 	update = none
 	shallow = true
+[submodule "projects/libraries/cobs-framing"]
+	path = projects/libraries/cobs-framing
+	url = https://github.com/blood-libs/cobs-framing.git
+	update = none
+	shallow = true
+[submodule "projects/language-tools-and-compilers/codeowners"]
+	path = projects/language-tools-and-compilers/codeowners
+	url = https://github.com/blood-libs/codeowners.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/comfy-table"]
+	path = projects/libraries/comfy-table
+	url = https://github.com/blood-libs/comfy-table.git
+	update = none
+	shallow = true
+[submodule "projects/language-tools-and-compilers/content-disposition"]
+	path = projects/language-tools-and-compilers/content-disposition
+	url = https://github.com/blood-libs/content-disposition.git
+	update = none
+	shallow = true
+[submodule "projects/language-tools-and-compilers/cookie"]
+	path = projects/language-tools-and-compilers/cookie
+	url = https://github.com/blood-libs/cookie.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/cql-wire"]
+	path = projects/libraries/cql-wire
+	url = https://github.com/blood-libs/cql-wire.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/crc-catalog"]
+	path = projects/libraries/crc-catalog
+	url = https://github.com/blood-libs/crc-catalog.git
+	update = none
+	shallow = true
+[submodule "projects/language-tools-and-compilers/cvss-score"]
+	path = projects/language-tools-and-compilers/cvss-score
+	url = https://github.com/blood-libs/cvss-score.git
+	update = none
+	shallow = true
+[submodule "projects/language-tools-and-compilers/cyclonedx-sbom"]
+	path = projects/language-tools-and-compilers/cyclonedx-sbom
+	url = https://github.com/blood-libs/cyclonedx-sbom.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/dash-mpd"]
+	path = projects/libraries/dash-mpd
+	url = https://github.com/blood-libs/dash-mpd.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/data-encoding"]
+	path = projects/libraries/data-encoding
+	url = https://github.com/blood-libs/data-encoding.git
+	update = none
+	shallow = true
+[submodule "projects/language-tools-and-compilers/data-url"]
+	path = projects/language-tools-and-compilers/data-url
+	url = https://github.com/blood-libs/data-url.git
+	update = none
+	shallow = true

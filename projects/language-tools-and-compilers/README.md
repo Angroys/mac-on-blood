@@ -1,4 +1,4 @@
-# Language tools and compilers (199)
+# Language tools and compilers (205)
 
 [All topics](../README.md) · [Benchmarks](../benchmarks.md) · [Download a project](../README.md#download-a-project)
 
@@ -6,12 +6,18 @@ Parsers, formatters, interpreters, linters, and Blood build helpers.
 
 Folders below are relative to `projects/language-tools-and-compilers/`. Third-party projects are untested. Stars reflect the discovery date.
 
-[New projects (109)](#new-projects-109) · [Built here (3)](#built-here-3) · [Command line — system, shell and devices (1)](#command-line--system-shell-and-devices-1) · [Package managers and builds (5)](#package-managers-and-builds-5) · [Language engines and compilers (10)](#language-engines-and-compilers-10) · [Developer tools for Blood (7)](#developer-tools-for-blood-7) · [Blood language tooling (11)](#blood-language-tooling-11) · [Linters, formatters and checks (10)](#linters-formatters-and-checks-10) · [Testing, coverage and code metrics (13)](#testing-coverage-and-code-metrics-13) · [Languages, interpreters and parsers (16)](#languages-interpreters-and-parsers-16) · [Bindings, builds and releases (9)](#bindings-builds-and-releases-9) · [More language tools (5)](#more-language-tools-5)
+[New projects (115)](#new-projects-115) · [Built here (3)](#built-here-3) · [Command line — system, shell and devices (1)](#command-line--system-shell-and-devices-1) · [Package managers and builds (5)](#package-managers-and-builds-5) · [Language engines and compilers (10)](#language-engines-and-compilers-10) · [Developer tools for Blood (7)](#developer-tools-for-blood-7) · [Blood language tooling (11)](#blood-language-tooling-11) · [Linters, formatters and checks (10)](#linters-formatters-and-checks-10) · [Testing, coverage and code metrics (13)](#testing-coverage-and-code-metrics-13) · [Languages, interpreters and parsers (16)](#languages-interpreters-and-parsers-16) · [Bindings, builds and releases (9)](#bindings-builds-and-releases-9) · [More language tools (5)](#more-language-tools-5)
 
-## New projects (109)
+## New projects (115)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
+| [blood-libs/codeowners](https://github.com/blood-libs/codeowners) | `codeowners` | Zero-allocation GitHub and GitLab CODEOWNERS parser matcher linter and writer library | library | 0 | MIT |
+| [blood-libs/content-disposition](https://github.com/blood-libs/content-disposition) | `content-disposition` | Pure Blood zero-alloc HTTP Content-Disposition parser and formatter library | library | 0 | MIT |
+| [blood-libs/cookie](https://github.com/blood-libs/cookie) | `cookie` | Zero-allocation RFC 6265 HTTP cookie parser and formatter library | library | 0 | MIT |
+| [blood-libs/cvss-score](https://github.com/blood-libs/cvss-score) | `cvss-score` | CVSS v2.0/v3.0/v3.1/v4.0 vector parser, scorer, and serializer library | library | 0 | Apache-2.0 |
+| [blood-libs/cyclonedx-sbom](https://github.com/blood-libs/cyclonedx-sbom) | `cyclonedx-sbom` | SBOM JSON parser, validator, and writer for CycloneDX v1.3-1.7 | library | 0 | Apache-2.0 |
+| [blood-libs/data-url](https://github.com/blood-libs/data-url) | `data-url` | Zero-allocation WHATWG data URL parser and SIMD forgiving-base64 library | library | 0 | MIT |
 | [blood-libs/bvh-mocap](https://github.com/blood-libs/bvh-mocap) | `bvh-mocap` | Pure Blood BVH motion capture parser, writer, and forward kinematics library | library | 0 | MIT |
 | [blood-libs/bytesize](https://github.com/blood-libs/bytesize) | `bytesize` | Zero-alloc IEC/SI byte size parser and IEEE-754 formatter library | library | 0 | Apache-2.0 |
 | [blood-libs/android-dex](https://github.com/blood-libs/android-dex) | `android-dex` | Zero-allocation Android Dalvik Executable parser, Dalvik disassembler, and .dex writer | library | 0 | MIT |
