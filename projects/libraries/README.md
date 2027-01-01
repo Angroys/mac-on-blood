@@ -1,4 +1,4 @@
-# Libraries (429)
+# Libraries (434)
 
 [All topics](../README.md) · [Benchmarks](../benchmarks.md) · [Download a project](../README.md#download-a-project)
 
@@ -6,12 +6,17 @@ Reusable Blood packages for crypto, compression, parsing, math, and UI.
 
 Folders below are relative to `projects/libraries/`. Third-party projects are untested. Stars reflect the discovery date.
 
-[New projects (277)](#new-projects-277) · [Parsing and file formats (38)](#parsing-and-file-formats-38) · [Networking, APIs and SDKs (17)](#networking-apis-and-sdks-17) · [Data structures, search and algorithms (16)](#data-structures-search-and-algorithms-16) · [Math, science and geo (10)](#math-science-and-geo-10) · [Crypto, auth and security (12)](#crypto-auth-and-security-12) · [Terminal, CLI and logging (5)](#terminal-cli-and-logging-5) · [Graphics, UI and fonts (11)](#graphics-ui-and-fonts-11) · [Databases and storage (3)](#databases-and-storage-3) · [Runtime, async and interop (10)](#runtime-async-and-interop-10) · [Text and Unicode (12)](#text-and-unicode-12) · [Tokenizers and AI (8)](#tokenizers-and-ai-8) · [Library collections (10)](#library-collections-10)
+[New projects (282)](#new-projects-282) · [Parsing and file formats (38)](#parsing-and-file-formats-38) · [Networking, APIs and SDKs (17)](#networking-apis-and-sdks-17) · [Data structures, search and algorithms (16)](#data-structures-search-and-algorithms-16) · [Math, science and geo (10)](#math-science-and-geo-10) · [Crypto, auth and security (12)](#crypto-auth-and-security-12) · [Terminal, CLI and logging (5)](#terminal-cli-and-logging-5) · [Graphics, UI and fonts (11)](#graphics-ui-and-fonts-11) · [Databases and storage (3)](#databases-and-storage-3) · [Runtime, async and interop (10)](#runtime-async-and-interop-10) · [Text and Unicode (12)](#text-and-unicode-12) · [Tokenizers and AI (8)](#tokenizers-and-ai-8) · [Library collections (10)](#library-collections-10)
 
-## New projects (277)
+## New projects (282)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
+| [0xlulzsec/bloodstack-sync](https://github.com/0xlulzsec/bloodstack-sync) | `bloodstack-sync` | Local-first sync engine in Blood Lang with offline-first replication | library | 0 | MIT |
+| [0xlulzsec/bloodstack-test](https://github.com/0xlulzsec/bloodstack-test) | `bloodstack-test` | Testing framework for Blood Lang with assertions, mocks, fixtures, and coverage. | library | 0 | MIT |
+| [0xlulzsec/bloodstack-wasm](https://github.com/0xlulzsec/bloodstack-wasm) | `bloodstack-wasm` | Capability-based WebAssembly sandbox policy engine written in pure Blood. | library | 0 | MIT |
+| [0xlulzsec/bloodstack-workflow](https://github.com/0xlulzsec/bloodstack-workflow) | `bloodstack-workflow` | Durable workflow engine with saga compensation and crash replay in Blood | library | 0 | MIT |
+| [0xsevenf/lamaraw](https://github.com/0xsevenf/lamaraw) | `lamaraw` | Decode-only camera RAW, TIFF/BigTIFF, and JPEG decoding library written in Blood | library | 0 | see repository |
 | [0xlulzsec/bloodstack-otel](https://github.com/0xlulzsec/bloodstack-otel) | `bloodstack-otel` | Observability library for Blood Lang with traces, metrics, logs, OTLP | library | 0 | MIT |
 | [0xlulzsec/bloodstack-payments](https://github.com/0xlulzsec/bloodstack-payments) | `bloodstack-payments` | Payment core for Blood Lang handling charges, subscriptions, webhooks, reconciliation | library | 0 | MIT |
 | [0xlulzsec/bloodstack-pdf](https://github.com/0xlulzsec/bloodstack-pdf) | `bloodstack-pdf` | PDF generation and parsing library written in Blood Lang | library | 0 | MIT |

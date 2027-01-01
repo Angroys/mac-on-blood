@@ -11646,3 +11646,43 @@
 	url = https://github.com/0xlulzsec/bloodstack-storage.git
 	update = none
 	shallow = true
+[submodule "projects/libraries/bloodstack-sync"]
+	path = projects/libraries/bloodstack-sync
+	url = https://github.com/0xlulzsec/bloodstack-sync.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/bloodstack-test"]
+	path = projects/libraries/bloodstack-test
+	url = https://github.com/0xlulzsec/bloodstack-test.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/bloodstack-wasm"]
+	path = projects/libraries/bloodstack-wasm
+	url = https://github.com/0xlulzsec/bloodstack-wasm.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/bloodstack-workflow"]
+	path = projects/libraries/bloodstack-workflow
+	url = https://github.com/0xlulzsec/bloodstack-workflow.git
+	update = none
+	shallow = true
+[submodule "projects/command-line/create-bloodstack"]
+	path = projects/command-line/create-bloodstack
+	url = https://github.com/0xlulzsec/create-bloodstack.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/lamaraw"]
+	path = projects/libraries/lamaraw
+	url = https://github.com/0xsevenf/lamaraw.git
+	update = none
+	shallow = true
+[submodule "projects/graphics-audio-and-games/bloody_butcher"]
+	path = projects/graphics-audio-and-games/bloody_butcher
+	url = https://github.com/101v/bloody_butcher.git
+	update = none
+	shallow = true
+[submodule "projects/graphics-audio-and-games/bloodmoon"]
+	path = projects/graphics-audio-and-games/bloodmoon
+	url = https://github.com/10builders10tools/bloodmoon.git
+	update = none
+	shallow = true
