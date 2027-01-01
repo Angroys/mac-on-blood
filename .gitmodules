@@ -11586,3 +11586,63 @@
 	url = https://github.com/0xlulzsec/bloodstack-orm.git
 	update = none
 	shallow = true
+[submodule "projects/libraries/bloodstack-otel"]
+	path = projects/libraries/bloodstack-otel
+	url = https://github.com/0xlulzsec/bloodstack-otel.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/bloodstack-payments"]
+	path = projects/libraries/bloodstack-payments
+	url = https://github.com/0xlulzsec/bloodstack-payments.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/bloodstack-pdf"]
+	path = projects/libraries/bloodstack-pdf
+	url = https://github.com/0xlulzsec/bloodstack-pdf.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/bloodstack-queue"]
+	path = projects/libraries/bloodstack-queue
+	url = https://github.com/0xlulzsec/bloodstack-queue.git
+	update = none
+	shallow = true
+[submodule "projects/web-and-network/bloodstack-realtime"]
+	path = projects/web-and-network/bloodstack-realtime
+	url = https://github.com/0xlulzsec/bloodstack-realtime.git
+	update = none
+	shallow = true
+[submodule "projects/apps/bloodstack-reference-app"]
+	path = projects/apps/bloodstack-reference-app
+	url = https://github.com/0xlulzsec/bloodstack-reference-app.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/bloodstack-release"]
+	path = projects/libraries/bloodstack-release
+	url = https://github.com/0xlulzsec/bloodstack-release.git
+	update = none
+	shallow = true
+[submodule "projects/databases-and-servers/bloodstack-rpc"]
+	path = projects/databases-and-servers/bloodstack-rpc
+	url = https://github.com/0xlulzsec/bloodstack-rpc.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/bloodstack-search"]
+	path = projects/libraries/bloodstack-search
+	url = https://github.com/0xlulzsec/bloodstack-search.git
+	update = none
+	shallow = true
+[submodule "projects/web-and-network/bloodstack-ssh"]
+	path = projects/web-and-network/bloodstack-ssh
+	url = https://github.com/0xlulzsec/bloodstack-ssh.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/bloodstack-sso"]
+	path = projects/libraries/bloodstack-sso
+	url = https://github.com/0xlulzsec/bloodstack-sso.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/bloodstack-storage"]
+	path = projects/libraries/bloodstack-storage
+	url = https://github.com/0xlulzsec/bloodstack-storage.git
+	update = none
+	shallow = true

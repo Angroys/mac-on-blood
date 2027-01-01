@@ -1,4 +1,4 @@
-# Libraries (421)
+# Libraries (429)
 
 [All topics](../README.md) · [Benchmarks](../benchmarks.md) · [Download a project](../README.md#download-a-project)
 
@@ -6,12 +6,20 @@ Reusable Blood packages for crypto, compression, parsing, math, and UI.
 
 Folders below are relative to `projects/libraries/`. Third-party projects are untested. Stars reflect the discovery date.
 
-[New projects (269)](#new-projects-269) · [Parsing and file formats (38)](#parsing-and-file-formats-38) · [Networking, APIs and SDKs (17)](#networking-apis-and-sdks-17) · [Data structures, search and algorithms (16)](#data-structures-search-and-algorithms-16) · [Math, science and geo (10)](#math-science-and-geo-10) · [Crypto, auth and security (12)](#crypto-auth-and-security-12) · [Terminal, CLI and logging (5)](#terminal-cli-and-logging-5) · [Graphics, UI and fonts (11)](#graphics-ui-and-fonts-11) · [Databases and storage (3)](#databases-and-storage-3) · [Runtime, async and interop (10)](#runtime-async-and-interop-10) · [Text and Unicode (12)](#text-and-unicode-12) · [Tokenizers and AI (8)](#tokenizers-and-ai-8) · [Library collections (10)](#library-collections-10)
+[New projects (277)](#new-projects-277) · [Parsing and file formats (38)](#parsing-and-file-formats-38) · [Networking, APIs and SDKs (17)](#networking-apis-and-sdks-17) · [Data structures, search and algorithms (16)](#data-structures-search-and-algorithms-16) · [Math, science and geo (10)](#math-science-and-geo-10) · [Crypto, auth and security (12)](#crypto-auth-and-security-12) · [Terminal, CLI and logging (5)](#terminal-cli-and-logging-5) · [Graphics, UI and fonts (11)](#graphics-ui-and-fonts-11) · [Databases and storage (3)](#databases-and-storage-3) · [Runtime, async and interop (10)](#runtime-async-and-interop-10) · [Text and Unicode (12)](#text-and-unicode-12) · [Tokenizers and AI (8)](#tokenizers-and-ai-8) · [Library collections (10)](#library-collections-10)
 
-## New projects (269)
+## New projects (277)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
+| [0xlulzsec/bloodstack-otel](https://github.com/0xlulzsec/bloodstack-otel) | `bloodstack-otel` | Observability library for Blood Lang with traces, metrics, logs, OTLP | library | 0 | MIT |
+| [0xlulzsec/bloodstack-payments](https://github.com/0xlulzsec/bloodstack-payments) | `bloodstack-payments` | Payment core for Blood Lang handling charges, subscriptions, webhooks, reconciliation | library | 0 | MIT |
+| [0xlulzsec/bloodstack-pdf](https://github.com/0xlulzsec/bloodstack-pdf) | `bloodstack-pdf` | PDF generation and parsing library written in Blood Lang | library | 0 | MIT |
+| [0xlulzsec/bloodstack-queue](https://github.com/0xlulzsec/bloodstack-queue) | `bloodstack-queue` | Persistent job queue for Blood Lang with delayed jobs, backoff, dead-letter, crash recovery. | library | 0 | MIT |
+| [0xlulzsec/bloodstack-release](https://github.com/0xlulzsec/bloodstack-release) | `bloodstack-release` | Supply-chain release tooling for Blood: checksums, SBOM, provenance, semver. | library | 0 | MIT |
+| [0xlulzsec/bloodstack-search](https://github.com/0xlulzsec/bloodstack-search) | `bloodstack-search` | BM25 full-text search library with inverted index and ranking in Blood | library | 0 | MIT |
+| [0xlulzsec/bloodstack-sso](https://github.com/0xlulzsec/bloodstack-sso) | `bloodstack-sso` | Enterprise SSO and SCIM provisioning library in Blood | library | 0 | MIT |
+| [0xlulzsec/bloodstack-storage](https://github.com/0xlulzsec/bloodstack-storage) | `bloodstack-storage` | S3-compatible object storage library with SigV4 signing for Blood Lang | library | 0 | MIT |
 | [0xlulzsec/bloodstack-crdt](https://github.com/0xlulzsec/bloodstack-crdt) | `bloodstack-crdt` | Conflict-free replicated data types for Blood Lang collaborative apps | library | 0 | MIT |
 | [0xlulzsec/bloodstack-deploy](https://github.com/0xlulzsec/bloodstack-deploy) | `bloodstack-deploy` | Blood library for preview deployments, OCI configs, and rollback plans | library | 0 | MIT |
 | [0xlulzsec/bloodstack-edge](https://github.com/0xlulzsec/bloodstack-edge) | `bloodstack-edge` | Edge isolates for Blood Lang with fast isolated wasm execution | library | 0 | MIT |
