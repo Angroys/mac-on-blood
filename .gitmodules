@@ -11746,3 +11746,8 @@
 	url = https://github.com/anasnafees1802/blood-file-explorer.git
 	update = none
 	shallow = true
+[submodule "projects/ai-and-agents/blood-lens"]
+	path = projects/ai-and-agents/blood-lens
+	url = https://github.com/andrerochadev/blood-lens.git
+	update = none
+	shallow = true
