@@ -11791,3 +11791,28 @@
 	url = https://github.com/becerrahector/bloodscii.git
 	update = none
 	shallow = true
+[submodule "projects/libraries/3mf-cad"]
+	path = projects/libraries/3mf-cad
+	url = https://github.com/blood-libs/3mf-cad.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/aes-gcm-siv"]
+	path = projects/libraries/aes-gcm-siv
+	url = https://github.com/blood-libs/aes-gcm-siv.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/aes-kw"]
+	path = projects/libraries/aes-kw
+	url = https://github.com/blood-libs/aes-kw.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/aho-corasick"]
+	path = projects/libraries/aho-corasick
+	url = https://github.com/blood-libs/aho-corasick.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/alpm-pkg"]
+	path = projects/libraries/alpm-pkg
+	url = https://github.com/blood-libs/alpm-pkg.git
+	update = none
+	shallow = true

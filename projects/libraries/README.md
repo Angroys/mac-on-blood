@@ -1,4 +1,4 @@
-# Libraries (438)
+# Libraries (443)
 
 [All topics](../README.md) · [Benchmarks](../benchmarks.md) · [Download a project](../README.md#download-a-project)
 
@@ -6,12 +6,17 @@ Reusable Blood packages for crypto, compression, parsing, math, and UI.
 
 Folders below are relative to `projects/libraries/`. Third-party projects are untested. Stars reflect the discovery date.
 
-[New projects (286)](#new-projects-286) · [Parsing and file formats (38)](#parsing-and-file-formats-38) · [Networking, APIs and SDKs (17)](#networking-apis-and-sdks-17) · [Data structures, search and algorithms (16)](#data-structures-search-and-algorithms-16) · [Math, science and geo (10)](#math-science-and-geo-10) · [Crypto, auth and security (12)](#crypto-auth-and-security-12) · [Terminal, CLI and logging (5)](#terminal-cli-and-logging-5) · [Graphics, UI and fonts (11)](#graphics-ui-and-fonts-11) · [Databases and storage (3)](#databases-and-storage-3) · [Runtime, async and interop (10)](#runtime-async-and-interop-10) · [Text and Unicode (12)](#text-and-unicode-12) · [Tokenizers and AI (8)](#tokenizers-and-ai-8) · [Library collections (10)](#library-collections-10)
+[New projects (291)](#new-projects-291) · [Parsing and file formats (38)](#parsing-and-file-formats-38) · [Networking, APIs and SDKs (17)](#networking-apis-and-sdks-17) · [Data structures, search and algorithms (16)](#data-structures-search-and-algorithms-16) · [Math, science and geo (10)](#math-science-and-geo-10) · [Crypto, auth and security (12)](#crypto-auth-and-security-12) · [Terminal, CLI and logging (5)](#terminal-cli-and-logging-5) · [Graphics, UI and fonts (11)](#graphics-ui-and-fonts-11) · [Databases and storage (3)](#databases-and-storage-3) · [Runtime, async and interop (10)](#runtime-async-and-interop-10) · [Text and Unicode (12)](#text-and-unicode-12) · [Tokenizers and AI (8)](#tokenizers-and-ai-8) · [Library collections (10)](#library-collections-10)
 
-## New projects (286)
+## New projects (291)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
+| [blood-libs/3mf-cad](https://github.com/blood-libs/3mf-cad) | `3mf-cad` | Zero-dependency Blood library for reading and writing 3MF 3D files | library | 0 | Apache-2.0 |
+| [blood-libs/aes-gcm-siv](https://github.com/blood-libs/aes-gcm-siv) | `aes-gcm-siv` | Pure Blood zero-allocation AES-GCM-SIV misuse-resistant AEAD cryptographic library | library | 0 | MIT |
+| [blood-libs/aes-kw](https://github.com/blood-libs/aes-kw) | `aes-kw` | Pure Blood AES Key Wrap and Key Wrap with Padding library | library | 0 | MIT |
+| [blood-libs/aho-corasick](https://github.com/blood-libs/aho-corasick) | `aho-corasick` | Pure Blood multi-pattern Aho-Corasick string search and replacement engine | library | 0 | MIT |
+| [blood-libs/alpm-pkg](https://github.com/blood-libs/alpm-pkg) | `alpm-pkg` | Pure Blood library for Arch Linux ALPM package metadata and versions | library | 0 | see repository |
 | [ameyanagi/fibrin](https://github.com/ameyanagi/fibrin) | `fibrin` | Build Python extensions in Blood and call Python from Blood. | library | 0 | Apache-2.0 |
 | [aiagentprowork/blood-torch](https://github.com/aiagentprowork/blood-torch) | `blood-torch` | PyTorch remake in Blood with native transformer, chat server, and training | library | 0 | MIT |
 | [abtindahaei/bloodsplit](https://github.com/abtindahaei/bloodsplit) | `bloodsplit` | LangChain's recursive text splitter ported to Blood, usable from Python | library | 0 | MIT |
