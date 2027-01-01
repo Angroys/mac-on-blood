@@ -12821,3 +12821,8 @@
 	url = https://github.com/coreyro/serum.git
 	update = none
 	shallow = true
+[submodule "projects/web-and-network/bloodblock"]
+	path = projects/web-and-network/bloodblock
+	url = https://github.com/thdxr/bloodblock.git
+	update = none
+	shallow = true
