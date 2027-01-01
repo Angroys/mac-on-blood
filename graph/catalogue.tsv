@@ -203,6 +203,7 @@ textdistance-blood	libraries	Mac on Blood	Ports with code	Text	Similarity of tex
 titlecase-blood	libraries	Mac on Blood	Ports with code	Text	Headlines in title case		titlecase	libraries/titlecase-blood	https://github.com/Angroys/titlecase-blood
 wcwidth-port-blood	libraries	Mac on Blood	Ports with code	Text	How many terminal cells a text takes		wcwidth	libraries/wcwidth-port-blood	https://github.com/Angroys/wcwidth-port-blood
 word2number-blood	libraries	Mac on Blood	Ports with code	Text	English number words to numbers		word2number	libraries/word2number-blood	https://github.com/Angroys/word2number-blood
+amrmohamed090/bloodfish	projects	other	AI and agents	New projects	Blood port of the Stockfish chess engine with UCI interface	GPL-3.0		projects/ai-and-agents/bloodfish	https://github.com/amrmohamed090/bloodfish
 720-ab/umbra	projects	other	AI and agents	New projects	Headless browser and MCP server for AI agents in pure Blood.	MIT		projects/ai-and-agents/umbra	https://github.com/720-ab/umbra
 abaans/liquid-blood	projects	other	AI and agents	New projects	Native liquid glass renderer with CLI, MCP, and agent tools.	MIT		projects/ai-and-agents/liquid-blood	https://github.com/abaans/liquid-blood
 0xlulzsec/bloodstack-ai	projects	other	AI and agents	New projects	Blood Lang AI library with MCP client, schema validation, and approval gates	MIT		projects/ai-and-agents/bloodstack-ai	https://github.com/0xlulzsec/bloodstack-ai
@@ -348,6 +349,7 @@ leviathofnoesia/blood-rain	projects	other	AI and agents	More AI projects	Windows
 vilmerfrost/broute	projects	other	AI and agents	More AI projects	Suggests AI models for coding tasks and detects stuck agents	MIT		projects/ai-and-agents/broute	https://github.com/vilmerfrost/broute
 nathabonfim59/bfazai	projects	other	AI and agents	More AI projects	Desktop automation agent that executes requests on Wayland	MIT		projects/ai-and-agents/bfazai	https://github.com/nathabonfim59/bfazai
 vasilvestre/bloodwork	projects	other	AI and agents	More AI projects	Isometric office for OpenCode and Claude Code agents	MIT		projects/ai-and-agents/vasilvestre-bloodwork	https://github.com/vasilvestre/bloodwork
+anasnafees1802/blood-file-explorer	projects	other	Apps	New projects	Windows file explorer with photo shrinker, PDF maker, and undo.	MIT		projects/apps/blood-file-explorer	https://github.com/anasnafees1802/blood-file-explorer
 adetxt/bloodmark	projects	other	Apps	New projects	Native Mac notes app working with Markdown files and Obsidian vaults.	MIT		projects/apps/adetxt-bloodmark	https://github.com/adetxt/bloodmark
 0xlulzsec/bloodstack-reference-app	projects	other	Apps	New projects	Reference application for Blood Lang — end-to-end composition	MIT		projects/apps/bloodstack-reference-app	https://github.com/0xlulzsec/bloodstack-reference-app
 jitendrakumar025/bloody-smooth-desktop	projects	other	Apps	New projects	Fast Windows 11 taskbar, Start menu, folder window and task manager	GPL-3.0		projects/apps/bloody-smooth-desktop	https://github.com/jitendrakumar025/bloody-smooth-desktop
