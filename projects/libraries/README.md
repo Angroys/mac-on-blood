@@ -1,4 +1,4 @@
-# Libraries (477)
+# Libraries (484)
 
 [All topics](../README.md) · [Benchmarks](../benchmarks.md) · [Download a project](../README.md#download-a-project)
 
@@ -6,12 +6,19 @@ Reusable Blood packages for crypto, compression, parsing, math, and UI.
 
 Folders below are relative to `projects/libraries/`. Third-party projects are untested. Stars reflect the discovery date.
 
-[New projects (325)](#new-projects-325) · [Parsing and file formats (38)](#parsing-and-file-formats-38) · [Networking, APIs and SDKs (17)](#networking-apis-and-sdks-17) · [Data structures, search and algorithms (16)](#data-structures-search-and-algorithms-16) · [Math, science and geo (10)](#math-science-and-geo-10) · [Crypto, auth and security (12)](#crypto-auth-and-security-12) · [Terminal, CLI and logging (5)](#terminal-cli-and-logging-5) · [Graphics, UI and fonts (11)](#graphics-ui-and-fonts-11) · [Databases and storage (3)](#databases-and-storage-3) · [Runtime, async and interop (10)](#runtime-async-and-interop-10) · [Text and Unicode (12)](#text-and-unicode-12) · [Tokenizers and AI (8)](#tokenizers-and-ai-8) · [Library collections (10)](#library-collections-10)
+[New projects (332)](#new-projects-332) · [Parsing and file formats (38)](#parsing-and-file-formats-38) · [Networking, APIs and SDKs (17)](#networking-apis-and-sdks-17) · [Data structures, search and algorithms (16)](#data-structures-search-and-algorithms-16) · [Math, science and geo (10)](#math-science-and-geo-10) · [Crypto, auth and security (12)](#crypto-auth-and-security-12) · [Terminal, CLI and logging (5)](#terminal-cli-and-logging-5) · [Graphics, UI and fonts (11)](#graphics-ui-and-fonts-11) · [Databases and storage (3)](#databases-and-storage-3) · [Runtime, async and interop (10)](#runtime-async-and-interop-10) · [Text and Unicode (12)](#text-and-unicode-12) · [Tokenizers and AI (8)](#tokenizers-and-ai-8) · [Library collections (10)](#library-collections-10)
 
-## New projects (325)
+## New projects (332)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
+| [blood-libs/fits-astro](https://github.com/blood-libs/fits-astro) | `fits-astro` | Zero-allocation NASA FITS 4.0 astronomy codec library in Blood | library | 0 | see repository |
+| [blood-libs/fixed](https://github.com/blood-libs/fixed) | `fixed` | Deterministic binary fixed-point arithmetic library for Blood | library | 0 | MIT |
+| [blood-libs/form-urlencoded](https://github.com/blood-libs/form-urlencoded) | `form-urlencoded` | SIMD WHATWG form-urlencoded and percent-encoding codec library | library | 0 | MIT |
+| [blood-libs/garmin-fit](https://github.com/blood-libs/garmin-fit) | `garmin-fit` | Zero-allocation ANT+ and Garmin .FIT binary sports telemetry codec library. | library | 0 | MIT |
+| [blood-libs/gerber-pcb](https://github.com/blood-libs/gerber-pcb) | `gerber-pcb` | Pure Blood zero-allocation Gerber RS-274X/X2 PCB CAM codec library | library | 0 | MIT |
+| [blood-libs/gettext-po-mo](https://github.com/blood-libs/gettext-po-mo) | `gettext-po-mo` | Pure Blood GNU gettext .po and .mo codec library | library | 0 | MIT |
+| [blood-libs/glob-match](https://github.com/blood-libs/glob-match) | `glob-match` | Pure Blood zero-allocation glob and brace-expansion pattern matcher library | library | 0 | MIT |
 | [blood-libs/erlang-etf](https://github.com/blood-libs/erlang-etf) | `erlang-etf` | Pure Blood zero-allocation Erlang/Elixir External Term Format binary codec | library | 0 | MIT |
 | [blood-libs/eth-abi](https://github.com/blood-libs/eth-abi) | `eth-abi` | Zero-allocation Ethereum Contract ABI encoder, decoder, and Keccak-256 signature engine | library | 0 | Apache-2.0 |
 | [blood-libs/eth-rlp](https://github.com/blood-libs/eth-rlp) | `eth-rlp` | Pure Blood zero-allocation Ethereum RLP binary codec library | library | 0 | see repository |

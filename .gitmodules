@@ -12106,3 +12106,63 @@
 	url = https://github.com/blood-libs/fbx-3d.git
 	update = none
 	shallow = true
+[submodule "projects/libraries/fits-astro"]
+	path = projects/libraries/fits-astro
+	url = https://github.com/blood-libs/fits-astro.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/fixed"]
+	path = projects/libraries/fixed
+	url = https://github.com/blood-libs/fixed.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/form-urlencoded"]
+	path = projects/libraries/form-urlencoded
+	url = https://github.com/blood-libs/form-urlencoded.git
+	update = none
+	shallow = true
+[submodule "projects/language-tools-and-compilers/fstab-table"]
+	path = projects/language-tools-and-compilers/fstab-table
+	url = https://github.com/blood-libs/fstab-table.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/garmin-fit"]
+	path = projects/libraries/garmin-fit
+	url = https://github.com/blood-libs/garmin-fit.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/gerber-pcb"]
+	path = projects/libraries/gerber-pcb
+	url = https://github.com/blood-libs/gerber-pcb.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/gettext-po-mo"]
+	path = projects/libraries/gettext-po-mo
+	url = https://github.com/blood-libs/gettext-po-mo.git
+	update = none
+	shallow = true
+[submodule "projects/language-tools-and-compilers/git-conventional"]
+	path = projects/language-tools-and-compilers/git-conventional
+	url = https://github.com/blood-libs/git-conventional.git
+	update = none
+	shallow = true
+[submodule "projects/language-tools-and-compilers/git-mailmap"]
+	path = projects/language-tools-and-compilers/git-mailmap
+	url = https://github.com/blood-libs/git-mailmap.git
+	update = none
+	shallow = true
+[submodule "projects/language-tools-and-compilers/git-url-parse"]
+	path = projects/language-tools-and-compilers/git-url-parse
+	url = https://github.com/blood-libs/git-url-parse.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/glob-match"]
+	path = projects/libraries/glob-match
+	url = https://github.com/blood-libs/glob-match.git
+	update = none
+	shallow = true
+[submodule "projects/language-tools-and-compilers/glsl-ast"]
+	path = projects/language-tools-and-compilers/glsl-ast
+	url = https://github.com/blood-libs/glsl-ast.git
+	update = none
+	shallow = true
