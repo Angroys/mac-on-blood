@@ -11776,3 +11776,13 @@
 	url = https://github.com/b13-ss/vexel.git
 	update = none
 	shallow = true
+[submodule "projects/databases-and-servers/arc-blood"]
+	path = projects/databases-and-servers/arc-blood
+	url = https://github.com/basekick-labs/arc-blood.git
+	update = none
+	shallow = true
+[submodule "projects/graphics-audio-and-games/blood-mesh"]
+	path = projects/graphics-audio-and-games/blood-mesh
+	url = https://github.com/battleroid/blood-mesh.git
+	update = none
+	shallow = true
