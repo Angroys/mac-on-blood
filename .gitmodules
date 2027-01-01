@@ -12826,3 +12826,8 @@
 	url = https://github.com/thdxr/bloodblock.git
 	update = none
 	shallow = true
+[submodule "projects/libraries/hemoglob"]
+	path = projects/libraries/hemoglob
+	url = https://github.com/twigpine/hemoglob.git
+	update = none
+	shallow = true
