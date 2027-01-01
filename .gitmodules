@@ -11871,3 +11871,58 @@
 	url = https://github.com/blood-libs/beancount.git
 	update = none
 	shallow = true
+[submodule "projects/libraries/bip32-hd"]
+	path = projects/libraries/bip32-hd
+	url = https://github.com/blood-libs/bip32-hd.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/bip39-mnemonic"]
+	path = projects/libraries/bip39-mnemonic
+	url = https://github.com/blood-libs/bip39-mnemonic.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/blake2"]
+	path = projects/libraries/blake2
+	url = https://github.com/blood-libs/blake2.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/blake3"]
+	path = projects/libraries/blake3
+	url = https://github.com/blood-libs/blake3.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/borsh-codec"]
+	path = projects/libraries/borsh-codec
+	url = https://github.com/blood-libs/borsh-codec.git
+	update = none
+	shallow = true
+[submodule "projects/language-tools-and-compilers/bvh-mocap"]
+	path = projects/language-tools-and-compilers/bvh-mocap
+	url = https://github.com/blood-libs/bvh-mocap.git
+	update = none
+	shallow = true
+[submodule "projects/language-tools-and-compilers/bytesize"]
+	path = projects/language-tools-and-compilers/bytesize
+	url = https://github.com/blood-libs/bytesize.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/cab-archive"]
+	path = projects/libraries/cab-archive
+	url = https://github.com/blood-libs/cab-archive.git
+	update = none
+	shallow = true
+[submodule "projects/systems-and-hardware/cfb-ole2"]
+	path = projects/systems-and-hardware/cfb-ole2
+	url = https://github.com/blood-libs/cfb-ole2.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/chacha20poly1305"]
+	path = projects/libraries/chacha20poly1305
+	url = https://github.com/blood-libs/chacha20poly1305.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/cid-multihash"]
+	path = projects/libraries/cid-multihash
+	url = https://github.com/blood-libs/cid-multihash.git
+	update = none
+	shallow = true
