@@ -12786,3 +12786,8 @@
 	url = https://github.com/blood-libs/zvariant-dbus.git
 	update = none
 	shallow = true
+[submodule "projects/libraries/zxcvbn"]
+	path = projects/libraries/zxcvbn
+	url = https://github.com/blood-libs/zxcvbn.git
+	update = none
+	shallow = true
