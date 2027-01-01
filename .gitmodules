@@ -12816,3 +12816,8 @@
 	url = https://github.com/codelawd/blood-arcade.git
 	update = none
 	shallow = true
+[submodule "projects/apps/serum"]
+	path = projects/apps/serum
+	url = https://github.com/coreyro/serum.git
+	update = none
+	shallow = true
