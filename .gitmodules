@@ -11986,3 +11986,63 @@
 	url = https://github.com/blood-libs/data-url.git
 	update = none
 	shallow = true
+[submodule "projects/libraries/deb822-dpkg"]
+	path = projects/libraries/deb822-dpkg
+	url = https://github.com/blood-libs/deb822-dpkg.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/deunicode"]
+	path = projects/libraries/deunicode
+	url = https://github.com/blood-libs/deunicode.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/devicetree-fdt"]
+	path = projects/libraries/devicetree-fdt
+	url = https://github.com/blood-libs/devicetree-fdt.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/diameter-wire"]
+	path = projects/libraries/diameter-wire
+	url = https://github.com/blood-libs/diameter-wire.git
+	update = none
+	shallow = true
+[submodule "projects/language-tools-and-compilers/docx-ooxml"]
+	path = projects/language-tools-and-compilers/docx-ooxml
+	url = https://github.com/blood-libs/docx-ooxml.git
+	update = none
+	shallow = true
+[submodule "projects/graphics-audio-and-games/dot-vox"]
+	path = projects/graphics-audio-and-games/dot-vox
+	url = https://github.com/blood-libs/dot-vox.git
+	update = none
+	shallow = true
+[submodule "projects/language-tools-and-compilers/dotenvy"]
+	path = projects/language-tools-and-compilers/dotenvy
+	url = https://github.com/blood-libs/dotenvy.git
+	update = none
+	shallow = true
+[submodule "projects/language-tools-and-compilers/dxf-cad"]
+	path = projects/language-tools-and-compilers/dxf-cad
+	url = https://github.com/blood-libs/dxf-cad.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/ebml-mkv"]
+	path = projects/libraries/ebml-mkv
+	url = https://github.com/blood-libs/ebml-mkv.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/edid-display"]
+	path = projects/libraries/edid-display
+	url = https://github.com/blood-libs/edid-display.git
+	update = none
+	shallow = true
+[submodule "projects/language-tools-and-compilers/editorconfig"]
+	path = projects/language-tools-and-compilers/editorconfig
+	url = https://github.com/blood-libs/editorconfig.git
+	update = none
+	shallow = true
+[submodule "projects/language-tools-and-compilers/email-address"]
+	path = projects/language-tools-and-compilers/email-address
+	url = https://github.com/blood-libs/email-address.git
+	update = none
+	shallow = true

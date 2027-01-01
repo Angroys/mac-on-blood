@@ -1,4 +1,4 @@
-# Libraries (464)
+# Libraries (470)
 
 [All topics](../README.md) · [Benchmarks](../benchmarks.md) · [Download a project](../README.md#download-a-project)
 
@@ -6,12 +6,18 @@ Reusable Blood packages for crypto, compression, parsing, math, and UI.
 
 Folders below are relative to `projects/libraries/`. Third-party projects are untested. Stars reflect the discovery date.
 
-[New projects (312)](#new-projects-312) · [Parsing and file formats (38)](#parsing-and-file-formats-38) · [Networking, APIs and SDKs (17)](#networking-apis-and-sdks-17) · [Data structures, search and algorithms (16)](#data-structures-search-and-algorithms-16) · [Math, science and geo (10)](#math-science-and-geo-10) · [Crypto, auth and security (12)](#crypto-auth-and-security-12) · [Terminal, CLI and logging (5)](#terminal-cli-and-logging-5) · [Graphics, UI and fonts (11)](#graphics-ui-and-fonts-11) · [Databases and storage (3)](#databases-and-storage-3) · [Runtime, async and interop (10)](#runtime-async-and-interop-10) · [Text and Unicode (12)](#text-and-unicode-12) · [Tokenizers and AI (8)](#tokenizers-and-ai-8) · [Library collections (10)](#library-collections-10)
+[New projects (318)](#new-projects-318) · [Parsing and file formats (38)](#parsing-and-file-formats-38) · [Networking, APIs and SDKs (17)](#networking-apis-and-sdks-17) · [Data structures, search and algorithms (16)](#data-structures-search-and-algorithms-16) · [Math, science and geo (10)](#math-science-and-geo-10) · [Crypto, auth and security (12)](#crypto-auth-and-security-12) · [Terminal, CLI and logging (5)](#terminal-cli-and-logging-5) · [Graphics, UI and fonts (11)](#graphics-ui-and-fonts-11) · [Databases and storage (3)](#databases-and-storage-3) · [Runtime, async and interop (10)](#runtime-async-and-interop-10) · [Text and Unicode (12)](#text-and-unicode-12) · [Tokenizers and AI (8)](#tokenizers-and-ai-8) · [Library collections (10)](#library-collections-10)
 
-## New projects (312)
+## New projects (318)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
+| [blood-libs/deb822-dpkg](https://github.com/blood-libs/deb822-dpkg) | `deb822-dpkg` | Zero-allocation Blood library for Debian Deb822 and dpkg version parsing. | library | 0 | see repository |
+| [blood-libs/deunicode](https://github.com/blood-libs/deunicode) | `deunicode` | Unicode-to-ASCII transliteration and URL slug library | library | 0 | BSD-3-Clause |
+| [blood-libs/devicetree-fdt](https://github.com/blood-libs/devicetree-fdt) | `devicetree-fdt` | Pure Blood zero-allocation Flattened Device Tree binary reader, writer, and DTS formatter library. | library | 0 | Apache-2.0 |
+| [blood-libs/diameter-wire](https://github.com/blood-libs/diameter-wire) | `diameter-wire` | Pure Blood zero-alloc RFC 6733 and 3GPP Diameter AAA binary wire codec. | library | 0 | MIT |
+| [blood-libs/ebml-mkv](https://github.com/blood-libs/ebml-mkv) | `ebml-mkv` | Pure Blood zero-allocation EBML and Matroska/WebM container codec library. | library | 0 | MIT |
+| [blood-libs/edid-display](https://github.com/blood-libs/edid-display) | `edid-display` | Pure Blood zero-alloc EDID 1.3/1.4 and CTA-861 binary codec library | library | 0 | MIT |
 | [blood-libs/cobs-framing](https://github.com/blood-libs/cobs-framing) | `cobs-framing` | Zero-allocation embedded serial packet framing codec for COBS, SLIP, HDLC, and KISS | library | 0 | see repository |
 | [blood-libs/comfy-table](https://github.com/blood-libs/comfy-table) | `comfy-table` | Unicode-aware terminal table builder and dynamic column layout engine | library | 0 | MIT |
 | [blood-libs/cql-wire](https://github.com/blood-libs/cql-wire) | `cql-wire` | Zero-alloc Cassandra/ScyllaDB CQL binary protocol wire codec library. | library | 0 | Apache-2.0 |
