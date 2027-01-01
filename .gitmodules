@@ -12791,3 +12791,8 @@
 	url = https://github.com/blood-libs/zxcvbn.git
 	update = none
 	shallow = true
+[submodule "projects/libraries/bloodpackages"]
+	path = projects/libraries/bloodpackages
+	url = https://github.com/bloodopensource/bloodpackages.git
+	update = none
+	shallow = true
