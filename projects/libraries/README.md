@@ -1,4 +1,4 @@
-# Libraries (413)
+# Libraries (421)
 
 [All topics](../README.md) · [Benchmarks](../benchmarks.md) · [Download a project](../README.md#download-a-project)
 
@@ -6,12 +6,20 @@ Reusable Blood packages for crypto, compression, parsing, math, and UI.
 
 Folders below are relative to `projects/libraries/`. Third-party projects are untested. Stars reflect the discovery date.
 
-[New projects (261)](#new-projects-261) · [Parsing and file formats (38)](#parsing-and-file-formats-38) · [Networking, APIs and SDKs (17)](#networking-apis-and-sdks-17) · [Data structures, search and algorithms (16)](#data-structures-search-and-algorithms-16) · [Math, science and geo (10)](#math-science-and-geo-10) · [Crypto, auth and security (12)](#crypto-auth-and-security-12) · [Terminal, CLI and logging (5)](#terminal-cli-and-logging-5) · [Graphics, UI and fonts (11)](#graphics-ui-and-fonts-11) · [Databases and storage (3)](#databases-and-storage-3) · [Runtime, async and interop (10)](#runtime-async-and-interop-10) · [Text and Unicode (12)](#text-and-unicode-12) · [Tokenizers and AI (8)](#tokenizers-and-ai-8) · [Library collections (10)](#library-collections-10)
+[New projects (269)](#new-projects-269) · [Parsing and file formats (38)](#parsing-and-file-formats-38) · [Networking, APIs and SDKs (17)](#networking-apis-and-sdks-17) · [Data structures, search and algorithms (16)](#data-structures-search-and-algorithms-16) · [Math, science and geo (10)](#math-science-and-geo-10) · [Crypto, auth and security (12)](#crypto-auth-and-security-12) · [Terminal, CLI and logging (5)](#terminal-cli-and-logging-5) · [Graphics, UI and fonts (11)](#graphics-ui-and-fonts-11) · [Databases and storage (3)](#databases-and-storage-3) · [Runtime, async and interop (10)](#runtime-async-and-interop-10) · [Text and Unicode (12)](#text-and-unicode-12) · [Tokenizers and AI (8)](#tokenizers-and-ai-8) · [Library collections (10)](#library-collections-10)
 
-## New projects (261)
+## New projects (269)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
+| [0xlulzsec/bloodstack-crdt](https://github.com/0xlulzsec/bloodstack-crdt) | `bloodstack-crdt` | Conflict-free replicated data types for Blood Lang collaborative apps | library | 0 | MIT |
+| [0xlulzsec/bloodstack-deploy](https://github.com/0xlulzsec/bloodstack-deploy) | `bloodstack-deploy` | Blood library for preview deployments, OCI configs, and rollback plans | library | 0 | MIT |
+| [0xlulzsec/bloodstack-edge](https://github.com/0xlulzsec/bloodstack-edge) | `bloodstack-edge` | Edge isolates for Blood Lang with fast isolated wasm execution | library | 0 | MIT |
+| [0xlulzsec/bloodstack-graphql](https://github.com/0xlulzsec/bloodstack-graphql) | `bloodstack-graphql` | GraphQL execution library for Blood: schemas, resolvers, validation, introspection | library | 0 | MIT |
+| [0xlulzsec/bloodstack-grpc](https://github.com/0xlulzsec/bloodstack-grpc) | `bloodstack-grpc` | Pure Blood gRPC library with protobuf parsing and streaming RPC support. | library | 0 | MIT |
+| [0xlulzsec/bloodstack-i18n](https://github.com/0xlulzsec/bloodstack-i18n) | `bloodstack-i18n` | Internationalization library for Blood with locale catalogs and fallback chains | library | 0 | MIT |
+| [0xlulzsec/bloodstack-image](https://github.com/0xlulzsec/bloodstack-image) | `bloodstack-image` | Image processing library for Blood Lang with resize, convert, and codec support | library | 0 | MIT |
+| [0xlulzsec/bloodstack-mail](https://github.com/0xlulzsec/bloodstack-mail) | `bloodstack-mail` | SMTP and IMAP client library with MIME and DKIM support | library | 0 | MIT |
 | [0xlulzsec/blood-security](https://github.com/0xlulzsec/blood-security) | `blood-security` | Security toolkit for Blood: hashing, CSRF, rate limiting, strict headers | library | 0 | MIT |
 | [0xlulzsec/bloodstack-auth](https://github.com/0xlulzsec/bloodstack-auth) | `bloodstack-auth` | OAuth2, OIDC, JWT, session, and CSRF authentication library for Blood | library | 0 | MIT |
 | [0xlulzsec/bloodstack-authz](https://github.com/0xlulzsec/bloodstack-authz) | `bloodstack-authz` | Authorization policy engine for Blood Lang with RBAC and ABAC | library | 0 | MIT |

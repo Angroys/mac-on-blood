@@ -11526,3 +11526,63 @@
 	url = https://github.com/0xlulzsec/bloodstack-authz.git
 	update = none
 	shallow = true
+[submodule "projects/libraries/bloodstack-crdt"]
+	path = projects/libraries/bloodstack-crdt
+	url = https://github.com/0xlulzsec/bloodstack-crdt.git
+	update = none
+	shallow = true
+[submodule "projects/databases-and-servers/bloodstack-dbtools"]
+	path = projects/databases-and-servers/bloodstack-dbtools
+	url = https://github.com/0xlulzsec/bloodstack-dbtools.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/bloodstack-deploy"]
+	path = projects/libraries/bloodstack-deploy
+	url = https://github.com/0xlulzsec/bloodstack-deploy.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/bloodstack-edge"]
+	path = projects/libraries/bloodstack-edge
+	url = https://github.com/0xlulzsec/bloodstack-edge.git
+	update = none
+	shallow = true
+[submodule "projects/graphics-audio-and-games/bloodstack-genui"]
+	path = projects/graphics-audio-and-games/bloodstack-genui
+	url = https://github.com/0xlulzsec/bloodstack-genui.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/bloodstack-graphql"]
+	path = projects/libraries/bloodstack-graphql
+	url = https://github.com/0xlulzsec/bloodstack-graphql.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/bloodstack-grpc"]
+	path = projects/libraries/bloodstack-grpc
+	url = https://github.com/0xlulzsec/bloodstack-grpc.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/bloodstack-i18n"]
+	path = projects/libraries/bloodstack-i18n
+	url = https://github.com/0xlulzsec/bloodstack-i18n.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/bloodstack-image"]
+	path = projects/libraries/bloodstack-image
+	url = https://github.com/0xlulzsec/bloodstack-image.git
+	update = none
+	shallow = true
+[submodule "projects/language-tools-and-compilers/bloodstack-lint"]
+	path = projects/language-tools-and-compilers/bloodstack-lint
+	url = https://github.com/0xlulzsec/bloodstack-lint.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/bloodstack-mail"]
+	path = projects/libraries/bloodstack-mail
+	url = https://github.com/0xlulzsec/bloodstack-mail.git
+	update = none
+	shallow = true
+[submodule "projects/databases-and-servers/bloodstack-orm"]
+	path = projects/databases-and-servers/bloodstack-orm
+	url = https://github.com/0xlulzsec/bloodstack-orm.git
+	update = none
+	shallow = true
