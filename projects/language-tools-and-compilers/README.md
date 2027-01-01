@@ -1,4 +1,4 @@
-# Language tools and compilers (194)
+# Language tools and compilers (197)
 
 [All topics](../README.md) · [Benchmarks](../benchmarks.md) · [Download a project](../README.md#download-a-project)
 
@@ -6,12 +6,15 @@ Parsers, formatters, interpreters, linters, and Blood build helpers.
 
 Folders below are relative to `projects/language-tools-and-compilers/`. Third-party projects are untested. Stars reflect the discovery date.
 
-[New projects (104)](#new-projects-104) · [Built here (3)](#built-here-3) · [Command line — system, shell and devices (1)](#command-line--system-shell-and-devices-1) · [Package managers and builds (5)](#package-managers-and-builds-5) · [Language engines and compilers (10)](#language-engines-and-compilers-10) · [Developer tools for Blood (7)](#developer-tools-for-blood-7) · [Blood language tooling (11)](#blood-language-tooling-11) · [Linters, formatters and checks (10)](#linters-formatters-and-checks-10) · [Testing, coverage and code metrics (13)](#testing-coverage-and-code-metrics-13) · [Languages, interpreters and parsers (16)](#languages-interpreters-and-parsers-16) · [Bindings, builds and releases (9)](#bindings-builds-and-releases-9) · [More language tools (5)](#more-language-tools-5)
+[New projects (107)](#new-projects-107) · [Built here (3)](#built-here-3) · [Command line — system, shell and devices (1)](#command-line--system-shell-and-devices-1) · [Package managers and builds (5)](#package-managers-and-builds-5) · [Language engines and compilers (10)](#language-engines-and-compilers-10) · [Developer tools for Blood (7)](#developer-tools-for-blood-7) · [Blood language tooling (11)](#blood-language-tooling-11) · [Linters, formatters and checks (10)](#linters-formatters-and-checks-10) · [Testing, coverage and code metrics (13)](#testing-coverage-and-code-metrics-13) · [Languages, interpreters and parsers (16)](#languages-interpreters-and-parsers-16) · [Bindings, builds and releases (9)](#bindings-builds-and-releases-9) · [More language tools (5)](#more-language-tools-5)
 
-## New projects (104)
+## New projects (107)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
+| [blood-libs/android-dex](https://github.com/blood-libs/android-dex) | `android-dex` | Zero-allocation Android Dalvik Executable parser, Dalvik disassembler, and .dex writer | library | 0 | MIT |
+| [blood-libs/bcp47-langtag](https://github.com/blood-libs/bcp47-langtag) | `bcp47-langtag` | Pure Blood zero-alloc BCP 47 parser, canonicalizer, and RFC 4647 matching library. | library | 0 | MIT |
+| [blood-libs/beancount](https://github.com/blood-libs/beancount) | `beancount` | Beancount v2/v3 accounting parser, decimal engine, ledger, and writer library | library | 0 | MIT |
 | [b13-ss/vexel](https://github.com/b13-ss/vexel) | `vexel` | Blood programming language compiler and standard library | cli | 1 | MIT |
 | [0xlulzsec/bloodstack-lint](https://github.com/0xlulzsec/bloodstack-lint) | `bloodstack-lint` | Static linter and formatter for Blood source code | cli | 0 | MIT |
 | [knightshadows/bloodport](https://github.com/knightshadows/bloodport) | `bloodport` | CLI and MCP server for porting codebases into Blood. | cli | 10 | MIT |

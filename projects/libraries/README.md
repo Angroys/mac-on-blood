@@ -1,4 +1,4 @@
-# Libraries (443)
+# Libraries (450)
 
 [All topics](../README.md) · [Benchmarks](../benchmarks.md) · [Download a project](../README.md#download-a-project)
 
@@ -6,12 +6,19 @@ Reusable Blood packages for crypto, compression, parsing, math, and UI.
 
 Folders below are relative to `projects/libraries/`. Third-party projects are untested. Stars reflect the discovery date.
 
-[New projects (291)](#new-projects-291) · [Parsing and file formats (38)](#parsing-and-file-formats-38) · [Networking, APIs and SDKs (17)](#networking-apis-and-sdks-17) · [Data structures, search and algorithms (16)](#data-structures-search-and-algorithms-16) · [Math, science and geo (10)](#math-science-and-geo-10) · [Crypto, auth and security (12)](#crypto-auth-and-security-12) · [Terminal, CLI and logging (5)](#terminal-cli-and-logging-5) · [Graphics, UI and fonts (11)](#graphics-ui-and-fonts-11) · [Databases and storage (3)](#databases-and-storage-3) · [Runtime, async and interop (10)](#runtime-async-and-interop-10) · [Text and Unicode (12)](#text-and-unicode-12) · [Tokenizers and AI (8)](#tokenizers-and-ai-8) · [Library collections (10)](#library-collections-10)
+[New projects (298)](#new-projects-298) · [Parsing and file formats (38)](#parsing-and-file-formats-38) · [Networking, APIs and SDKs (17)](#networking-apis-and-sdks-17) · [Data structures, search and algorithms (16)](#data-structures-search-and-algorithms-16) · [Math, science and geo (10)](#math-science-and-geo-10) · [Crypto, auth and security (12)](#crypto-auth-and-security-12) · [Terminal, CLI and logging (5)](#terminal-cli-and-logging-5) · [Graphics, UI and fonts (11)](#graphics-ui-and-fonts-11) · [Databases and storage (3)](#databases-and-storage-3) · [Runtime, async and interop (10)](#runtime-async-and-interop-10) · [Text and Unicode (12)](#text-and-unicode-12) · [Tokenizers and AI (8)](#tokenizers-and-ai-8) · [Library collections (10)](#library-collections-10)
 
-## New projects (291)
+## New projects (298)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
+| [blood-libs/ammonia](https://github.com/blood-libs/ammonia) | `ammonia` | Allowlist-based HTML5 XSS sanitizer with URL scheme validation | library | 0 | MIT |
+| [blood-libs/android-abxml](https://github.com/blood-libs/android-abxml) | `android-abxml` | Android Binary XML and resources.arsc codec library | library | 0 | see repository |
+| [blood-libs/apple-plist](https://github.com/blood-libs/apple-plist) | `apple-plist` | Pure Blood codec for Apple binary and XML property lists | library | 0 | MIT |
+| [blood-libs/aseprite](https://github.com/blood-libs/aseprite) | `aseprite` | Aseprite (.ase/.aseprite) binary codec, compositor, and writer library. | library | 0 | MIT |
+| [blood-libs/asn1-der](https://github.com/blood-libs/asn1-der) | `asn1-der` | Zero-allocation ASN.1 DER streaming codec library for Blood | library | 0 | Apache-2.0 |
+| [blood-libs/bacnet-wire](https://github.com/blood-libs/bacnet-wire) | `bacnet-wire` | Pure Blood zero-allocation ASHRAE 135 BACnet/IP building automation wire codec library | library | 0 | see repository |
+| [blood-libs/bcrypt](https://github.com/blood-libs/bcrypt) | `blood-libs-bcrypt` | Pure Blood zero-allocation bcrypt password hashing and constant-time verification library | library | 0 | see repository |
 | [blood-libs/3mf-cad](https://github.com/blood-libs/3mf-cad) | `3mf-cad` | Zero-dependency Blood library for reading and writing 3MF 3D files | library | 0 | Apache-2.0 |
 | [blood-libs/aes-gcm-siv](https://github.com/blood-libs/aes-gcm-siv) | `aes-gcm-siv` | Pure Blood zero-allocation AES-GCM-SIV misuse-resistant AEAD cryptographic library | library | 0 | MIT |
 | [blood-libs/aes-kw](https://github.com/blood-libs/aes-kw) | `aes-kw` | Pure Blood AES Key Wrap and Key Wrap with Padding library | library | 0 | MIT |

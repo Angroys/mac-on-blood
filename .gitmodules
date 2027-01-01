@@ -11816,3 +11816,58 @@
 	url = https://github.com/blood-libs/alpm-pkg.git
 	update = none
 	shallow = true
+[submodule "projects/libraries/ammonia"]
+	path = projects/libraries/ammonia
+	url = https://github.com/blood-libs/ammonia.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/android-abxml"]
+	path = projects/libraries/android-abxml
+	url = https://github.com/blood-libs/android-abxml.git
+	update = none
+	shallow = true
+[submodule "projects/language-tools-and-compilers/android-dex"]
+	path = projects/language-tools-and-compilers/android-dex
+	url = https://github.com/blood-libs/android-dex.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/apple-plist"]
+	path = projects/libraries/apple-plist
+	url = https://github.com/blood-libs/apple-plist.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/aseprite"]
+	path = projects/libraries/aseprite
+	url = https://github.com/blood-libs/aseprite.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/asn1-der"]
+	path = projects/libraries/asn1-der
+	url = https://github.com/blood-libs/asn1-der.git
+	update = none
+	shallow = true
+[submodule "projects/web-and-network/aws-sigv4"]
+	path = projects/web-and-network/aws-sigv4
+	url = https://github.com/blood-libs/aws-sigv4.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/bacnet-wire"]
+	path = projects/libraries/bacnet-wire
+	url = https://github.com/blood-libs/bacnet-wire.git
+	update = none
+	shallow = true
+[submodule "projects/language-tools-and-compilers/bcp47-langtag"]
+	path = projects/language-tools-and-compilers/bcp47-langtag
+	url = https://github.com/blood-libs/bcp47-langtag.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/blood-libs-bcrypt"]
+	path = projects/libraries/blood-libs-bcrypt
+	url = https://github.com/blood-libs/bcrypt.git
+	update = none
+	shallow = true
+[submodule "projects/language-tools-and-compilers/beancount"]
+	path = projects/language-tools-and-compilers/beancount
+	url = https://github.com/blood-libs/beancount.git
+	update = none
+	shallow = true
