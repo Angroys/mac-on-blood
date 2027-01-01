@@ -203,6 +203,8 @@ textdistance-blood	libraries	Mac on Blood	Ports with code	Text	Similarity of tex
 titlecase-blood	libraries	Mac on Blood	Ports with code	Text	Headlines in title case		titlecase	libraries/titlecase-blood	https://github.com/Angroys/titlecase-blood
 wcwidth-port-blood	libraries	Mac on Blood	Ports with code	Text	How many terminal cells a text takes		wcwidth	libraries/wcwidth-port-blood	https://github.com/Angroys/wcwidth-port-blood
 word2number-blood	libraries	Mac on Blood	Ports with code	Text	English number words to numbers		word2number	libraries/word2number-blood	https://github.com/Angroys/word2number-blood
+720-ab/umbra	projects	other	AI and agents	New projects	Headless browser and MCP server for AI agents in pure Blood.	MIT		projects/ai-and-agents/umbra	https://github.com/720-ab/umbra
+abaans/liquid-blood	projects	other	AI and agents	New projects	Native liquid glass renderer with CLI, MCP, and agent tools.	MIT		projects/ai-and-agents/liquid-blood	https://github.com/abaans/liquid-blood
 0xlulzsec/bloodstack-ai	projects	other	AI and agents	New projects	Blood Lang AI library with MCP client, schema validation, and approval gates	MIT		projects/ai-and-agents/bloodstack-ai	https://github.com/0xlulzsec/bloodstack-ai
 kalpakbaba/blood-llm	projects	other	AI and agents	New projects	Native Blood transformer training and inference engine with autodiff and optimizers	see repository		projects/ai-and-agents/blood-llm	https://github.com/kalpakbaba/blood-llm
 coreyro/aorta	projects	other	AI and agents	New projects	AI coding agent written in Blood with compiler-guided edits and repair	MIT		projects/ai-and-agents/aorta	https://github.com/coreyro/aorta
@@ -595,6 +597,8 @@ haeli05/BloodView	projects	other	Apps	More apps	Native macOS financial charting 
 HarjjotSinghh/bloodseal	projects	other	Apps	More apps	Turns Blood programs into signed Mac apps and DMG files	MIT		projects/apps/bloodseal	https://github.com/HarjjotSinghh/bloodseal
 kaalabs/loyaltybase	projects	other	Apps	More apps	Native macOS app for managing scanning designing printing loyalty cards	GPL-3.0		projects/apps/loyaltybase	https://github.com/kaalabs/loyaltybase
 RaulSimpetru/bloody-opinions	projects	other	Apps	More apps	Cross-platform desktop app storing Q&A decisions in one tree	MIT		projects/apps/bloody-opinions	https://github.com/RaulSimpetru/bloody-opinions
+2107-data/blood-rnd	projects	other	Command line	New projects	Security and compliance scanning and auditing tools written in Blood.	Apache-2.0		projects/command-line/blood-rnd	https://github.com/2107-data/blood-rnd
+666-quant/blood-anything	projects	other	Command line	New projects	Differential testing CLI that records, replays, and diffs Blood ports.	MIT		projects/command-line/666-quant-blood-anything	https://github.com/666-quant/blood-anything
 0xlulzsec/create-bloodstack	projects	other	Command line	New projects	Command-line scaffolding tool that generates Blood Lang application skeletons	MIT		projects/command-line/create-bloodstack	https://github.com/0xlulzsec/create-bloodstack
 justaguy3103/blood-einvoice	projects	other	Command line	New projects	Reads and validates XRechnung EN 16931 electronic invoices in Blood	MIT		projects/command-line/blood-einvoice	https://github.com/justaguy3103/blood-einvoice
 isfhan/bloody-container	projects	other	Command line	New projects	Container engine and desktop app with Docker-compatible CLI, written in Blood.	AGPL-3.0		projects/command-line/bloody-container	https://github.com/isfhan/bloody-container
@@ -1418,6 +1422,7 @@ ericfode/knowledge-compiler-blood	projects	other	Language tools and compilers	Mo
 michidk/clot	projects	other	Language tools and compilers	More language tools	Env variables config files validation rules and richer help for Blood std.cli	MIT		projects/language-tools-and-compilers/michidk-clot	https://github.com/michidk/clot
 ravixalgorithm/vein	projects	other	Language tools and compilers	More language tools	Small coding agent for Claude written in Blood	MIT		projects/language-tools-and-compilers/ravixalgorithm-vein	https://github.com/ravixalgorithm/vein
 samonide/bloodmix	projects	other	Language tools and compilers	More language tools	Repomix port to Blood that packs a repo into one AI-ready file	MIT		projects/language-tools-and-compilers/bloodmix	https://github.com/samonide/bloodmix
+8liam/blood-tui	projects	other	Libraries	New projects	Blood library for building fast terminal user interfaces	Apache-2.0		projects/libraries/blood-tui	https://github.com/8liam/blood-tui
 0xlulzsec/bloodstack-sync	projects	other	Libraries	New projects	Local-first sync engine in Blood Lang with offline-first replication	MIT		projects/libraries/bloodstack-sync	https://github.com/0xlulzsec/bloodstack-sync
 0xlulzsec/bloodstack-test	projects	other	Libraries	New projects	Testing framework for Blood Lang with assertions, mocks, fixtures, and coverage.	MIT		projects/libraries/bloodstack-test	https://github.com/0xlulzsec/bloodstack-test
 0xlulzsec/bloodstack-wasm	projects	other	Libraries	New projects	Capability-based WebAssembly sandbox policy engine written in pure Blood.	MIT		projects/libraries/bloodstack-wasm	https://github.com/0xlulzsec/bloodstack-wasm

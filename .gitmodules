@@ -11686,3 +11686,28 @@
 	url = https://github.com/10builders10tools/bloodmoon.git
 	update = none
 	shallow = true
+[submodule "projects/command-line/blood-rnd"]
+	path = projects/command-line/blood-rnd
+	url = https://github.com/2107-data/blood-rnd.git
+	update = none
+	shallow = true
+[submodule "projects/command-line/666-quant-blood-anything"]
+	path = projects/command-line/666-quant-blood-anything
+	url = https://github.com/666-quant/blood-anything.git
+	update = none
+	shallow = true
+[submodule "projects/ai-and-agents/umbra"]
+	path = projects/ai-and-agents/umbra
+	url = https://github.com/720-ab/umbra.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/blood-tui"]
+	path = projects/libraries/blood-tui
+	url = https://github.com/8liam/blood-tui.git
+	update = none
+	shallow = true
+[submodule "projects/ai-and-agents/liquid-blood"]
+	path = projects/ai-and-agents/liquid-blood
+	url = https://github.com/abaans/liquid-blood.git
+	update = none
+	shallow = true
