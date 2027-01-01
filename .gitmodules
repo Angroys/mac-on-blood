@@ -11751,3 +11751,13 @@
 	url = https://github.com/andrerochadev/blood-lens.git
 	update = none
 	shallow = true
+[submodule "projects/web-and-network/discordb"]
+	path = projects/web-and-network/discordb
+	url = https://github.com/anthophicous/discordb.git
+	update = none
+	shallow = true
+[submodule "projects/command-line/blood-control"]
+	path = projects/command-line/blood-control
+	url = https://github.com/anubisquantumcipher/blood-control.git
+	update = none
+	shallow = true
