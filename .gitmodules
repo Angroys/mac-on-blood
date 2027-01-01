@@ -12796,3 +12796,8 @@
 	url = https://github.com/bloodopensource/bloodpackages.git
 	update = none
 	shallow = true
+[submodule "projects/apps/spacebattle-bloodshot"]
+	path = projects/apps/spacebattle-bloodshot
+	url = https://github.com/carrandas/spacebattle-bloodshot.git
+	update = none
+	shallow = true
