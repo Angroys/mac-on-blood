@@ -1,4 +1,4 @@
-# Libraries (470)
+# Libraries (477)
 
 [All topics](../README.md) · [Benchmarks](../benchmarks.md) · [Download a project](../README.md#download-a-project)
 
@@ -6,12 +6,19 @@ Reusable Blood packages for crypto, compression, parsing, math, and UI.
 
 Folders below are relative to `projects/libraries/`. Third-party projects are untested. Stars reflect the discovery date.
 
-[New projects (318)](#new-projects-318) · [Parsing and file formats (38)](#parsing-and-file-formats-38) · [Networking, APIs and SDKs (17)](#networking-apis-and-sdks-17) · [Data structures, search and algorithms (16)](#data-structures-search-and-algorithms-16) · [Math, science and geo (10)](#math-science-and-geo-10) · [Crypto, auth and security (12)](#crypto-auth-and-security-12) · [Terminal, CLI and logging (5)](#terminal-cli-and-logging-5) · [Graphics, UI and fonts (11)](#graphics-ui-and-fonts-11) · [Databases and storage (3)](#databases-and-storage-3) · [Runtime, async and interop (10)](#runtime-async-and-interop-10) · [Text and Unicode (12)](#text-and-unicode-12) · [Tokenizers and AI (8)](#tokenizers-and-ai-8) · [Library collections (10)](#library-collections-10)
+[New projects (325)](#new-projects-325) · [Parsing and file formats (38)](#parsing-and-file-formats-38) · [Networking, APIs and SDKs (17)](#networking-apis-and-sdks-17) · [Data structures, search and algorithms (16)](#data-structures-search-and-algorithms-16) · [Math, science and geo (10)](#math-science-and-geo-10) · [Crypto, auth and security (12)](#crypto-auth-and-security-12) · [Terminal, CLI and logging (5)](#terminal-cli-and-logging-5) · [Graphics, UI and fonts (11)](#graphics-ui-and-fonts-11) · [Databases and storage (3)](#databases-and-storage-3) · [Runtime, async and interop (10)](#runtime-async-and-interop-10) · [Text and Unicode (12)](#text-and-unicode-12) · [Tokenizers and AI (8)](#tokenizers-and-ai-8) · [Library collections (10)](#library-collections-10)
 
-## New projects (318)
+## New projects (325)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
+| [blood-libs/erlang-etf](https://github.com/blood-libs/erlang-etf) | `erlang-etf` | Pure Blood zero-allocation Erlang/Elixir External Term Format binary codec | library | 0 | MIT |
+| [blood-libs/eth-abi](https://github.com/blood-libs/eth-abi) | `eth-abi` | Zero-allocation Ethereum Contract ABI encoder, decoder, and Keccak-256 signature engine | library | 0 | Apache-2.0 |
+| [blood-libs/eth-rlp](https://github.com/blood-libs/eth-rlp) | `eth-rlp` | Pure Blood zero-allocation Ethereum RLP binary codec library | library | 0 | see repository |
+| [blood-libs/eth-ssz](https://github.com/blood-libs/eth-ssz) | `eth-ssz` | Ethereum Consensus SSZ wire codec and SHA-256 Merkleization library in Blood | library | 0 | Apache-2.0 |
+| [blood-libs/eui48-mac](https://github.com/blood-libs/eui48-mac) | `eui48-mac` | Zero-allocation IEEE EUI-48/MAC-48 and EUI-64 address codec library | library | 0 | MIT |
+| [blood-libs/exr-hdr](https://github.com/blood-libs/exr-hdr) | `exr-hdr` | Pure Blood OpenEXR 2.0 HDR cinema VFX scanline codec library | library | 0 | BSD-3-Clause |
+| [blood-libs/fastcgi-wire](https://github.com/blood-libs/fastcgi-wire) | `fastcgi-wire` | Pure Blood FastCGI 1.0 binary wire codec library | library | 0 | MIT |
 | [blood-libs/deb822-dpkg](https://github.com/blood-libs/deb822-dpkg) | `deb822-dpkg` | Zero-allocation Blood library for Debian Deb822 and dpkg version parsing. | library | 0 | see repository |
 | [blood-libs/deunicode](https://github.com/blood-libs/deunicode) | `deunicode` | Unicode-to-ASCII transliteration and URL slug library | library | 0 | BSD-3-Clause |
 | [blood-libs/devicetree-fdt](https://github.com/blood-libs/devicetree-fdt) | `devicetree-fdt` | Pure Blood zero-allocation Flattened Device Tree binary reader, writer, and DTS formatter library. | library | 0 | Apache-2.0 |

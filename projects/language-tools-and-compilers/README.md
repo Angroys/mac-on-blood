@@ -1,4 +1,4 @@
-# Language tools and compilers (210)
+# Language tools and compilers (212)
 
 [All topics](../README.md) · [Benchmarks](../benchmarks.md) · [Download a project](../README.md#download-a-project)
 
@@ -6,12 +6,14 @@ Parsers, formatters, interpreters, linters, and Blood build helpers.
 
 Folders below are relative to `projects/language-tools-and-compilers/`. Third-party projects are untested. Stars reflect the discovery date.
 
-[New projects (120)](#new-projects-120) · [Built here (3)](#built-here-3) · [Command line — system, shell and devices (1)](#command-line--system-shell-and-devices-1) · [Package managers and builds (5)](#package-managers-and-builds-5) · [Language engines and compilers (10)](#language-engines-and-compilers-10) · [Developer tools for Blood (7)](#developer-tools-for-blood-7) · [Blood language tooling (11)](#blood-language-tooling-11) · [Linters, formatters and checks (10)](#linters-formatters-and-checks-10) · [Testing, coverage and code metrics (13)](#testing-coverage-and-code-metrics-13) · [Languages, interpreters and parsers (16)](#languages-interpreters-and-parsers-16) · [Bindings, builds and releases (9)](#bindings-builds-and-releases-9) · [More language tools (5)](#more-language-tools-5)
+[New projects (122)](#new-projects-122) · [Built here (3)](#built-here-3) · [Command line — system, shell and devices (1)](#command-line--system-shell-and-devices-1) · [Package managers and builds (5)](#package-managers-and-builds-5) · [Language engines and compilers (10)](#language-engines-and-compilers-10) · [Developer tools for Blood (7)](#developer-tools-for-blood-7) · [Blood language tooling (11)](#blood-language-tooling-11) · [Linters, formatters and checks (10)](#linters-formatters-and-checks-10) · [Testing, coverage and code metrics (13)](#testing-coverage-and-code-metrics-13) · [Languages, interpreters and parsers (16)](#languages-interpreters-and-parsers-16) · [Bindings, builds and releases (9)](#bindings-builds-and-releases-9) · [More language tools (5)](#more-language-tools-5)
 
-## New projects (120)
+## New projects (122)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
+| [blood-libs/fast-float](https://github.com/blood-libs/fast-float) | `fast-float` | Exact IEEE-754 decimal-to-binary f64 and f32 parser library | library | 0 | MIT |
+| [blood-libs/fb2-ebook](https://github.com/blood-libs/fb2-ebook) | `fb2-ebook` | FictionBook 2.0/2.1 XML e-book parser and writer library | library | 0 | MIT |
 | [blood-libs/docx-ooxml](https://github.com/blood-libs/docx-ooxml) | `docx-ooxml` | Pure-Blood ECMA-376 OOXML WordprocessingML .docx codec and OPC ZIP parser | library | 0 | MIT |
 | [blood-libs/dotenvy](https://github.com/blood-libs/dotenvy) | `dotenvy` | Pure Blood .env parser, variable substitution engine, and lossless serializer | library | 0 | MIT |
 | [blood-libs/dxf-cad](https://github.com/blood-libs/dxf-cad) | `dxf-cad` | Pure Blood AutoCAD DXF ASCII/binary parser, CAD model, and canonical writer | library | 0 | MIT |

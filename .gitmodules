@@ -12046,3 +12046,63 @@
 	url = https://github.com/blood-libs/email-address.git
 	update = none
 	shallow = true
+[submodule "projects/libraries/erlang-etf"]
+	path = projects/libraries/erlang-etf
+	url = https://github.com/blood-libs/erlang-etf.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/eth-abi"]
+	path = projects/libraries/eth-abi
+	url = https://github.com/blood-libs/eth-abi.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/eth-rlp"]
+	path = projects/libraries/eth-rlp
+	url = https://github.com/blood-libs/eth-rlp.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/eth-ssz"]
+	path = projects/libraries/eth-ssz
+	url = https://github.com/blood-libs/eth-ssz.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/eui48-mac"]
+	path = projects/libraries/eui48-mac
+	url = https://github.com/blood-libs/eui48-mac.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/exr-hdr"]
+	path = projects/libraries/exr-hdr
+	url = https://github.com/blood-libs/exr-hdr.git
+	update = none
+	shallow = true
+[submodule "projects/systems-and-hardware/ext4-image"]
+	path = projects/systems-and-hardware/ext4-image
+	url = https://github.com/blood-libs/ext4-image.git
+	update = none
+	shallow = true
+[submodule "projects/language-tools-and-compilers/fast-float"]
+	path = projects/language-tools-and-compilers/fast-float
+	url = https://github.com/blood-libs/fast-float.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/fastcgi-wire"]
+	path = projects/libraries/fastcgi-wire
+	url = https://github.com/blood-libs/fastcgi-wire.git
+	update = none
+	shallow = true
+[submodule "projects/systems-and-hardware/fatfs-image"]
+	path = projects/systems-and-hardware/fatfs-image
+	url = https://github.com/blood-libs/fatfs-image.git
+	update = none
+	shallow = true
+[submodule "projects/language-tools-and-compilers/fb2-ebook"]
+	path = projects/language-tools-and-compilers/fb2-ebook
+	url = https://github.com/blood-libs/fb2-ebook.git
+	update = none
+	shallow = true
+[submodule "projects/graphics-audio-and-games/fbx-3d"]
+	path = projects/graphics-audio-and-games/fbx-3d
+	url = https://github.com/blood-libs/fbx-3d.git
+	update = none
+	shallow = true
