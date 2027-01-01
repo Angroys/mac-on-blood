@@ -11711,3 +11711,8 @@
 	url = https://github.com/abaans/liquid-blood.git
 	update = none
 	shallow = true
+[submodule "projects/libraries/bloodsplit"]
+	path = projects/libraries/bloodsplit
+	url = https://github.com/abtindahaei/bloodsplit.git
+	update = none
+	shallow = true
