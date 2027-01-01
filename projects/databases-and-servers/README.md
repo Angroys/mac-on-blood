@@ -1,4 +1,4 @@
-# Databases and servers (106)
+# Databases and servers (107)
 
 [All topics](../README.md) · [Benchmarks](../benchmarks.md) · [Download a project](../README.md#download-a-project)
 
@@ -6,12 +6,13 @@ Storage engines, embedded key-value stores, SQL parsers, and daemons.
 
 Folders below are relative to `projects/databases-and-servers/`. Third-party projects are untested. Stars reflect the discovery date.
 
-[New projects (64)](#new-projects-64) · [Mac apps — work, chat and data (2)](#mac-apps--work-chat-and-data-2) · [Databases and servers (7)](#databases-and-servers-7) · [SQL engines and databases (4)](#sql-engines-and-databases-4) · [Database clients and browsers (8)](#database-clients-and-browsers-8) · [SQL tools and code generation (7)](#sql-tools-and-code-generation-7) · [Key-value, search and consensus (3)](#key-value-search-and-consensus-3) · [Monitoring and telemetry (5)](#monitoring-and-telemetry-5) · [Servers and orchestration (6)](#servers-and-orchestration-6)
+[New projects (65)](#new-projects-65) · [Mac apps — work, chat and data (2)](#mac-apps--work-chat-and-data-2) · [Databases and servers (7)](#databases-and-servers-7) · [SQL engines and databases (4)](#sql-engines-and-databases-4) · [Database clients and browsers (8)](#database-clients-and-browsers-8) · [SQL tools and code generation (7)](#sql-tools-and-code-generation-7) · [Key-value, search and consensus (3)](#key-value-search-and-consensus-3) · [Monitoring and telemetry (5)](#monitoring-and-telemetry-5) · [Servers and orchestration (6)](#servers-and-orchestration-6)
 
-## New projects (64)
+## New projects (65)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
+| [ciphore/veind](https://github.com/ciphore/veind) | `veind` | Zero-GC Cloudflare Tunnel daemon and embeddable Blood library | server | 0 | MIT |
 | [basekick-labs/arc-blood](https://github.com/basekick-labs/arc-blood) | `arc-blood` | Experimental Blood rewrite of Arc time-series lakehouse server | app | 0 | AGPL-3.0 |
 | [aryainguz/chvein](https://github.com/aryainguz/chvein) | `chvein` | Fast log gateway for ClickHouse that receives, masks, filters, and inserts logs. | server | 0 | MIT |
 | [aclevo/bloodpress](https://github.com/aclevo/bloodpress) | `bloodpress` | Clean-room WordPress-style blog engine and server written in Blood | app | 0 | GPL-2.0 |

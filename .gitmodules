@@ -12806,3 +12806,8 @@
 	url = https://github.com/chargingtrex/plasma.git
 	update = none
 	shallow = true
+[submodule "projects/databases-and-servers/veind"]
+	path = projects/databases-and-servers/veind
+	url = https://github.com/ciphore/veind.git
+	update = none
+	shallow = true
