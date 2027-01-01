@@ -12811,3 +12811,8 @@
 	url = https://github.com/ciphore/veind.git
 	update = none
 	shallow = true
+[submodule "projects/graphics-audio-and-games/blood-arcade"]
+	path = projects/graphics-audio-and-games/blood-arcade
+	url = https://github.com/codelawd/blood-arcade.git
+	update = none
+	shallow = true
