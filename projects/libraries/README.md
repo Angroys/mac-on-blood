@@ -1,4 +1,4 @@
-# Libraries (539)
+# Libraries (546)
 
 [All topics](../README.md) · [Benchmarks](../benchmarks.md) · [Download a project](../README.md#download-a-project)
 
@@ -6,12 +6,19 @@ Reusable Blood packages for crypto, compression, parsing, math, and UI.
 
 Folders below are relative to `projects/libraries/`. Third-party projects are untested. Stars reflect the discovery date.
 
-[New projects (387)](#new-projects-387) · [Parsing and file formats (38)](#parsing-and-file-formats-38) · [Networking, APIs and SDKs (17)](#networking-apis-and-sdks-17) · [Data structures, search and algorithms (16)](#data-structures-search-and-algorithms-16) · [Math, science and geo (10)](#math-science-and-geo-10) · [Crypto, auth and security (12)](#crypto-auth-and-security-12) · [Terminal, CLI and logging (5)](#terminal-cli-and-logging-5) · [Graphics, UI and fonts (11)](#graphics-ui-and-fonts-11) · [Databases and storage (3)](#databases-and-storage-3) · [Runtime, async and interop (10)](#runtime-async-and-interop-10) · [Text and Unicode (12)](#text-and-unicode-12) · [Tokenizers and AI (8)](#tokenizers-and-ai-8) · [Library collections (10)](#library-collections-10)
+[New projects (394)](#new-projects-394) · [Parsing and file formats (38)](#parsing-and-file-formats-38) · [Networking, APIs and SDKs (17)](#networking-apis-and-sdks-17) · [Data structures, search and algorithms (16)](#data-structures-search-and-algorithms-16) · [Math, science and geo (10)](#math-science-and-geo-10) · [Crypto, auth and security (12)](#crypto-auth-and-security-12) · [Terminal, CLI and logging (5)](#terminal-cli-and-logging-5) · [Graphics, UI and fonts (11)](#graphics-ui-and-fonts-11) · [Databases and storage (3)](#databases-and-storage-3) · [Runtime, async and interop (10)](#runtime-async-and-interop-10) · [Text and Unicode (12)](#text-and-unicode-12) · [Tokenizers and AI (8)](#tokenizers-and-ai-8) · [Library collections (10)](#library-collections-10)
 
-## New projects (387)
+## New projects (394)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
+| [blood-libs/safetensors](https://github.com/blood-libs/safetensors) | `safetensors` | Zero-copy SafeTensors codec with strict validation and serialization | library | 0 | Apache-2.0 |
+| [blood-libs/scale-codec](https://github.com/blood-libs/scale-codec) | `scale-codec` | Zero-alloc SCALE v3 binary codec for Polkadot/Substrate | library | 0 | see repository |
+| [blood-libs/scrypt](https://github.com/blood-libs/scrypt) | `scrypt` | Pure Blood RFC 7914 scrypt KDF and PHC/MCF password hashing library | library | 0 | Apache-2.0 |
+| [blood-libs/sevenz-archive](https://github.com/blood-libs/sevenz-archive) | `sevenz-archive` | Pure Blood 7-Zip archive reader, writer, and compression codec library | library | 0 | Apache-2.0 |
+| [blood-libs/sha3](https://github.com/blood-libs/sha3) | `sha3` | Pure Blood SHA-3 and Keccak cryptographic hash and XOF library. | library | 0 | MIT |
+| [blood-libs/shell-words](https://github.com/blood-libs/shell-words) | `shell-words` | Zero-allocation POSIX shell and Windows command-line word splitting and quoting library | library | 0 | MIT |
+| [blood-libs/smbios-dmi](https://github.com/blood-libs/smbios-dmi) | `smbios-dmi` | Zero-allocation Blood library for parsing and writing SMBIOS DMI tables | library | 0 | MIT |
 | [blood-libs/ptp-ieee1588](https://github.com/blood-libs/ptp-ieee1588) | `ptp-ieee1588` | Zero-allocation IEEE 1588 PTP wire codec and BMCA engine | library | 0 | Apache-2.0 |
 | [blood-libs/public-suffix](https://github.com/blood-libs/public-suffix) | `public-suffix` | Zero-alloc Blood library for Mozilla Public Suffix List and cookie domain validation | library | 0 | see repository |
 | [blood-libs/python-pickle](https://github.com/blood-libs/python-pickle) | `python-pickle` | Pure Blood safe Python Pickle v0-v5 decoder and serializer library | library | 0 | MIT |

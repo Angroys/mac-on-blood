@@ -12556,3 +12556,63 @@
 	url = https://github.com/blood-libs/rtsp-wire.git
 	update = none
 	shallow = true
+[submodule "projects/language-tools-and-compilers/ryu"]
+	path = projects/language-tools-and-compilers/ryu
+	url = https://github.com/blood-libs/ryu.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/safetensors"]
+	path = projects/libraries/safetensors
+	url = https://github.com/blood-libs/safetensors.git
+	update = none
+	shallow = true
+[submodule "projects/language-tools-and-compilers/sarif-report"]
+	path = projects/language-tools-and-compilers/sarif-report
+	url = https://github.com/blood-libs/sarif-report.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/scale-codec"]
+	path = projects/libraries/scale-codec
+	url = https://github.com/blood-libs/scale-codec.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/scrypt"]
+	path = projects/libraries/scrypt
+	url = https://github.com/blood-libs/scrypt.git
+	update = none
+	shallow = true
+[submodule "projects/language-tools-and-compilers/serde-qs"]
+	path = projects/language-tools-and-compilers/serde-qs
+	url = https://github.com/blood-libs/serde-qs.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/sevenz-archive"]
+	path = projects/libraries/sevenz-archive
+	url = https://github.com/blood-libs/sevenz-archive.git
+	update = none
+	shallow = true
+[submodule "projects/graphics-audio-and-games/sgf-go"]
+	path = projects/graphics-audio-and-games/sgf-go
+	url = https://github.com/blood-libs/sgf-go.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/sha3"]
+	path = projects/libraries/sha3
+	url = https://github.com/blood-libs/sha3.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/shell-words"]
+	path = projects/libraries/shell-words
+	url = https://github.com/blood-libs/shell-words.git
+	update = none
+	shallow = true
+[submodule "projects/command-line/shellexpand"]
+	path = projects/command-line/shellexpand
+	url = https://github.com/blood-libs/shellexpand.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/smbios-dmi"]
+	path = projects/libraries/smbios-dmi
+	url = https://github.com/blood-libs/smbios-dmi.git
+	update = none
+	shallow = true
