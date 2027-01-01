@@ -11771,3 +11771,8 @@
 	url = https://github.com/autocaptureai/codydietz.com.git
 	update = none
 	shallow = true
+[submodule "projects/language-tools-and-compilers/vexel"]
+	path = projects/language-tools-and-compilers/vexel
+	url = https://github.com/b13-ss/vexel.git
+	update = none
+	shallow = true
