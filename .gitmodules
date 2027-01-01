@@ -11761,3 +11761,8 @@
 	url = https://github.com/anubisquantumcipher/blood-control.git
 	update = none
 	shallow = true
+[submodule "projects/databases-and-servers/chvein"]
+	path = projects/databases-and-servers/chvein
+	url = https://github.com/aryainguz/chvein.git
+	update = none
+	shallow = true

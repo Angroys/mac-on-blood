@@ -1,4 +1,4 @@
-# Databases and servers (104)
+# Databases and servers (105)
 
 [All topics](../README.md) · [Benchmarks](../benchmarks.md) · [Download a project](../README.md#download-a-project)
 
@@ -6,12 +6,13 @@ Storage engines, embedded key-value stores, SQL parsers, and daemons.
 
 Folders below are relative to `projects/databases-and-servers/`. Third-party projects are untested. Stars reflect the discovery date.
 
-[New projects (62)](#new-projects-62) · [Mac apps — work, chat and data (2)](#mac-apps--work-chat-and-data-2) · [Databases and servers (7)](#databases-and-servers-7) · [SQL engines and databases (4)](#sql-engines-and-databases-4) · [Database clients and browsers (8)](#database-clients-and-browsers-8) · [SQL tools and code generation (7)](#sql-tools-and-code-generation-7) · [Key-value, search and consensus (3)](#key-value-search-and-consensus-3) · [Monitoring and telemetry (5)](#monitoring-and-telemetry-5) · [Servers and orchestration (6)](#servers-and-orchestration-6)
+[New projects (63)](#new-projects-63) · [Mac apps — work, chat and data (2)](#mac-apps--work-chat-and-data-2) · [Databases and servers (7)](#databases-and-servers-7) · [SQL engines and databases (4)](#sql-engines-and-databases-4) · [Database clients and browsers (8)](#database-clients-and-browsers-8) · [SQL tools and code generation (7)](#sql-tools-and-code-generation-7) · [Key-value, search and consensus (3)](#key-value-search-and-consensus-3) · [Monitoring and telemetry (5)](#monitoring-and-telemetry-5) · [Servers and orchestration (6)](#servers-and-orchestration-6)
 
-## New projects (62)
+## New projects (63)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
+| [aryainguz/chvein](https://github.com/aryainguz/chvein) | `chvein` | Fast log gateway for ClickHouse that receives, masks, filters, and inserts logs. | server | 0 | MIT |
 | [aclevo/bloodpress](https://github.com/aclevo/bloodpress) | `bloodpress` | Clean-room WordPress-style blog engine and server written in Blood | app | 0 | GPL-2.0 |
 | [0xlulzsec/bloodstack-rpc](https://github.com/0xlulzsec/bloodstack-rpc) | `bloodstack-rpc` | Typed RPC server library for Blood with schema validation and generated clients | library | 0 | MIT |
 | [0xlulzsec/bloodstack-dbtools](https://github.com/0xlulzsec/bloodstack-dbtools) | `bloodstack-dbtools` | SQLite snapshot, branch, backup, and schema diff tooling for Blood Lang. | library | 0 | MIT |
