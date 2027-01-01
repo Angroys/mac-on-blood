@@ -12386,3 +12386,63 @@
 	url = https://github.com/blood-libs/nginx-config.git
 	update = none
 	shallow = true
+[submodule "projects/libraries/nifti-neuro"]
+	path = projects/libraries/nifti-neuro
+	url = https://github.com/blood-libs/nifti-neuro.git
+	update = none
+	shallow = true
+[submodule "projects/language-tools-and-compilers/node-semver"]
+	path = projects/language-tools-and-compilers/node-semver
+	url = https://github.com/blood-libs/node-semver.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/npy-tensor"]
+	path = projects/libraries/npy-tensor
+	url = https://github.com/blood-libs/npy-tensor.git
+	update = none
+	shallow = true
+[submodule "projects/systems-and-hardware/ntfs-image"]
+	path = projects/systems-and-hardware/ntfs-image
+	url = https://github.com/blood-libs/ntfs-image.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/ntlm-wire"]
+	path = projects/libraries/ntlm-wire
+	url = https://github.com/blood-libs/ntlm-wire.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/ntp-wire"]
+	path = projects/libraries/ntp-wire
+	url = https://github.com/blood-libs/ntp-wire.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/num-bigint"]
+	path = projects/libraries/num-bigint
+	url = https://github.com/blood-libs/num-bigint.git
+	update = none
+	shallow = true
+[submodule "projects/language-tools-and-compilers/oci-spec"]
+	path = projects/language-tools-and-compilers/oci-spec
+	url = https://github.com/blood-libs/oci-spec.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/ods-spreadsheet"]
+	path = projects/libraries/ods-spreadsheet
+	url = https://github.com/blood-libs/ods-spreadsheet.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/ogg-container"]
+	path = projects/libraries/ogg-container
+	url = https://github.com/blood-libs/ogg-container.git
+	update = none
+	shallow = true
+[submodule "projects/language-tools-and-compilers/opml-outline"]
+	path = projects/language-tools-and-compilers/opml-outline
+	url = https://github.com/blood-libs/opml-outline.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/orc-columnar"]
+	path = projects/libraries/orc-columnar
+	url = https://github.com/blood-libs/orc-columnar.git
+	update = none
+	shallow = true

@@ -1,4 +1,4 @@
-# Libraries (514)
+# Libraries (522)
 
 [All topics](../README.md) · [Benchmarks](../benchmarks.md) · [Download a project](../README.md#download-a-project)
 
@@ -6,12 +6,20 @@ Reusable Blood packages for crypto, compression, parsing, math, and UI.
 
 Folders below are relative to `projects/libraries/`. Third-party projects are untested. Stars reflect the discovery date.
 
-[New projects (362)](#new-projects-362) · [Parsing and file formats (38)](#parsing-and-file-formats-38) · [Networking, APIs and SDKs (17)](#networking-apis-and-sdks-17) · [Data structures, search and algorithms (16)](#data-structures-search-and-algorithms-16) · [Math, science and geo (10)](#math-science-and-geo-10) · [Crypto, auth and security (12)](#crypto-auth-and-security-12) · [Terminal, CLI and logging (5)](#terminal-cli-and-logging-5) · [Graphics, UI and fonts (11)](#graphics-ui-and-fonts-11) · [Databases and storage (3)](#databases-and-storage-3) · [Runtime, async and interop (10)](#runtime-async-and-interop-10) · [Text and Unicode (12)](#text-and-unicode-12) · [Tokenizers and AI (8)](#tokenizers-and-ai-8) · [Library collections (10)](#library-collections-10)
+[New projects (370)](#new-projects-370) · [Parsing and file formats (38)](#parsing-and-file-formats-38) · [Networking, APIs and SDKs (17)](#networking-apis-and-sdks-17) · [Data structures, search and algorithms (16)](#data-structures-search-and-algorithms-16) · [Math, science and geo (10)](#math-science-and-geo-10) · [Crypto, auth and security (12)](#crypto-auth-and-security-12) · [Terminal, CLI and logging (5)](#terminal-cli-and-logging-5) · [Graphics, UI and fonts (11)](#graphics-ui-and-fonts-11) · [Databases and storage (3)](#databases-and-storage-3) · [Runtime, async and interop (10)](#runtime-async-and-interop-10) · [Text and Unicode (12)](#text-and-unicode-12) · [Tokenizers and AI (8)](#tokenizers-and-ai-8) · [Library collections (10)](#library-collections-10)
 
-## New projects (362)
+## New projects (370)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
+| [blood-libs/nifti-neuro](https://github.com/blood-libs/nifti-neuro) | `nifti-neuro` | Pure Blood zero-dep NIfTI-1 and NIfTI-2 neuroimaging MRI codec library. | library | 0 | Apache-2.0 |
+| [blood-libs/npy-tensor](https://github.com/blood-libs/npy-tensor) | `npy-tensor` | Zero-allocation NumPy .npy v1.0/v2.0/v3.0 N-D tensor codec | library | 0 | MIT |
+| [blood-libs/ntlm-wire](https://github.com/blood-libs/ntlm-wire) | `ntlm-wire` | Zero-allocation NTLM v1/v2 authentication wire codec and crypto library | library | 0 | MIT |
+| [blood-libs/ntp-wire](https://github.com/blood-libs/ntp-wire) | `ntp-wire` | Zero-allocation NTPv3/NTPv4 wire codec library with NTS support | library | 0 | Apache-2.0 |
+| [blood-libs/num-bigint](https://github.com/blood-libs/num-bigint) | `num-bigint` | Arbitrary-precision BigUint and BigInt arithmetic library | library | 0 | MIT |
+| [blood-libs/ods-spreadsheet](https://github.com/blood-libs/ods-spreadsheet) | `ods-spreadsheet` | Pure Blood ODS spreadsheet codec library with zero dependencies | library | 0 | Apache-2.0 |
+| [blood-libs/ogg-container](https://github.com/blood-libs/ogg-container) | `ogg-container` | Zero-allocation Ogg bitstream container codec for RFC 3533 | library | 0 | MIT |
+| [blood-libs/orc-columnar](https://github.com/blood-libs/orc-columnar) | `orc-columnar` | Pure-Blood (caps: , 0 unsafe, freestanding wasm32) Apache ORC v0/v1 columnar file format codec: all 19 types, RLE v1/v2 (4 modes), pure DE | other | 0 | Apache-2.0 |
 | [blood-libs/modbus-wire](https://github.com/blood-libs/modbus-wire) | `modbus-wire` | Pure Blood zero-alloc Modbus wire codec and PLC server context library | library | 0 | Apache-2.0 |
 | [blood-libs/mpeg2ts-wire](https://github.com/blood-libs/mpeg2ts-wire) | `mpeg2ts-wire` | Pure Blood zero-alloc MPEG-2 transport stream demuxer and muxer library | library | 0 | MIT |
 | [blood-libs/msi-installer](https://github.com/blood-libs/msi-installer) | `msi-installer` | Zero-dependency Windows Installer (.msi) reader and writer codec library | library | 0 | MIT |
