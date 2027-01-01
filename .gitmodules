@@ -12166,3 +12166,63 @@
 	url = https://github.com/blood-libs/glsl-ast.git
 	update = none
 	shallow = true
+[submodule "projects/libraries/gpt-mbr"]
+	path = projects/libraries/gpt-mbr
+	url = https://github.com/blood-libs/gpt-mbr.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/grib2-meteo"]
+	path = projects/libraries/grib2-meteo
+	url = https://github.com/blood-libs/grib2-meteo.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/grok-patterns"]
+	path = projects/libraries/grok-patterns
+	url = https://github.com/blood-libs/grok-patterns.git
+	update = none
+	shallow = true
+[submodule "projects/language-tools-and-compilers/har-archive"]
+	path = projects/language-tools-and-compilers/har-archive
+	url = https://github.com/blood-libs/har-archive.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/heck-case"]
+	path = projects/libraries/heck-case
+	url = https://github.com/blood-libs/heck-case.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/hls-m3u8"]
+	path = projects/libraries/hls-m3u8
+	url = https://github.com/blood-libs/hls-m3u8.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/html-escape"]
+	path = projects/libraries/html-escape
+	url = https://github.com/blood-libs/html-escape.git
+	update = none
+	shallow = true
+[submodule "projects/web-and-network/http-cache-policy"]
+	path = projects/web-and-network/http-cache-policy
+	url = https://github.com/blood-libs/http-cache-policy.git
+	update = none
+	shallow = true
+[submodule "projects/language-tools-and-compilers/http-range"]
+	path = projects/language-tools-and-compilers/http-range
+	url = https://github.com/blood-libs/http-range.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/humantime"]
+	path = projects/libraries/humantime
+	url = https://github.com/blood-libs/humantime.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/i-overlay"]
+	path = projects/libraries/i-overlay
+	url = https://github.com/blood-libs/i-overlay.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/ico-icns"]
+	path = projects/libraries/ico-icns
+	url = https://github.com/blood-libs/ico-icns.git
+	update = none
+	shallow = true

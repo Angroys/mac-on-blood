@@ -1,4 +1,4 @@
-# Libraries (484)
+# Libraries (493)
 
 [All topics](../README.md) · [Benchmarks](../benchmarks.md) · [Download a project](../README.md#download-a-project)
 
@@ -6,12 +6,21 @@ Reusable Blood packages for crypto, compression, parsing, math, and UI.
 
 Folders below are relative to `projects/libraries/`. Third-party projects are untested. Stars reflect the discovery date.
 
-[New projects (332)](#new-projects-332) · [Parsing and file formats (38)](#parsing-and-file-formats-38) · [Networking, APIs and SDKs (17)](#networking-apis-and-sdks-17) · [Data structures, search and algorithms (16)](#data-structures-search-and-algorithms-16) · [Math, science and geo (10)](#math-science-and-geo-10) · [Crypto, auth and security (12)](#crypto-auth-and-security-12) · [Terminal, CLI and logging (5)](#terminal-cli-and-logging-5) · [Graphics, UI and fonts (11)](#graphics-ui-and-fonts-11) · [Databases and storage (3)](#databases-and-storage-3) · [Runtime, async and interop (10)](#runtime-async-and-interop-10) · [Text and Unicode (12)](#text-and-unicode-12) · [Tokenizers and AI (8)](#tokenizers-and-ai-8) · [Library collections (10)](#library-collections-10)
+[New projects (341)](#new-projects-341) · [Parsing and file formats (38)](#parsing-and-file-formats-38) · [Networking, APIs and SDKs (17)](#networking-apis-and-sdks-17) · [Data structures, search and algorithms (16)](#data-structures-search-and-algorithms-16) · [Math, science and geo (10)](#math-science-and-geo-10) · [Crypto, auth and security (12)](#crypto-auth-and-security-12) · [Terminal, CLI and logging (5)](#terminal-cli-and-logging-5) · [Graphics, UI and fonts (11)](#graphics-ui-and-fonts-11) · [Databases and storage (3)](#databases-and-storage-3) · [Runtime, async and interop (10)](#runtime-async-and-interop-10) · [Text and Unicode (12)](#text-and-unicode-12) · [Tokenizers and AI (8)](#tokenizers-and-ai-8) · [Library collections (10)](#library-collections-10)
 
-## New projects (332)
+## New projects (341)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
+| [blood-libs/gpt-mbr](https://github.com/blood-libs/gpt-mbr) | `gpt-mbr` | Zero-allocation UEFI GPT and legacy MBR partition codec library | library | 0 | Apache-2.0 |
+| [blood-libs/grib2-meteo](https://github.com/blood-libs/grib2-meteo) | `grib2-meteo` | Pure Blood zero-allocation GRIB2 meteorological grid codec supporting sections 0-8. | library | 0 | MIT |
+| [blood-libs/grok-patterns](https://github.com/blood-libs/grok-patterns) | `grok-patterns` | Compiles and matches Logstash/Elastic Grok structured log patterns with typed extraction. | library | 0 | Apache-2.0 |
+| [blood-libs/heck-case](https://github.com/blood-libs/heck-case) | `heck-case` | Pure Blood zero-alloc Unicode & ASCII case conversion engine. | library | 0 | MIT |
+| [blood-libs/hls-m3u8](https://github.com/blood-libs/hls-m3u8) | `hls-m3u8` | Zero-allocation Blood library for parsing and writing HLS M3U8 playlists. | library | 0 | MIT |
+| [blood-libs/html-escape](https://github.com/blood-libs/html-escape) | `html-escape` | Pure Blood SIMD HTML escaper and WHATWG HTML5 entity decoder library | library | 0 | MIT |
+| [blood-libs/humantime](https://github.com/blood-libs/humantime) | `humantime` | Zero-allocation Blood library for parsing human durations and RFC 3339 timestamps | library | 0 | see repository |
+| [blood-libs/i-overlay](https://github.com/blood-libs/i-overlay) | `i-overlay` | Exact 2D polygon boolean operations using 128-bit predicates and reusable overlay graph | library | 0 | MIT |
+| [blood-libs/ico-icns](https://github.com/blood-libs/ico-icns) | `ico-icns` | Zero-allocation Windows ICO/CUR and macOS ICNS icon codecs and writers | library | 0 | MIT |
 | [blood-libs/fits-astro](https://github.com/blood-libs/fits-astro) | `fits-astro` | Zero-allocation NASA FITS 4.0 astronomy codec library in Blood | library | 0 | see repository |
 | [blood-libs/fixed](https://github.com/blood-libs/fixed) | `fixed` | Deterministic binary fixed-point arithmetic library for Blood | library | 0 | MIT |
 | [blood-libs/form-urlencoded](https://github.com/blood-libs/form-urlencoded) | `form-urlencoded` | SIMD WHATWG form-urlencoded and percent-encoding codec library | library | 0 | MIT |
