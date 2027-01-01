@@ -1,4 +1,4 @@
-# Libraries (546)
+# Libraries (554)
 
 [All topics](../README.md) · [Benchmarks](../benchmarks.md) · [Download a project](../README.md#download-a-project)
 
@@ -6,12 +6,20 @@ Reusable Blood packages for crypto, compression, parsing, math, and UI.
 
 Folders below are relative to `projects/libraries/`. Third-party projects are untested. Stars reflect the discovery date.
 
-[New projects (394)](#new-projects-394) · [Parsing and file formats (38)](#parsing-and-file-formats-38) · [Networking, APIs and SDKs (17)](#networking-apis-and-sdks-17) · [Data structures, search and algorithms (16)](#data-structures-search-and-algorithms-16) · [Math, science and geo (10)](#math-science-and-geo-10) · [Crypto, auth and security (12)](#crypto-auth-and-security-12) · [Terminal, CLI and logging (5)](#terminal-cli-and-logging-5) · [Graphics, UI and fonts (11)](#graphics-ui-and-fonts-11) · [Databases and storage (3)](#databases-and-storage-3) · [Runtime, async and interop (10)](#runtime-async-and-interop-10) · [Text and Unicode (12)](#text-and-unicode-12) · [Tokenizers and AI (8)](#tokenizers-and-ai-8) · [Library collections (10)](#library-collections-10)
+[New projects (402)](#new-projects-402) · [Parsing and file formats (38)](#parsing-and-file-formats-38) · [Networking, APIs and SDKs (17)](#networking-apis-and-sdks-17) · [Data structures, search and algorithms (16)](#data-structures-search-and-algorithms-16) · [Math, science and geo (10)](#math-science-and-geo-10) · [Crypto, auth and security (12)](#crypto-auth-and-security-12) · [Terminal, CLI and logging (5)](#terminal-cli-and-logging-5) · [Graphics, UI and fonts (11)](#graphics-ui-and-fonts-11) · [Databases and storage (3)](#databases-and-storage-3) · [Runtime, async and interop (10)](#runtime-async-and-interop-10) · [Text and Unicode (12)](#text-and-unicode-12) · [Tokenizers and AI (8)](#tokenizers-and-ai-8) · [Library collections (10)](#library-collections-10)
 
-## New projects (394)
+## New projects (402)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
+| [blood-libs/snowball-stemmer](https://github.com/blood-libs/snowball-stemmer) | `snowball-stemmer` | Pure Blood zero-allocation Snowball stemming library for six languages | library | 0 | MIT |
+| [blood-libs/someip-wire](https://github.com/blood-libs/someip-wire) | `someip-wire` | Zero-allocation AUTOSAR SOME/IP, SOME/IP-TP, and SOME/IP-SD wire codec library | library | 0 | see repository |
+| [blood-libs/soundfont-sf2](https://github.com/blood-libs/soundfont-sf2) | `soundfont-sf2` | Zero-alloc SoundFont 2.01/2.04 RIFF sfbk synthesizer bank codec library | library | 0 | MIT |
+| [blood-libs/spade](https://github.com/blood-libs/spade) | `spade` | Pure Blood 2D Delaunay triangulation, constrained Delaunay, Voronoi, and interpolation library | library | 0 | MIT |
+| [blood-libs/sqids](https://github.com/blood-libs/sqids) | `sqids` | Zero-allocation short unique ID encoder and decoder library | library | 0 | MIT |
+| [blood-libs/srt-wire](https://github.com/blood-libs/srt-wire) | `srt-wire` | Zero-allocation Blood codec for SRT v1.5 and UDTv4 video transport protocols | library | 0 | Apache-2.0 |
+| [blood-libs/ssh-config](https://github.com/blood-libs/ssh-config) | `ssh-config` | Parses and queries OpenSSH ssh_config files with zero allocation | library | 0 | MIT |
+| [blood-libs/statrs](https://github.com/blood-libs/statrs) | `statrs` | Zero-dependency statistical computing library with distributions, special functions, and order statistics. | library | 0 | MIT |
 | [blood-libs/safetensors](https://github.com/blood-libs/safetensors) | `safetensors` | Zero-copy SafeTensors codec with strict validation and serialization | library | 0 | Apache-2.0 |
 | [blood-libs/scale-codec](https://github.com/blood-libs/scale-codec) | `scale-codec` | Zero-alloc SCALE v3 binary codec for Polkadot/Substrate | library | 0 | see repository |
 | [blood-libs/scrypt](https://github.com/blood-libs/scrypt) | `scrypt` | Pure Blood RFC 7914 scrypt KDF and PHC/MCF password hashing library | library | 0 | Apache-2.0 |

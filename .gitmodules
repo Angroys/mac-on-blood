@@ -12616,3 +12616,58 @@
 	url = https://github.com/blood-libs/smbios-dmi.git
 	update = none
 	shallow = true
+[submodule "projects/language-tools-and-compilers/smtlib2"]
+	path = projects/language-tools-and-compilers/smtlib2
+	url = https://github.com/blood-libs/smtlib2.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/snowball-stemmer"]
+	path = projects/libraries/snowball-stemmer
+	url = https://github.com/blood-libs/snowball-stemmer.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/someip-wire"]
+	path = projects/libraries/someip-wire
+	url = https://github.com/blood-libs/someip-wire.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/soundfont-sf2"]
+	path = projects/libraries/soundfont-sf2
+	url = https://github.com/blood-libs/soundfont-sf2.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/spade"]
+	path = projects/libraries/spade
+	url = https://github.com/blood-libs/spade.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/sqids"]
+	path = projects/libraries/sqids
+	url = https://github.com/blood-libs/sqids.git
+	update = none
+	shallow = true
+[submodule "projects/systems-and-hardware/squashfs"]
+	path = projects/systems-and-hardware/squashfs
+	url = https://github.com/blood-libs/squashfs.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/srt-wire"]
+	path = projects/libraries/srt-wire
+	url = https://github.com/blood-libs/srt-wire.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/ssh-config"]
+	path = projects/libraries/ssh-config
+	url = https://github.com/blood-libs/ssh-config.git
+	update = none
+	shallow = true
+[submodule "projects/language-tools-and-compilers/ssri-integrity"]
+	path = projects/language-tools-and-compilers/ssri-integrity
+	url = https://github.com/blood-libs/ssri-integrity.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/statrs"]
+	path = projects/libraries/statrs
+	url = https://github.com/blood-libs/statrs.git
+	update = none
+	shallow = true

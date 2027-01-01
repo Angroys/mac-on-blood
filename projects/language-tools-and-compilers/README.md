@@ -1,4 +1,4 @@
-# Language tools and compilers (237)
+# Language tools and compilers (239)
 
 [All topics](../README.md) · [Benchmarks](../benchmarks.md) · [Download a project](../README.md#download-a-project)
 
@@ -6,12 +6,14 @@ Parsers, formatters, interpreters, linters, and Blood build helpers.
 
 Folders below are relative to `projects/language-tools-and-compilers/`. Third-party projects are untested. Stars reflect the discovery date.
 
-[New projects (147)](#new-projects-147) · [Built here (3)](#built-here-3) · [Command line — system, shell and devices (1)](#command-line--system-shell-and-devices-1) · [Package managers and builds (5)](#package-managers-and-builds-5) · [Language engines and compilers (10)](#language-engines-and-compilers-10) · [Developer tools for Blood (7)](#developer-tools-for-blood-7) · [Blood language tooling (11)](#blood-language-tooling-11) · [Linters, formatters and checks (10)](#linters-formatters-and-checks-10) · [Testing, coverage and code metrics (13)](#testing-coverage-and-code-metrics-13) · [Languages, interpreters and parsers (16)](#languages-interpreters-and-parsers-16) · [Bindings, builds and releases (9)](#bindings-builds-and-releases-9) · [More language tools (5)](#more-language-tools-5)
+[New projects (149)](#new-projects-149) · [Built here (3)](#built-here-3) · [Command line — system, shell and devices (1)](#command-line--system-shell-and-devices-1) · [Package managers and builds (5)](#package-managers-and-builds-5) · [Language engines and compilers (10)](#language-engines-and-compilers-10) · [Developer tools for Blood (7)](#developer-tools-for-blood-7) · [Blood language tooling (11)](#blood-language-tooling-11) · [Linters, formatters and checks (10)](#linters-formatters-and-checks-10) · [Testing, coverage and code metrics (13)](#testing-coverage-and-code-metrics-13) · [Languages, interpreters and parsers (16)](#languages-interpreters-and-parsers-16) · [Bindings, builds and releases (9)](#bindings-builds-and-releases-9) · [More language tools (5)](#more-language-tools-5)
 
-## New projects (147)
+## New projects (149)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
+| [blood-libs/smtlib2](https://github.com/blood-libs/smtlib2) | `smtlib2` | Pure Blood SMT-LIB 2.6 parser, arena AST, validator, and round-trip formatter | library | 0 | MIT |
+| [blood-libs/ssri-integrity](https://github.com/blood-libs/ssri-integrity) | `ssri-integrity` | Zero-allocation W3C Subresource Integrity parser and verifier library. | library | 0 | Apache-2.0 |
 | [blood-libs/ryu](https://github.com/blood-libs/ryu) | `ryu` | Pure Blood IEEE-754 float formatter and parser | library | 0 | Apache-2.0 |
 | [blood-libs/sarif-report](https://github.com/blood-libs/sarif-report) | `sarif-report` | Pure Blood SARIF v2.1.0 codec with zero-alloc streaming parser, validator, and writer | library | 0 | MIT |
 | [blood-libs/serde-qs](https://github.com/blood-libs/serde-qs) | `serde-qs` | Pure Blood nested query-string parser, arena DOM, and serializer | library | 0 | MIT |
