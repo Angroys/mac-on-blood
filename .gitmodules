@@ -12801,3 +12801,8 @@
 	url = https://github.com/carrandas/spacebattle-bloodshot.git
 	update = none
 	shallow = true
+[submodule "projects/command-line/plasma"]
+	path = projects/command-line/plasma
+	url = https://github.com/chargingtrex/plasma.git
+	update = none
+	shallow = true
