@@ -11726,3 +11726,8 @@
 	url = https://github.com/adetxt/bloodmark.git
 	update = none
 	shallow = true
+[submodule "projects/libraries/blood-torch"]
+	path = projects/libraries/blood-torch
+	url = https://github.com/aiagentprowork/blood-torch.git
+	update = none
+	shallow = true
