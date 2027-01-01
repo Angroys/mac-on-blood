@@ -11496,3 +11496,33 @@
 	url = https://github.com/jitendrakumar025/bloody-smooth-desktop.git
 	update = none
 	shallow = true
+[submodule "projects/systems-and-hardware/bloodcryptfs"]
+	path = projects/systems-and-hardware/bloodcryptfs
+	url = https://github.com/0xbbuddha/bloodcryptfs.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/blood-security"]
+	path = projects/libraries/blood-security
+	url = https://github.com/0xlulzsec/blood-security.git
+	update = none
+	shallow = true
+[submodule "projects/graphics-audio-and-games/blood-symphony"]
+	path = projects/graphics-audio-and-games/blood-symphony
+	url = https://github.com/0xlulzsec/blood-symphony.git
+	update = none
+	shallow = true
+[submodule "projects/ai-and-agents/bloodstack-ai"]
+	path = projects/ai-and-agents/bloodstack-ai
+	url = https://github.com/0xlulzsec/bloodstack-ai.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/bloodstack-auth"]
+	path = projects/libraries/bloodstack-auth
+	url = https://github.com/0xlulzsec/bloodstack-auth.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/bloodstack-authz"]
+	path = projects/libraries/bloodstack-authz
+	url = https://github.com/0xlulzsec/bloodstack-authz.git
+	update = none
+	shallow = true

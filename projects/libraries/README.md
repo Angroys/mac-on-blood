@@ -1,4 +1,4 @@
-# Libraries (410)
+# Libraries (413)
 
 [All topics](../README.md) · [Benchmarks](../benchmarks.md) · [Download a project](../README.md#download-a-project)
 
@@ -6,12 +6,15 @@ Reusable Blood packages for crypto, compression, parsing, math, and UI.
 
 Folders below are relative to `projects/libraries/`. Third-party projects are untested. Stars reflect the discovery date.
 
-[New projects (258)](#new-projects-258) · [Parsing and file formats (38)](#parsing-and-file-formats-38) · [Networking, APIs and SDKs (17)](#networking-apis-and-sdks-17) · [Data structures, search and algorithms (16)](#data-structures-search-and-algorithms-16) · [Math, science and geo (10)](#math-science-and-geo-10) · [Crypto, auth and security (12)](#crypto-auth-and-security-12) · [Terminal, CLI and logging (5)](#terminal-cli-and-logging-5) · [Graphics, UI and fonts (11)](#graphics-ui-and-fonts-11) · [Databases and storage (3)](#databases-and-storage-3) · [Runtime, async and interop (10)](#runtime-async-and-interop-10) · [Text and Unicode (12)](#text-and-unicode-12) · [Tokenizers and AI (8)](#tokenizers-and-ai-8) · [Library collections (10)](#library-collections-10)
+[New projects (261)](#new-projects-261) · [Parsing and file formats (38)](#parsing-and-file-formats-38) · [Networking, APIs and SDKs (17)](#networking-apis-and-sdks-17) · [Data structures, search and algorithms (16)](#data-structures-search-and-algorithms-16) · [Math, science and geo (10)](#math-science-and-geo-10) · [Crypto, auth and security (12)](#crypto-auth-and-security-12) · [Terminal, CLI and logging (5)](#terminal-cli-and-logging-5) · [Graphics, UI and fonts (11)](#graphics-ui-and-fonts-11) · [Databases and storage (3)](#databases-and-storage-3) · [Runtime, async and interop (10)](#runtime-async-and-interop-10) · [Text and Unicode (12)](#text-and-unicode-12) · [Tokenizers and AI (8)](#tokenizers-and-ai-8) · [Library collections (10)](#library-collections-10)
 
-## New projects (258)
+## New projects (261)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
+| [0xlulzsec/blood-security](https://github.com/0xlulzsec/blood-security) | `blood-security` | Security toolkit for Blood: hashing, CSRF, rate limiting, strict headers | library | 0 | MIT |
+| [0xlulzsec/bloodstack-auth](https://github.com/0xlulzsec/bloodstack-auth) | `bloodstack-auth` | OAuth2, OIDC, JWT, session, and CSRF authentication library for Blood | library | 0 | MIT |
+| [0xlulzsec/bloodstack-authz](https://github.com/0xlulzsec/bloodstack-authz) | `bloodstack-authz` | Authorization policy engine for Blood Lang with RBAC and ABAC | library | 0 | MIT |
 | [justaguy3103/blood-gpio](https://github.com/justaguy3103/blood-gpio) | `blood-gpio` | GPIO pin access library for Blood on Raspberry Pi and Linux boards | library | 0 | MIT |
 | [justaguy3103/blood-i2c](https://github.com/justaguy3103/blood-i2c) | `blood-i2c` | I2C sensors and displays library for Blood on Linux boards | library | 0 | MIT |
 | [justaguy3103/blood-knuckle](https://github.com/justaguy3103/blood-knuckle) | `blood-knuckle` | Controls mouse, keyboard, and screen from Blood on Linux X11. | library | 0 | MIT |
