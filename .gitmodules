@@ -12446,3 +12446,58 @@
 	url = https://github.com/blood-libs/orc-columnar.git
 	update = none
 	shallow = true
+[submodule "projects/libraries/osc-wire"]
+	path = projects/libraries/osc-wire
+	url = https://github.com/blood-libs/osc-wire.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/osmpbf"]
+	path = projects/libraries/osmpbf
+	url = https://github.com/blood-libs/osmpbf.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/paseto"]
+	path = projects/libraries/paseto
+	url = https://github.com/blood-libs/paseto.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/pdb-debug"]
+	path = projects/libraries/pdb-debug
+	url = https://github.com/blood-libs/pdb-debug.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/pem-rfc7468"]
+	path = projects/libraries/pem-rfc7468
+	url = https://github.com/blood-libs/pem-rfc7468.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/phonenumber"]
+	path = projects/libraries/phonenumber
+	url = https://github.com/blood-libs/phonenumber.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/pkcs8-spki"]
+	path = projects/libraries/pkcs8-spki
+	url = https://github.com/blood-libs/pkcs8-spki.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/pmtiles"]
+	path = projects/libraries/pmtiles
+	url = https://github.com/blood-libs/pmtiles.git
+	update = none
+	shallow = true
+[submodule "projects/language-tools-and-compilers/proguard-map"]
+	path = projects/language-tools-and-compilers/proguard-map
+	url = https://github.com/blood-libs/proguard-map.git
+	update = none
+	shallow = true
+[submodule "projects/web-and-network/proxy-protocol"]
+	path = projects/web-and-network/proxy-protocol
+	url = https://github.com/blood-libs/proxy-protocol.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/psd-image"]
+	path = projects/libraries/psd-image
+	url = https://github.com/blood-libs/psd-image.git
+	update = none
+	shallow = true

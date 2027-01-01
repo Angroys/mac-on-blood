@@ -1,4 +1,4 @@
-# Libraries (522)
+# Libraries (531)
 
 [All topics](../README.md) · [Benchmarks](../benchmarks.md) · [Download a project](../README.md#download-a-project)
 
@@ -6,12 +6,21 @@ Reusable Blood packages for crypto, compression, parsing, math, and UI.
 
 Folders below are relative to `projects/libraries/`. Third-party projects are untested. Stars reflect the discovery date.
 
-[New projects (370)](#new-projects-370) · [Parsing and file formats (38)](#parsing-and-file-formats-38) · [Networking, APIs and SDKs (17)](#networking-apis-and-sdks-17) · [Data structures, search and algorithms (16)](#data-structures-search-and-algorithms-16) · [Math, science and geo (10)](#math-science-and-geo-10) · [Crypto, auth and security (12)](#crypto-auth-and-security-12) · [Terminal, CLI and logging (5)](#terminal-cli-and-logging-5) · [Graphics, UI and fonts (11)](#graphics-ui-and-fonts-11) · [Databases and storage (3)](#databases-and-storage-3) · [Runtime, async and interop (10)](#runtime-async-and-interop-10) · [Text and Unicode (12)](#text-and-unicode-12) · [Tokenizers and AI (8)](#tokenizers-and-ai-8) · [Library collections (10)](#library-collections-10)
+[New projects (379)](#new-projects-379) · [Parsing and file formats (38)](#parsing-and-file-formats-38) · [Networking, APIs and SDKs (17)](#networking-apis-and-sdks-17) · [Data structures, search and algorithms (16)](#data-structures-search-and-algorithms-16) · [Math, science and geo (10)](#math-science-and-geo-10) · [Crypto, auth and security (12)](#crypto-auth-and-security-12) · [Terminal, CLI and logging (5)](#terminal-cli-and-logging-5) · [Graphics, UI and fonts (11)](#graphics-ui-and-fonts-11) · [Databases and storage (3)](#databases-and-storage-3) · [Runtime, async and interop (10)](#runtime-async-and-interop-10) · [Text and Unicode (12)](#text-and-unicode-12) · [Tokenizers and AI (8)](#tokenizers-and-ai-8) · [Library collections (10)](#library-collections-10)
 
-## New projects (370)
+## New projects (379)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
+| [blood-libs/osc-wire](https://github.com/blood-libs/osc-wire) | `osc-wire` | Zero-allocation Open Sound Control binary wire codec and address pattern matcher | library | 0 | MIT |
+| [blood-libs/osmpbf](https://github.com/blood-libs/osmpbf) | `osmpbf` | Pure Blood zero-allocation OpenStreetMap PBF binary map format codec library | library | 0 | Apache-2.0 |
+| [blood-libs/paseto](https://github.com/blood-libs/paseto) | `paseto` | PASETO v4/v2 token library with PASERK keys and claims validation | library | 0 | MIT |
+| [blood-libs/pdb-debug](https://github.com/blood-libs/pdb-debug) | `pdb-debug` | Pure Blood zero-allocation Microsoft PDB/MSF v7.00 debug codec library | library | 0 | MIT |
+| [blood-libs/pem-rfc7468](https://github.com/blood-libs/pem-rfc7468) | `pem-rfc7468` | Zero-allocation SIMD RFC 7468 PEM encoder and decoder library | library | 0 | MIT |
+| [blood-libs/phonenumber](https://github.com/blood-libs/phonenumber) | `phonenumber` | Phone number parsing, validation, classification, and E.164/RFC 3966 formatting library | library | 0 | Apache-2.0 |
+| [blood-libs/pkcs8-spki](https://github.com/blood-libs/pkcs8-spki) | `pkcs8-spki` | Pure Blood PKCS#8, SPKI, PEM, and PBES2 codec library | library | 0 | Apache-2.0 |
+| [blood-libs/pmtiles](https://github.com/blood-libs/pmtiles) | `pmtiles` | Pure Blood zero-allocation PMTiles v3 map tile archive codec library | library | 0 | Apache-2.0 |
+| [blood-libs/psd-image](https://github.com/blood-libs/psd-image) | `psd-image` | Pure Blood zero-allocation Adobe Photoshop PSD and PSB codec library | library | 0 | MIT |
 | [blood-libs/nifti-neuro](https://github.com/blood-libs/nifti-neuro) | `nifti-neuro` | Pure Blood zero-dep NIfTI-1 and NIfTI-2 neuroimaging MRI codec library. | library | 0 | Apache-2.0 |
 | [blood-libs/npy-tensor](https://github.com/blood-libs/npy-tensor) | `npy-tensor` | Zero-allocation NumPy .npy v1.0/v2.0/v3.0 N-D tensor codec | library | 0 | MIT |
 | [blood-libs/ntlm-wire](https://github.com/blood-libs/ntlm-wire) | `ntlm-wire` | Zero-allocation NTLM v1/v2 authentication wire codec and crypto library | library | 0 | MIT |
