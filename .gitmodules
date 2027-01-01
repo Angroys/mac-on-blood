@@ -11716,3 +11716,8 @@
 	url = https://github.com/abtindahaei/bloodsplit.git
 	update = none
 	shallow = true
+[submodule "projects/databases-and-servers/bloodpress"]
+	path = projects/databases-and-servers/bloodpress
+	url = https://github.com/aclevo/bloodpress.git
+	update = none
+	shallow = true
