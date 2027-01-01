@@ -1,4 +1,4 @@
-# Libraries (493)
+# Libraries (500)
 
 [All topics](../README.md) · [Benchmarks](../benchmarks.md) · [Download a project](../README.md#download-a-project)
 
@@ -6,12 +6,19 @@ Reusable Blood packages for crypto, compression, parsing, math, and UI.
 
 Folders below are relative to `projects/libraries/`. Third-party projects are untested. Stars reflect the discovery date.
 
-[New projects (341)](#new-projects-341) · [Parsing and file formats (38)](#parsing-and-file-formats-38) · [Networking, APIs and SDKs (17)](#networking-apis-and-sdks-17) · [Data structures, search and algorithms (16)](#data-structures-search-and-algorithms-16) · [Math, science and geo (10)](#math-science-and-geo-10) · [Crypto, auth and security (12)](#crypto-auth-and-security-12) · [Terminal, CLI and logging (5)](#terminal-cli-and-logging-5) · [Graphics, UI and fonts (11)](#graphics-ui-and-fonts-11) · [Databases and storage (3)](#databases-and-storage-3) · [Runtime, async and interop (10)](#runtime-async-and-interop-10) · [Text and Unicode (12)](#text-and-unicode-12) · [Tokenizers and AI (8)](#tokenizers-and-ai-8) · [Library collections (10)](#library-collections-10)
+[New projects (348)](#new-projects-348) · [Parsing and file formats (38)](#parsing-and-file-formats-38) · [Networking, APIs and SDKs (17)](#networking-apis-and-sdks-17) · [Data structures, search and algorithms (16)](#data-structures-search-and-algorithms-16) · [Math, science and geo (10)](#math-science-and-geo-10) · [Crypto, auth and security (12)](#crypto-auth-and-security-12) · [Terminal, CLI and logging (5)](#terminal-cli-and-logging-5) · [Graphics, UI and fonts (11)](#graphics-ui-and-fonts-11) · [Databases and storage (3)](#databases-and-storage-3) · [Runtime, async and interop (10)](#runtime-async-and-interop-10) · [Text and Unicode (12)](#text-and-unicode-12) · [Tokenizers and AI (8)](#tokenizers-and-ai-8) · [Library collections (10)](#library-collections-10)
 
-## New projects (341)
+## New projects (348)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
+| [blood-libs/ipp-print](https://github.com/blood-libs/ipp-print) | `ipp-print` | Zero-allocation IPP wire codec library for RFC 8010/8011 and CUPS | library | 0 | MIT |
+| [blood-libs/json-patch](https://github.com/blood-libs/json-patch) | `json-patch` | JSON Patch, Pointer, Merge Patch, and Diff library for Blood | library | 0 | MIT |
+| [blood-libs/kerberos-wire](https://github.com/blood-libs/kerberos-wire) | `kerberos-wire` | Pure Blood Kerberos v5 ASN.1 DER binary wire codec library | library | 0 | Apache-2.0 |
+| [blood-libs/kurbo](https://github.com/blood-libs/kurbo) | `kurbo` | Pure Blood 2D computational curves and Bezier geometry library | library | 0 | MIT |
+| [blood-libs/las-lidar](https://github.com/blood-libs/las-lidar) | `las-lidar` | Zero-allocation ASPRS LAS 1.0-1.4 LiDAR point cloud codec library | library | 0 | MIT |
+| [blood-libs/lha-archive](https://github.com/blood-libs/lha-archive) | `lha-archive` | Pure Blood zero-allocation LHA/LZH archive codec library for compression and extraction | library | 0 | Apache-2.0 |
+| [blood-libs/linkify](https://github.com/blood-libs/linkify) | `linkify` | URL and email finder and span tokenizer library | library | 0 | MIT |
 | [blood-libs/gpt-mbr](https://github.com/blood-libs/gpt-mbr) | `gpt-mbr` | Zero-allocation UEFI GPT and legacy MBR partition codec library | library | 0 | Apache-2.0 |
 | [blood-libs/grib2-meteo](https://github.com/blood-libs/grib2-meteo) | `grib2-meteo` | Pure Blood zero-allocation GRIB2 meteorological grid codec supporting sections 0-8. | library | 0 | MIT |
 | [blood-libs/grok-patterns](https://github.com/blood-libs/grok-patterns) | `grok-patterns` | Compiles and matches Logstash/Elastic Grok structured log patterns with typed extraction. | library | 0 | Apache-2.0 |

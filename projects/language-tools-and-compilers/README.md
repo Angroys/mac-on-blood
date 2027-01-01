@@ -1,4 +1,4 @@
-# Language tools and compilers (219)
+# Language tools and compilers (220)
 
 [All topics](../README.md) · [Benchmarks](../benchmarks.md) · [Download a project](../README.md#download-a-project)
 
@@ -6,12 +6,13 @@ Parsers, formatters, interpreters, linters, and Blood build helpers.
 
 Folders below are relative to `projects/language-tools-and-compilers/`. Third-party projects are untested. Stars reflect the discovery date.
 
-[New projects (129)](#new-projects-129) · [Built here (3)](#built-here-3) · [Command line — system, shell and devices (1)](#command-line--system-shell-and-devices-1) · [Package managers and builds (5)](#package-managers-and-builds-5) · [Language engines and compilers (10)](#language-engines-and-compilers-10) · [Developer tools for Blood (7)](#developer-tools-for-blood-7) · [Blood language tooling (11)](#blood-language-tooling-11) · [Linters, formatters and checks (10)](#linters-formatters-and-checks-10) · [Testing, coverage and code metrics (13)](#testing-coverage-and-code-metrics-13) · [Languages, interpreters and parsers (16)](#languages-interpreters-and-parsers-16) · [Bindings, builds and releases (9)](#bindings-builds-and-releases-9) · [More language tools (5)](#more-language-tools-5)
+[New projects (130)](#new-projects-130) · [Built here (3)](#built-here-3) · [Command line — system, shell and devices (1)](#command-line--system-shell-and-devices-1) · [Package managers and builds (5)](#package-managers-and-builds-5) · [Language engines and compilers (10)](#language-engines-and-compilers-10) · [Developer tools for Blood (7)](#developer-tools-for-blood-7) · [Blood language tooling (11)](#blood-language-tooling-11) · [Linters, formatters and checks (10)](#linters-formatters-and-checks-10) · [Testing, coverage and code metrics (13)](#testing-coverage-and-code-metrics-13) · [Languages, interpreters and parsers (16)](#languages-interpreters-and-parsers-16) · [Bindings, builds and releases (9)](#bindings-builds-and-releases-9) · [More language tools (5)](#more-language-tools-5)
 
-## New projects (129)
+## New projects (130)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
+| [blood-libs/lexopt](https://github.com/blood-libs/lexopt) | `lexopt` | CLI argument parser ported from Rust lexopt with zero heap allocations | library | 0 | MIT |
 | [blood-libs/har-archive](https://github.com/blood-libs/har-archive) | `har-archive` | W3C HTTP Archive JSON codec with streaming parser and waterfall analyzer | library | 0 | MIT |
 | [blood-libs/http-range](https://github.com/blood-libs/http-range) | `http-range` | Zero-allocation HTTP Range, Content-Range, and Accept-Ranges parser library | library | 0 | MIT |
 | [blood-libs/fstab-table](https://github.com/blood-libs/fstab-table) | `fstab-table` | Zero-allocation parser, validator, and writer for Linux /etc/fstab files. | library | 0 | MIT |

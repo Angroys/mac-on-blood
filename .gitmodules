@@ -12226,3 +12226,53 @@
 	url = https://github.com/blood-libs/ico-icns.git
 	update = none
 	shallow = true
+[submodule "projects/web-and-network/ipnet-cidr"]
+	path = projects/web-and-network/ipnet-cidr
+	url = https://github.com/blood-libs/ipnet-cidr.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/ipp-print"]
+	path = projects/libraries/ipp-print
+	url = https://github.com/blood-libs/ipp-print.git
+	update = none
+	shallow = true
+[submodule "projects/systems-and-hardware/iso9660"]
+	path = projects/systems-and-hardware/iso9660
+	url = https://github.com/blood-libs/iso9660.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/json-patch"]
+	path = projects/libraries/json-patch
+	url = https://github.com/blood-libs/json-patch.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/kerberos-wire"]
+	path = projects/libraries/kerberos-wire
+	url = https://github.com/blood-libs/kerberos-wire.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/kurbo"]
+	path = projects/libraries/kurbo
+	url = https://github.com/blood-libs/kurbo.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/las-lidar"]
+	path = projects/libraries/las-lidar
+	url = https://github.com/blood-libs/las-lidar.git
+	update = none
+	shallow = true
+[submodule "projects/language-tools-and-compilers/lexopt"]
+	path = projects/language-tools-and-compilers/lexopt
+	url = https://github.com/blood-libs/lexopt.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/lha-archive"]
+	path = projects/libraries/lha-archive
+	url = https://github.com/blood-libs/lha-archive.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/linkify"]
+	path = projects/libraries/linkify
+	url = https://github.com/blood-libs/linkify.git
+	update = none
+	shallow = true
