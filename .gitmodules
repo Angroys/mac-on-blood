@@ -12331,3 +12331,58 @@
 	url = https://github.com/blood-libs/mobi-ebook.git
 	update = none
 	shallow = true
+[submodule "projects/libraries/modbus-wire"]
+	path = projects/libraries/modbus-wire
+	url = https://github.com/blood-libs/modbus-wire.git
+	update = none
+	shallow = true
+[submodule "projects/graphics-audio-and-games/mp3-audio"]
+	path = projects/graphics-audio-and-games/mp3-audio
+	url = https://github.com/blood-libs/mp3-audio.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/mpeg2ts-wire"]
+	path = projects/libraries/mpeg2ts-wire
+	url = https://github.com/blood-libs/mpeg2ts-wire.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/msi-installer"]
+	path = projects/libraries/msi-installer
+	url = https://github.com/blood-libs/msi-installer.git
+	update = none
+	shallow = true
+[submodule "projects/language-tools-and-compilers/mt940-swift"]
+	path = projects/language-tools-and-compilers/mt940-swift
+	url = https://github.com/blood-libs/mt940-swift.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/multiaddr"]
+	path = projects/libraries/multiaddr
+	url = https://github.com/blood-libs/multiaddr.git
+	update = none
+	shallow = true
+[submodule "projects/language-tools-and-compilers/musicxml"]
+	path = projects/language-tools-and-compilers/musicxml
+	url = https://github.com/blood-libs/musicxml.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/netcdf-cdf"]
+	path = projects/libraries/netcdf-cdf
+	url = https://github.com/blood-libs/netcdf-cdf.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/netlink-wire"]
+	path = projects/libraries/netlink-wire
+	url = https://github.com/blood-libs/netlink-wire.git
+	update = none
+	shallow = true
+[submodule "projects/language-tools-and-compilers/netrc-auth"]
+	path = projects/language-tools-and-compilers/netrc-auth
+	url = https://github.com/blood-libs/netrc-auth.git
+	update = none
+	shallow = true
+[submodule "projects/language-tools-and-compilers/nginx-config"]
+	path = projects/language-tools-and-compilers/nginx-config
+	url = https://github.com/blood-libs/nginx-config.git
+	update = none
+	shallow = true

@@ -1,4 +1,4 @@
-# Language tools and compilers (223)
+# Language tools and compilers (227)
 
 [All topics](../README.md) · [Benchmarks](../benchmarks.md) · [Download a project](../README.md#download-a-project)
 
@@ -6,12 +6,16 @@ Parsers, formatters, interpreters, linters, and Blood build helpers.
 
 Folders below are relative to `projects/language-tools-and-compilers/`. Third-party projects are untested. Stars reflect the discovery date.
 
-[New projects (133)](#new-projects-133) · [Built here (3)](#built-here-3) · [Command line — system, shell and devices (1)](#command-line--system-shell-and-devices-1) · [Package managers and builds (5)](#package-managers-and-builds-5) · [Language engines and compilers (10)](#language-engines-and-compilers-10) · [Developer tools for Blood (7)](#developer-tools-for-blood-7) · [Blood language tooling (11)](#blood-language-tooling-11) · [Linters, formatters and checks (10)](#linters-formatters-and-checks-10) · [Testing, coverage and code metrics (13)](#testing-coverage-and-code-metrics-13) · [Languages, interpreters and parsers (16)](#languages-interpreters-and-parsers-16) · [Bindings, builds and releases (9)](#bindings-builds-and-releases-9) · [More language tools (5)](#more-language-tools-5)
+[New projects (137)](#new-projects-137) · [Built here (3)](#built-here-3) · [Command line — system, shell and devices (1)](#command-line--system-shell-and-devices-1) · [Package managers and builds (5)](#package-managers-and-builds-5) · [Language engines and compilers (10)](#language-engines-and-compilers-10) · [Developer tools for Blood (7)](#developer-tools-for-blood-7) · [Blood language tooling (11)](#blood-language-tooling-11) · [Linters, formatters and checks (10)](#linters-formatters-and-checks-10) · [Testing, coverage and code metrics (13)](#testing-coverage-and-code-metrics-13) · [Languages, interpreters and parsers (16)](#languages-interpreters-and-parsers-16) · [Bindings, builds and releases (9)](#bindings-builds-and-releases-9) · [More language tools (5)](#more-language-tools-5)
 
-## New projects (133)
+## New projects (137)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
+| [blood-libs/mt940-swift](https://github.com/blood-libs/mt940-swift) | `mt940-swift` | SWIFT MT940 and SEPA/ZKA bank statement parser codec | library | 0 | MIT |
+| [blood-libs/musicxml](https://github.com/blood-libs/musicxml) | `musicxml` | MusicXML 4.0 zero-dependency parser, streamer, and writer library | library | 0 | MIT |
+| [blood-libs/netrc-auth](https://github.com/blood-libs/netrc-auth) | `netrc-auth` | Zero-allocation .netrc credential file parser and writer library in Blood | library | 0 | see repository |
+| [blood-libs/nginx-config](https://github.com/blood-libs/nginx-config) | `nginx-config` | Nginx configuration AST parser, semantic validator, and formatter library | library | 0 | Apache-2.0 |
 | [blood-libs/logfmt-kv](https://github.com/blood-libs/logfmt-kv) | `logfmt-kv` | Zero-allocation logfmt structured log parser and encoder library | library | 0 | MIT |
 | [blood-libs/makefile-ninja](https://github.com/blood-libs/makefile-ninja) | `makefile-ninja` | Pure Blood lossless parser, expander, and writer for Make and Ninja files. | library | 0 | Apache-2.0 |
 | [blood-libs/mediatype](https://github.com/blood-libs/mediatype) | `mediatype` | Pure Blood zero-allocation MIME media type parser, canonicalizer, and Accept header toolkit | library | 0 | MIT |

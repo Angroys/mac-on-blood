@@ -1,4 +1,4 @@
-# Libraries (508)
+# Libraries (514)
 
 [All topics](../README.md) · [Benchmarks](../benchmarks.md) · [Download a project](../README.md#download-a-project)
 
@@ -6,12 +6,18 @@ Reusable Blood packages for crypto, compression, parsing, math, and UI.
 
 Folders below are relative to `projects/libraries/`. Third-party projects are untested. Stars reflect the discovery date.
 
-[New projects (356)](#new-projects-356) · [Parsing and file formats (38)](#parsing-and-file-formats-38) · [Networking, APIs and SDKs (17)](#networking-apis-and-sdks-17) · [Data structures, search and algorithms (16)](#data-structures-search-and-algorithms-16) · [Math, science and geo (10)](#math-science-and-geo-10) · [Crypto, auth and security (12)](#crypto-auth-and-security-12) · [Terminal, CLI and logging (5)](#terminal-cli-and-logging-5) · [Graphics, UI and fonts (11)](#graphics-ui-and-fonts-11) · [Databases and storage (3)](#databases-and-storage-3) · [Runtime, async and interop (10)](#runtime-async-and-interop-10) · [Text and Unicode (12)](#text-and-unicode-12) · [Tokenizers and AI (8)](#tokenizers-and-ai-8) · [Library collections (10)](#library-collections-10)
+[New projects (362)](#new-projects-362) · [Parsing and file formats (38)](#parsing-and-file-formats-38) · [Networking, APIs and SDKs (17)](#networking-apis-and-sdks-17) · [Data structures, search and algorithms (16)](#data-structures-search-and-algorithms-16) · [Math, science and geo (10)](#math-science-and-geo-10) · [Crypto, auth and security (12)](#crypto-auth-and-security-12) · [Terminal, CLI and logging (5)](#terminal-cli-and-logging-5) · [Graphics, UI and fonts (11)](#graphics-ui-and-fonts-11) · [Databases and storage (3)](#databases-and-storage-3) · [Runtime, async and interop (10)](#runtime-async-and-interop-10) · [Text and Unicode (12)](#text-and-unicode-12) · [Tokenizers and AI (8)](#tokenizers-and-ai-8) · [Library collections (10)](#library-collections-10)
 
-## New projects (356)
+## New projects (362)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
+| [blood-libs/modbus-wire](https://github.com/blood-libs/modbus-wire) | `modbus-wire` | Pure Blood zero-alloc Modbus wire codec and PLC server context library | library | 0 | Apache-2.0 |
+| [blood-libs/mpeg2ts-wire](https://github.com/blood-libs/mpeg2ts-wire) | `mpeg2ts-wire` | Pure Blood zero-alloc MPEG-2 transport stream demuxer and muxer library | library | 0 | MIT |
+| [blood-libs/msi-installer](https://github.com/blood-libs/msi-installer) | `msi-installer` | Zero-dependency Windows Installer (.msi) reader and writer codec library | library | 0 | MIT |
+| [blood-libs/multiaddr](https://github.com/blood-libs/multiaddr) | `multiaddr` | Pure Blood implementation of IPFS/libp2p Multiaddresses with zero dependencies | library | 0 | MIT |
+| [blood-libs/netcdf-cdf](https://github.com/blood-libs/netcdf-cdf) | `netcdf-cdf` | Zero-allocation NetCDF-3 CDF-1/CDF-2 scientific N-D array codec library in Blood | library | 0 | MIT |
+| [blood-libs/netlink-wire](https://github.com/blood-libs/netlink-wire) | `netlink-wire` | Pure Blood zero-allocation Linux Netlink RFC 3549 wire codec library | library | 0 | MIT |
 | [blood-libs/lzfse-lzss](https://github.com/blood-libs/lzfse-lzss) | `lzfse-lzss` | Apple LZFSE and LZVN lossless compression codec library | library | 0 | MIT |
 | [blood-libs/magic-infer](https://github.com/blood-libs/magic-infer) | `magic-infer` | Zero-allocation magic-byte file type and MIME detector for 98 binary formats | library | 0 | MIT |
 | [blood-libs/matlab-mat](https://github.com/blood-libs/matlab-mat) | `matlab-mat` | Pure Blood codec for MATLAB Level 5 .mat scientific N-D arrays | library | 0 | MIT |
