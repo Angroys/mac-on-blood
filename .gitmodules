@@ -12671,3 +12671,63 @@
 	url = https://github.com/blood-libs/statrs.git
 	update = none
 	shallow = true
+[submodule "projects/libraries/strsim"]
+	path = projects/libraries/strsim
+	url = https://github.com/blood-libs/strsim.git
+	update = none
+	shallow = true
+[submodule "projects/language-tools-and-compilers/swf-flash"]
+	path = projects/language-tools-and-compilers/swf-flash
+	url = https://github.com/blood-libs/swf-flash.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/tiled-tmx"]
+	path = projects/libraries/tiled-tmx
+	url = https://github.com/blood-libs/tiled-tmx.git
+	update = none
+	shallow = true
+[submodule "projects/language-tools-and-compilers/typed-path"]
+	path = projects/language-tools-and-compilers/typed-path
+	url = https://github.com/blood-libs/typed-path.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/ublox-ubx"]
+	path = projects/libraries/ublox-ubx
+	url = https://github.com/blood-libs/ublox-ubx.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/unicode-bidi"]
+	path = projects/libraries/unicode-bidi
+	url = https://github.com/blood-libs/unicode-bidi.git
+	update = none
+	shallow = true
+[submodule "projects/language-tools-and-compilers/urlpattern"]
+	path = projects/language-tools-and-compilers/urlpattern
+	url = https://github.com/blood-libs/urlpattern.git
+	update = none
+	shallow = true
+[submodule "projects/language-tools-and-compilers/vcd-waveform"]
+	path = projects/language-tools-and-compilers/vcd-waveform
+	url = https://github.com/blood-libs/vcd-waveform.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/vdf-keyvalues"]
+	path = projects/libraries/vdf-keyvalues
+	url = https://github.com/blood-libs/vdf-keyvalues.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/vobsub-pgs"]
+	path = projects/libraries/vobsub-pgs
+	url = https://github.com/blood-libs/vobsub-pgs.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/vpk-wad"]
+	path = projects/libraries/vpk-wad
+	url = https://github.com/blood-libs/vpk-wad.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/wasm-encoder"]
+	path = projects/libraries/wasm-encoder
+	url = https://github.com/blood-libs/wasm-encoder.git
+	update = none
+	shallow = true

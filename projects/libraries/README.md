@@ -1,4 +1,4 @@
-# Libraries (554)
+# Libraries (562)
 
 [All topics](../README.md) · [Benchmarks](../benchmarks.md) · [Download a project](../README.md#download-a-project)
 
@@ -6,12 +6,20 @@ Reusable Blood packages for crypto, compression, parsing, math, and UI.
 
 Folders below are relative to `projects/libraries/`. Third-party projects are untested. Stars reflect the discovery date.
 
-[New projects (402)](#new-projects-402) · [Parsing and file formats (38)](#parsing-and-file-formats-38) · [Networking, APIs and SDKs (17)](#networking-apis-and-sdks-17) · [Data structures, search and algorithms (16)](#data-structures-search-and-algorithms-16) · [Math, science and geo (10)](#math-science-and-geo-10) · [Crypto, auth and security (12)](#crypto-auth-and-security-12) · [Terminal, CLI and logging (5)](#terminal-cli-and-logging-5) · [Graphics, UI and fonts (11)](#graphics-ui-and-fonts-11) · [Databases and storage (3)](#databases-and-storage-3) · [Runtime, async and interop (10)](#runtime-async-and-interop-10) · [Text and Unicode (12)](#text-and-unicode-12) · [Tokenizers and AI (8)](#tokenizers-and-ai-8) · [Library collections (10)](#library-collections-10)
+[New projects (410)](#new-projects-410) · [Parsing and file formats (38)](#parsing-and-file-formats-38) · [Networking, APIs and SDKs (17)](#networking-apis-and-sdks-17) · [Data structures, search and algorithms (16)](#data-structures-search-and-algorithms-16) · [Math, science and geo (10)](#math-science-and-geo-10) · [Crypto, auth and security (12)](#crypto-auth-and-security-12) · [Terminal, CLI and logging (5)](#terminal-cli-and-logging-5) · [Graphics, UI and fonts (11)](#graphics-ui-and-fonts-11) · [Databases and storage (3)](#databases-and-storage-3) · [Runtime, async and interop (10)](#runtime-async-and-interop-10) · [Text and Unicode (12)](#text-and-unicode-12) · [Tokenizers and AI (8)](#tokenizers-and-ai-8) · [Library collections (10)](#library-collections-10)
 
-## New projects (402)
+## New projects (410)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
+| [blood-libs/strsim](https://github.com/blood-libs/strsim) | `strsim` | Zero-allocation string similarity and edit distance library in pure Blood | library | 0 | MIT |
+| [blood-libs/tiled-tmx](https://github.com/blood-libs/tiled-tmx) | `tiled-tmx` | Blood library for encoding and decoding Tiled Map Editor XML files | library | 0 | MIT |
+| [blood-libs/ublox-ubx](https://github.com/blood-libs/ublox-ubx) | `ublox-ubx` | Zero-allocation UBX GNSS/GPS binary protocol codec library | library | 0 | MIT |
+| [blood-libs/unicode-bidi](https://github.com/blood-libs/unicode-bidi) | `unicode-bidi` | Pure Blood UAX #9 Unicode bidirectional algorithm library | library | 0 | Apache-2.0 |
+| [blood-libs/vdf-keyvalues](https://github.com/blood-libs/vdf-keyvalues) | `vdf-keyvalues` | Codec for Valve VDF KeyValues text and Steam Binary VDF | library | 0 | MIT |
+| [blood-libs/vobsub-pgs](https://github.com/blood-libs/vobsub-pgs) | `vobsub-pgs` | Zero-allocation DVD VobSub and Blu-ray PGS bitmap subtitle codec library | library | 0 | MIT |
+| [blood-libs/vpk-wad](https://github.com/blood-libs/vpk-wad) | `vpk-wad` | Pure Blood codec library for Valve VPK, Doom WAD, and Quake PAK archives | library | 0 | MIT |
+| [blood-libs/wasm-encoder](https://github.com/blood-libs/wasm-encoder) | `wasm-encoder` | Pure Blood WebAssembly 2.0 binary module encoder covering all 13 sections | library | 0 | Apache-2.0 |
 | [blood-libs/snowball-stemmer](https://github.com/blood-libs/snowball-stemmer) | `snowball-stemmer` | Pure Blood zero-allocation Snowball stemming library for six languages | library | 0 | MIT |
 | [blood-libs/someip-wire](https://github.com/blood-libs/someip-wire) | `someip-wire` | Zero-allocation AUTOSAR SOME/IP, SOME/IP-TP, and SOME/IP-SD wire codec library | library | 0 | see repository |
 | [blood-libs/soundfont-sf2](https://github.com/blood-libs/soundfont-sf2) | `soundfont-sf2` | Zero-alloc SoundFont 2.01/2.04 RIFF sfbk synthesizer bank codec library | library | 0 | MIT |
