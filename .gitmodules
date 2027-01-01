@@ -12731,3 +12731,58 @@
 	url = https://github.com/blood-libs/wasm-encoder.git
 	update = none
 	shallow = true
+[submodule "projects/language-tools-and-compilers/wayland-wire"]
+	path = projects/language-tools-and-compilers/wayland-wire
+	url = https://github.com/blood-libs/wayland-wire.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/weezl-lzw"]
+	path = projects/libraries/weezl-lzw
+	url = https://github.com/blood-libs/weezl-lzw.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/win-evtx"]
+	path = projects/libraries/win-evtx
+	url = https://github.com/blood-libs/win-evtx.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/win-lnk"]
+	path = projects/libraries/win-lnk
+	url = https://github.com/blood-libs/win-lnk.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/woothee-ua"]
+	path = projects/libraries/woothee-ua
+	url = https://github.com/blood-libs/woothee-ua.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/x11rb-wire"]
+	path = projects/libraries/x11rb-wire
+	url = https://github.com/blood-libs/x11rb-wire.git
+	update = none
+	shallow = true
+[submodule "projects/language-tools-and-compilers/x509-parser"]
+	path = projects/language-tools-and-compilers/x509-parser
+	url = https://github.com/blood-libs/x509-parser.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/xdr-rpc"]
+	path = projects/libraries/xdr-rpc
+	url = https://github.com/blood-libs/xdr-rpc.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/xorf"]
+	path = projects/libraries/xorf
+	url = https://github.com/blood-libs/xorf.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/xxhash"]
+	path = projects/libraries/xxhash
+	url = https://github.com/blood-libs/xxhash.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/zvariant-dbus"]
+	path = projects/libraries/zvariant-dbus
+	url = https://github.com/blood-libs/zvariant-dbus.git
+	update = none
+	shallow = true
