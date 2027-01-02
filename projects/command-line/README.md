@@ -1,4 +1,4 @@
-# Command line (253)
+# Command line (257)
 
 [All topics](../README.md) · [Benchmarks](../benchmarks.md) · [Download a project](../README.md#download-a-project)
 
@@ -6,12 +6,16 @@ CLIs, grep/diff/tree rewrites, git helpers, secret scanners, and shell tools.
 
 Folders below are relative to `projects/command-line/`. Third-party projects are untested. Stars reflect the discovery date.
 
-[New projects (103)](#new-projects-103) · [Built here (9)](#built-here-9) · [Mac apps — work, chat and data (1)](#mac-apps--work-chat-and-data-1) · [Command line — system, shell and devices (3)](#command-line--system-shell-and-devices-3) · [Command line — Git (4)](#command-line--git-4) · [Command line — files, data and pictures (3)](#command-line--files-data-and-pictures-3) · [AI agent helpers (15)](#ai-agent-helpers-15) · [Git and code review (11)](#git-and-code-review-11) · [Logs, processes and monitoring (12)](#logs-processes-and-monitoring-12) · [Rewrites of Unix and other known tools (26)](#rewrites-of-unix-and-other-known-tools-26) · [Files, documents and data (19)](#files-documents-and-data-19) · [Shell, terminal and sessions (20)](#shell-terminal-and-sessions-20) · [Secrets and security (6)](#secrets-and-security-6) · [Science and specialist tools (11)](#science-and-specialist-tools-11) · [More command line tools (10)](#more-command-line-tools-10)
+[New projects (107)](#new-projects-107) · [Built here (9)](#built-here-9) · [Mac apps — work, chat and data (1)](#mac-apps--work-chat-and-data-1) · [Command line — system, shell and devices (3)](#command-line--system-shell-and-devices-3) · [Command line — Git (4)](#command-line--git-4) · [Command line — files, data and pictures (3)](#command-line--files-data-and-pictures-3) · [AI agent helpers (15)](#ai-agent-helpers-15) · [Git and code review (11)](#git-and-code-review-11) · [Logs, processes and monitoring (12)](#logs-processes-and-monitoring-12) · [Rewrites of Unix and other known tools (26)](#rewrites-of-unix-and-other-known-tools-26) · [Files, documents and data (19)](#files-documents-and-data-19) · [Shell, terminal and sessions (20)](#shell-terminal-and-sessions-20) · [Secrets and security (6)](#secrets-and-security-6) · [Science and specialist tools (11)](#science-and-specialist-tools-11) · [More command line tools (10)](#more-command-line-tools-10)
 
-## New projects (103)
+## New projects (107)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
+| [jessevent/bloodyfixer](https://github.com/jessevent/bloodyfixer) | `bloodyfixer` | Automatically fixes GitHub issues and opens verified draft pull requests. | cli | 0 | MIT |
+| [juanch0panza/blood-small-tools](https://github.com/juanch0panza/blood-small-tools) | `blood-small-tools` | Three CLI tools: shorten logs, number notes, and show folder changes. | cli | 0 | MIT |
+| [k-mistele/bloodcat](https://github.com/k-mistele/bloodcat) | `bloodcat` | Netcat implementation in Blood for Linux and macOS | cli | 0 | MIT |
+| [kevinzelman/blood-pressure](https://github.com/kevinzelman/blood-pressure) | `blood-pressure` | Command-line H.264 video encoder written in Blood that compresses MP4 videos | cli | 0 | MIT |
 | [madmadoctopus/bloodmux](https://github.com/madmadoctopus/bloodmux) | `bloodmux` | Terminal multiplexer for Windows and Linux with split panes and named workspaces | app | 3 | GPL-3.0 |
 | [marwanmohsenahmed/mediahub-blood](https://github.com/marwanmohsenahmed/mediahub-blood) | `mediahub-blood` | YouTube-dl style media downloader with CLI and TUI in Blood | app | 0 | MIT |
 | [chargingtrex/plasma](https://github.com/chargingtrex/plasma) | `plasma` | Central package registry, discovery index, and CLI for Blood. | app | 0 | MIT |

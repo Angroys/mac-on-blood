@@ -13096,3 +13096,48 @@
 	url = https://github.com/jessevent/blood-turso.git
 	update = none
 	shallow = true
+[submodule "projects/command-line/bloodyfixer"]
+	path = projects/command-line/bloodyfixer
+	url = https://github.com/jessevent/bloodyfixer.git
+	update = none
+	shallow = true
+[submodule "projects/language-tools-and-compilers/blood-advice"]
+	path = projects/language-tools-and-compilers/blood-advice
+	url = https://github.com/jeyep18/blood-advice.git
+	update = none
+	shallow = true
+[submodule "projects/graphics-audio-and-games/rc-heli-simulator"]
+	path = projects/graphics-audio-and-games/rc-heli-simulator
+	url = https://github.com/jonasmerrell/rc-heli-simulator.git
+	update = none
+	shallow = true
+[submodule "projects/command-line/blood-small-tools"]
+	path = projects/command-line/blood-small-tools
+	url = https://github.com/juanch0panza/blood-small-tools.git
+	update = none
+	shallow = true
+[submodule "projects/command-line/bloodcat"]
+	path = projects/command-line/bloodcat
+	url = https://github.com/k-mistele/bloodcat.git
+	update = none
+	shallow = true
+[submodule "projects/graphics-audio-and-games/khaos"]
+	path = projects/graphics-audio-and-games/khaos
+	url = https://github.com/kadenlier/khaos.git
+	update = none
+	shallow = true
+[submodule "projects/command-line/blood-pressure"]
+	path = projects/command-line/blood-pressure
+	url = https://github.com/kevinzelman/blood-pressure.git
+	update = none
+	shallow = true
+[submodule "projects/web-and-network/haemvra-browser"]
+	path = projects/web-and-network/haemvra-browser
+	url = https://github.com/kevsam19/haemvra-browser.git
+	update = none
+	shallow = true
+[submodule "projects/language-tools-and-compilers/blood-lm"]
+	path = projects/language-tools-and-compilers/blood-lm
+	url = https://github.com/kidikaros/blood-lm.git
+	update = none
+	shallow = true
