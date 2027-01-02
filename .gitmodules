@@ -13336,3 +13336,13 @@
 	url = https://github.com/amitrawal1/mcpilot.git
 	update = none
 	shallow = true
+[submodule "projects/libraries/bpdf"]
+	path = projects/libraries/bpdf
+	url = https://github.com/anghellantolines/bpdf.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/bxlsxwriter"]
+	path = projects/libraries/bxlsxwriter
+	url = https://github.com/anghellantolines/bxlsxwriter.git
+	update = none
+	shallow = true
