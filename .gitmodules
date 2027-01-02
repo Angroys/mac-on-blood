@@ -13396,3 +13396,13 @@
 	url = https://github.com/codesankarx/bloody-redis.git
 	update = none
 	shallow = true
+[submodule "projects/libraries/blood-scoped-fs"]
+	path = projects/libraries/blood-scoped-fs
+	url = https://github.com/coreyro/blood-scoped-fs.git
+	update = none
+	shallow = true
+[submodule "projects/graphics-audio-and-games/blood-play"]
+	path = projects/graphics-audio-and-games/blood-play
+	url = https://github.com/crazyapps-vibe/blood-play.git
+	update = none
+	shallow = true
