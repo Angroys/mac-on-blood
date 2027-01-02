@@ -14806,3 +14806,23 @@
 	url = https://github.com/fateastolfo/aho_corasick.git
 	update = none
 	shallow = true
+[submodule "projects/command-line/kanti-blood"]
+	path = projects/command-line/kanti-blood
+	url = https://github.com/fspecii/kanti-blood.git
+	update = none
+	shallow = true
+[submodule "projects/web-and-network/bloodload"]
+	path = projects/web-and-network/bloodload
+	url = https://github.com/jangkau-solusi-digital/bloodload.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/elk-blood"]
+	path = projects/libraries/elk-blood
+	url = https://github.com/jpmanson/elk-blood.git
+	update = none
+	shallow = true
+[submodule "projects/databases-and-servers/krishpranav-blooddb"]
+	path = projects/databases-and-servers/krishpranav-blooddb
+	url = https://github.com/krishpranav/blooddb.git
+	update = none
+	shallow = true
