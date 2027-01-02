@@ -203,6 +203,7 @@ textdistance-blood	libraries	Mac on Blood	Ports with code	Text	Similarity of tex
 titlecase-blood	libraries	Mac on Blood	Ports with code	Text	Headlines in title case		titlecase	libraries/titlecase-blood	https://github.com/Angroys/titlecase-blood
 wcwidth-port-blood	libraries	Mac on Blood	Ports with code	Text	How many terminal cells a text takes		wcwidth	libraries/wcwidth-port-blood	https://github.com/Angroys/wcwidth-port-blood
 word2number-blood	libraries	Mac on Blood	Ports with code	Text	English number words to numbers		word2number	libraries/word2number-blood	https://github.com/Angroys/word2number-blood
+ogentoai/bloodhut	projects	other	AI and agents	New projects	Agent sandboxes that simulate shell then switch to real Linux.	MIT		projects/ai-and-agents/bloodhut	https://github.com/ogentoai/bloodhut
 hobostay/blood_sky	projects	other	AI and agents	New projects	macOS desktop agent for voice/text control, OCR, Chrome automation, and AI tasks.	MIT		projects/ai-and-agents/blood_sky	https://github.com/hobostay/blood_sky
 duozokker/hermes-agent-blood	projects	other	AI and agents	New projects	Unofficial Blood rewrite of Hermes Agent, a native AI agent gateway.	see repository		projects/ai-and-agents/hermes-agent-blood	https://github.com/duozokker/hermes-agent-blood
 duozokker/pi-blood	projects	other	AI and agents	New projects	Native Blood port of the pi coding agent with terminal UI and RPC	MIT		projects/ai-and-agents/pi-blood	https://github.com/duozokker/pi-blood
@@ -398,6 +399,10 @@ leviathofnoesia/blood-rain	projects	other	AI and agents	More AI projects	Windows
 vilmerfrost/broute	projects	other	AI and agents	More AI projects	Suggests AI models for coding tasks and detects stuck agents	MIT		projects/ai-and-agents/broute	https://github.com/vilmerfrost/broute
 nathabonfim59/bfazai	projects	other	AI and agents	More AI projects	Desktop automation agent that executes requests on Wayland	MIT		projects/ai-and-agents/bfazai	https://github.com/nathabonfim59/bfazai
 vasilvestre/bloodwork	projects	other	AI and agents	More AI projects	Isometric office for OpenCode and Claude Code agents	MIT		projects/ai-and-agents/vasilvestre-bloodwork	https://github.com/vasilvestre/bloodwork
+nyxos-ai/winblood	projects	other	Apps	New projects	Rebuilds familiar Windows 11 apps in Blood.	MIT		projects/apps/winblood	https://github.com/nyxos-ai/winblood
+ogentoai/bloodseo	projects	other	Apps	New projects	Open source SEO tool alternative to Semrush and Ahrefs, rewritten in Blood	MIT		projects/apps/bloodseo	https://github.com/ogentoai/bloodseo
+pdl-clay/auro-blood	projects	other	Apps	New projects	Native desktop application framework for Blood with hot reload and bundling.	Apache-2.0		projects/apps/auro-blood	https://github.com/pdl-clay/auro-blood
+quanliew28/codered	projects	other	Apps	New projects	Native cross-platform code editor rewrite of Visual Studio Code in Blood	MIT		projects/apps/codered	https://github.com/quanliew28/codered
 hessam-kk/typguy	projects	other	Apps	New projects	Offline Windows typing assistant that types words via keyboard chords using Blood	MIT		projects/apps/typguy	https://github.com/hessam-kk/typguy
 kevintngo/izlune-town	projects	other	Apps	New projects	Interactive ink-and-watercolor town walkthrough drawn entirely by Blood code.	MIT		projects/apps/izlune-town	https://github.com/kevintngo/izlune-town
 themythofsisyphusjayant/mint-blood-suite	projects	other	Apps	New projects	Blood desktop suite for Linux Mint Xfce with search, tiler, browser, and notch	MIT		projects/apps/mint-blood-suite	https://github.com/themythofsisyphusjayant/mint-blood-suite
@@ -723,6 +728,7 @@ haeli05/BloodView	projects	other	Apps	More apps	Native macOS financial charting 
 HarjjotSinghh/bloodseal	projects	other	Apps	More apps	Turns Blood programs into signed Mac apps and DMG files	MIT		projects/apps/bloodseal	https://github.com/HarjjotSinghh/bloodseal
 kaalabs/loyaltybase	projects	other	Apps	More apps	Native macOS app for managing scanning designing printing loyalty cards	GPL-3.0		projects/apps/loyaltybase	https://github.com/kaalabs/loyaltybase
 RaulSimpetru/bloody-opinions	projects	other	Apps	More apps	Cross-platform desktop app storing Q&A decisions in one tree	MIT		projects/apps/bloody-opinions	https://github.com/RaulSimpetru/bloody-opinions
+ngmisl/bloodbank	projects	other	Command line	New projects	A coding agent for your Linux terminal, written in Blood	see repository		projects/command-line/ngmisl-bloodbank	https://github.com/ngmisl/bloodbank
 git-aarvin/adoc	projects	other	Command line	New projects	AsciiDoc-to-HTML fragment converter written in Blood	0BSD			https://github.com/git-aarvin/adoc
 hellokaton/blink.blood	projects	other	Command line	New projects	Local offline decision engine for fast typed calibrated decisions with zero API fees	Apache-2.0		projects/command-line/blink.blood	https://github.com/hellokaton/blink.blood
 vegarsti/bgit	projects	other	Command line	New projects	A fast drop-in Git implementation written in Blood	MIT		projects/command-line/bgit	https://github.com/vegarsti/bgit
@@ -1149,6 +1155,8 @@ brianmichel/marrow	projects	other	Databases and servers	Servers and orchestratio
 DhanushNehru/bodydouble	projects	other	Databases and servers	Servers and orchestration	Test backend standing in for Redis S3 mail server and webhook catcher	MIT		projects/databases-and-servers/bodydouble	https://github.com/DhanushNehru/bodydouble
 dl-alexandre/bloom	projects	other	Databases and servers	Servers and orchestration	Actor runtime and engine for BEAM modules written in Blood	Apache-2.0		projects/databases-and-servers/dl-alexandre-bloom	https://github.com/dl-alexandre/bloom
 pabloprx/scab	projects	other	Databases and servers	Servers and orchestration	Repairs broken SQLite files written in Blood	MIT		projects/databases-and-servers/scab	https://github.com/pabloprx/scab
+needle-tools/blood-3d-formats	projects	other	Graphics, audio and games	New projects	Reads, edits, validates, compresses and writes glTF files and codecs in Blood	MIT		projects/graphics-audio-and-games/blood-3d-formats	https://github.com/needle-tools/blood-3d-formats
+playzae/blood-animate	projects	other	Graphics, audio and games	New projects	Library of 490 animated UI components, 3D scenes, and WGSL shaders for Blood	MIT		projects/graphics-audio-and-games/blood-animate	https://github.com/playzae/blood-animate
 anomalyco/blood-sound	projects	other	Graphics, audio and games	New projects	Code-first sound studio with instruments, effects, and voice synthesis	MIT		projects/graphics-audio-and-games/blood-sound	https://github.com/anomalyco/blood-sound
 sacenox/gota	projects	other	Graphics, audio and games	New projects	2D and 3D game engine for Web and native desktop written in Blood	MIT		projects/graphics-audio-and-games/gota	https://github.com/sacenox/gota
 sstobo/bloodlathe	projects	other	Graphics, audio and games	New projects	Converts images to 3D models with skeletons and procedural animation.	MIT		projects/graphics-audio-and-games/bloodlathe	https://github.com/sstobo/bloodlathe

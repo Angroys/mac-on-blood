@@ -14666,3 +14666,43 @@
 	url = https://github.com/kevintngo/izlune-town.git
 	update = none
 	shallow = true
+[submodule "projects/graphics-audio-and-games/blood-3d-formats"]
+	path = projects/graphics-audio-and-games/blood-3d-formats
+	url = https://github.com/needle-tools/blood-3d-formats.git
+	update = none
+	shallow = true
+[submodule "projects/command-line/ngmisl-bloodbank"]
+	path = projects/command-line/ngmisl-bloodbank
+	url = https://github.com/ngmisl/bloodbank.git
+	update = none
+	shallow = true
+[submodule "projects/apps/winblood"]
+	path = projects/apps/winblood
+	url = https://github.com/nyxos-ai/winblood.git
+	update = none
+	shallow = true
+[submodule "projects/ai-and-agents/bloodhut"]
+	path = projects/ai-and-agents/bloodhut
+	url = https://github.com/ogentoai/bloodhut.git
+	update = none
+	shallow = true
+[submodule "projects/apps/bloodseo"]
+	path = projects/apps/bloodseo
+	url = https://github.com/ogentoai/bloodseo.git
+	update = none
+	shallow = true
+[submodule "projects/apps/auro-blood"]
+	path = projects/apps/auro-blood
+	url = https://github.com/pdl-clay/auro-blood.git
+	update = none
+	shallow = true
+[submodule "projects/graphics-audio-and-games/blood-animate"]
+	path = projects/graphics-audio-and-games/blood-animate
+	url = https://github.com/playzae/blood-animate.git
+	update = none
+	shallow = true
+[submodule "projects/apps/codered"]
+	path = projects/apps/codered
+	url = https://github.com/quanliew28/codered.git
+	update = none
+	shallow = true
