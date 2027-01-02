@@ -13551,3 +13551,8 @@
 	url = https://github.com/kaustubhrai-89/haemoglobin.git
 	update = none
 	shallow = true
+[submodule "projects/ai-and-agents/bloodlust"]
+	path = projects/ai-and-agents/bloodlust
+	url = https://github.com/kilo-loco/bloodlust.git
+	update = none
+	shallow = true
