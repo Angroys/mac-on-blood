@@ -14526,3 +14526,48 @@
 	url = https://github.com/rogersau/bitblood.git
 	update = none
 	shallow = true
+[submodule "projects/command-line/potatui"]
+	path = projects/command-line/potatui
+	url = https://github.com/rusharz/potatui.git
+	update = none
+	shallow = true
+[submodule "projects/apps/bloodcube"]
+	path = projects/apps/bloodcube
+	url = https://github.com/saatvik333/bloodcube.git
+	update = none
+	shallow = true
+[submodule "projects/graphics-audio-and-games/gota"]
+	path = projects/graphics-audio-and-games/gota
+	url = https://github.com/sacenox/gota.git
+	update = none
+	shallow = true
+[submodule "projects/apps/bloodasr"]
+	path = projects/apps/bloodasr
+	url = https://github.com/saddexrnx/bloodasr.git
+	update = none
+	shallow = true
+[submodule "projects/systems-and-hardware/blood-embedded"]
+	path = projects/systems-and-hardware/blood-embedded
+	url = https://github.com/saie12/blood-embedded.git
+	update = none
+	shallow = true
+[submodule "projects/command-line/bloodbath"]
+	path = projects/command-line/bloodbath
+	url = https://github.com/samplebias/bloodbath.git
+	update = none
+	shallow = true
+[submodule "projects/command-line/blood-anydoc"]
+	path = projects/command-line/blood-anydoc
+	url = https://github.com/saravanan10393/blood-anydoc.git
+	update = none
+	shallow = true
+[submodule "projects/systems-and-hardware/bloodboxer"]
+	path = projects/systems-and-hardware/bloodboxer
+	url = https://github.com/shelter41/bloodboxer.git
+	update = none
+	shallow = true
+[submodule "projects/graphics-audio-and-games/bloodlathe"]
+	path = projects/graphics-audio-and-games/bloodlathe
+	url = https://github.com/sstobo/bloodlathe.git
+	update = none
+	shallow = true

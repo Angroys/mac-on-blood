@@ -1,4 +1,4 @@
-# Command line (291)
+# Command line (294)
 
 [All topics](../README.md) · [Benchmarks](../benchmarks.md) · [Download a project](../README.md#download-a-project)
 
@@ -6,12 +6,15 @@ CLIs, grep/diff/tree rewrites, git helpers, secret scanners, and shell tools.
 
 Folders below are relative to `projects/command-line/`. Third-party projects are untested. Stars reflect the discovery date.
 
-[New projects (141)](#new-projects-141) · [Built here (9)](#built-here-9) · [Mac apps — work, chat and data (1)](#mac-apps--work-chat-and-data-1) · [Command line — system, shell and devices (3)](#command-line--system-shell-and-devices-3) · [Command line — Git (4)](#command-line--git-4) · [Command line — files, data and pictures (3)](#command-line--files-data-and-pictures-3) · [AI agent helpers (15)](#ai-agent-helpers-15) · [Git and code review (11)](#git-and-code-review-11) · [Logs, processes and monitoring (12)](#logs-processes-and-monitoring-12) · [Rewrites of Unix and other known tools (26)](#rewrites-of-unix-and-other-known-tools-26) · [Files, documents and data (19)](#files-documents-and-data-19) · [Shell, terminal and sessions (20)](#shell-terminal-and-sessions-20) · [Secrets and security (6)](#secrets-and-security-6) · [Science and specialist tools (11)](#science-and-specialist-tools-11) · [More command line tools (10)](#more-command-line-tools-10)
+[New projects (144)](#new-projects-144) · [Built here (9)](#built-here-9) · [Mac apps — work, chat and data (1)](#mac-apps--work-chat-and-data-1) · [Command line — system, shell and devices (3)](#command-line--system-shell-and-devices-3) · [Command line — Git (4)](#command-line--git-4) · [Command line — files, data and pictures (3)](#command-line--files-data-and-pictures-3) · [AI agent helpers (15)](#ai-agent-helpers-15) · [Git and code review (11)](#git-and-code-review-11) · [Logs, processes and monitoring (12)](#logs-processes-and-monitoring-12) · [Rewrites of Unix and other known tools (26)](#rewrites-of-unix-and-other-known-tools-26) · [Files, documents and data (19)](#files-documents-and-data-19) · [Shell, terminal and sessions (20)](#shell-terminal-and-sessions-20) · [Secrets and security (6)](#secrets-and-security-6) · [Science and specialist tools (11)](#science-and-specialist-tools-11) · [More command line tools (10)](#more-command-line-tools-10)
 
-## New projects (141)
+## New projects (144)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
+| [rusharz/potatui](https://github.com/rusharz/potatui) | `potatui` | A mouse-first terminal UI code editor built with Blood | app | 2 | MIT |
+| [samplebias/bloodbath](https://github.com/samplebias/bloodbath) | `bloodbath` | Terminal coding agent written in Blood for building Blood projects. | cli | 4 | MIT |
+| [saravanan10393/blood-anydoc](https://github.com/saravanan10393/blood-anydoc) | `blood-anydoc` | Document-to-Markdown conversion tool written in Blood. | cli | 13 | MIT |
 | [mahimairaja/tinyasr.blood](https://github.com/mahimairaja/tinyasr.blood) | `tinyasr.blood` | Speech-to-text on Mac GPU using TinyASR model | cli | 325 | Apache-2.0 |
 | [ngmisl/blood-ocr](https://github.com/ngmisl/blood-ocr) | `blood-ocr` | Reads text from images using Tesseract models, written in Blood | cli | 2 | see repository |
 | [icmedev/blood-dlp](https://github.com/icmedev/blood-dlp) | `blood-dlp` | YouTube downloader CLI reimplemented in Blood, byte-identical to yt-dlp | cli | 7 | Unlicense |
