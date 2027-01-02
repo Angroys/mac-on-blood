@@ -203,6 +203,7 @@ textdistance-blood	libraries	Mac on Blood	Ports with code	Text	Similarity of tex
 titlecase-blood	libraries	Mac on Blood	Ports with code	Text	Headlines in title case		titlecase	libraries/titlecase-blood	https://github.com/Angroys/titlecase-blood
 wcwidth-port-blood	libraries	Mac on Blood	Ports with code	Text	How many terminal cells a text takes		wcwidth	libraries/wcwidth-port-blood	https://github.com/Angroys/wcwidth-port-blood
 word2number-blood	libraries	Mac on Blood	Ports with code	Text	English number words to numbers		word2number	libraries/word2number-blood	https://github.com/Angroys/word2number-blood
+bloodapps/bloodmodels	projects	other	AI and agents	New projects	Desktop app to deploy, control, and chat with AI models on Modal.	MIT		projects/ai-and-agents/bloodmodels	https://github.com/bloodapps/bloodmodels
 amitrawal1/mcpilot	projects	other	AI and agents	New projects	MCP server for GitHub access and code intelligence written in Blood	MIT		projects/ai-and-agents/mcpilot	https://github.com/amitrawal1/mcpilot
 abdelstark/bloodstream	projects	other	AI and agents	New projects	Event streaming service for agents with durable ordered logs and forking	Apache-2.0		projects/ai-and-agents/abdelstark-bloodstream	https://github.com/abdelstark/bloodstream
 mikechongcan/open-defense	projects	other	AI and agents	New projects	macOS app, CLI and daemon protecting code from coding agents.	Apache-2.0		projects/ai-and-agents/open-defense	https://github.com/mikechongcan/open-defense
@@ -361,6 +362,7 @@ leviathofnoesia/blood-rain	projects	other	AI and agents	More AI projects	Windows
 vilmerfrost/broute	projects	other	AI and agents	More AI projects	Suggests AI models for coding tasks and detects stuck agents	MIT		projects/ai-and-agents/broute	https://github.com/vilmerfrost/broute
 nathabonfim59/bfazai	projects	other	AI and agents	More AI projects	Desktop automation agent that executes requests on Wayland	MIT		projects/ai-and-agents/bfazai	https://github.com/nathabonfim59/bfazai
 vasilvestre/bloodwork	projects	other	AI and agents	More AI projects	Isometric office for OpenCode and Claude Code agents	MIT		projects/ai-and-agents/vasilvestre-bloodwork	https://github.com/vasilvestre/bloodwork
+bloodapps/bloodbridge	projects	other	Apps	New projects	Linux desktop app for Blood app accounts, API keys, and connectors.	MIT		projects/apps/bloodbridge	https://github.com/bloodapps/bloodbridge
 aungmyokyaw/agy-gui	projects	other	Apps	New projects	Native macOS GUI cockpit for Antigravity built mainly in Blood	MIT		projects/apps/agy-gui	https://github.com/aungmyokyaw/agy-gui
 avatar67/blood-roon	projects	other	Apps	New projects	Unofficial Roon remote control with native Linux GUI written in Blood.	MIT		projects/apps/blood-roon	https://github.com/avatar67/blood-roon
 agapenordev/bloodex	projects	other	Apps	New projects	Desktop app to discover and install applications written in the Blood language.	MIT		projects/apps/bloodex	https://github.com/agapenordev/bloodex

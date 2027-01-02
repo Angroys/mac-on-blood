@@ -13361,3 +13361,13 @@
 	url = https://github.com/avatar67/blood-roon.git
 	update = none
 	shallow = true
+[submodule "projects/apps/bloodbridge"]
+	path = projects/apps/bloodbridge
+	url = https://github.com/bloodapps/bloodbridge.git
+	update = none
+	shallow = true
+[submodule "projects/ai-and-agents/bloodmodels"]
+	path = projects/ai-and-agents/bloodmodels
+	url = https://github.com/bloodapps/bloodmodels.git
+	update = none
+	shallow = true
