@@ -1,4 +1,4 @@
-# AI and agents (171)
+# AI and agents (173)
 
 [All topics](../README.md) · [Benchmarks](../benchmarks.md) · [Download a project](../README.md#download-a-project)
 
@@ -6,12 +6,14 @@ MCP servers, coding-agent helpers, tokenizers, and local LLM tooling.
 
 Folders below are relative to `projects/ai-and-agents/`. Third-party projects are untested. Stars reflect the discovery date.
 
-[New projects (85)](#new-projects-85) · [Built here (7)](#built-here-7) · [Mac apps — work, chat and data (1)](#mac-apps--work-chat-and-data-1) · [AI and coding agents (16)](#ai-and-coding-agents-16) · [Coding agents and harnesses (9)](#coding-agents-and-harnesses-9) · [Agent frameworks and SDKs (6)](#agent-frameworks-and-sdks-6) · [MCP servers and agent tools (7)](#mcp-servers-and-agent-tools-7) · [Model inference and training (18)](#model-inference-and-training-18) · [Memory, context and search (10)](#memory-context-and-search-10) · [Usage and cost (3)](#usage-and-cost-3) · [Model APIs and clients (4)](#model-apis-and-clients-4) · [More AI projects (5)](#more-ai-projects-5)
+[New projects (87)](#new-projects-87) · [Built here (7)](#built-here-7) · [Mac apps — work, chat and data (1)](#mac-apps--work-chat-and-data-1) · [AI and coding agents (16)](#ai-and-coding-agents-16) · [Coding agents and harnesses (9)](#coding-agents-and-harnesses-9) · [Agent frameworks and SDKs (6)](#agent-frameworks-and-sdks-6) · [MCP servers and agent tools (7)](#mcp-servers-and-agent-tools-7) · [Model inference and training (18)](#model-inference-and-training-18) · [Memory, context and search (10)](#memory-context-and-search-10) · [Usage and cost (3)](#usage-and-cost-3) · [Model APIs and clients (4)](#model-apis-and-clients-4) · [More AI projects (5)](#more-ai-projects-5)
 
-## New projects (85)
+## New projects (87)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
+| [olostep-api/blood-sandbox](https://github.com/olostep-api/blood-sandbox) | `blood-sandbox` | CLI tool giving AI agents disposable Blood-native Linux VMs for code execution | cli | 18 | MIT |
+| [rchasman/blood-fall](https://github.com/rchasman/blood-fall) | `blood-fall` | Voice-first macOS desktop agent for controlling apps via voice or text. | app | 8 | MIT |
 | [magimetal/magi-code-blood](https://github.com/magimetal/magi-code-blood) | `magi-code-blood` | Terminal and desktop coding agent written in Blood | app | 3 | AGPL-3.0 |
 | [marlonsena/dsh-blood](https://github.com/marlonsena/dsh-blood) | `dsh-blood` | Lightweight ACP agent motor rewritten in Blood for DeepSeek Harness | cli | 5 | MIT |
 | [jayleaton/qwen4-blood-spark](https://github.com/jayleaton/qwen4-blood-spark) | `qwen4-blood-spark` | Native Blood CUDA inference engine for Qwen4-35B LLM server | server | 7 | Apache-2.0 |

@@ -13851,3 +13851,48 @@
 	url = https://github.com/nearbycoder/blood-web-games.git
 	update = none
 	shallow = true
+[submodule "projects/graphics-audio-and-games/retake"]
+	path = projects/graphics-audio-and-games/retake
+	url = https://github.com/nodetool-ai/retake.git
+	update = none
+	shallow = true
+[submodule "projects/systems-and-hardware/blood-esp"]
+	path = projects/systems-and-hardware/blood-esp
+	url = https://github.com/nskier/blood-esp.git
+	update = none
+	shallow = true
+[submodule "projects/command-line/pdfblood"]
+	path = projects/command-line/pdfblood
+	url = https://github.com/ohernandezdev/pdfblood.git
+	update = none
+	shallow = true
+[submodule "projects/ai-and-agents/blood-sandbox"]
+	path = projects/ai-and-agents/blood-sandbox
+	url = https://github.com/olostep-api/blood-sandbox.git
+	update = none
+	shallow = true
+[submodule "projects/command-line/osh-blood"]
+	path = projects/command-line/osh-blood
+	url = https://github.com/oneshell-sh/osh-blood.git
+	update = none
+	shallow = true
+[submodule "projects/apps/rastreus-bloodkit"]
+	path = projects/apps/rastreus-bloodkit
+	url = https://github.com/rastreus/bloodkit.git
+	update = none
+	shallow = true
+[submodule "projects/graphics-audio-and-games/godot-blood"]
+	path = projects/graphics-audio-and-games/godot-blood
+	url = https://github.com/rayonx/godot-blood.git
+	update = none
+	shallow = true
+[submodule "projects/ai-and-agents/blood-fall"]
+	path = projects/ai-and-agents/blood-fall
+	url = https://github.com/rchasman/blood-fall.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/biopsy"]
+	path = projects/libraries/biopsy
+	url = https://github.com/rvcas/biopsy.git
+	update = none
+	shallow = true
