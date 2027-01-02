@@ -13371,3 +13371,13 @@
 	url = https://github.com/bloodapps/bloodmodels.git
 	update = none
 	shallow = true
+[submodule "projects/libraries/bloodnative-blood-osc"]
+	path = projects/libraries/bloodnative-blood-osc
+	url = https://github.com/bloodnative/blood-osc.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/blotty"]
+	path = projects/libraries/blotty
+	url = https://github.com/bloodnative/blotty.git
+	update = none
+	shallow = true
