@@ -13516,3 +13516,8 @@
 	url = https://github.com/jasmin-patel-2110/blood-island.git
 	update = none
 	shallow = true
+[submodule "projects/libraries/blood-modal"]
+	path = projects/libraries/blood-modal
+	url = https://github.com/jezzahehn/blood-modal.git
+	update = none
+	shallow = true
