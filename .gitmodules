@@ -13441,3 +13441,8 @@
 	url = https://github.com/dinushan-s/bloody.git
 	update = none
 	shallow = true
+[submodule "projects/graphics-audio-and-games/oathblood"]
+	path = projects/graphics-audio-and-games/oathblood
+	url = https://github.com/dotjberg/oathblood.git
+	update = none
+	shallow = true
