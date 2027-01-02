@@ -13071,3 +13071,28 @@
 	url = https://github.com/hudger/tinker.git
 	update = none
 	shallow = true
+[submodule "projects/web-and-network/bloodkit-core"]
+	path = projects/web-and-network/bloodkit-core
+	url = https://github.com/humanaizeai/bloodkit-core.git
+	update = none
+	shallow = true
+[submodule "projects/graphics-audio-and-games/last-tram"]
+	path = projects/graphics-audio-and-games/last-tram
+	url = https://github.com/ishu-dev/last-tram.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/wikibot.blood"]
+	path = projects/libraries/wikibot.blood
+	url = https://github.com/itsnyoty/wikibot.blood.git
+	update = none
+	shallow = true
+[submodule "projects/web-and-network/itz-jitesh-blood-web"]
+	path = projects/web-and-network/itz-jitesh-blood-web
+	url = https://github.com/itz-jitesh/blood-web.git
+	update = none
+	shallow = true
+[submodule "projects/databases-and-servers/blood-turso"]
+	path = projects/databases-and-servers/blood-turso
+	url = https://github.com/jessevent/blood-turso.git
+	update = none
+	shallow = true

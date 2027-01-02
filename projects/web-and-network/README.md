@@ -1,4 +1,4 @@
-# Web and network (213)
+# Web and network (215)
 
 [All topics](../README.md) · [Benchmarks](../benchmarks.md) · [Download a project](../README.md#download-a-project)
 
@@ -6,12 +6,14 @@ HTTP servers, proxies, Matrix clients, DNS tools, and protocol parsers.
 
 Folders below are relative to `projects/web-and-network/`. Third-party projects are untested. Stars reflect the discovery date.
 
-[New projects (102)](#new-projects-102) · [Built here (2)](#built-here-2) · [Mac apps — work, chat and data (1)](#mac-apps--work-chat-and-data-1) · [Mac apps — screen and media (1)](#mac-apps--screen-and-media-1) · [Browsers and web (5)](#browsers-and-web-5) · [Command line — files, data and pictures (1)](#command-line--files-data-and-pictures-1) · [Web frameworks and UI (19)](#web-frameworks-and-ui-19) · [Static sites and publishing (7)](#static-sites-and-publishing-7) · [Servers, gateways and MCP servers (17)](#servers-gateways-and-mcp-servers-17) · [HTTP, API clients and SDKs (14)](#http-api-clients-and-sdks-14) · [Protocols and networking (14)](#protocols-and-networking-14) · [Search, feeds and downloads (4)](#search-feeds-and-downloads-4) · [Chat and messaging (7)](#chat-and-messaging-7) · [Browsers, engines and automation (6)](#browsers-engines-and-automation-6) · [Streaming, sharing and remote access (8)](#streaming-sharing-and-remote-access-8) · [Sign-in and security (5)](#sign-in-and-security-5)
+[New projects (104)](#new-projects-104) · [Built here (2)](#built-here-2) · [Mac apps — work, chat and data (1)](#mac-apps--work-chat-and-data-1) · [Mac apps — screen and media (1)](#mac-apps--screen-and-media-1) · [Browsers and web (5)](#browsers-and-web-5) · [Command line — files, data and pictures (1)](#command-line--files-data-and-pictures-1) · [Web frameworks and UI (19)](#web-frameworks-and-ui-19) · [Static sites and publishing (7)](#static-sites-and-publishing-7) · [Servers, gateways and MCP servers (17)](#servers-gateways-and-mcp-servers-17) · [HTTP, API clients and SDKs (14)](#http-api-clients-and-sdks-14) · [Protocols and networking (14)](#protocols-and-networking-14) · [Search, feeds and downloads (4)](#search-feeds-and-downloads-4) · [Chat and messaging (7)](#chat-and-messaging-7) · [Browsers, engines and automation (6)](#browsers-engines-and-automation-6) · [Streaming, sharing and remote access (8)](#streaming-sharing-and-remote-access-8) · [Sign-in and security (5)](#sign-in-and-security-5)
 
-## New projects (102)
+## New projects (104)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
+| [humanaizeai/bloodkit-core](https://github.com/humanaizeai/bloodkit-core) | `bloodkit-core` | Self-hosted WebRTC audio server and RTP packet library | server | 0 | Apache-2.0 |
+| [itz-jitesh/blood-web](https://github.com/itz-jitesh/blood-web) | `itz-jitesh-blood-web` | Terminal web engine for search, fetch, scrape, and privacy audit via HTTP API. | server | 0 | MIT |
 | [hemorva-hq/hemorva](https://github.com/hemorva-hq/hemorva) | `hemorva` | Minimalist HTTP framework for Blood | library | 0 | MIT |
 | [godfatherangle/bloodrecon](https://github.com/godfatherangle/bloodrecon) | `bloodrecon` | Unified Linux bug bounty and web security framework written in Blood | app | 0 | MIT |
 | [crazyfondpeace/blood-antibrowser](https://github.com/crazyfondpeace/blood-antibrowser) | `blood-antibrowser` | Local multi-profile browser manager with isolated profiles and fingerprints | app | 3 | MIT |
