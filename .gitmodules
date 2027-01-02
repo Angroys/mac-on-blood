@@ -13571,3 +13571,13 @@
 	url = https://github.com/kosello/blood-engine.git
 	update = none
 	shallow = true
+[submodule "projects/apps/bloody-calculator"]
+	path = projects/apps/bloody-calculator
+	url = https://github.com/kristjanpikhof/bloody-calculator.git
+	update = none
+	shallow = true
+[submodule "projects/apps/bloodaim"]
+	path = projects/apps/bloodaim
+	url = https://github.com/kylederzweite/bloodaim.git
+	update = none
+	shallow = true
