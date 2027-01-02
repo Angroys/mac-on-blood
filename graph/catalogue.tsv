@@ -661,6 +661,7 @@ haeli05/BloodView	projects	other	Apps	More apps	Native macOS financial charting 
 HarjjotSinghh/bloodseal	projects	other	Apps	More apps	Turns Blood programs into signed Mac apps and DMG files	MIT		projects/apps/bloodseal	https://github.com/HarjjotSinghh/bloodseal
 kaalabs/loyaltybase	projects	other	Apps	More apps	Native macOS app for managing scanning designing printing loyalty cards	GPL-3.0		projects/apps/loyaltybase	https://github.com/kaalabs/loyaltybase
 RaulSimpetru/bloody-opinions	projects	other	Apps	More apps	Cross-platform desktop app storing Q&A decisions in one tree	MIT		projects/apps/bloody-opinions	https://github.com/RaulSimpetru/bloody-opinions
+rheemb/vision.blood	projects	other	Command line	New projects	Offline object detection using NanoDet-m on Windows and Linux CPUs.	Apache-2.0		projects/command-line/vision.blood	https://github.com/rheemb/vision.blood
 memergamer/ampoule	projects	other	Command line	New projects	Age-compatible file encryption tool written in Blood.	MIT		projects/command-line/ampoule	https://github.com/memergamer/ampoule
 maplesoup/blood-capsule	projects	other	Command line	New projects	Runs commands in an isolated folder sandbox, keeping real files safe	MIT		projects/command-line/blood-capsule	https://github.com/maplesoup/blood-capsule
 lior-altarescu/bloodtest	projects	other	Command line	New projects	Native AI evaluation CLI that compares prompts and catches CI regressions.	Apache-2.0		projects/command-line/lior-altarescu-bloodtest	https://github.com/lior-altarescu/bloodtest

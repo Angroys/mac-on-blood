@@ -13711,3 +13711,8 @@
 	url = https://github.com/nocturnalabs/hemo.git
 	update = none
 	shallow = true
+[submodule "projects/command-line/vision.blood"]
+	path = projects/command-line/vision.blood
+	url = https://github.com/rheemb/vision.blood.git
+	update = none
+	shallow = true
