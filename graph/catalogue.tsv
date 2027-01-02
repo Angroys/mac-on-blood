@@ -358,6 +358,9 @@ leviathofnoesia/blood-rain	projects	other	AI and agents	More AI projects	Windows
 vilmerfrost/broute	projects	other	AI and agents	More AI projects	Suggests AI models for coding tasks and detects stuck agents	MIT		projects/ai-and-agents/broute	https://github.com/vilmerfrost/broute
 nathabonfim59/bfazai	projects	other	AI and agents	More AI projects	Desktop automation agent that executes requests on Wayland	MIT		projects/ai-and-agents/bfazai	https://github.com/nathabonfim59/bfazai
 vasilvestre/bloodwork	projects	other	AI and agents	More AI projects	Isometric office for OpenCode and Claude Code agents	MIT		projects/ai-and-agents/vasilvestre-bloodwork	https://github.com/vasilvestre/bloodwork
+krieg2065/bloodflow	projects	other	Apps	New projects	Private local speech dictation app for Mac and Windows	GPL-3.0		projects/apps/bloodflow	https://github.com/krieg2065/bloodflow
+lavsarkari/bloodlight	projects	other	Apps	New projects	Keyboard command launcher and Spotlight alternative for Windows 10/11.	MIT		projects/apps/lavsarkari-bloodlight	https://github.com/lavsarkari/bloodlight
+le-xuan-thang/bloodvox	projects	other	Apps	New projects	Voice typing macOS app that types spoken words offline or via server	MIT		projects/apps/bloodvox	https://github.com/le-xuan-thang/bloodvox
 happydeathhd/hd_party_bot_blood	projects	other	Apps	New projects	Telegram party bot written in Blood	MIT		projects/apps/hd_party_bot_blood	https://github.com/happydeathhd/hd_party_bot_blood
 hmarzban/bloodhush	projects	other	Apps	New projects	Desktop dictation app that transcribes speech locally using TinyASR	Apache-2.0		projects/apps/bloodhush	https://github.com/hmarzban/bloodhush
 hortonsoftware/blood-moon	projects	other	Apps	New projects	Remote desktop app to view and control Windows PCs and Macs	MIT		projects/apps/blood-moon	https://github.com/hortonsoftware/blood-moon
@@ -622,6 +625,7 @@ haeli05/BloodView	projects	other	Apps	More apps	Native macOS financial charting 
 HarjjotSinghh/bloodseal	projects	other	Apps	More apps	Turns Blood programs into signed Mac apps and DMG files	MIT		projects/apps/bloodseal	https://github.com/HarjjotSinghh/bloodseal
 kaalabs/loyaltybase	projects	other	Apps	More apps	Native macOS app for managing scanning designing printing loyalty cards	GPL-3.0		projects/apps/loyaltybase	https://github.com/kaalabs/loyaltybase
 RaulSimpetru/bloody-opinions	projects	other	Apps	More apps	Cross-platform desktop app storing Q&A decisions in one tree	MIT		projects/apps/bloody-opinions	https://github.com/RaulSimpetru/bloody-opinions
+kishann911/backflow	projects	other	Command line	New projects	Records Blood program runs to step backwards from crashes and inspect values.	MIT		projects/command-line/backflow	https://github.com/kishann911/backflow
 jessevent/bloodyfixer	projects	other	Command line	New projects	Automatically fixes GitHub issues and opens verified draft pull requests.	MIT		projects/command-line/bloodyfixer	https://github.com/jessevent/bloodyfixer
 juanch0panza/blood-small-tools	projects	other	Command line	New projects	Three CLI tools: shorten logs, number notes, and show folder changes.	MIT		projects/command-line/blood-small-tools	https://github.com/juanch0panza/blood-small-tools
 k-mistele/bloodcat	projects	other	Command line	New projects	Netcat implementation in Blood for Linux and macOS	MIT		projects/command-line/bloodcat	https://github.com/k-mistele/bloodcat

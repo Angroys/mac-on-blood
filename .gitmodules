@@ -13141,3 +13141,23 @@
 	url = https://github.com/kidikaros/blood-lm.git
 	update = none
 	shallow = true
+[submodule "projects/command-line/backflow"]
+	path = projects/command-line/backflow
+	url = https://github.com/kishann911/backflow.git
+	update = none
+	shallow = true
+[submodule "projects/apps/bloodflow"]
+	path = projects/apps/bloodflow
+	url = https://github.com/krieg2065/bloodflow.git
+	update = none
+	shallow = true
+[submodule "projects/apps/lavsarkari-bloodlight"]
+	path = projects/apps/lavsarkari-bloodlight
+	url = https://github.com/lavsarkari/bloodlight.git
+	update = none
+	shallow = true
+[submodule "projects/apps/bloodvox"]
+	path = projects/apps/bloodvox
+	url = https://github.com/le-xuan-thang/bloodvox.git
+	update = none
+	shallow = true
