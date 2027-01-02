@@ -13696,3 +13696,8 @@
 	url = https://github.com/namiumm/giga-blood.git
 	update = none
 	shallow = true
+[submodule "projects/graphics-audio-and-games/joystick-doctor-blood"]
+	path = projects/graphics-audio-and-games/joystick-doctor-blood
+	url = https://github.com/nandstudio/joystick-doctor-blood.git
+	update = none
+	shallow = true
