@@ -14896,3 +14896,13 @@
 	url = https://github.com/yanstd888/superblood.git
 	update = none
 	shallow = true
+[submodule "projects/graphics-audio-and-games/kardashev-blood"]
+	path = projects/graphics-audio-and-games/kardashev-blood
+	url = https://github.com/bbj32/kardashev-blood.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/bloodykv"]
+	path = projects/libraries/bloodykv
+	url = https://github.com/bloodydb/bloodykv.git
+	update = none
+	shallow = true
