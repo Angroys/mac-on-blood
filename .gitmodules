@@ -13471,3 +13471,13 @@
 	url = https://github.com/felixallistar/puffer-blood-mahjong.git
 	update = none
 	shallow = true
+[submodule "projects/command-line/bloodtop"]
+	path = projects/command-line/bloodtop
+	url = https://github.com/firdous-bhat/bloodtop.git
+	update = none
+	shallow = true
+[submodule "projects/apps/hostscope"]
+	path = projects/apps/hostscope
+	url = https://github.com/firdous-bhat/hostscope.git
+	update = none
+	shallow = true
