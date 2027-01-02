@@ -13681,3 +13681,18 @@
 	url = https://github.com/mralexfreeman/picasso-blood-edition.git
 	update = none
 	shallow = true
+[submodule "projects/libraries/blood-kittv"]
+	path = projects/libraries/blood-kittv
+	url = https://github.com/muzzito/blood-kittv.git
+	update = none
+	shallow = true
+[submodule "projects/apps/hyperqcy-blood"]
+	path = projects/apps/hyperqcy-blood
+	url = https://github.com/myselly/hyperqcy-blood.git
+	update = none
+	shallow = true
+[submodule "projects/graphics-audio-and-games/giga-blood"]
+	path = projects/graphics-audio-and-games/giga-blood
+	url = https://github.com/namiumm/giga-blood.git
+	update = none
+	shallow = true
