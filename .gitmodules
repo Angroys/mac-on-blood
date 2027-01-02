@@ -13596,3 +13596,13 @@
 	url = https://github.com/lior-altarescu/bloodtest.git
 	update = none
 	shallow = true
+[submodule "projects/graphics-audio-and-games/three.blood"]
+	path = projects/graphics-audio-and-games/three.blood
+	url = https://github.com/lucashiago/three.blood.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/blood-cuda"]
+	path = projects/libraries/blood-cuda
+	url = https://github.com/luciftias/blood-cuda.git
+	update = none
+	shallow = true
