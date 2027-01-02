@@ -13236,3 +13236,63 @@
 	url = https://github.com/nicolaspadari/relay.git
 	update = none
 	shallow = true
+[submodule "projects/libraries/bloodbencode"]
+	path = projects/libraries/bloodbencode
+	url = https://github.com/1rayhan-r/bloodbencode.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/bloodcrc"]
+	path = projects/libraries/bloodcrc
+	url = https://github.com/1rayhan-r/bloodcrc.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/blooddpll"]
+	path = projects/libraries/blooddpll
+	url = https://github.com/1rayhan-r/blooddpll.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/bloodexpr"]
+	path = projects/libraries/bloodexpr
+	url = https://github.com/1rayhan-r/bloodexpr.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/bloodgraph"]
+	path = projects/libraries/bloodgraph
+	url = https://github.com/1rayhan-r/bloodgraph.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/bloodheap"]
+	path = projects/libraries/bloodheap
+	url = https://github.com/1rayhan-r/bloodheap.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/bloodhuffman"]
+	path = projects/libraries/bloodhuffman
+	url = https://github.com/1rayhan-r/bloodhuffman.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/bloodlinalg"]
+	path = projects/libraries/bloodlinalg
+	url = https://github.com/1rayhan-r/bloodlinalg.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/bloodlru"]
+	path = projects/libraries/bloodlru
+	url = https://github.com/1rayhan-r/bloodlru.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/bloodpunycode"]
+	path = projects/libraries/bloodpunycode
+	url = https://github.com/1rayhan-r/bloodpunycode.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/bloodratelimit"]
+	path = projects/libraries/bloodratelimit
+	url = https://github.com/1rayhan-r/bloodratelimit.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/bloodrsa"]
+	path = projects/libraries/bloodrsa
+	url = https://github.com/1rayhan-r/bloodrsa.git
+	update = none
+	shallow = true
