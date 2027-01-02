@@ -13296,3 +13296,13 @@
 	url = https://github.com/1rayhan-r/bloodrsa.git
 	update = none
 	shallow = true
+[submodule "projects/libraries/bloodtrie"]
+	path = projects/libraries/bloodtrie
+	url = https://github.com/1rayhan-r/bloodtrie.git
+	update = none
+	shallow = true
+[submodule "projects/graphics-audio-and-games/forest-blood"]
+	path = projects/graphics-audio-and-games/forest-blood
+	url = https://github.com/4cecoder/forest-blood.git
+	update = none
+	shallow = true
