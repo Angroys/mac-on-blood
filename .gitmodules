@@ -13706,3 +13706,8 @@
 	url = https://github.com/nikhiluuuuuuuuu/shuddhi-blood.git
 	update = none
 	shallow = true
+[submodule "projects/graphics-audio-and-games/hemo"]
+	path = projects/graphics-audio-and-games/hemo
+	url = https://github.com/nocturnalabs/hemo.git
+	update = none
+	shallow = true
