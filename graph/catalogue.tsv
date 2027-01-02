@@ -637,6 +637,7 @@ haeli05/BloodView	projects	other	Apps	More apps	Native macOS financial charting 
 HarjjotSinghh/bloodseal	projects	other	Apps	More apps	Turns Blood programs into signed Mac apps and DMG files	MIT		projects/apps/bloodseal	https://github.com/HarjjotSinghh/bloodseal
 kaalabs/loyaltybase	projects	other	Apps	More apps	Native macOS app for managing scanning designing printing loyalty cards	GPL-3.0		projects/apps/loyaltybase	https://github.com/kaalabs/loyaltybase
 RaulSimpetru/bloody-opinions	projects	other	Apps	More apps	Cross-platform desktop app storing Q&A decisions in one tree	MIT		projects/apps/bloody-opinions	https://github.com/RaulSimpetru/bloody-opinions
+brukco/bloodproof	projects	other	Command line	New projects	Rattle-style verifier and ML-DSA-signed proof gate for Blood	MIT		projects/command-line/bloodproof	https://github.com/brukco/bloodproof
 0xns3c/bloodline	projects	other	Command line	New projects	CLI subdomain enumerator using certificate transparency sources with live terminal probing results	MIT		projects/command-line/0xns3c-bloodline	https://github.com/0xns3c/bloodline
 kishann911/backflow	projects	other	Command line	New projects	Records Blood program runs to step backwards from crashes and inspect values.	MIT		projects/command-line/backflow	https://github.com/kishann911/backflow
 jessevent/bloodyfixer	projects	other	Command line	New projects	Automatically fixes GitHub issues and opens verified draft pull requests.	MIT		projects/command-line/bloodyfixer	https://github.com/jessevent/bloodyfixer

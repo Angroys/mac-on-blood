@@ -13381,3 +13381,8 @@
 	url = https://github.com/bloodnative/blotty.git
 	update = none
 	shallow = true
+[submodule "projects/command-line/bloodproof"]
+	path = projects/command-line/bloodproof
+	url = https://github.com/brukco/bloodproof.git
+	update = none
+	shallow = true
