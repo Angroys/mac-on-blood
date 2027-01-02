@@ -13586,3 +13586,13 @@
 	url = https://github.com/lachine1/pi-blood.git
 	update = none
 	shallow = true
+[submodule "projects/web-and-network/bloodcommandcenter"]
+	path = projects/web-and-network/bloodcommandcenter
+	url = https://github.com/linuxgameruk/bloodcommandcenter.git
+	update = none
+	shallow = true
+[submodule "projects/command-line/lior-altarescu-bloodtest"]
+	path = projects/command-line/lior-altarescu-bloodtest
+	url = https://github.com/lior-altarescu/bloodtest.git
+	update = none
+	shallow = true
