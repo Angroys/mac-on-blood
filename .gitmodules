@@ -13406,3 +13406,8 @@
 	url = https://github.com/crazyapps-vibe/blood-play.git
 	update = none
 	shallow = true
+[submodule "projects/libraries/blood-libraries"]
+	path = projects/libraries/blood-libraries
+	url = https://github.com/dagruman/blood-libraries.git
+	update = none
+	shallow = true
