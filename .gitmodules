@@ -12856,3 +12856,53 @@
 	url = https://github.com/leonibeldev/blood-currency.git
 	update = none
 	shallow = true
+[submodule "projects/apps/lordemonad-bloodline"]
+	path = projects/apps/lordemonad-bloodline
+	url = https://github.com/lordemonad/bloodline.git
+	update = none
+	shallow = true
+[submodule "projects/web-and-network/pluto-blood"]
+	path = projects/web-and-network/pluto-blood
+	url = https://github.com/m2af/pluto-blood.git
+	update = none
+	shallow = true
+[submodule "projects/graphics-audio-and-games/minecraft-blood"]
+	path = projects/graphics-audio-and-games/minecraft-blood
+	url = https://github.com/maazx67/minecraft-blood.git
+	update = none
+	shallow = true
+[submodule "projects/command-line/bloodmux"]
+	path = projects/command-line/bloodmux
+	url = https://github.com/madmadoctopus/bloodmux.git
+	update = none
+	shallow = true
+[submodule "projects/databases-and-servers/bloodust"]
+	path = projects/databases-and-servers/bloodust
+	url = https://github.com/makto94/bloodust.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/malodeity-bloodstream"]
+	path = projects/libraries/malodeity-bloodstream
+	url = https://github.com/malodeity/bloodstream.git
+	update = none
+	shallow = true
+[submodule "projects/apps/monacula"]
+	path = projects/apps/monacula
+	url = https://github.com/mark-life/monacula.git
+	update = none
+	shallow = true
+[submodule "projects/command-line/mediahub-blood"]
+	path = projects/command-line/mediahub-blood
+	url = https://github.com/marwanmohsenahmed/mediahub-blood.git
+	update = none
+	shallow = true
+[submodule "projects/ai-and-agents/corte"]
+	path = projects/ai-and-agents/corte
+	url = https://github.com/math-300/corte.git
+	update = none
+	shallow = true
+[submodule "projects/graphics-audio-and-games/bchess"]
+	path = projects/graphics-audio-and-games/bchess
+	url = https://github.com/matwunder/bchess.git
+	update = none
+	shallow = true

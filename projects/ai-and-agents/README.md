@@ -1,4 +1,4 @@
-# AI and agents (148)
+# AI and agents (149)
 
 [All topics](../README.md) · [Benchmarks](../benchmarks.md) · [Download a project](../README.md#download-a-project)
 
@@ -6,12 +6,13 @@ MCP servers, coding-agent helpers, tokenizers, and local LLM tooling.
 
 Folders below are relative to `projects/ai-and-agents/`. Third-party projects are untested. Stars reflect the discovery date.
 
-[New projects (62)](#new-projects-62) · [Built here (7)](#built-here-7) · [Mac apps — work, chat and data (1)](#mac-apps--work-chat-and-data-1) · [AI and coding agents (16)](#ai-and-coding-agents-16) · [Coding agents and harnesses (9)](#coding-agents-and-harnesses-9) · [Agent frameworks and SDKs (6)](#agent-frameworks-and-sdks-6) · [MCP servers and agent tools (7)](#mcp-servers-and-agent-tools-7) · [Model inference and training (18)](#model-inference-and-training-18) · [Memory, context and search (10)](#memory-context-and-search-10) · [Usage and cost (3)](#usage-and-cost-3) · [Model APIs and clients (4)](#model-apis-and-clients-4) · [More AI projects (5)](#more-ai-projects-5)
+[New projects (63)](#new-projects-63) · [Built here (7)](#built-here-7) · [Mac apps — work, chat and data (1)](#mac-apps--work-chat-and-data-1) · [AI and coding agents (16)](#ai-and-coding-agents-16) · [Coding agents and harnesses (9)](#coding-agents-and-harnesses-9) · [Agent frameworks and SDKs (6)](#agent-frameworks-and-sdks-6) · [MCP servers and agent tools (7)](#mcp-servers-and-agent-tools-7) · [Model inference and training (18)](#model-inference-and-training-18) · [Memory, context and search (10)](#memory-context-and-search-10) · [Usage and cost (3)](#usage-and-cost-3) · [Model APIs and clients (4)](#model-apis-and-clients-4) · [More AI projects (5)](#more-ai-projects-5)
 
-## New projects (62)
+## New projects (63)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
+| [math-300/corte](https://github.com/math-300/corte) | `corte` | Spanish video editing desk for Hermes agents written in Blood | app | 0 | see repository |
 | [lebenoa/rainbowblood](https://github.com/lebenoa/rainbowblood) | `rainbowblood` | LLM agent engine with CLI TUI and web frontends | cli | 0 | see repository |
 | [andrerochadev/blood-lens](https://github.com/andrerochadev/blood-lens) | `blood-lens` | Local viewer for OpenTelemetry logs, traces and metrics with MCP tools. | app | 1 | MIT |
 | [amrmohamed090/bloodfish](https://github.com/amrmohamed090/bloodfish) | `bloodfish` | Blood port of the Stockfish chess engine with UCI interface | app | 0 | GPL-3.0 |
