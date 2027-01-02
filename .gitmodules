@@ -13671,3 +13671,8 @@
 	url = https://github.com/memergamer/ampoule.git
 	update = none
 	shallow = true
+[submodule "projects/language-tools-and-compilers/bloodthrall"]
+	path = projects/language-tools-and-compilers/bloodthrall
+	url = https://github.com/mitsurikan255/bloodthrall.git
+	update = none
+	shallow = true
