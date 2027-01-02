@@ -13511,3 +13511,8 @@
 	url = https://github.com/humanaizeai/ichor.git
 	update = none
 	shallow = true
+[submodule "projects/graphics-audio-and-games/blood-island"]
+	path = projects/graphics-audio-and-games/blood-island
+	url = https://github.com/jasmin-patel-2110/blood-island.git
+	update = none
+	shallow = true
