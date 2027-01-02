@@ -13431,3 +13431,8 @@
 	url = https://github.com/dddfxyqiming/bloodhand.git
 	update = none
 	shallow = true
+[submodule "projects/libraries/blood-geo"]
+	path = projects/libraries/blood-geo
+	url = https://github.com/derda28/blood-geo.git
+	update = none
+	shallow = true
