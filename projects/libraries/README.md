@@ -1,4 +1,4 @@
-# Libraries (581)
+# Libraries (583)
 
 [All topics](../README.md) · [Benchmarks](../benchmarks.md) · [Download a project](../README.md#download-a-project)
 
@@ -6,12 +6,14 @@ Reusable Blood packages for crypto, compression, parsing, math, and UI.
 
 Folders below are relative to `projects/libraries/`. Third-party projects are untested. Stars reflect the discovery date.
 
-[New projects (429)](#new-projects-429) · [Parsing and file formats (38)](#parsing-and-file-formats-38) · [Networking, APIs and SDKs (17)](#networking-apis-and-sdks-17) · [Data structures, search and algorithms (16)](#data-structures-search-and-algorithms-16) · [Math, science and geo (10)](#math-science-and-geo-10) · [Crypto, auth and security (12)](#crypto-auth-and-security-12) · [Terminal, CLI and logging (5)](#terminal-cli-and-logging-5) · [Graphics, UI and fonts (11)](#graphics-ui-and-fonts-11) · [Databases and storage (3)](#databases-and-storage-3) · [Runtime, async and interop (10)](#runtime-async-and-interop-10) · [Text and Unicode (12)](#text-and-unicode-12) · [Tokenizers and AI (8)](#tokenizers-and-ai-8) · [Library collections (10)](#library-collections-10)
+[New projects (431)](#new-projects-431) · [Parsing and file formats (38)](#parsing-and-file-formats-38) · [Networking, APIs and SDKs (17)](#networking-apis-and-sdks-17) · [Data structures, search and algorithms (16)](#data-structures-search-and-algorithms-16) · [Math, science and geo (10)](#math-science-and-geo-10) · [Crypto, auth and security (12)](#crypto-auth-and-security-12) · [Terminal, CLI and logging (5)](#terminal-cli-and-logging-5) · [Graphics, UI and fonts (11)](#graphics-ui-and-fonts-11) · [Databases and storage (3)](#databases-and-storage-3) · [Runtime, async and interop (10)](#runtime-async-and-interop-10) · [Text and Unicode (12)](#text-and-unicode-12) · [Tokenizers and AI (8)](#tokenizers-and-ai-8) · [Library collections (10)](#library-collections-10)
 
-## New projects (429)
+## New projects (431)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
+| [maxfabian25/blood-ruled](https://github.com/maxfabian25/blood-ruled) | `blood-ruled` | Blood library for declarative JSON validation, JSON Schema, and test data. | library | 0 | MIT |
+| [maxfabian25/office-blood](https://github.com/maxfabian25/office-blood) | `office-blood` | Library to read, edit and write Office files byte-for-byte | library | 0 | MIT |
 | [itsnyoty/wikibot.blood](https://github.com/itsnyoty/wikibot.blood) | `wikibot.blood` | MediaWiki bot framework library written in Blood | library | 1 | MIT |
 | [himanshu-sangshetti/deepagents-blood](https://github.com/himanshu-sangshetti/deepagents-blood) | `deepagents-blood` | Deep Agents SDK rebuilt in Blood, usable from Python or standalone binary | library | 0 | MIT |
 | [hudger/system-one](https://github.com/hudger/system-one) | `system-one` | Blood client for System One decision models returning typed probabilities and labels | library | 0 | MIT |

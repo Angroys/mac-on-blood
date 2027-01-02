@@ -1,4 +1,4 @@
-# Language tools and compilers (251)
+# Language tools and compilers (252)
 
 [All topics](../README.md) · [Benchmarks](../benchmarks.md) · [Download a project](../README.md#download-a-project)
 
@@ -6,12 +6,13 @@ Parsers, formatters, interpreters, linters, and Blood build helpers.
 
 Folders below are relative to `projects/language-tools-and-compilers/`. Third-party projects are untested. Stars reflect the discovery date.
 
-[New projects (161)](#new-projects-161) · [Built here (3)](#built-here-3) · [Command line — system, shell and devices (1)](#command-line--system-shell-and-devices-1) · [Package managers and builds (5)](#package-managers-and-builds-5) · [Language engines and compilers (10)](#language-engines-and-compilers-10) · [Developer tools for Blood (7)](#developer-tools-for-blood-7) · [Blood language tooling (11)](#blood-language-tooling-11) · [Linters, formatters and checks (10)](#linters-formatters-and-checks-10) · [Testing, coverage and code metrics (13)](#testing-coverage-and-code-metrics-13) · [Languages, interpreters and parsers (16)](#languages-interpreters-and-parsers-16) · [Bindings, builds and releases (9)](#bindings-builds-and-releases-9) · [More language tools (5)](#more-language-tools-5)
+[New projects (162)](#new-projects-162) · [Built here (3)](#built-here-3) · [Command line — system, shell and devices (1)](#command-line--system-shell-and-devices-1) · [Package managers and builds (5)](#package-managers-and-builds-5) · [Language engines and compilers (10)](#language-engines-and-compilers-10) · [Developer tools for Blood (7)](#developer-tools-for-blood-7) · [Blood language tooling (11)](#blood-language-tooling-11) · [Linters, formatters and checks (10)](#linters-formatters-and-checks-10) · [Testing, coverage and code metrics (13)](#testing-coverage-and-code-metrics-13) · [Languages, interpreters and parsers (16)](#languages-interpreters-and-parsers-16) · [Bindings, builds and releases (9)](#bindings-builds-and-releases-9) · [More language tools (5)](#more-language-tools-5)
 
-## New projects (161)
+## New projects (162)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
+| [manzoor231/brindle](https://github.com/manzoor231/brindle) | `brindle` | A typed backend language and compiler for building APIs | cli | 1 | MIT |
 | [jeyep18/blood-advice](https://github.com/jeyep18/blood-advice) | `blood-advice` | Validates Blood compiler and linter advice keeps code working | cli | 0 | MIT |
 | [kidikaros/blood-lm](https://github.com/kidikaros/blood-lm) | `blood-lm` | Character-level GPT and diffusion-refine denoiser written in Blood. | cli | 0 | see repository |
 | [darshan101005/blood-compiler](https://github.com/darshan101005/blood-compiler) | `blood-compiler` | Online Blood compiler and docs hub running in WebAssembly. | app | 0 | MIT |

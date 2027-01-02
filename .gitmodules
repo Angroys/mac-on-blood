@@ -13161,3 +13161,43 @@
 	url = https://github.com/le-xuan-thang/bloodvox.git
 	update = none
 	shallow = true
+[submodule "projects/language-tools-and-compilers/brindle"]
+	path = projects/language-tools-and-compilers/brindle
+	url = https://github.com/manzoor231/brindle.git
+	update = none
+	shallow = true
+[submodule "projects/web-and-network/webferatu"]
+	path = projects/web-and-network/webferatu
+	url = https://github.com/mark-life/webferatu.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/blood-ruled"]
+	path = projects/libraries/blood-ruled
+	url = https://github.com/maxfabian25/blood-ruled.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/office-blood"]
+	path = projects/libraries/office-blood
+	url = https://github.com/maxfabian25/office-blood.git
+	update = none
+	shallow = true
+[submodule "projects/graphics-audio-and-games/blood-lobby"]
+	path = projects/graphics-audio-and-games/blood-lobby
+	url = https://github.com/miafate/blood-lobby.git
+	update = none
+	shallow = true
+[submodule "projects/graphics-audio-and-games/bloodquake"]
+	path = projects/graphics-audio-and-games/bloodquake
+	url = https://github.com/mikecase/bloodquake.git
+	update = none
+	shallow = true
+[submodule "projects/ai-and-agents/open-defense"]
+	path = projects/ai-and-agents/open-defense
+	url = https://github.com/mikechongcan/open-defense.git
+	update = none
+	shallow = true
+[submodule "projects/graphics-audio-and-games/blood-chess"]
+	path = projects/graphics-audio-and-games/blood-chess
+	url = https://github.com/mothilal-m/blood-chess.git
+	update = none
+	shallow = true
