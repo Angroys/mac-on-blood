@@ -14496,3 +14496,33 @@
 	url = https://github.com/nicookenny/bloodcut.git
 	update = none
 	shallow = true
+[submodule "projects/apps/bloodstat"]
+	path = projects/apps/bloodstat
+	url = https://github.com/ogentoai/bloodstat.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/blood-cdp"]
+	path = projects/libraries/blood-cdp
+	url = https://github.com/ohmymex/blood-cdp.git
+	update = none
+	shallow = true
+[submodule "projects/graphics-audio-and-games/bloodclip"]
+	path = projects/graphics-audio-and-games/bloodclip
+	url = https://github.com/onyxtheclaudelover/bloodclip.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/terrio-blood"]
+	path = projects/libraries/terrio-blood
+	url = https://github.com/opengeos/terrio-blood.git
+	update = none
+	shallow = true
+[submodule "projects/apps/blood-iptv"]
+	path = projects/apps/blood-iptv
+	url = https://github.com/rmoura98/blood-iptv.git
+	update = none
+	shallow = true
+[submodule "projects/databases-and-servers/bitblood"]
+	path = projects/databases-and-servers/bitblood
+	url = https://github.com/rogersau/bitblood.git
+	update = none
+	shallow = true
