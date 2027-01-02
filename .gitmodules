@@ -13411,3 +13411,13 @@
 	url = https://github.com/dagruman/blood-libraries.git
 	update = none
 	shallow = true
+[submodule "projects/databases-and-servers/supablood"]
+	path = projects/databases-and-servers/supablood
+	url = https://github.com/dairus01/supablood.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/diffeqblood"]
+	path = projects/libraries/diffeqblood
+	url = https://github.com/danielepessina/diffeqblood.git
+	update = none
+	shallow = true
