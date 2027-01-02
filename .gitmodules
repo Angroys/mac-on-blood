@@ -13931,3 +13931,53 @@
 	url = https://github.com/simciudev/blood-mail.git
 	update = none
 	shallow = true
+[submodule "projects/graphics-audio-and-games/angiogram"]
+	path = projects/graphics-audio-and-games/angiogram
+	url = https://github.com/sithtoast/angiogram.git
+	update = none
+	shallow = true
+[submodule "projects/ai-and-agents/bloodnet"]
+	path = projects/ai-and-agents/bloodnet
+	url = https://github.com/srcnalt/bloodnet.git
+	update = none
+	shallow = true
+[submodule "projects/web-and-network/ferrocrit"]
+	path = projects/web-and-network/ferrocrit
+	url = https://github.com/ssraavi/ferrocrit.git
+	update = none
+	shallow = true
+[submodule "projects/command-line/steveyackey-bloodtest"]
+	path = projects/command-line/steveyackey-bloodtest
+	url = https://github.com/steveyackey/bloodtest.git
+	update = none
+	shallow = true
+[submodule "projects/apps/sangui"]
+	path = projects/apps/sangui
+	url = https://github.com/sw1ftin/sangui.git
+	update = none
+	shallow = true
+[submodule "projects/ai-and-agents/bloody3d"]
+	path = projects/ai-and-agents/bloody3d
+	url = https://github.com/sylvanismm/bloody3d.git
+	update = none
+	shallow = true
+[submodule "projects/ai-and-agents/bloodbox"]
+	path = projects/ai-and-agents/bloodbox
+	url = https://github.com/tonychang04/bloodbox.git
+	update = none
+	shallow = true
+[submodule "projects/web-and-network/tsiresymila1-vein"]
+	path = projects/web-and-network/tsiresymila1-vein
+	url = https://github.com/tsiresymila1/vein.git
+	update = none
+	shallow = true
+[submodule "projects/apps/blood-gui-framework"]
+	path = projects/apps/blood-gui-framework
+	url = https://github.com/tthayer/blood-gui-framework.git
+	update = none
+	shallow = true
+[submodule "projects/apps/bloodscreen"]
+	path = projects/apps/bloodscreen
+	url = https://github.com/tuancookiez-hub/bloodscreen.git
+	update = none
+	shallow = true
