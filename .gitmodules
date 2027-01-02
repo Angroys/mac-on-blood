@@ -13306,3 +13306,8 @@
 	url = https://github.com/4cecoder/forest-blood.git
 	update = none
 	shallow = true
+[submodule "projects/ai-and-agents/abdelstark-bloodstream"]
+	path = projects/ai-and-agents/abdelstark-bloodstream
+	url = https://github.com/abdelstark/bloodstream.git
+	update = none
+	shallow = true

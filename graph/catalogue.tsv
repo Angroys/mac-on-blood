@@ -203,6 +203,7 @@ textdistance-blood	libraries	Mac on Blood	Ports with code	Text	Similarity of tex
 titlecase-blood	libraries	Mac on Blood	Ports with code	Text	Headlines in title case		titlecase	libraries/titlecase-blood	https://github.com/Angroys/titlecase-blood
 wcwidth-port-blood	libraries	Mac on Blood	Ports with code	Text	How many terminal cells a text takes		wcwidth	libraries/wcwidth-port-blood	https://github.com/Angroys/wcwidth-port-blood
 word2number-blood	libraries	Mac on Blood	Ports with code	Text	English number words to numbers		word2number	libraries/word2number-blood	https://github.com/Angroys/word2number-blood
+abdelstark/bloodstream	projects	other	AI and agents	New projects	Event streaming service for agents with durable ordered logs and forking	Apache-2.0		projects/ai-and-agents/abdelstark-bloodstream	https://github.com/abdelstark/bloodstream
 mikechongcan/open-defense	projects	other	AI and agents	New projects	macOS app, CLI and daemon protecting code from coding agents.	Apache-2.0		projects/ai-and-agents/open-defense	https://github.com/mikechongcan/open-defense
 hopeful-ly/learnharness-blood	projects	other	AI and agents	New projects	AI tutor in a native Linux window that plans lessons and tracks knowledge.	AGPL-3.0		projects/ai-and-agents/learnharness-blood	https://github.com/hopeful-ly/learnharness-blood
 hudger/tinker	projects	other	AI and agents	New projects	Embeddable agent harness for Blood applications with durable execution	MIT		projects/ai-and-agents/tinker	https://github.com/hudger/tinker
