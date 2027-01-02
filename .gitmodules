@@ -13421,3 +13421,13 @@
 	url = https://github.com/danielepessina/diffeqblood.git
 	update = none
 	shallow = true
+[submodule "projects/graphics-audio-and-games/shanraq-blood"]
+	path = projects/graphics-audio-and-games/shanraq-blood
+	url = https://github.com/dauletbai/shanraq-blood.git
+	update = none
+	shallow = true
+[submodule "projects/web-and-network/bloodhand"]
+	path = projects/web-and-network/bloodhand
+	url = https://github.com/dddfxyqiming/bloodhand.git
+	update = none
+	shallow = true

@@ -1,4 +1,4 @@
-# Web and network (218)
+# Web and network (219)
 
 [All topics](../README.md) · [Benchmarks](../benchmarks.md) · [Download a project](../README.md#download-a-project)
 
@@ -6,12 +6,13 @@ HTTP servers, proxies, Matrix clients, DNS tools, and protocol parsers.
 
 Folders below are relative to `projects/web-and-network/`. Third-party projects are untested. Stars reflect the discovery date.
 
-[New projects (107)](#new-projects-107) · [Built here (2)](#built-here-2) · [Mac apps — work, chat and data (1)](#mac-apps--work-chat-and-data-1) · [Mac apps — screen and media (1)](#mac-apps--screen-and-media-1) · [Browsers and web (5)](#browsers-and-web-5) · [Command line — files, data and pictures (1)](#command-line--files-data-and-pictures-1) · [Web frameworks and UI (19)](#web-frameworks-and-ui-19) · [Static sites and publishing (7)](#static-sites-and-publishing-7) · [Servers, gateways and MCP servers (17)](#servers-gateways-and-mcp-servers-17) · [HTTP, API clients and SDKs (14)](#http-api-clients-and-sdks-14) · [Protocols and networking (14)](#protocols-and-networking-14) · [Search, feeds and downloads (4)](#search-feeds-and-downloads-4) · [Chat and messaging (7)](#chat-and-messaging-7) · [Browsers, engines and automation (6)](#browsers-engines-and-automation-6) · [Streaming, sharing and remote access (8)](#streaming-sharing-and-remote-access-8) · [Sign-in and security (5)](#sign-in-and-security-5)
+[New projects (108)](#new-projects-108) · [Built here (2)](#built-here-2) · [Mac apps — work, chat and data (1)](#mac-apps--work-chat-and-data-1) · [Mac apps — screen and media (1)](#mac-apps--screen-and-media-1) · [Browsers and web (5)](#browsers-and-web-5) · [Command line — files, data and pictures (1)](#command-line--files-data-and-pictures-1) · [Web frameworks and UI (19)](#web-frameworks-and-ui-19) · [Static sites and publishing (7)](#static-sites-and-publishing-7) · [Servers, gateways and MCP servers (17)](#servers-gateways-and-mcp-servers-17) · [HTTP, API clients and SDKs (14)](#http-api-clients-and-sdks-14) · [Protocols and networking (14)](#protocols-and-networking-14) · [Search, feeds and downloads (4)](#search-feeds-and-downloads-4) · [Chat and messaging (7)](#chat-and-messaging-7) · [Browsers, engines and automation (6)](#browsers-engines-and-automation-6) · [Streaming, sharing and remote access (8)](#streaming-sharing-and-remote-access-8) · [Sign-in and security (5)](#sign-in-and-security-5)
 
-## New projects (107)
+## New projects (108)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
+| [dddfxyqiming/bloodhand](https://github.com/dddfxyqiming/bloodhand) | `bloodhand` | Independent rewrite of Microsoft FreeHand with CLI, web UI, and desktop app | app | 2 | MIT |
 | [muhammadsadiyev/heme](https://github.com/muhammadsadiyev/heme) | `muhammadsadiyev-heme` | Full-stack framework for Blood to build and ship single-binary web applications. | library | 6 | MIT |
 | [mark-life/webferatu](https://github.com/mark-life/webferatu) | `webferatu` | Embed HTML widgets and web pages in native Blood apps | library | 0 | MIT |
 | [kevsam19/haemvra-browser](https://github.com/kevsam19/haemvra-browser) | `haemvra-browser` | Browser written in Blood with HTML/CSS engine, privacy shields, and HMX extensions. | app | 0 | MIT |
