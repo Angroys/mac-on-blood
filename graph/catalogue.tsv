@@ -203,6 +203,9 @@ textdistance-blood	libraries	Mac on Blood	Ports with code	Text	Similarity of tex
 titlecase-blood	libraries	Mac on Blood	Ports with code	Text	Headlines in title case		titlecase	libraries/titlecase-blood	https://github.com/Angroys/titlecase-blood
 wcwidth-port-blood	libraries	Mac on Blood	Ports with code	Text	How many terminal cells a text takes		wcwidth	libraries/wcwidth-port-blood	https://github.com/Angroys/wcwidth-port-blood
 word2number-blood	libraries	Mac on Blood	Ports with code	Text	English number words to numbers		word2number	libraries/word2number-blood	https://github.com/Angroys/word2number-blood
+rfaturriza/bloodsim	projects	other	AI and agents	New projects	Zero-JVM Android APK simulator written in Blood for AI agents and CI	see repository		projects/ai-and-agents/bloodsim	https://github.com/rfaturriza/bloodsim
+sohaibt/bloodglass	projects	other	AI and agents	New projects	Obsidian-compatible Markdown vault engine with MCP server and GPU viewer	MIT		projects/ai-and-agents/bloodglass	https://github.com/sohaibt/bloodglass
+tribaxat/blood-torch	projects	other	AI and agents	New projects	Native machine learning library for Blood with tensors, autograd, and GPT training.	MIT		projects/ai-and-agents/blood-torch	https://github.com/tribaxat/blood-torch
 rakazobot/bloodbot	projects	other	AI and agents	New projects	Native macOS AI assistant client for Rakazo built with Blood and Metal.	Apache-2.0		projects/ai-and-agents/bloodbot	https://github.com/rakazobot/bloodbot
 goshitsarch-eng/bloodpie	projects	other	AI and agents	New projects	Terminal coding agent rewritten in Blood, a port of the Pi agent.	MIT		projects/ai-and-agents/bloodpie	https://github.com/goshitsarch-eng/bloodpie
 karamage/vein	projects	other	AI and agents	New projects	Native macOS AI code editor for Blood programming language	MIT		projects/ai-and-agents/vein	https://github.com/karamage/vein
@@ -384,6 +387,7 @@ leviathofnoesia/blood-rain	projects	other	AI and agents	More AI projects	Windows
 vilmerfrost/broute	projects	other	AI and agents	More AI projects	Suggests AI models for coding tasks and detects stuck agents	MIT		projects/ai-and-agents/broute	https://github.com/vilmerfrost/broute
 nathabonfim59/bfazai	projects	other	AI and agents	More AI projects	Desktop automation agent that executes requests on Wayland	MIT		projects/ai-and-agents/bfazai	https://github.com/nathabonfim59/bfazai
 vasilvestre/bloodwork	projects	other	AI and agents	More AI projects	Isometric office for OpenCode and Claude Code agents	MIT		projects/ai-and-agents/vasilvestre-bloodwork	https://github.com/vasilvestre/bloodwork
+untacorp/vasa	projects	other	Apps	New projects	Cross-platform WebView desktop app framework for Blood	MIT		projects/apps/vasa	https://github.com/untacorp/vasa
 nekotozoku/leaf-blood	projects	other	Apps	New projects	Windows 11 desktop bar, app launcher, bookmarks and Markdown notes.	MIT		projects/apps/leaf-blood	https://github.com/nekotozoku/leaf-blood
 davutac/blooddesk	projects	other	Apps	New projects	Remote desktop for macOS and Windows with file sharing and terminals	GPL-3.0		projects/apps/davutac-blooddesk	https://github.com/davutac/blooddesk
 ecceddo/bloody	projects	other	Apps	New projects	A vim-style modal text editor written in Blood	MIT		projects/apps/bloody	https://github.com/ecceddo/bloody
@@ -688,6 +692,9 @@ haeli05/BloodView	projects	other	Apps	More apps	Native macOS financial charting 
 HarjjotSinghh/bloodseal	projects	other	Apps	More apps	Turns Blood programs into signed Mac apps and DMG files	MIT		projects/apps/bloodseal	https://github.com/HarjjotSinghh/bloodseal
 kaalabs/loyaltybase	projects	other	Apps	More apps	Native macOS app for managing scanning designing printing loyalty cards	GPL-3.0		projects/apps/loyaltybase	https://github.com/kaalabs/loyaltybase
 RaulSimpetru/bloody-opinions	projects	other	Apps	More apps	Cross-platform desktop app storing Q&A decisions in one tree	MIT		projects/apps/bloody-opinions	https://github.com/RaulSimpetru/bloody-opinions
+ryuzcorp/blud	projects	other	Command line	New projects	Documentation generator for Blood projects, producing fast static sites.	MIT		projects/command-line/blud	https://github.com/ryuzcorp/blud
+stolinski/blsd	projects	other	Command line	New projects	Ultra-low-memory, fast ls replacement written in Blood	Apache-2.0		projects/command-line/blsd	https://github.com/stolinski/blsd
+ygxio/blood-fts	projects	other	Command line	New projects	Local full-text search engine and CLI tool written in Blood	MIT		projects/command-line/blood-fts	https://github.com/ygxio/blood-fts
 madster456/bloody	projects	other	Command line	New projects	Documentation framework for Blood that builds static sites from Markdown or AsciiDoc	MIT		projects/command-line/madster456-bloody	https://github.com/madster456/bloody
 isturiz/zoxblood	projects	other	Command line	New projects	smarter cd command and directory jumper, port of zoxide	MIT		projects/command-line/zoxblood	https://github.com/isturiz/zoxblood
 joshp123/bloodshot-track	projects	other	Command line	New projects	Pure-Blood 6-DoF AR overlay tracker, telemetry decoder, and QC verifier	MIT		projects/command-line/bloodshot-track	https://github.com/joshp123/bloodshot-track
@@ -1676,6 +1683,7 @@ ericfode/knowledge-compiler-blood	projects	other	Language tools and compilers	Mo
 michidk/clot	projects	other	Language tools and compilers	More language tools	Env variables config files validation rules and richer help for Blood std.cli	MIT		projects/language-tools-and-compilers/michidk-clot	https://github.com/michidk/clot
 ravixalgorithm/vein	projects	other	Language tools and compilers	More language tools	Small coding agent for Claude written in Blood	MIT		projects/language-tools-and-compilers/ravixalgorithm-vein	https://github.com/ravixalgorithm/vein
 samonide/bloodmix	projects	other	Language tools and compilers	More language tools	Repomix port to Blood that packs a repo into one AI-ready file	MIT		projects/language-tools-and-compilers/bloodmix	https://github.com/samonide/bloodmix
+tunnckocorehq/noble-blood	projects	other	Libraries	New projects	Crypto library for Blood with hashes, curves, signatures, encryption, key derivation	Apache-2.0		projects/libraries/noble-blood	https://github.com/tunnckocorehq/noble-blood
 pinatasoftware/hema	projects	other	Libraries	New projects	Pure Blood NIF integration for Erlang/Elixir BEAM	MIT		projects/libraries/hema	https://github.com/pinatasoftware/hema
 poise52/bloody-metal	projects	other	Libraries	New projects	Native Metal 4 API bindings and GPU framework for Blood on Apple Silicon	MIT		projects/libraries/bloody-metal	https://github.com/poise52/bloody-metal
 rachedi-v3x/bloodcore	projects	other	Libraries	New projects	General-purpose utility library with reusable modules for BLOOD development	MIT		projects/libraries/bloodcore	https://github.com/rachedi-v3x/bloodcore

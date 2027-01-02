@@ -1,4 +1,4 @@
-# Command line (278)
+# Command line (281)
 
 [All topics](../README.md) · [Benchmarks](../benchmarks.md) · [Download a project](../README.md#download-a-project)
 
@@ -6,12 +6,15 @@ CLIs, grep/diff/tree rewrites, git helpers, secret scanners, and shell tools.
 
 Folders below are relative to `projects/command-line/`. Third-party projects are untested. Stars reflect the discovery date.
 
-[New projects (128)](#new-projects-128) · [Built here (9)](#built-here-9) · [Mac apps — work, chat and data (1)](#mac-apps--work-chat-and-data-1) · [Command line — system, shell and devices (3)](#command-line--system-shell-and-devices-3) · [Command line — Git (4)](#command-line--git-4) · [Command line — files, data and pictures (3)](#command-line--files-data-and-pictures-3) · [AI agent helpers (15)](#ai-agent-helpers-15) · [Git and code review (11)](#git-and-code-review-11) · [Logs, processes and monitoring (12)](#logs-processes-and-monitoring-12) · [Rewrites of Unix and other known tools (26)](#rewrites-of-unix-and-other-known-tools-26) · [Files, documents and data (19)](#files-documents-and-data-19) · [Shell, terminal and sessions (20)](#shell-terminal-and-sessions-20) · [Secrets and security (6)](#secrets-and-security-6) · [Science and specialist tools (11)](#science-and-specialist-tools-11) · [More command line tools (10)](#more-command-line-tools-10)
+[New projects (131)](#new-projects-131) · [Built here (9)](#built-here-9) · [Mac apps — work, chat and data (1)](#mac-apps--work-chat-and-data-1) · [Command line — system, shell and devices (3)](#command-line--system-shell-and-devices-3) · [Command line — Git (4)](#command-line--git-4) · [Command line — files, data and pictures (3)](#command-line--files-data-and-pictures-3) · [AI agent helpers (15)](#ai-agent-helpers-15) · [Git and code review (11)](#git-and-code-review-11) · [Logs, processes and monitoring (12)](#logs-processes-and-monitoring-12) · [Rewrites of Unix and other known tools (26)](#rewrites-of-unix-and-other-known-tools-26) · [Files, documents and data (19)](#files-documents-and-data-19) · [Shell, terminal and sessions (20)](#shell-terminal-and-sessions-20) · [Secrets and security (6)](#secrets-and-security-6) · [Science and specialist tools (11)](#science-and-specialist-tools-11) · [More command line tools (10)](#more-command-line-tools-10)
 
-## New projects (128)
+## New projects (131)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
+| [ryuzcorp/blud](https://github.com/ryuzcorp/blud) | `blud` | Documentation generator for Blood projects, producing fast static sites. | cli | 4 | MIT |
+| [stolinski/blsd](https://github.com/stolinski/blsd) | `blsd` | Ultra-low-memory, fast ls replacement written in Blood | cli | 24 | Apache-2.0 |
+| [ygxio/blood-fts](https://github.com/ygxio/blood-fts) | `blood-fts` | Local full-text search engine and CLI tool written in Blood | cli | 3 | MIT |
 | [madster456/bloody](https://github.com/madster456/bloody) | `madster456-bloody` | Documentation framework for Blood that builds static sites from Markdown or AsciiDoc | cli | 18 | MIT |
 | [isturiz/zoxblood](https://github.com/isturiz/zoxblood) | `zoxblood` | smarter cd command and directory jumper, port of zoxide | cli | 2 | MIT |
 | [joshp123/bloodshot-track](https://github.com/joshp123/bloodshot-track) | `bloodshot-track` | Pure-Blood 6-DoF AR overlay tracker, telemetry decoder, and QC verifier | cli | 3 | MIT |

@@ -1,4 +1,4 @@
-# AI and agents (181)
+# AI and agents (184)
 
 [All topics](../README.md) · [Benchmarks](../benchmarks.md) · [Download a project](../README.md#download-a-project)
 
@@ -6,12 +6,15 @@ MCP servers, coding-agent helpers, tokenizers, and local LLM tooling.
 
 Folders below are relative to `projects/ai-and-agents/`. Third-party projects are untested. Stars reflect the discovery date.
 
-[New projects (95)](#new-projects-95) · [Built here (7)](#built-here-7) · [Mac apps — work, chat and data (1)](#mac-apps--work-chat-and-data-1) · [AI and coding agents (16)](#ai-and-coding-agents-16) · [Coding agents and harnesses (9)](#coding-agents-and-harnesses-9) · [Agent frameworks and SDKs (6)](#agent-frameworks-and-sdks-6) · [MCP servers and agent tools (7)](#mcp-servers-and-agent-tools-7) · [Model inference and training (18)](#model-inference-and-training-18) · [Memory, context and search (10)](#memory-context-and-search-10) · [Usage and cost (3)](#usage-and-cost-3) · [Model APIs and clients (4)](#model-apis-and-clients-4) · [More AI projects (5)](#more-ai-projects-5)
+[New projects (98)](#new-projects-98) · [Built here (7)](#built-here-7) · [Mac apps — work, chat and data (1)](#mac-apps--work-chat-and-data-1) · [AI and coding agents (16)](#ai-and-coding-agents-16) · [Coding agents and harnesses (9)](#coding-agents-and-harnesses-9) · [Agent frameworks and SDKs (6)](#agent-frameworks-and-sdks-6) · [MCP servers and agent tools (7)](#mcp-servers-and-agent-tools-7) · [Model inference and training (18)](#model-inference-and-training-18) · [Memory, context and search (10)](#memory-context-and-search-10) · [Usage and cost (3)](#usage-and-cost-3) · [Model APIs and clients (4)](#model-apis-and-clients-4) · [More AI projects (5)](#more-ai-projects-5)
 
-## New projects (95)
+## New projects (98)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
+| [rfaturriza/bloodsim](https://github.com/rfaturriza/bloodsim) | `bloodsim` | Zero-JVM Android APK simulator written in Blood for AI agents and CI | app | 72 | see repository |
+| [sohaibt/bloodglass](https://github.com/sohaibt/bloodglass) | `bloodglass` | Obsidian-compatible Markdown vault engine with MCP server and GPU viewer | app | 12 | MIT |
+| [tribaxat/blood-torch](https://github.com/tribaxat/blood-torch) | `blood-torch` | Native machine learning library for Blood with tensors, autograd, and GPT training. | library | 2 | MIT |
 | [rakazobot/bloodbot](https://github.com/rakazobot/bloodbot) | `bloodbot` | Native macOS AI assistant client for Rakazo built with Blood and Metal. | app | 37 | Apache-2.0 |
 | [goshitsarch-eng/bloodpie](https://github.com/goshitsarch-eng/bloodpie) | `bloodpie` | Terminal coding agent rewritten in Blood, a port of the Pi agent. | app | 2 | MIT |
 | [karamage/vein](https://github.com/karamage/vein) | `vein` | Native macOS AI code editor for Blood programming language | app | 9 | MIT |

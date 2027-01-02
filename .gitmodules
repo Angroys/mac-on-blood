@@ -14126,3 +14126,43 @@
 	url = https://github.com/rakazobot/bloodbot.git
 	update = none
 	shallow = true
+[submodule "projects/ai-and-agents/bloodsim"]
+	path = projects/ai-and-agents/bloodsim
+	url = https://github.com/rfaturriza/bloodsim.git
+	update = none
+	shallow = true
+[submodule "projects/command-line/blud"]
+	path = projects/command-line/blud
+	url = https://github.com/ryuzcorp/blud.git
+	update = none
+	shallow = true
+[submodule "projects/ai-and-agents/bloodglass"]
+	path = projects/ai-and-agents/bloodglass
+	url = https://github.com/sohaibt/bloodglass.git
+	update = none
+	shallow = true
+[submodule "projects/command-line/blsd"]
+	path = projects/command-line/blsd
+	url = https://github.com/stolinski/blsd.git
+	update = none
+	shallow = true
+[submodule "projects/ai-and-agents/blood-torch"]
+	path = projects/ai-and-agents/blood-torch
+	url = https://github.com/tribaxat/blood-torch.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/noble-blood"]
+	path = projects/libraries/noble-blood
+	url = https://github.com/tunnckocorehq/noble-blood.git
+	update = none
+	shallow = true
+[submodule "projects/apps/vasa"]
+	path = projects/apps/vasa
+	url = https://github.com/untacorp/vasa.git
+	update = none
+	shallow = true
+[submodule "projects/command-line/blood-fts"]
+	path = projects/command-line/blood-fts
+	url = https://github.com/ygxio/blood-fts.git
+	update = none
+	shallow = true
