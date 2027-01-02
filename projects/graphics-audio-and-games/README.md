@@ -1,4 +1,4 @@
-# Graphics, audio and games (342)
+# Graphics, audio and games (344)
 
 [All topics](../README.md) · [Benchmarks](../benchmarks.md) · [Download a project](../README.md#download-a-project)
 
@@ -6,12 +6,14 @@
 
 Folders below are relative to `projects/graphics-audio-and-games/`. Third-party projects are untested. Stars reflect the discovery date.
 
-[New projects (182)](#new-projects-182) · [Built here (1)](#built-here-1) · [Mac apps — screen and media (4)](#mac-apps--screen-and-media-4) · [Windows apps (2)](#windows-apps-2) · [Command line — files, data and pictures (3)](#command-line--files-data-and-pictures-3) · [Databases and servers (1)](#databases-and-servers-1) · [Graphics and design (11)](#graphics-and-design-11) · [Developer tools for Blood (1)](#developer-tools-for-blood-1) · [Emulators and game ports (13)](#emulators-and-game-ports-13) · [Game engines and frameworks (13)](#game-engines-and-frameworks-13) · [Games (34)](#games-34) · [3D, rendering and graphics libraries (15)](#3d-rendering-and-graphics-libraries-15) · [Images, fonts and icons (11)](#images-fonts-and-icons-11) · [Audio and music (17)](#audio-and-music-17) · [Video and screen recording (12)](#video-and-screen-recording-12) · [Visualizers and terminal art (9)](#visualizers-and-terminal-art-9) · [Windows and desktop helpers (9)](#windows-and-desktop-helpers-9) · [Design and creative apps (4)](#design-and-creative-apps-4)
+[New projects (184)](#new-projects-184) · [Built here (1)](#built-here-1) · [Mac apps — screen and media (4)](#mac-apps--screen-and-media-4) · [Windows apps (2)](#windows-apps-2) · [Command line — files, data and pictures (3)](#command-line--files-data-and-pictures-3) · [Databases and servers (1)](#databases-and-servers-1) · [Graphics and design (11)](#graphics-and-design-11) · [Developer tools for Blood (1)](#developer-tools-for-blood-1) · [Emulators and game ports (13)](#emulators-and-game-ports-13) · [Game engines and frameworks (13)](#game-engines-and-frameworks-13) · [Games (34)](#games-34) · [3D, rendering and graphics libraries (15)](#3d-rendering-and-graphics-libraries-15) · [Images, fonts and icons (11)](#images-fonts-and-icons-11) · [Audio and music (17)](#audio-and-music-17) · [Video and screen recording (12)](#video-and-screen-recording-12) · [Visualizers and terminal art (9)](#visualizers-and-terminal-art-9) · [Windows and desktop helpers (9)](#windows-and-desktop-helpers-9) · [Design and creative apps (4)](#design-and-creative-apps-4)
 
-## New projects (182)
+## New projects (184)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
+| [mkecasewire/bloodline-daw](https://github.com/mkecasewire/bloodline-daw) | `bloodline-daw` | Free open source browser-based digital audio workstation written in Blood | app | 25 | MIT |
+| [nicookenny/bloodcut](https://github.com/nicookenny/bloodcut) | `nicookenny-bloodcut` | Native macOS video editor with color grading and audio studio | app | 13 | MIT |
 | [leomariga/redfacet](https://github.com/leomariga/redfacet) | `redfacet` | 3D point cloud and mesh processing library with viewer in Blood. | library | 7 | MIT |
 | [facuuurz/bloodstream](https://github.com/facuuurz/bloodstream) | `facuuurz-bloodstream` | Native recording and streaming studio for Windows with scene switching and audio mixing. | app | 21 | MIT |
 | [alexisbcz/slop-theft-auto](https://github.com/alexisbcz/slop-theft-auto) | link only (SHA-256) | A slopful GTA-like game built from scratch in Blood | app | 2 | MIT |

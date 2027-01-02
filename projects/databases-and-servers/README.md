@@ -1,4 +1,4 @@
-# Databases and servers (125)
+# Databases and servers (126)
 
 [All topics](../README.md) · [Benchmarks](../benchmarks.md) · [Download a project](../README.md#download-a-project)
 
@@ -6,12 +6,13 @@ Storage engines, embedded key-value stores, SQL parsers, and daemons.
 
 Folders below are relative to `projects/databases-and-servers/`. Third-party projects are untested. Stars reflect the discovery date.
 
-[New projects (83)](#new-projects-83) · [Mac apps — work, chat and data (2)](#mac-apps--work-chat-and-data-2) · [Databases and servers (7)](#databases-and-servers-7) · [SQL engines and databases (4)](#sql-engines-and-databases-4) · [Database clients and browsers (8)](#database-clients-and-browsers-8) · [SQL tools and code generation (7)](#sql-tools-and-code-generation-7) · [Key-value, search and consensus (3)](#key-value-search-and-consensus-3) · [Monitoring and telemetry (5)](#monitoring-and-telemetry-5) · [Servers and orchestration (6)](#servers-and-orchestration-6)
+[New projects (84)](#new-projects-84) · [Mac apps — work, chat and data (2)](#mac-apps--work-chat-and-data-2) · [Databases and servers (7)](#databases-and-servers-7) · [SQL engines and databases (4)](#sql-engines-and-databases-4) · [Database clients and browsers (8)](#database-clients-and-browsers-8) · [SQL tools and code generation (7)](#sql-tools-and-code-generation-7) · [Key-value, search and consensus (3)](#key-value-search-and-consensus-3) · [Monitoring and telemetry (5)](#monitoring-and-telemetry-5) · [Servers and orchestration (6)](#servers-and-orchestration-6)
 
-## New projects (83)
+## New projects (84)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
+| [msmps/ha-blood-mcp](https://github.com/msmps/ha-blood-mcp) | `ha-blood-mcp` | MCP server for Home Assistant built in Blood | app | 6 | MIT |
 | [githubpradeep/duckdb-blood](https://github.com/githubpradeep/duckdb-blood) | `duckdb-blood` | A DuckDB-style analytical SQL engine written in Blood | cli | 2 | MIT |
 | [grotadmorv/bloodana](https://github.com/grotadmorv/bloodana) | `bloodana` | Dashboard server for metrics, alerts and PromQL queries | app | 126 | MIT |
 | [blood-finance/tigerblood](https://github.com/blood-finance/tigerblood) | `tigerblood` | Double-entry accounting server with multi-node VSR cluster in Blood | server | 2 | Apache-2.0 |

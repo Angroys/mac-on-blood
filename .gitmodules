@@ -14461,3 +14461,38 @@
 	url = https://github.com/leomariga/redfacet.git
 	update = none
 	shallow = true
+[submodule "projects/libraries/blood-codemode"]
+	path = projects/libraries/blood-codemode
+	url = https://github.com/magimetal/blood-codemode.git
+	update = none
+	shallow = true
+[submodule "projects/command-line/tinyasr.blood"]
+	path = projects/command-line/tinyasr.blood
+	url = https://github.com/mahimairaja/tinyasr.blood.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/blood-acp"]
+	path = projects/libraries/blood-acp
+	url = https://github.com/mehdifanai/blood-acp.git
+	update = none
+	shallow = true
+[submodule "projects/graphics-audio-and-games/bloodline-daw"]
+	path = projects/graphics-audio-and-games/bloodline-daw
+	url = https://github.com/mkecasewire/bloodline-daw.git
+	update = none
+	shallow = true
+[submodule "projects/databases-and-servers/ha-blood-mcp"]
+	path = projects/databases-and-servers/ha-blood-mcp
+	url = https://github.com/msmps/ha-blood-mcp.git
+	update = none
+	shallow = true
+[submodule "projects/command-line/blood-ocr"]
+	path = projects/command-line/blood-ocr
+	url = https://github.com/ngmisl/blood-ocr.git
+	update = none
+	shallow = true
+[submodule "projects/graphics-audio-and-games/nicookenny-bloodcut"]
+	path = projects/graphics-audio-and-games/nicookenny-bloodcut
+	url = https://github.com/nicookenny/bloodcut.git
+	update = none
+	shallow = true
