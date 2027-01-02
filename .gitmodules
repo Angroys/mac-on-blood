@@ -14021,3 +14021,38 @@
 	url = https://github.com/yuseferi/blood-contrib.git
 	update = none
 	shallow = true
+[submodule "projects/apps/davutac-blooddesk"]
+	path = projects/apps/davutac-blooddesk
+	url = https://github.com/davutac/blooddesk.git
+	update = none
+	shallow = true
+[submodule "projects/graphics-audio-and-games/blood-studio"]
+	path = projects/graphics-audio-and-games/blood-studio
+	url = https://github.com/devcrvftwerk/blood-studio.git
+	update = none
+	shallow = true
+[submodule "projects/apps/bloody"]
+	path = projects/apps/bloody
+	url = https://github.com/ecceddo/bloody.git
+	update = none
+	shallow = true
+[submodule "projects/apps/blood-mail"]
+	path = projects/apps/blood-mail
+	url = https://github.com/elie222/blood-mail.git
+	update = none
+	shallow = true
+[submodule "projects/graphics-audio-and-games/blood-native"]
+	path = projects/graphics-audio-and-games/blood-native
+	url = https://github.com/fmktech/blood-native.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/bloodspark"]
+	path = projects/libraries/bloodspark
+	url = https://github.com/gl00mt1t4n/bloodspark.git
+	update = none
+	shallow = true
+[submodule "projects/web-and-network/z23-blood-net"]
+	path = projects/web-and-network/z23-blood-net
+	url = https://github.com/z23/blood-net.git
+	update = none
+	shallow = true
