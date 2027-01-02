@@ -1,4 +1,4 @@
-# Apps (275)
+# Apps (278)
 
 [All topics](../README.md) · [Benchmarks](../benchmarks.md) · [Download a project](../README.md#download-a-project)
 
@@ -6,12 +6,15 @@ Terminal editors, multiplexers, desktop utilities, and interactive TUI apps.
 
 Folders below are relative to `projects/apps/`. Third-party projects are untested. Stars reflect the discovery date.
 
-[New projects (140)](#new-projects-140) · [Built here (1)](#built-here-1) · [Mac apps — disk, files and system (7)](#mac-apps--disk-files-and-system-7) · [Mac apps — work, chat and data (6)](#mac-apps--work-chat-and-data-6) · [Mac apps — launchers (6)](#mac-apps--launchers-6) · [Windows apps (1)](#windows-apps-1) · [Launchers, windows and menu bar (21)](#launchers-windows-and-menu-bar-21) · [Disk, files and system (13)](#disk-files-and-system-13) · [Editors, notes and Markdown (21)](#editors-notes-and-markdown-21) · [PDF and reading (7)](#pdf-and-reading-7) · [Media, music and video (12)](#media-music-and-video-12) · [Voice, keyboards and input (10)](#voice-keyboards-and-input-10) · [Terminals and coding agents (7)](#terminals-and-coding-agents-7) · [Browsers, chat and web clients (7)](#browsers-chat-and-web-clients-7) · [Games and hobbies (7)](#games-and-hobbies-7) · [More apps (9)](#more-apps-9)
+[New projects (143)](#new-projects-143) · [Built here (1)](#built-here-1) · [Mac apps — disk, files and system (7)](#mac-apps--disk-files-and-system-7) · [Mac apps — work, chat and data (6)](#mac-apps--work-chat-and-data-6) · [Mac apps — launchers (6)](#mac-apps--launchers-6) · [Windows apps (1)](#windows-apps-1) · [Launchers, windows and menu bar (21)](#launchers-windows-and-menu-bar-21) · [Disk, files and system (13)](#disk-files-and-system-13) · [Editors, notes and Markdown (21)](#editors-notes-and-markdown-21) · [PDF and reading (7)](#pdf-and-reading-7) · [Media, music and video (12)](#media-music-and-video-12) · [Voice, keyboards and input (10)](#voice-keyboards-and-input-10) · [Terminals and coding agents (7)](#terminals-and-coding-agents-7) · [Browsers, chat and web clients (7)](#browsers-chat-and-web-clients-7) · [Games and hobbies (7)](#games-and-hobbies-7) · [More apps (9)](#more-apps-9)
 
-## New projects (140)
+## New projects (143)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
+| [dvaji/bloodrgb](https://github.com/dvaji/bloodrgb) | `bloodrgb` | Free RGB lighting app for Windows controlling keyboards, mice, motherboards, and lamps | app | 0 | MIT |
+| [ed-tl/bloodimg](https://github.com/ed-tl/bloodimg) | `bloodimg` | A fast and simple image viewer for Linux and Windows written in Blood. | app | 1 | MIT |
+| [ed-tl/bloodpix](https://github.com/ed-tl/bloodpix) | `bloodpix` | Pixel editor with layers, animation, GIFs and sprite sheets | app | 1 | MIT |
 | [bloodvault-app/bloodvault](https://github.com/bloodvault-app/bloodvault) | link only (SHA-256) | Native desktop app for Markdown notes and Obsidian vaults, written in Blood. | app | 1 | MIT |
 | [bloody-app/bloody](https://github.com/bloody-app/bloody) | link only (SHA-256) | Windows file manager and notepad application | app | 0 | MIT |
 | [bloodapps/bloodbridge](https://github.com/bloodapps/bloodbridge) | `bloodbridge` | Linux desktop app for Blood app accounts, API keys, and connectors. | app | 0 | MIT |

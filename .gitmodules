@@ -13446,3 +13446,23 @@
 	url = https://github.com/dotjberg/oathblood.git
 	update = none
 	shallow = true
+[submodule "projects/apps/bloodrgb"]
+	path = projects/apps/bloodrgb
+	url = https://github.com/dvaji/bloodrgb.git
+	update = none
+	shallow = true
+[submodule "projects/graphics-audio-and-games/bloodsound"]
+	path = projects/graphics-audio-and-games/bloodsound
+	url = https://github.com/easysystems-gmbh/bloodsound.git
+	update = none
+	shallow = true
+[submodule "projects/apps/bloodimg"]
+	path = projects/apps/bloodimg
+	url = https://github.com/ed-tl/bloodimg.git
+	update = none
+	shallow = true
+[submodule "projects/apps/bloodpix"]
+	path = projects/apps/bloodpix
+	url = https://github.com/ed-tl/bloodpix.git
+	update = none
+	shallow = true
