@@ -14276,3 +14276,33 @@
 	url = https://github.com/olostep-api/olostep-blood.git
 	update = none
 	shallow = true
+[submodule "projects/graphics-audio-and-games/rickthegreatest-bloodstream"]
+	path = projects/graphics-audio-and-games/rickthegreatest-bloodstream
+	url = https://github.com/rickthegreatest/bloodstream.git
+	update = none
+	shallow = true
+[submodule "projects/graphics-audio-and-games/salogist-bloodify"]
+	path = projects/graphics-audio-and-games/salogist-bloodify
+	url = https://github.com/salogist/bloodify.git
+	update = none
+	shallow = true
+[submodule "projects/ai-and-agents/bloodscent"]
+	path = projects/ai-and-agents/bloodscent
+	url = https://github.com/sergeakeen/bloodscent.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/winui.blood"]
+	path = projects/libraries/winui.blood
+	url = https://github.com/shanselman/winui.blood.git
+	update = none
+	shallow = true
+[submodule "projects/command-line/tfscan-blood"]
+	path = projects/command-line/tfscan-blood
+	url = https://github.com/shramanb113/tfscan-blood.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/blood-gpu"]
+	path = projects/libraries/blood-gpu
+	url = https://github.com/thevilledev/blood-gpu.git
+	update = none
+	shallow = true

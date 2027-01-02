@@ -1,4 +1,4 @@
-# AI and agents (186)
+# AI and agents (187)
 
 [All topics](../README.md) · [Benchmarks](../benchmarks.md) · [Download a project](../README.md#download-a-project)
 
@@ -6,12 +6,13 @@ MCP servers, coding-agent helpers, tokenizers, and local LLM tooling.
 
 Folders below are relative to `projects/ai-and-agents/`. Third-party projects are untested. Stars reflect the discovery date.
 
-[New projects (100)](#new-projects-100) · [Built here (7)](#built-here-7) · [Mac apps — work, chat and data (1)](#mac-apps--work-chat-and-data-1) · [AI and coding agents (16)](#ai-and-coding-agents-16) · [Coding agents and harnesses (9)](#coding-agents-and-harnesses-9) · [Agent frameworks and SDKs (6)](#agent-frameworks-and-sdks-6) · [MCP servers and agent tools (7)](#mcp-servers-and-agent-tools-7) · [Model inference and training (18)](#model-inference-and-training-18) · [Memory, context and search (10)](#memory-context-and-search-10) · [Usage and cost (3)](#usage-and-cost-3) · [Model APIs and clients (4)](#model-apis-and-clients-4) · [More AI projects (5)](#more-ai-projects-5)
+[New projects (101)](#new-projects-101) · [Built here (7)](#built-here-7) · [Mac apps — work, chat and data (1)](#mac-apps--work-chat-and-data-1) · [AI and coding agents (16)](#ai-and-coding-agents-16) · [Coding agents and harnesses (9)](#coding-agents-and-harnesses-9) · [Agent frameworks and SDKs (6)](#agent-frameworks-and-sdks-6) · [MCP servers and agent tools (7)](#mcp-servers-and-agent-tools-7) · [Model inference and training (18)](#model-inference-and-training-18) · [Memory, context and search (10)](#memory-context-and-search-10) · [Usage and cost (3)](#usage-and-cost-3) · [Model APIs and clients (4)](#model-apis-and-clients-4) · [More AI projects (5)](#more-ai-projects-5)
 
-## New projects (100)
+## New projects (101)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
+| [sergeakeen/bloodscent](https://github.com/sergeakeen/bloodscent) | `bloodscent` | Offline document search engine for humans and AI agents | cli | 2 | MIT |
 | [misbahsy/complete-blood-work](https://github.com/misbahsy/complete-blood-work) | `complete-blood-work` | Mac app with 764 everyday tools including screenshots, images, PDFs, and AI. | app | 22 | MIT |
 | [neddes/lancet](https://github.com/neddes/lancet) | `lancet` | macOS screenshot, annotation, OCR, and CLI agent tool built in Blood. | app | 2 | MIT |
 | [rfaturriza/bloodsim](https://github.com/rfaturriza/bloodsim) | `bloodsim` | Zero-JVM Android APK simulator written in Blood for AI agents and CI | app | 72 | see repository |
