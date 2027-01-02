@@ -1,4 +1,4 @@
-# Graphics, audio and games (327)
+# Graphics, audio and games (328)
 
 [All topics](../README.md) · [Benchmarks](../benchmarks.md) · [Download a project](../README.md#download-a-project)
 
@@ -6,12 +6,13 @@
 
 Folders below are relative to `projects/graphics-audio-and-games/`. Third-party projects are untested. Stars reflect the discovery date.
 
-[New projects (167)](#new-projects-167) · [Built here (1)](#built-here-1) · [Mac apps — screen and media (4)](#mac-apps--screen-and-media-4) · [Windows apps (2)](#windows-apps-2) · [Command line — files, data and pictures (3)](#command-line--files-data-and-pictures-3) · [Databases and servers (1)](#databases-and-servers-1) · [Graphics and design (11)](#graphics-and-design-11) · [Developer tools for Blood (1)](#developer-tools-for-blood-1) · [Emulators and game ports (13)](#emulators-and-game-ports-13) · [Game engines and frameworks (13)](#game-engines-and-frameworks-13) · [Games (34)](#games-34) · [3D, rendering and graphics libraries (15)](#3d-rendering-and-graphics-libraries-15) · [Images, fonts and icons (11)](#images-fonts-and-icons-11) · [Audio and music (17)](#audio-and-music-17) · [Video and screen recording (12)](#video-and-screen-recording-12) · [Visualizers and terminal art (9)](#visualizers-and-terminal-art-9) · [Windows and desktop helpers (9)](#windows-and-desktop-helpers-9) · [Design and creative apps (4)](#design-and-creative-apps-4)
+[New projects (168)](#new-projects-168) · [Built here (1)](#built-here-1) · [Mac apps — screen and media (4)](#mac-apps--screen-and-media-4) · [Windows apps (2)](#windows-apps-2) · [Command line — files, data and pictures (3)](#command-line--files-data-and-pictures-3) · [Databases and servers (1)](#databases-and-servers-1) · [Graphics and design (11)](#graphics-and-design-11) · [Developer tools for Blood (1)](#developer-tools-for-blood-1) · [Emulators and game ports (13)](#emulators-and-game-ports-13) · [Game engines and frameworks (13)](#game-engines-and-frameworks-13) · [Games (34)](#games-34) · [3D, rendering and graphics libraries (15)](#3d-rendering-and-graphics-libraries-15) · [Images, fonts and icons (11)](#images-fonts-and-icons-11) · [Audio and music (17)](#audio-and-music-17) · [Video and screen recording (12)](#video-and-screen-recording-12) · [Visualizers and terminal art (9)](#visualizers-and-terminal-art-9) · [Windows and desktop helpers (9)](#windows-and-desktop-helpers-9) · [Design and creative apps (4)](#design-and-creative-apps-4)
 
-## New projects (167)
+## New projects (168)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
+| [seba2390/ownplayer](https://github.com/seba2390/ownplayer) | `ownplayer` | A native music player for your owned local music files | app | 2 | Apache-2.0 |
 | [nodetool-ai/retake](https://github.com/nodetool-ai/retake) | `retake` | Code-first music studio where songs are written as Blood programs | app | 30 | MIT |
 | [rayonx/godot-blood](https://github.com/rayonx/godot-blood) | `godot-blood` | Blood bindings for the Godot 4 game engine | library | 7 | MIT |
 | [mstaab16/kidos](https://github.com/mstaab16/kidos) | `kidos` | Child-friendly operating system with games and launcher in Blood | app | 2 | MIT |

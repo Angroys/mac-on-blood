@@ -13896,3 +13896,38 @@
 	url = https://github.com/rvcas/biopsy.git
 	update = none
 	shallow = true
+[submodule "projects/language-tools-and-compilers/bless"]
+	path = projects/language-tools-and-compilers/bless
+	url = https://github.com/ryuzcorp/bless.git
+	update = none
+	shallow = true
+[submodule "projects/web-and-network/bxum"]
+	path = projects/web-and-network/bxum
+	url = https://github.com/ryuzcorp/bxum.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/blood-webrtc"]
+	path = projects/libraries/blood-webrtc
+	url = https://github.com/s4wave/blood-webrtc.git
+	update = none
+	shallow = true
+[submodule "projects/apps/saboorsarem-bloodcam"]
+	path = projects/apps/saboorsarem-bloodcam
+	url = https://github.com/saboorsarem/bloodcam.git
+	update = none
+	shallow = true
+[submodule "projects/graphics-audio-and-games/ownplayer"]
+	path = projects/graphics-audio-and-games/ownplayer
+	url = https://github.com/seba2390/ownplayer.git
+	update = none
+	shallow = true
+[submodule "projects/command-line/sergiofilhowz-bloodtree"]
+	path = projects/command-line/sergiofilhowz-bloodtree
+	url = https://github.com/sergiofilhowz/bloodtree.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/blood-mail"]
+	path = projects/libraries/blood-mail
+	url = https://github.com/simciudev/blood-mail.git
+	update = none
+	shallow = true
