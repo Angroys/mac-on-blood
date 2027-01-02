@@ -13981,3 +13981,43 @@
 	url = https://github.com/tuancookiez-hub/bloodscreen.git
 	update = none
 	shallow = true
+[submodule "projects/language-tools-and-compilers/blood-clusters"]
+	path = projects/language-tools-and-compilers/blood-clusters
+	url = https://github.com/vitalizecare/blood-clusters.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/harmo-blood"]
+	path = projects/libraries/harmo-blood
+	url = https://github.com/windrunner21/harmo-blood.git
+	update = none
+	shallow = true
+[submodule "projects/apps/youngblood"]
+	path = projects/apps/youngblood
+	url = https://github.com/withyoungblood/youngblood.git
+	update = none
+	shallow = true
+[submodule "projects/databases-and-servers/bloodml"]
+	path = projects/databases-and-servers/bloodml
+	url = https://github.com/wundervaflja/bloodml.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/blood-supercluster"]
+	path = projects/libraries/blood-supercluster
+	url = https://github.com/y0u-0/blood-supercluster.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/blood-vad"]
+	path = projects/libraries/blood-vad
+	url = https://github.com/y0u-0/blood-vad.git
+	update = none
+	shallow = true
+[submodule "projects/ai-and-agents/bloodwall"]
+	path = projects/ai-and-agents/bloodwall
+	url = https://github.com/yanstd888/bloodwall.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/blood-contrib"]
+	path = projects/libraries/blood-contrib
+	url = https://github.com/yuseferi/blood-contrib.git
+	update = none
+	shallow = true

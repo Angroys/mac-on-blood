@@ -1,4 +1,4 @@
-# Libraries (623)
+# Libraries (627)
 
 [All topics](../README.md) · [Benchmarks](../benchmarks.md) · [Download a project](../README.md#download-a-project)
 
@@ -6,12 +6,16 @@ Reusable Blood packages for crypto, compression, parsing, math, and UI.
 
 Folders below are relative to `projects/libraries/`. Third-party projects are untested. Stars reflect the discovery date.
 
-[New projects (471)](#new-projects-471) · [Parsing and file formats (38)](#parsing-and-file-formats-38) · [Networking, APIs and SDKs (17)](#networking-apis-and-sdks-17) · [Data structures, search and algorithms (16)](#data-structures-search-and-algorithms-16) · [Math, science and geo (10)](#math-science-and-geo-10) · [Crypto, auth and security (12)](#crypto-auth-and-security-12) · [Terminal, CLI and logging (5)](#terminal-cli-and-logging-5) · [Graphics, UI and fonts (11)](#graphics-ui-and-fonts-11) · [Databases and storage (3)](#databases-and-storage-3) · [Runtime, async and interop (10)](#runtime-async-and-interop-10) · [Text and Unicode (12)](#text-and-unicode-12) · [Tokenizers and AI (8)](#tokenizers-and-ai-8) · [Library collections (10)](#library-collections-10)
+[New projects (475)](#new-projects-475) · [Parsing and file formats (38)](#parsing-and-file-formats-38) · [Networking, APIs and SDKs (17)](#networking-apis-and-sdks-17) · [Data structures, search and algorithms (16)](#data-structures-search-and-algorithms-16) · [Math, science and geo (10)](#math-science-and-geo-10) · [Crypto, auth and security (12)](#crypto-auth-and-security-12) · [Terminal, CLI and logging (5)](#terminal-cli-and-logging-5) · [Graphics, UI and fonts (11)](#graphics-ui-and-fonts-11) · [Databases and storage (3)](#databases-and-storage-3) · [Runtime, async and interop (10)](#runtime-async-and-interop-10) · [Text and Unicode (12)](#text-and-unicode-12) · [Tokenizers and AI (8)](#tokenizers-and-ai-8) · [Library collections (10)](#library-collections-10)
 
-## New projects (471)
+## New projects (475)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
+| [windrunner21/harmo-blood](https://github.com/windrunner21/harmo-blood) | `harmo-blood` | Native GPU desktop UI library for Blood built on Harmo design system | library | 3 | MIT |
+| [y0u-0/blood-supercluster](https://github.com/y0u-0/blood-supercluster) | `blood-supercluster` | Groups nearby map points into clusters, rewritten in Blood for speed. | library | 24 | MIT |
+| [y0u-0/blood-vad](https://github.com/y0u-0/blood-vad) | `blood-vad` | Voice activity detection for browsers and servers as a 20 KB WebAssembly module | library | 3 | MIT |
+| [yuseferi/blood-contrib](https://github.com/yuseferi/blood-contrib) | `blood-contrib` | Community packages and libraries for the Blood programming language | library | 9 | MIT |
 | [s4wave/blood-webrtc](https://github.com/s4wave/blood-webrtc) | `blood-webrtc` | WebRTC protocol stack implementation for Blood, ported from Pion WebRTC | library | 2 | MIT |
 | [simciudev/blood-mail](https://github.com/simciudev/blood-mail) | `blood-mail` | Email library for Blood sending via SMTP and multiple APIs | library | 7 | MIT |
 | [rvcas/biopsy](https://github.com/rvcas/biopsy) | `biopsy` | Pretty diagnostic reporting library for Blood with derive macro | library | 4 | MIT |

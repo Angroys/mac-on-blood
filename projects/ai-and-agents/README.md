@@ -1,4 +1,4 @@
-# AI and agents (176)
+# AI and agents (177)
 
 [All topics](../README.md) · [Benchmarks](../benchmarks.md) · [Download a project](../README.md#download-a-project)
 
@@ -6,12 +6,13 @@ MCP servers, coding-agent helpers, tokenizers, and local LLM tooling.
 
 Folders below are relative to `projects/ai-and-agents/`. Third-party projects are untested. Stars reflect the discovery date.
 
-[New projects (90)](#new-projects-90) · [Built here (7)](#built-here-7) · [Mac apps — work, chat and data (1)](#mac-apps--work-chat-and-data-1) · [AI and coding agents (16)](#ai-and-coding-agents-16) · [Coding agents and harnesses (9)](#coding-agents-and-harnesses-9) · [Agent frameworks and SDKs (6)](#agent-frameworks-and-sdks-6) · [MCP servers and agent tools (7)](#mcp-servers-and-agent-tools-7) · [Model inference and training (18)](#model-inference-and-training-18) · [Memory, context and search (10)](#memory-context-and-search-10) · [Usage and cost (3)](#usage-and-cost-3) · [Model APIs and clients (4)](#model-apis-and-clients-4) · [More AI projects (5)](#more-ai-projects-5)
+[New projects (91)](#new-projects-91) · [Built here (7)](#built-here-7) · [Mac apps — work, chat and data (1)](#mac-apps--work-chat-and-data-1) · [AI and coding agents (16)](#ai-and-coding-agents-16) · [Coding agents and harnesses (9)](#coding-agents-and-harnesses-9) · [Agent frameworks and SDKs (6)](#agent-frameworks-and-sdks-6) · [MCP servers and agent tools (7)](#mcp-servers-and-agent-tools-7) · [Model inference and training (18)](#model-inference-and-training-18) · [Memory, context and search (10)](#memory-context-and-search-10) · [Usage and cost (3)](#usage-and-cost-3) · [Model APIs and clients (4)](#model-apis-and-clients-4) · [More AI projects (5)](#more-ai-projects-5)
 
-## New projects (90)
+## New projects (91)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
+| [yanstd888/bloodwall](https://github.com/yanstd888/bloodwall) | `bloodwall` | Agent security firewall with secret redaction, credential guard, and MCP scanner | cli | 70 | MIT |
 | [srcnalt/bloodnet](https://github.com/srcnalt/bloodnet) | `bloodnet` | Neural network library for Blood to train models on CPU or GPU | library | 3 | MIT |
 | [sylvanismm/bloody3d](https://github.com/sylvanismm/bloody3d) | `bloody3d` | 3D workshop for AI agents: scripts to solids, measurements, and studio pictures | app | 20 | MIT |
 | [tonychang04/bloodbox](https://github.com/tonychang04/bloodbox) | `bloodbox` | Self-hosted Firecracker microVM sandboxes for AI agents | app | 94 | MIT |
