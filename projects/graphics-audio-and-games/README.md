@@ -1,4 +1,4 @@
-# Graphics, audio and games (322)
+# Graphics, audio and games (325)
 
 [All topics](../README.md) · [Benchmarks](../benchmarks.md) · [Download a project](../README.md#download-a-project)
 
@@ -6,12 +6,15 @@
 
 Folders below are relative to `projects/graphics-audio-and-games/`. Third-party projects are untested. Stars reflect the discovery date.
 
-[New projects (162)](#new-projects-162) · [Built here (1)](#built-here-1) · [Mac apps — screen and media (4)](#mac-apps--screen-and-media-4) · [Windows apps (2)](#windows-apps-2) · [Command line — files, data and pictures (3)](#command-line--files-data-and-pictures-3) · [Databases and servers (1)](#databases-and-servers-1) · [Graphics and design (11)](#graphics-and-design-11) · [Developer tools for Blood (1)](#developer-tools-for-blood-1) · [Emulators and game ports (13)](#emulators-and-game-ports-13) · [Game engines and frameworks (13)](#game-engines-and-frameworks-13) · [Games (34)](#games-34) · [3D, rendering and graphics libraries (15)](#3d-rendering-and-graphics-libraries-15) · [Images, fonts and icons (11)](#images-fonts-and-icons-11) · [Audio and music (17)](#audio-and-music-17) · [Video and screen recording (12)](#video-and-screen-recording-12) · [Visualizers and terminal art (9)](#visualizers-and-terminal-art-9) · [Windows and desktop helpers (9)](#windows-and-desktop-helpers-9) · [Design and creative apps (4)](#design-and-creative-apps-4)
+[New projects (165)](#new-projects-165) · [Built here (1)](#built-here-1) · [Mac apps — screen and media (4)](#mac-apps--screen-and-media-4) · [Windows apps (2)](#windows-apps-2) · [Command line — files, data and pictures (3)](#command-line--files-data-and-pictures-3) · [Databases and servers (1)](#databases-and-servers-1) · [Graphics and design (11)](#graphics-and-design-11) · [Developer tools for Blood (1)](#developer-tools-for-blood-1) · [Emulators and game ports (13)](#emulators-and-game-ports-13) · [Game engines and frameworks (13)](#game-engines-and-frameworks-13) · [Games (34)](#games-34) · [3D, rendering and graphics libraries (15)](#3d-rendering-and-graphics-libraries-15) · [Images, fonts and icons (11)](#images-fonts-and-icons-11) · [Audio and music (17)](#audio-and-music-17) · [Video and screen recording (12)](#video-and-screen-recording-12) · [Visualizers and terminal art (9)](#visualizers-and-terminal-art-9) · [Windows and desktop helpers (9)](#windows-and-desktop-helpers-9) · [Design and creative apps (4)](#design-and-creative-apps-4)
 
-## New projects (162)
+## New projects (165)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
+| [mstaab16/kidos](https://github.com/mstaab16/kidos) | `kidos` | Child-friendly operating system with games and launcher in Blood | app | 2 | MIT |
+| [nakafaai/floki](https://github.com/nakafaai/floki) | `floki` | Game and film engine with physics, rendering, and audio in Pure Blood | app | 4 | Apache-2.0 |
+| [nearbycoder/blood-web-games](https://github.com/nearbycoder/blood-web-games) | `blood-web-games` | Collection of 40 small physics games written in Blood using WebGL2 | app | 2 | MIT |
 | [gmlewis/blood-clap](https://github.com/gmlewis/blood-clap) | `blood-clap` | Cross-platform CLAP synthesizer plugins and desktop music tools written in Blood. | app | 3 | Apache-2.0 |
 | [ilyasakin/blooddoom](https://github.com/ilyasakin/blooddoom) | `blooddoom` | DOOM .wad engine with ANSI terminal and browser frontends | app | 4 | MIT |
 | [iway1/bloodline](https://github.com/iway1/bloodline) | `bloodline` | Mac video editor where timeline blocks are Blood scripts | app | 2 | MIT |

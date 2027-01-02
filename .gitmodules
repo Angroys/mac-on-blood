@@ -13816,3 +13816,38 @@
 	url = https://github.com/luciaans/bloodforge.git
 	update = none
 	shallow = true
+[submodule "projects/ai-and-agents/magi-code-blood"]
+	path = projects/ai-and-agents/magi-code-blood
+	url = https://github.com/magimetal/magi-code-blood.git
+	update = none
+	shallow = true
+[submodule "projects/apps/magi-tfm-blood"]
+	path = projects/apps/magi-tfm-blood
+	url = https://github.com/magimetal/magi-tfm-blood.git
+	update = none
+	shallow = true
+[submodule "projects/ai-and-agents/dsh-blood"]
+	path = projects/ai-and-agents/dsh-blood
+	url = https://github.com/marlonsena/dsh-blood.git
+	update = none
+	shallow = true
+[submodule "projects/graphics-audio-and-games/kidos"]
+	path = projects/graphics-audio-and-games/kidos
+	url = https://github.com/mstaab16/kidos.git
+	update = none
+	shallow = true
+[submodule "projects/graphics-audio-and-games/floki"]
+	path = projects/graphics-audio-and-games/floki
+	url = https://github.com/nakafaai/floki.git
+	update = none
+	shallow = true
+[submodule "projects/language-tools-and-compilers/nazeeh111-blood-anything"]
+	path = projects/language-tools-and-compilers/nazeeh111-blood-anything
+	url = https://github.com/nazeeh111/blood-anything.git
+	update = none
+	shallow = true
+[submodule "projects/graphics-audio-and-games/blood-web-games"]
+	path = projects/graphics-audio-and-games/blood-web-games
+	url = https://github.com/nearbycoder/blood-web-games.git
+	update = none
+	shallow = true
