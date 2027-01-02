@@ -12831,3 +12831,28 @@
 	url = https://github.com/twigpine/hemoglob.git
 	update = none
 	shallow = true
+[submodule "projects/apps/bloodywindows"]
+	path = projects/apps/bloodywindows
+	url = https://github.com/kriszw/bloodywindows.git
+	update = none
+	shallow = true
+[submodule "projects/graphics-audio-and-games/blutlinie"]
+	path = projects/graphics-audio-and-games/blutlinie
+	url = https://github.com/kronigdev/blutlinie.git
+	update = none
+	shallow = true
+[submodule "projects/graphics-audio-and-games/bloodmc"]
+	path = projects/graphics-audio-and-games/bloodmc
+	url = https://github.com/larpersirski/bloodmc.git
+	update = none
+	shallow = true
+[submodule "projects/ai-and-agents/rainbowblood"]
+	path = projects/ai-and-agents/rainbowblood
+	url = https://github.com/lebenoa/rainbowblood.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/leonibeldev-blood-currency"]
+	path = projects/libraries/leonibeldev-blood-currency
+	url = https://github.com/leonibeldev/blood-currency.git
+	update = none
+	shallow = true
