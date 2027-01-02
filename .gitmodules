@@ -13661,3 +13661,8 @@
 	url = https://github.com/maplesoup/blood-marrow.git
 	update = none
 	shallow = true
+[submodule "projects/ai-and-agents/odysseus-blood"]
+	path = projects/ai-and-agents/odysseus-blood
+	url = https://github.com/megumiiiiii/odysseus-blood.git
+	update = none
+	shallow = true

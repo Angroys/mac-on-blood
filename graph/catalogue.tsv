@@ -203,6 +203,7 @@ textdistance-blood	libraries	Mac on Blood	Ports with code	Text	Similarity of tex
 titlecase-blood	libraries	Mac on Blood	Ports with code	Text	Headlines in title case		titlecase	libraries/titlecase-blood	https://github.com/Angroys/titlecase-blood
 wcwidth-port-blood	libraries	Mac on Blood	Ports with code	Text	How many terminal cells a text takes		wcwidth	libraries/wcwidth-port-blood	https://github.com/Angroys/wcwidth-port-blood
 word2number-blood	libraries	Mac on Blood	Ports with code	Text	English number words to numbers		word2number	libraries/word2number-blood	https://github.com/Angroys/word2number-blood
+megumiiiiii/odysseus-blood	projects	other	AI and agents	New projects	Local AI agent harness with OpenAI-compatible client, tools, and web UI.	AGPL-3.0		projects/ai-and-agents/odysseus-blood	https://github.com/megumiiiiii/odysseus-blood
 maplesoup/blood-cortex	projects	other	AI and agents	New projects	Distributed AI agents that survive machine failures and run sandboxed tasks	MIT		projects/ai-and-agents/blood-cortex	https://github.com/maplesoup/blood-cortex
 knightshadows/bloodrag	projects	other	AI and agents	New projects	Local-first RAG and web extraction MCP server written in Blood.	Apache-2.0		projects/ai-and-agents/bloodrag	https://github.com/knightshadows/bloodrag
 kosello/blood-engine	projects	other	AI and agents	New projects	Experimental agent-native game engine with deterministic simulation and MCP integration	Apache-2.0		projects/ai-and-agents/blood-engine	https://github.com/kosello/blood-engine
