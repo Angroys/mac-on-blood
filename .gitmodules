@@ -14646,3 +14646,23 @@
 	url = https://github.com/fathiraz/bloopsub.git
 	update = none
 	shallow = true
+[submodule "projects/command-line/blink.blood"]
+	path = projects/command-line/blink.blood
+	url = https://github.com/hellokaton/blink.blood.git
+	update = none
+	shallow = true
+[submodule "projects/apps/typguy"]
+	path = projects/apps/typguy
+	url = https://github.com/hessam-kk/typguy.git
+	update = none
+	shallow = true
+[submodule "projects/ai-and-agents/blood_sky"]
+	path = projects/ai-and-agents/blood_sky
+	url = https://github.com/hobostay/blood_sky.git
+	update = none
+	shallow = true
+[submodule "projects/apps/izlune-town"]
+	path = projects/apps/izlune-town
+	url = https://github.com/kevintngo/izlune-town.git
+	update = none
+	shallow = true

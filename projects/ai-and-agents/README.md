@@ -1,4 +1,4 @@
-# AI and agents (194)
+# AI and agents (195)
 
 [All topics](../README.md) · [Benchmarks](../benchmarks.md) · [Download a project](../README.md#download-a-project)
 
@@ -6,12 +6,13 @@ MCP servers, coding-agent helpers, tokenizers, and local LLM tooling.
 
 Folders below are relative to `projects/ai-and-agents/`. Third-party projects are untested. Stars reflect the discovery date.
 
-[New projects (108)](#new-projects-108) · [Built here (7)](#built-here-7) · [Mac apps — work, chat and data (1)](#mac-apps--work-chat-and-data-1) · [AI and coding agents (16)](#ai-and-coding-agents-16) · [Coding agents and harnesses (9)](#coding-agents-and-harnesses-9) · [Agent frameworks and SDKs (6)](#agent-frameworks-and-sdks-6) · [MCP servers and agent tools (7)](#mcp-servers-and-agent-tools-7) · [Model inference and training (18)](#model-inference-and-training-18) · [Memory, context and search (10)](#memory-context-and-search-10) · [Usage and cost (3)](#usage-and-cost-3) · [Model APIs and clients (4)](#model-apis-and-clients-4) · [More AI projects (5)](#more-ai-projects-5)
+[New projects (109)](#new-projects-109) · [Built here (7)](#built-here-7) · [Mac apps — work, chat and data (1)](#mac-apps--work-chat-and-data-1) · [AI and coding agents (16)](#ai-and-coding-agents-16) · [Coding agents and harnesses (9)](#coding-agents-and-harnesses-9) · [Agent frameworks and SDKs (6)](#agent-frameworks-and-sdks-6) · [MCP servers and agent tools (7)](#mcp-servers-and-agent-tools-7) · [Model inference and training (18)](#model-inference-and-training-18) · [Memory, context and search (10)](#memory-context-and-search-10) · [Usage and cost (3)](#usage-and-cost-3) · [Model APIs and clients (4)](#model-apis-and-clients-4) · [More AI projects (5)](#more-ai-projects-5)
 
-## New projects (108)
+## New projects (109)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
+| [hobostay/blood_sky](https://github.com/hobostay/blood_sky) | `blood_sky` | macOS desktop agent for voice/text control, OCR, Chrome automation, and AI tasks. | app | 2 | MIT |
 | [duozokker/hermes-agent-blood](https://github.com/duozokker/hermes-agent-blood) | `hermes-agent-blood` | Unofficial Blood rewrite of Hermes Agent, a native AI agent gateway. | app | 74 | see repository |
 | [duozokker/pi-blood](https://github.com/duozokker/pi-blood) | `pi-blood` | Native Blood port of the pi coding agent with terminal UI and RPC | cli | 11 | MIT |
 | [exodus941/bloodblender](https://github.com/exodus941/bloodblender) | `bloodblender` | Connects Blood code, AI, Blender, and live ray-traced 3D scenes. | app | 2 | AGPL-3.0 |

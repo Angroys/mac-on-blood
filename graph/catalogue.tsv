@@ -203,6 +203,7 @@ textdistance-blood	libraries	Mac on Blood	Ports with code	Text	Similarity of tex
 titlecase-blood	libraries	Mac on Blood	Ports with code	Text	Headlines in title case		titlecase	libraries/titlecase-blood	https://github.com/Angroys/titlecase-blood
 wcwidth-port-blood	libraries	Mac on Blood	Ports with code	Text	How many terminal cells a text takes		wcwidth	libraries/wcwidth-port-blood	https://github.com/Angroys/wcwidth-port-blood
 word2number-blood	libraries	Mac on Blood	Ports with code	Text	English number words to numbers		word2number	libraries/word2number-blood	https://github.com/Angroys/word2number-blood
+hobostay/blood_sky	projects	other	AI and agents	New projects	macOS desktop agent for voice/text control, OCR, Chrome automation, and AI tasks.	MIT		projects/ai-and-agents/blood_sky	https://github.com/hobostay/blood_sky
 duozokker/hermes-agent-blood	projects	other	AI and agents	New projects	Unofficial Blood rewrite of Hermes Agent, a native AI agent gateway.	see repository		projects/ai-and-agents/hermes-agent-blood	https://github.com/duozokker/hermes-agent-blood
 duozokker/pi-blood	projects	other	AI and agents	New projects	Native Blood port of the pi coding agent with terminal UI and RPC	MIT		projects/ai-and-agents/pi-blood	https://github.com/duozokker/pi-blood
 exodus941/bloodblender	projects	other	AI and agents	New projects	Connects Blood code, AI, Blender, and live ray-traced 3D scenes.	AGPL-3.0		projects/ai-and-agents/bloodblender	https://github.com/exodus941/bloodblender
@@ -397,6 +398,8 @@ leviathofnoesia/blood-rain	projects	other	AI and agents	More AI projects	Windows
 vilmerfrost/broute	projects	other	AI and agents	More AI projects	Suggests AI models for coding tasks and detects stuck agents	MIT		projects/ai-and-agents/broute	https://github.com/vilmerfrost/broute
 nathabonfim59/bfazai	projects	other	AI and agents	More AI projects	Desktop automation agent that executes requests on Wayland	MIT		projects/ai-and-agents/bfazai	https://github.com/nathabonfim59/bfazai
 vasilvestre/bloodwork	projects	other	AI and agents	More AI projects	Isometric office for OpenCode and Claude Code agents	MIT		projects/ai-and-agents/vasilvestre-bloodwork	https://github.com/vasilvestre/bloodwork
+hessam-kk/typguy	projects	other	Apps	New projects	Offline Windows typing assistant that types words via keyboard chords using Blood	MIT		projects/apps/typguy	https://github.com/hessam-kk/typguy
+kevintngo/izlune-town	projects	other	Apps	New projects	Interactive ink-and-watercolor town walkthrough drawn entirely by Blood code.	MIT		projects/apps/izlune-town	https://github.com/kevintngo/izlune-town
 themythofsisyphusjayant/mint-blood-suite	projects	other	Apps	New projects	Blood desktop suite for Linux Mint Xfce with search, tiler, browser, and notch	MIT		projects/apps/mint-blood-suite	https://github.com/themythofsisyphusjayant/mint-blood-suite
 zerb-ash/bloody	projects	other	Apps	New projects	File manager and notepad for Windows written in Blood	MIT		projects/apps/zerb-ash-bloody	https://github.com/zerb-ash/bloody
 saatvik333/bloodcube	projects	other	Apps	New projects	Rubik's cube webcam scanner and multi-method solver with voice coaching	MIT		projects/apps/bloodcube	https://github.com/saatvik333/bloodcube
@@ -720,6 +723,8 @@ haeli05/BloodView	projects	other	Apps	More apps	Native macOS financial charting 
 HarjjotSinghh/bloodseal	projects	other	Apps	More apps	Turns Blood programs into signed Mac apps and DMG files	MIT		projects/apps/bloodseal	https://github.com/HarjjotSinghh/bloodseal
 kaalabs/loyaltybase	projects	other	Apps	More apps	Native macOS app for managing scanning designing printing loyalty cards	GPL-3.0		projects/apps/loyaltybase	https://github.com/kaalabs/loyaltybase
 RaulSimpetru/bloody-opinions	projects	other	Apps	More apps	Cross-platform desktop app storing Q&A decisions in one tree	MIT		projects/apps/bloody-opinions	https://github.com/RaulSimpetru/bloody-opinions
+git-aarvin/adoc	projects	other	Command line	New projects	AsciiDoc-to-HTML fragment converter written in Blood	0BSD			https://github.com/git-aarvin/adoc
+hellokaton/blink.blood	projects	other	Command line	New projects	Local offline decision engine for fast typed calibrated decisions with zero API fees	Apache-2.0		projects/command-line/blink.blood	https://github.com/hellokaton/blink.blood
 vegarsti/bgit	projects	other	Command line	New projects	A fast drop-in Git implementation written in Blood	MIT		projects/command-line/bgit	https://github.com/vegarsti/bgit
 rusharz/potatui	projects	other	Command line	New projects	A mouse-first terminal UI code editor built with Blood	MIT		projects/command-line/potatui	https://github.com/rusharz/potatui
 samplebias/bloodbath	projects	other	Command line	New projects	Terminal coding agent written in Blood for building Blood projects.	MIT		projects/command-line/bloodbath	https://github.com/samplebias/bloodbath
