@@ -13311,3 +13311,8 @@
 	url = https://github.com/abdelstark/bloodstream.git
 	update = none
 	shallow = true
+[submodule "projects/libraries/openui-blood"]
+	path = projects/libraries/openui-blood
+	url = https://github.com/aditya-thesys/openui-blood.git
+	update = none
+	shallow = true
