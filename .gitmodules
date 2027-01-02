@@ -13486,3 +13486,13 @@
 	url = https://github.com/geeketchic/one_blood.git
 	update = none
 	shallow = true
+[submodule "projects/apps/bloody-photo-browser"]
+	path = projects/apps/bloody-photo-browser
+	url = https://github.com/gopikori/bloody-photo-browser.git
+	update = none
+	shallow = true
+[submodule "projects/web-and-network/terrarium-sim"]
+	path = projects/web-and-network/terrarium-sim
+	url = https://github.com/gravelbrain/terrarium-sim.git
+	update = none
+	shallow = true

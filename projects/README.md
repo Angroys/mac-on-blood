@@ -1,15 +1,15 @@
-# Blood projects (2,306 repositories)
+# Blood projects (2,308 repositories)
 
 [Mac on Blood](../README.md) · [Search the catalogue](../graph/catalogue.tsv) · [Explore the graph](../graph/README.md)
 
-Browse 25 [tools built here](benchmarks.md) and 2,281 community projects by topic. The New column links
-to the 1305 additions from the watcher. For the separate port collection, see [Libraries](../libraries/README.md).
+Browse 25 [tools built here](benchmarks.md) and 2,283 community projects by topic. The New column links
+to the 1307 additions from the watcher. For the separate port collection, see [Libraries](../libraries/README.md).
 
 | Topic | Projects | New |
 | --- | ---: | ---: |
 | [Command line](command-line/README.md) | 262 | [112](command-line/README.md#new-projects-112) |
-| [Apps](apps/README.md) | 280 | [145](apps/README.md#new-projects-145) |
-| [Web and network](web-and-network/README.md) | 219 | [108](web-and-network/README.md#new-projects-108) |
+| [Apps](apps/README.md) | 281 | [146](apps/README.md#new-projects-146) |
+| [Web and network](web-and-network/README.md) | 220 | [109](web-and-network/README.md#new-projects-109) |
 | [Databases and servers](databases-and-servers/README.md) | 114 | [72](databases-and-servers/README.md#new-projects-72) |
 | [AI and agents](ai-and-agents/README.md) | 161 | [75](ai-and-agents/README.md#new-projects-75) |
 | [Graphics, audio and games](graphics-audio-and-games/README.md) | 312 | [152](graphics-audio-and-games/README.md#new-projects-152) |
@@ -17,11 +17,11 @@ to the 1305 additions from the watcher. For the separate port collection, see [L
 | [Systems and hardware](systems-and-hardware/README.md) | 95 | [22](systems-and-hardware/README.md#new-projects-22) |
 | [Libraries](libraries/README.md) | 607 | [455](libraries/README.md#new-projects-455) |
 | [Other](other/README.md) | 4 | [2](other/README.md#new-projects-2) |
-| Total | 2,306 | 1305 |
+| Total | 2,308 | 1307 |
 
 ## Download a project
 
-2,292 projects are pinned as Git submodules. 14 use SHA-256 commits and are listed as links because this repository uses SHA-1.
+2,294 projects are pinned as Git submodules. 14 use SHA-256 commits and are listed as links because this repository uses SHA-1.
 Third-party projects use `update = none`, so cloning recursively skips them. Use the folder shown on the topic page
 to fetch a single project.
 
