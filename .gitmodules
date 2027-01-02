@@ -14236,3 +14236,43 @@
 	url = https://github.com/kevintngo/gothic-world.git
 	update = none
 	shallow = true
+[submodule "projects/command-line/ribbon-blood"]
+	path = projects/command-line/ribbon-blood
+	url = https://github.com/mcesar/ribbon-blood.git
+	update = none
+	shallow = true
+[submodule "projects/ai-and-agents/complete-blood-work"]
+	path = projects/ai-and-agents/complete-blood-work
+	url = https://github.com/misbahsy/complete-blood-work.git
+	update = none
+	shallow = true
+[submodule "projects/graphics-audio-and-games/kipina"]
+	path = projects/graphics-audio-and-games/kipina
+	url = https://github.com/mkorpela/kipina.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/blood-raft"]
+	path = projects/libraries/blood-raft
+	url = https://github.com/mr-karan/blood-raft.git
+	update = none
+	shallow = true
+[submodule "projects/graphics-audio-and-games/infinite-dread"]
+	path = projects/graphics-audio-and-games/infinite-dread
+	url = https://github.com/nearbycoder/infinite-dread.git
+	update = none
+	shallow = true
+[submodule "projects/ai-and-agents/lancet"]
+	path = projects/ai-and-agents/lancet
+	url = https://github.com/neddes/lancet.git
+	update = none
+	shallow = true
+[submodule "projects/apps/bloodpad"]
+	path = projects/apps/bloodpad
+	url = https://github.com/niklasfp/bloodpad.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/olostep-blood"]
+	path = projects/libraries/olostep-blood
+	url = https://github.com/olostep-api/olostep-blood.git
+	update = none
+	shallow = true
