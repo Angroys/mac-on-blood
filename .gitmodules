@@ -14876,3 +14876,23 @@
 	url = https://github.com/swiftflint/reduikit.git
 	update = none
 	shallow = true
+[submodule "projects/command-line/ema-bleeding"]
+	path = projects/command-line/ema-bleeding
+	url = https://github.com/tamerkanak/ema-bleeding.git
+	update = none
+	shallow = true
+[submodule "projects/graphics-audio-and-games/bloodmentat"]
+	path = projects/graphics-audio-and-games/bloodmentat
+	url = https://github.com/victorhendricus/bloodmentat.git
+	update = none
+	shallow = true
+[submodule "projects/web-and-network/bloodchrome"]
+	path = projects/web-and-network/bloodchrome
+	url = https://github.com/vivwerq/bloodchrome.git
+	update = none
+	shallow = true
+[submodule "projects/ai-and-agents/superblood"]
+	path = projects/ai-and-agents/superblood
+	url = https://github.com/yanstd888/superblood.git
+	update = none
+	shallow = true
