@@ -1,4 +1,4 @@
-# Apps (261)
+# Apps (264)
 
 [All topics](../README.md) · [Benchmarks](../benchmarks.md) · [Download a project](../README.md#download-a-project)
 
@@ -6,12 +6,15 @@ Terminal editors, multiplexers, desktop utilities, and interactive TUI apps.
 
 Folders below are relative to `projects/apps/`. Third-party projects are untested. Stars reflect the discovery date.
 
-[New projects (126)](#new-projects-126) · [Built here (1)](#built-here-1) · [Mac apps — disk, files and system (7)](#mac-apps--disk-files-and-system-7) · [Mac apps — work, chat and data (6)](#mac-apps--work-chat-and-data-6) · [Mac apps — launchers (6)](#mac-apps--launchers-6) · [Windows apps (1)](#windows-apps-1) · [Launchers, windows and menu bar (21)](#launchers-windows-and-menu-bar-21) · [Disk, files and system (13)](#disk-files-and-system-13) · [Editors, notes and Markdown (21)](#editors-notes-and-markdown-21) · [PDF and reading (7)](#pdf-and-reading-7) · [Media, music and video (12)](#media-music-and-video-12) · [Voice, keyboards and input (10)](#voice-keyboards-and-input-10) · [Terminals and coding agents (7)](#terminals-and-coding-agents-7) · [Browsers, chat and web clients (7)](#browsers-chat-and-web-clients-7) · [Games and hobbies (7)](#games-and-hobbies-7) · [More apps (9)](#more-apps-9)
+[New projects (129)](#new-projects-129) · [Built here (1)](#built-here-1) · [Mac apps — disk, files and system (7)](#mac-apps--disk-files-and-system-7) · [Mac apps — work, chat and data (6)](#mac-apps--work-chat-and-data-6) · [Mac apps — launchers (6)](#mac-apps--launchers-6) · [Windows apps (1)](#windows-apps-1) · [Launchers, windows and menu bar (21)](#launchers-windows-and-menu-bar-21) · [Disk, files and system (13)](#disk-files-and-system-13) · [Editors, notes and Markdown (21)](#editors-notes-and-markdown-21) · [PDF and reading (7)](#pdf-and-reading-7) · [Media, music and video (12)](#media-music-and-video-12) · [Voice, keyboards and input (10)](#voice-keyboards-and-input-10) · [Terminals and coding agents (7)](#terminals-and-coding-agents-7) · [Browsers, chat and web clients (7)](#browsers-chat-and-web-clients-7) · [Games and hobbies (7)](#games-and-hobbies-7) · [More apps (9)](#more-apps-9)
 
-## New projects (126)
+## New projects (129)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
+| [happydeathhd/hd_party_bot_blood](https://github.com/happydeathhd/hd_party_bot_blood) | `hd_party_bot_blood` | Telegram party bot written in Blood | app | 0 | MIT |
+| [hmarzban/bloodhush](https://github.com/hmarzban/bloodhush) | `bloodhush` | Desktop dictation app that transcribes speech locally using TinyASR | app | 0 | Apache-2.0 |
+| [hortonsoftware/blood-moon](https://github.com/hortonsoftware/blood-moon) | `blood-moon` | Remote desktop app to view and control Windows PCs and Macs | app | 0 | MIT |
 | [crazyfondpeace/bloodpdf](https://github.com/crazyfondpeace/bloodpdf) | `bloodpdf` | Free offline PDF editor with CLI, GUI, and MCP server | app | 0 | MIT |
 | [doppeyfr67/bloodsekai](https://github.com/doppeyfr67/bloodsekai) | `bloodsekai` | Windows to Mac remote control app streaming screens over Wi-Fi | app | 0 | MIT |
 | [nachoosella/bloodspace](https://github.com/nachoosella/bloodspace) | `bloodspace` | Local-first Linux storage analyzer and safe cleanup manager | app | 0 | MIT |

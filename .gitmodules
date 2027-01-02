@@ -13026,3 +13026,48 @@
 	url = https://github.com/gomah/branca-blood.git
 	update = none
 	shallow = true
+[submodule "projects/apps/hd_party_bot_blood"]
+	path = projects/apps/hd_party_bot_blood
+	url = https://github.com/happydeathhd/hd_party_bot_blood.git
+	update = none
+	shallow = true
+[submodule "projects/graphics-audio-and-games/blood-gambit"]
+	path = projects/graphics-audio-and-games/blood-gambit
+	url = https://github.com/harshshah6/blood-gambit.git
+	update = none
+	shallow = true
+[submodule "projects/web-and-network/hemorva"]
+	path = projects/web-and-network/hemorva
+	url = https://github.com/hemorva-hq/hemorva.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/deepagents-blood"]
+	path = projects/libraries/deepagents-blood
+	url = https://github.com/himanshu-sangshetti/deepagents-blood.git
+	update = none
+	shallow = true
+[submodule "projects/apps/bloodhush"]
+	path = projects/apps/bloodhush
+	url = https://github.com/hmarzban/bloodhush.git
+	update = none
+	shallow = true
+[submodule "projects/ai-and-agents/learnharness-blood"]
+	path = projects/ai-and-agents/learnharness-blood
+	url = https://github.com/hopeful-ly/learnharness-blood.git
+	update = none
+	shallow = true
+[submodule "projects/apps/blood-moon"]
+	path = projects/apps/blood-moon
+	url = https://github.com/hortonsoftware/blood-moon.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/system-one"]
+	path = projects/libraries/system-one
+	url = https://github.com/hudger/system-one.git
+	update = none
+	shallow = true
+[submodule "projects/ai-and-agents/tinker"]
+	path = projects/ai-and-agents/tinker
+	url = https://github.com/hudger/tinker.git
+	update = none
+	shallow = true
