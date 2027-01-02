@@ -14336,3 +14336,43 @@
 	url = https://github.com/vampirichq/web.git
 	update = none
 	shallow = true
+[submodule "projects/web-and-network/blood-mqtt"]
+	path = projects/web-and-network/blood-mqtt
+	url = https://github.com/ananddub/blood-mqtt.git
+	update = none
+	shallow = true
+[submodule "projects/apps/archcorsair-rex-blood"]
+	path = projects/apps/archcorsair-rex-blood
+	url = https://github.com/archcorsair/rex-blood.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/win32-blood"]
+	path = projects/libraries/win32-blood
+	url = https://github.com/awsifying/win32-blood.git
+	update = none
+	shallow = true
+[submodule "projects/systems-and-hardware/blood-evm"]
+	path = projects/systems-and-hardware/blood-evm
+	url = https://github.com/blood-finance/blood-evm.git
+	update = none
+	shallow = true
+[submodule "projects/web-and-network/braydos-h-vena"]
+	path = projects/web-and-network/braydos-h-vena
+	url = https://github.com/braydos-h/vena.git
+	update = none
+	shallow = true
+[submodule "projects/web-and-network/bloodtts"]
+	path = projects/web-and-network/bloodtts
+	url = https://github.com/canadian-ai/bloodtts.git
+	update = none
+	shallow = true
+[submodule "projects/command-line/transcribe.blood"]
+	path = projects/command-line/transcribe.blood
+	url = https://github.com/chocochu/transcribe.blood.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/hematite"]
+	path = projects/libraries/hematite
+	url = https://github.com/desboisgit/hematite.git
+	update = none
+	shallow = true

@@ -1,4 +1,4 @@
-# Libraries (639)
+# Libraries (641)
 
 [All topics](../README.md) · [Benchmarks](../benchmarks.md) · [Download a project](../README.md#download-a-project)
 
@@ -6,12 +6,14 @@ Reusable Blood packages for crypto, compression, parsing, math, and UI.
 
 Folders below are relative to `projects/libraries/`. Third-party projects are untested. Stars reflect the discovery date.
 
-[New projects (487)](#new-projects-487) · [Parsing and file formats (38)](#parsing-and-file-formats-38) · [Networking, APIs and SDKs (17)](#networking-apis-and-sdks-17) · [Data structures, search and algorithms (16)](#data-structures-search-and-algorithms-16) · [Math, science and geo (10)](#math-science-and-geo-10) · [Crypto, auth and security (12)](#crypto-auth-and-security-12) · [Terminal, CLI and logging (5)](#terminal-cli-and-logging-5) · [Graphics, UI and fonts (11)](#graphics-ui-and-fonts-11) · [Databases and storage (3)](#databases-and-storage-3) · [Runtime, async and interop (10)](#runtime-async-and-interop-10) · [Text and Unicode (12)](#text-and-unicode-12) · [Tokenizers and AI (8)](#tokenizers-and-ai-8) · [Library collections (10)](#library-collections-10)
+[New projects (489)](#new-projects-489) · [Parsing and file formats (38)](#parsing-and-file-formats-38) · [Networking, APIs and SDKs (17)](#networking-apis-and-sdks-17) · [Data structures, search and algorithms (16)](#data-structures-search-and-algorithms-16) · [Math, science and geo (10)](#math-science-and-geo-10) · [Crypto, auth and security (12)](#crypto-auth-and-security-12) · [Terminal, CLI and logging (5)](#terminal-cli-and-logging-5) · [Graphics, UI and fonts (11)](#graphics-ui-and-fonts-11) · [Databases and storage (3)](#databases-and-storage-3) · [Runtime, async and interop (10)](#runtime-async-and-interop-10) · [Text and Unicode (12)](#text-and-unicode-12) · [Tokenizers and AI (8)](#tokenizers-and-ai-8) · [Library collections (10)](#library-collections-10)
 
-## New projects (487)
+## New projects (489)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
+| [awsifying/win32-blood](https://github.com/awsifying/win32-blood) | `win32-blood` | Win32 API and COM bindings for the Blood programming language | library | 4 | MIT |
+| [desboisgit/hematite](https://github.com/desboisgit/hematite) | `hematite` | Checked multidimensional arrays and tensors for Blood with slicing, broadcasting, and linear algebra. | library | 11 | MIT |
 | [alex-hjkl/blood-bus](https://github.com/alex-hjkl/blood-bus) | `blood-bus` | Pure Blood D-Bus client and service library for Linux | library | 2 | MIT |
 | [shanselman/winui.blood](https://github.com/shanselman/winui.blood) | `winui.blood` | WinUI 3, WinRT, COM and Win32 bindings and samples for Blood on Windows | library | 2 | MIT |
 | [thevilledev/blood-gpu](https://github.com/thevilledev/blood-gpu) | `blood-gpu` | Run CUDA and Metal compute kernels from Blood programs | library | 2 | Apache-2.0 |
