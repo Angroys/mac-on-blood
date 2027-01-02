@@ -365,6 +365,8 @@ leviathofnoesia/blood-rain	projects	other	AI and agents	More AI projects	Windows
 vilmerfrost/broute	projects	other	AI and agents	More AI projects	Suggests AI models for coding tasks and detects stuck agents	MIT		projects/ai-and-agents/broute	https://github.com/vilmerfrost/broute
 nathabonfim59/bfazai	projects	other	AI and agents	More AI projects	Desktop automation agent that executes requests on Wayland	MIT		projects/ai-and-agents/bfazai	https://github.com/nathabonfim59/bfazai
 vasilvestre/bloodwork	projects	other	AI and agents	More AI projects	Isometric office for OpenCode and Claude Code agents	MIT		projects/ai-and-agents/vasilvestre-bloodwork	https://github.com/vasilvestre/bloodwork
+joey2312/bloodwork	projects	other	Apps	New projects	Windows CFD application for geometry, meshing, setup and flow solving	GPL-3.0		projects/apps/joey2312-bloodwork	https://github.com/joey2312/bloodwork
+jonaslaux/portfolio	projects	other	Apps	New projects	Personal site generating HTML and animated dot art in Blood	MIT		projects/apps/portfolio	https://github.com/jonaslaux/portfolio
 h2o-xrp/blood-ui	projects	other	Apps	New projects	Complete Android app platform with UI, GPU, and camera in Blood	MIT		projects/apps/blood-ui	https://github.com/h2o-xrp/blood-ui
 gopikori/bloody-photo-browser	projects	other	Apps	New projects	Native macOS photo culler for reviewing, comparing, and deleting JPEG and RAW photos.	MIT		projects/apps/bloody-photo-browser	https://github.com/gopikori/bloody-photo-browser
 firdous-bhat/hostscope	projects	other	Apps	New projects	Linux desktop system monitor and manager built with Blood	MIT		projects/apps/hostscope	https://github.com/firdous-bhat/hostscope
@@ -647,6 +649,7 @@ haeli05/BloodView	projects	other	Apps	More apps	Native macOS financial charting 
 HarjjotSinghh/bloodseal	projects	other	Apps	More apps	Turns Blood programs into signed Mac apps and DMG files	MIT		projects/apps/bloodseal	https://github.com/HarjjotSinghh/bloodseal
 kaalabs/loyaltybase	projects	other	Apps	More apps	Native macOS app for managing scanning designing printing loyalty cards	GPL-3.0		projects/apps/loyaltybase	https://github.com/kaalabs/loyaltybase
 RaulSimpetru/bloody-opinions	projects	other	Apps	More apps	Cross-platform desktop app storing Q&A decisions in one tree	MIT		projects/apps/bloody-opinions	https://github.com/RaulSimpetru/bloody-opinions
+jorgeav-ai/bloodyolo	projects	other	Command line	New projects	Pure Blood object detection and instance segmentation ported from LibreYOLO	MIT		projects/command-line/bloodyolo	https://github.com/jorgeav-ai/bloodyolo
 firdous-bhat/bloodtop	projects	other	Command line	New projects	Terminal process monitor showing live CPU, RAM, load, and process table	MIT		projects/command-line/bloodtop	https://github.com/firdous-bhat/bloodtop
 codegrafus/jsonlstat	projects	other	Command line	New projects	NDJSON/JSONL validator, record profiler, and schema summarizer in pure Blood.	MIT		projects/command-line/jsonlstat	https://github.com/codegrafus/jsonlstat
 brukco/bloodproof	projects	other	Command line	New projects	Rattle-style verifier and ML-DSA-signed proof gate for Blood	MIT		projects/command-line/bloodproof	https://github.com/brukco/bloodproof

@@ -13521,3 +13521,18 @@
 	url = https://github.com/jezzahehn/blood-modal.git
 	update = none
 	shallow = true
+[submodule "projects/apps/joey2312-bloodwork"]
+	path = projects/apps/joey2312-bloodwork
+	url = https://github.com/joey2312/bloodwork.git
+	update = none
+	shallow = true
+[submodule "projects/apps/portfolio"]
+	path = projects/apps/portfolio
+	url = https://github.com/jonaslaux/portfolio.git
+	update = none
+	shallow = true
+[submodule "projects/command-line/bloodyolo"]
+	path = projects/command-line/bloodyolo
+	url = https://github.com/jorgeav-ai/bloodyolo.git
+	update = none
+	shallow = true
