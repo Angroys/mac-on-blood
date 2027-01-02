@@ -12931,3 +12931,33 @@
 	url = https://github.com/mr-process/blast.git
 	update = none
 	shallow = true
+[submodule "projects/graphics-audio-and-games/phasemorph-rspf"]
+	path = projects/graphics-audio-and-games/phasemorph-rspf
+	url = https://github.com/mrskipy/phasemorph-rspf.git
+	update = none
+	shallow = true
+[submodule "projects/apps/bloodspace"]
+	path = projects/apps/bloodspace
+	url = https://github.com/nachoosella/bloodspace.git
+	update = none
+	shallow = true
+[submodule "projects/language-tools-and-compilers/blood-whisperer"]
+	path = projects/language-tools-and-compilers/blood-whisperer
+	url = https://github.com/naimworks/blood-whisperer.git
+	update = none
+	shallow = true
+[submodule "projects/databases-and-servers/pagila-sim-blood"]
+	path = projects/databases-and-servers/pagila-sim-blood
+	url = https://github.com/nathanlifshes/pagila-sim-blood.git
+	update = none
+	shallow = true
+[submodule "projects/graphics-audio-and-games/hemoglobird"]
+	path = projects/graphics-audio-and-games/hemoglobird
+	url = https://github.com/nikanzeyaei/hemoglobird.git
+	update = none
+	shallow = true
+[submodule "projects/graphics-audio-and-games/blood-and-metal-community"]
+	path = projects/graphics-audio-and-games/blood-and-metal-community
+	url = https://github.com/nypdk/blood-and-metal-community.git
+	update = none
+	shallow = true

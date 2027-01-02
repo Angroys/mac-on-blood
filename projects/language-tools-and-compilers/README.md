@@ -1,4 +1,4 @@
-# Language tools and compilers (246)
+# Language tools and compilers (247)
 
 [All topics](../README.md) · [Benchmarks](../benchmarks.md) · [Download a project](../README.md#download-a-project)
 
@@ -6,12 +6,13 @@ Parsers, formatters, interpreters, linters, and Blood build helpers.
 
 Folders below are relative to `projects/language-tools-and-compilers/`. Third-party projects are untested. Stars reflect the discovery date.
 
-[New projects (156)](#new-projects-156) · [Built here (3)](#built-here-3) · [Command line — system, shell and devices (1)](#command-line--system-shell-and-devices-1) · [Package managers and builds (5)](#package-managers-and-builds-5) · [Language engines and compilers (10)](#language-engines-and-compilers-10) · [Developer tools for Blood (7)](#developer-tools-for-blood-7) · [Blood language tooling (11)](#blood-language-tooling-11) · [Linters, formatters and checks (10)](#linters-formatters-and-checks-10) · [Testing, coverage and code metrics (13)](#testing-coverage-and-code-metrics-13) · [Languages, interpreters and parsers (16)](#languages-interpreters-and-parsers-16) · [Bindings, builds and releases (9)](#bindings-builds-and-releases-9) · [More language tools (5)](#more-language-tools-5)
+[New projects (157)](#new-projects-157) · [Built here (3)](#built-here-3) · [Command line — system, shell and devices (1)](#command-line--system-shell-and-devices-1) · [Package managers and builds (5)](#package-managers-and-builds-5) · [Language engines and compilers (10)](#language-engines-and-compilers-10) · [Developer tools for Blood (7)](#developer-tools-for-blood-7) · [Blood language tooling (11)](#blood-language-tooling-11) · [Linters, formatters and checks (10)](#linters-formatters-and-checks-10) · [Testing, coverage and code metrics (13)](#testing-coverage-and-code-metrics-13) · [Languages, interpreters and parsers (16)](#languages-interpreters-and-parsers-16) · [Bindings, builds and releases (9)](#bindings-builds-and-releases-9) · [More language tools (5)](#more-language-tools-5)
 
-## New projects (156)
+## New projects (157)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
+| [naimworks/blood-whisperer](https://github.com/naimworks/blood-whisperer) | `blood-whisperer` | Local Wayland voice dictation daemon written in Blood and CUDA | server | 1 | MIT |
 | [mr-process/blast](https://github.com/mr-process/blast) | `blast` | Blood CLI for tokenizers, dataset tools, embeddings, eval scoring, and numeric kernels. | cli | 0 | MIT |
 | [blood-libs/wayland-wire](https://github.com/blood-libs/wayland-wire) | `wayland-wire` | Zero-allocation Wayland binary wire codec and XML protocol parser library | library | 0 | MIT |
 | [blood-libs/x509-parser](https://github.com/blood-libs/x509-parser) | `x509-parser` | Pure Blood zero-allocation X.509 certificate, CRL, and CSR parser | library | 0 | MIT |

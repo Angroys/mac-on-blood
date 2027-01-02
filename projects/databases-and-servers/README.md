@@ -1,4 +1,4 @@
-# Databases and servers (109)
+# Databases and servers (110)
 
 [All topics](../README.md) · [Benchmarks](../benchmarks.md) · [Download a project](../README.md#download-a-project)
 
@@ -6,12 +6,13 @@ Storage engines, embedded key-value stores, SQL parsers, and daemons.
 
 Folders below are relative to `projects/databases-and-servers/`. Third-party projects are untested. Stars reflect the discovery date.
 
-[New projects (67)](#new-projects-67) · [Mac apps — work, chat and data (2)](#mac-apps--work-chat-and-data-2) · [Databases and servers (7)](#databases-and-servers-7) · [SQL engines and databases (4)](#sql-engines-and-databases-4) · [Database clients and browsers (8)](#database-clients-and-browsers-8) · [SQL tools and code generation (7)](#sql-tools-and-code-generation-7) · [Key-value, search and consensus (3)](#key-value-search-and-consensus-3) · [Monitoring and telemetry (5)](#monitoring-and-telemetry-5) · [Servers and orchestration (6)](#servers-and-orchestration-6)
+[New projects (68)](#new-projects-68) · [Mac apps — work, chat and data (2)](#mac-apps--work-chat-and-data-2) · [Databases and servers (7)](#databases-and-servers-7) · [SQL engines and databases (4)](#sql-engines-and-databases-4) · [Database clients and browsers (8)](#database-clients-and-browsers-8) · [SQL tools and code generation (7)](#sql-tools-and-code-generation-7) · [Key-value, search and consensus (3)](#key-value-search-and-consensus-3) · [Monitoring and telemetry (5)](#monitoring-and-telemetry-5) · [Servers and orchestration (6)](#servers-and-orchestration-6)
 
-## New projects (67)
+## New projects (68)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
+| [nathanlifshes/pagila-sim-blood](https://github.com/nathanlifshes/pagila-sim-blood) | `pagila-sim-blood` | PostgreSQL 18 OLTP workload simulator and real-movie catalog ETL. | app | 0 | MIT |
 | [makto94/bloodust](https://github.com/makto94/bloodust) | `bloodust` | PostgreSQL-native web framework and server engine for Blood. | library | 5 | MIT |
 | [rade-nugroho/beth](https://github.com/rade-nugroho/beth) | link only (SHA-256) | Experimental Ethereum execution client written in Blood | server | 1 | MIT |
 | [ciphore/veind](https://github.com/ciphore/veind) | `veind` | Zero-GC Cloudflare Tunnel daemon and embeddable Blood library | server | 0 | MIT |
