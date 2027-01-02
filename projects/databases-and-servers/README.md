@@ -1,4 +1,4 @@
-# Databases and servers (117)
+# Databases and servers (119)
 
 [All topics](../README.md) · [Benchmarks](../benchmarks.md) · [Download a project](../README.md#download-a-project)
 
@@ -6,12 +6,14 @@ Storage engines, embedded key-value stores, SQL parsers, and daemons.
 
 Folders below are relative to `projects/databases-and-servers/`. Third-party projects are untested. Stars reflect the discovery date.
 
-[New projects (75)](#new-projects-75) · [Mac apps — work, chat and data (2)](#mac-apps--work-chat-and-data-2) · [Databases and servers (7)](#databases-and-servers-7) · [SQL engines and databases (4)](#sql-engines-and-databases-4) · [Database clients and browsers (8)](#database-clients-and-browsers-8) · [SQL tools and code generation (7)](#sql-tools-and-code-generation-7) · [Key-value, search and consensus (3)](#key-value-search-and-consensus-3) · [Monitoring and telemetry (5)](#monitoring-and-telemetry-5) · [Servers and orchestration (6)](#servers-and-orchestration-6)
+[New projects (77)](#new-projects-77) · [Mac apps — work, chat and data (2)](#mac-apps--work-chat-and-data-2) · [Databases and servers (7)](#databases-and-servers-7) · [SQL engines and databases (4)](#sql-engines-and-databases-4) · [Database clients and browsers (8)](#database-clients-and-browsers-8) · [SQL tools and code generation (7)](#sql-tools-and-code-generation-7) · [Key-value, search and consensus (3)](#key-value-search-and-consensus-3) · [Monitoring and telemetry (5)](#monitoring-and-telemetry-5) · [Servers and orchestration (6)](#servers-and-orchestration-6)
 
-## New projects (75)
+## New projects (77)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
+| [lohitcode/bloodfs](https://github.com/lohitcode/bloodfs) | `bloodfs` | Local S3 and R2 object storage emulator for development and CI. | server | 2 | MIT |
+| [luciaans/bloodforge](https://github.com/luciaans/bloodforge) | `bloodforge` | HTTP/1.1 load testing and benchmarking tool with GPU dashboard and SQLite history | cli | 12 | MIT |
 | [getbloodfrost/bloodfrost](https://github.com/getbloodfrost/bloodfrost) | `bloodfrost` | OpenAI-compatible LLM gateway with routing, failover, virtual keys, and admin console. | server | 9 | Apache-2.0 |
 | [dzmitrys-dev/linq-blood-lang](https://github.com/dzmitrys-dev/linq-blood-lang) | `linq-blood-lang` | LINQ-style queries and typed SQL builder for Blood | library | 2 | MIT |
 | [maplesoup/blood-helix](https://github.com/maplesoup/blood-helix) | `blood-helix` | Replicated Raft and SQLite key-value store library for Blood programs | library | 0 | MIT |

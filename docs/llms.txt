@@ -6,7 +6,7 @@
 - Main repository: https://github.com/Angroys/mac-on-blood
 - App benchmarks (25 tools built here): https://github.com/Angroys/mac-on-blood/blob/main/projects/benchmarks.md
 - Python & Blood libraries (11 pip-ready + 129 ports + 24 prototypes + 40 community): https://github.com/Angroys/mac-on-blood/blob/main/libraries/README.md
-- Blood project directory (2,367 public GitHub projects): https://github.com/Angroys/mac-on-blood/blob/main/projects/README.md
+- Blood project directory (2,372 public GitHub projects): https://github.com/Angroys/mac-on-blood/blob/main/projects/README.md
 
 ## Key benchmark highlights (Apple silicon, lower is better)
 
@@ -197,19 +197,19 @@
 - [word2number-blood](https://github.com/Angroys/word2number-blood): Independent Blood port of part of the Python library word2number 1.1. English number words to numbers. Pre-alpha; build it yourself on Linux or an Apple silicon Mac.
 - [xmltodict-blood](https://github.com/Angroys/xmltodict-blood): Independent Blood port of part of the Python library xmltodict 1.1.1. XML as Python dictionaries. Pre-alpha; build it yourself on Linux or an Apple silicon Mac.
 
-## Blood project directory (2,367 projects by topic)
+## Blood project directory (2,372 projects by topic)
 
-The directory adds 1366 third-party projects. These repositories are untested.
+The directory adds 1371 third-party projects. These repositories are untested.
 
 - [Command line (271)](https://github.com/Angroys/mac-on-blood/blob/main/projects/command-line/README.md): CLIs, grep/diff/tree rewrites, git helpers, secret scanners, and shell tools.
-- [Apps (292)](https://github.com/Angroys/mac-on-blood/blob/main/projects/apps/README.md): Terminal editors, multiplexers, desktop utilities, and interactive TUI apps.
+- [Apps (293)](https://github.com/Angroys/mac-on-blood/blob/main/projects/apps/README.md): Terminal editors, multiplexers, desktop utilities, and interactive TUI apps.
 - [Web and network (223)](https://github.com/Angroys/mac-on-blood/blob/main/projects/web-and-network/README.md): HTTP servers, proxies, Matrix clients, DNS tools, and protocol parsers.
-- [Databases and servers (117)](https://github.com/Angroys/mac-on-blood/blob/main/projects/databases-and-servers/README.md): Storage engines, embedded key-value stores, SQL parsers, and daemons.
-- [AI and agents (168)](https://github.com/Angroys/mac-on-blood/blob/main/projects/ai-and-agents/README.md): MCP servers, coding-agent helpers, tokenizers, and local LLM tooling.
+- [Databases and servers (119)](https://github.com/Angroys/mac-on-blood/blob/main/projects/databases-and-servers/README.md): Storage engines, embedded key-value stores, SQL parsers, and daemons.
+- [AI and agents (169)](https://github.com/Angroys/mac-on-blood/blob/main/projects/ai-and-agents/README.md): MCP servers, coding-agent helpers, tokenizers, and local LLM tooling.
 - [Graphics, audio and games (322)](https://github.com/Angroys/mac-on-blood/blob/main/projects/graphics-audio-and-games/README.md): 2D/3D engines, image codecs, audio synths, and terminal or native games.
 - [Language tools and compilers (256)](https://github.com/Angroys/mac-on-blood/blob/main/projects/language-tools-and-compilers/README.md): Parsers, formatters, interpreters, linters, and Blood build helpers.
 - [Systems and hardware (95)](https://github.com/Angroys/mac-on-blood/blob/main/projects/systems-and-hardware/README.md): OS kernels, emulators, embedded firmware, and Apple silicon monitors.
-- [Libraries (619)](https://github.com/Angroys/mac-on-blood/blob/main/projects/libraries/README.md): Reusable Blood packages for crypto, compression, parsing, math, and UI.
+- [Libraries (620)](https://github.com/Angroys/mac-on-blood/blob/main/projects/libraries/README.md): Reusable Blood packages for crypto, compression, parsing, math, and UI.
 - [Other (4)](https://github.com/Angroys/mac-on-blood/blob/main/projects/other/README.md): Projects that span several topics.
 
 ## Frequently asked questions
@@ -230,4 +230,4 @@ Not yet. The goal is identical flags, stdout, error messages, and exit codes, an
 The 25 apps and CLI tools are built and tested on macOS Apple silicon (arm64), and several rely on macOS frameworks such as WebKit, AppKit, or FSEvents. The 129 smaller library ports are built and tested on both Linux x86-64 and Apple silicon Macs. Windows is not supported yet.
 
 ### Are the original open source projects affiliated?
-No. Mac on Blood is an independent benchmark and porting project. None of the original authors endorse or maintain these ports, and every repository keeps the original license and credits. The project directory includes 25 tools built here and 2,342 community projects. The library directory lists another 40 third-party libraries.
+No. Mac on Blood is an independent benchmark and porting project. None of the original authors endorse or maintain these ports, and every repository keeps the original license and credits. The project directory includes 25 tools built here and 2,347 community projects. The library directory lists another 40 third-party libraries.

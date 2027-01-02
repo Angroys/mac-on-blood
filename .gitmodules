@@ -13791,3 +13791,28 @@
 	url = https://github.com/iway1/bloodline.git
 	update = none
 	shallow = true
+[submodule "projects/ai-and-agents/qwen4-blood-spark"]
+	path = projects/ai-and-agents/qwen4-blood-spark
+	url = https://github.com/jayleaton/qwen4-blood-spark.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/blood-rpc"]
+	path = projects/libraries/blood-rpc
+	url = https://github.com/kulterryan/blood-rpc.git
+	update = none
+	shallow = true
+[submodule "projects/apps/leyscore-bloodtype"]
+	path = projects/apps/leyscore-bloodtype
+	url = https://github.com/leyscore/bloodtype.git
+	update = none
+	shallow = true
+[submodule "projects/databases-and-servers/bloodfs"]
+	path = projects/databases-and-servers/bloodfs
+	url = https://github.com/lohitcode/bloodfs.git
+	update = none
+	shallow = true
+[submodule "projects/databases-and-servers/bloodforge"]
+	path = projects/databases-and-servers/bloodforge
+	url = https://github.com/luciaans/bloodforge.git
+	update = none
+	shallow = true
