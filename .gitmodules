@@ -12906,3 +12906,28 @@
 	url = https://github.com/matwunder/bchess.git
 	update = none
 	shallow = true
+[submodule "projects/libraries/blood-owed"]
+	path = projects/libraries/blood-owed
+	url = https://github.com/maxfabian25/blood-owed.git
+	update = none
+	shallow = true
+[submodule "projects/apps/bloodclicker"]
+	path = projects/apps/bloodclicker
+	url = https://github.com/mouhand-kaddo/bloodclicker.git
+	update = none
+	shallow = true
+[submodule "projects/apps/bloodetcher"]
+	path = projects/apps/bloodetcher
+	url = https://github.com/mouhand-kaddo/bloodetcher.git
+	update = none
+	shallow = true
+[submodule "projects/ai-and-agents/assay"]
+	path = projects/ai-and-agents/assay
+	url = https://github.com/mr-process/assay.git
+	update = none
+	shallow = true
+[submodule "projects/language-tools-and-compilers/blast"]
+	path = projects/language-tools-and-compilers/blast
+	url = https://github.com/mr-process/blast.git
+	update = none
+	shallow = true
