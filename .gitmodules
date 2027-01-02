@@ -13611,3 +13611,18 @@
 	url = https://github.com/m2af/bloodsnip.git
 	update = none
 	shallow = true
+[submodule "projects/language-tools-and-compilers/fsx-blood-companion"]
+	path = projects/language-tools-and-compilers/fsx-blood-companion
+	url = https://github.com/macrossbr/fsx-blood-companion.git
+	update = none
+	shallow = true
+[submodule "projects/apps/geomind-blood"]
+	path = projects/apps/geomind-blood
+	url = https://github.com/mahdikalantari555/geomind-blood.git
+	update = none
+	shallow = true
+[submodule "projects/web-and-network/edglyb"]
+	path = projects/web-and-network/edglyb
+	url = https://github.com/mainakrudra/edglyb.git
+	update = none
+	shallow = true
