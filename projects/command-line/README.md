@@ -1,4 +1,4 @@
-# Command line (260)
+# Command line (261)
 
 [All topics](../README.md) · [Benchmarks](../benchmarks.md) · [Download a project](../README.md#download-a-project)
 
@@ -6,12 +6,13 @@ CLIs, grep/diff/tree rewrites, git helpers, secret scanners, and shell tools.
 
 Folders below are relative to `projects/command-line/`. Third-party projects are untested. Stars reflect the discovery date.
 
-[New projects (110)](#new-projects-110) · [Built here (9)](#built-here-9) · [Mac apps — work, chat and data (1)](#mac-apps--work-chat-and-data-1) · [Command line — system, shell and devices (3)](#command-line--system-shell-and-devices-3) · [Command line — Git (4)](#command-line--git-4) · [Command line — files, data and pictures (3)](#command-line--files-data-and-pictures-3) · [AI agent helpers (15)](#ai-agent-helpers-15) · [Git and code review (11)](#git-and-code-review-11) · [Logs, processes and monitoring (12)](#logs-processes-and-monitoring-12) · [Rewrites of Unix and other known tools (26)](#rewrites-of-unix-and-other-known-tools-26) · [Files, documents and data (19)](#files-documents-and-data-19) · [Shell, terminal and sessions (20)](#shell-terminal-and-sessions-20) · [Secrets and security (6)](#secrets-and-security-6) · [Science and specialist tools (11)](#science-and-specialist-tools-11) · [More command line tools (10)](#more-command-line-tools-10)
+[New projects (111)](#new-projects-111) · [Built here (9)](#built-here-9) · [Mac apps — work, chat and data (1)](#mac-apps--work-chat-and-data-1) · [Command line — system, shell and devices (3)](#command-line--system-shell-and-devices-3) · [Command line — Git (4)](#command-line--git-4) · [Command line — files, data and pictures (3)](#command-line--files-data-and-pictures-3) · [AI agent helpers (15)](#ai-agent-helpers-15) · [Git and code review (11)](#git-and-code-review-11) · [Logs, processes and monitoring (12)](#logs-processes-and-monitoring-12) · [Rewrites of Unix and other known tools (26)](#rewrites-of-unix-and-other-known-tools-26) · [Files, documents and data (19)](#files-documents-and-data-19) · [Shell, terminal and sessions (20)](#shell-terminal-and-sessions-20) · [Secrets and security (6)](#secrets-and-security-6) · [Science and specialist tools (11)](#science-and-specialist-tools-11) · [More command line tools (10)](#more-command-line-tools-10)
 
-## New projects (110)
+## New projects (111)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
+| [codegrafus/jsonlstat](https://github.com/codegrafus/jsonlstat) | `jsonlstat` | NDJSON/JSONL validator, record profiler, and schema summarizer in pure Blood. | cli | 0 | MIT |
 | [brukco/bloodproof](https://github.com/brukco/bloodproof) | `bloodproof` | Rattle-style verifier and ML-DSA-signed proof gate for Blood | cli | 0 | MIT |
 | [0xns3c/bloodline](https://github.com/0xns3c/bloodline) | `0xns3c-bloodline` | CLI subdomain enumerator using certificate transparency sources with live terminal probing results | cli | 0 | MIT |
 | [kishann911/backflow](https://github.com/kishann911/backflow) | `backflow` | Records Blood program runs to step backwards from crashes and inspect values. | cli | 0 | MIT |

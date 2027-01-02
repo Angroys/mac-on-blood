@@ -13386,3 +13386,13 @@
 	url = https://github.com/brukco/bloodproof.git
 	update = none
 	shallow = true
+[submodule "projects/command-line/jsonlstat"]
+	path = projects/command-line/jsonlstat
+	url = https://github.com/codegrafus/jsonlstat.git
+	update = none
+	shallow = true
+[submodule "projects/databases-and-servers/bloody-redis"]
+	path = projects/databases-and-servers/bloody-redis
+	url = https://github.com/codesankarx/bloody-redis.git
+	update = none
+	shallow = true
