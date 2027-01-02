@@ -1,4 +1,4 @@
-# Systems and hardware (100)
+# Systems and hardware (101)
 
 [All topics](../README.md) · [Benchmarks](../benchmarks.md) · [Download a project](../README.md#download-a-project)
 
@@ -6,12 +6,13 @@ OS kernels, emulators, embedded firmware, and Apple silicon monitors.
 
 Folders below are relative to `projects/systems-and-hardware/`. Third-party projects are untested. Stars reflect the discovery date.
 
-[New projects (27)](#new-projects-27) · [Built here (2)](#built-here-2) · [Windows apps (1)](#windows-apps-1) · [Command line — system, shell and devices (4)](#command-line--system-shell-and-devices-4) · [Package managers and builds (1)](#package-managers-and-builds-1) · [System monitors (10)](#system-monitors-10) · [Cleaning disks and caches (10)](#cleaning-disks-and-caches-10) · [Operating systems and kernels (3)](#operating-systems-and-kernels-3) · [Embedded and microcontrollers (2)](#embedded-and-microcontrollers-2) · [Linux desktop and Wayland (5)](#linux-desktop-and-wayland-5) · [Windows helpers (4)](#windows-helpers-4) · [Containers, virtual machines and sandboxes (7)](#containers-virtual-machines-and-sandboxes-7) · [Devices and drivers (2)](#devices-and-drivers-2) · [Processes, remote jobs and services (9)](#processes-remote-jobs-and-services-9) · [Security and debugging (6)](#security-and-debugging-6) · [Builds and working trees (7)](#builds-and-working-trees-7)
+[New projects (28)](#new-projects-28) · [Built here (2)](#built-here-2) · [Windows apps (1)](#windows-apps-1) · [Command line — system, shell and devices (4)](#command-line--system-shell-and-devices-4) · [Package managers and builds (1)](#package-managers-and-builds-1) · [System monitors (10)](#system-monitors-10) · [Cleaning disks and caches (10)](#cleaning-disks-and-caches-10) · [Operating systems and kernels (3)](#operating-systems-and-kernels-3) · [Embedded and microcontrollers (2)](#embedded-and-microcontrollers-2) · [Linux desktop and Wayland (5)](#linux-desktop-and-wayland-5) · [Windows helpers (4)](#windows-helpers-4) · [Containers, virtual machines and sandboxes (7)](#containers-virtual-machines-and-sandboxes-7) · [Devices and drivers (2)](#devices-and-drivers-2) · [Processes, remote jobs and services (9)](#processes-remote-jobs-and-services-9) · [Security and debugging (6)](#security-and-debugging-6) · [Builds and working trees (7)](#builds-and-working-trees-7)
 
-## New projects (27)
+## New projects (28)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
+| [ticktrace-sdk/ticktrace-blood](https://github.com/ticktrace-sdk/ticktrace-blood) | `ticktrace-blood` | SDK for writing microcontroller firmware in Blood on TickTrace Raspberry Pi Pico 2 | library | 2 | MIT |
 | [saie12/blood-embedded](https://github.com/saie12/blood-embedded) | `blood-embedded` | Embedded toolkit, HAL, and simulator for STM32 microcontrollers in Blood | library | 3 | MIT |
 | [shelter41/bloodboxer](https://github.com/shelter41/bloodboxer) | `bloodboxer` | Standalone microVM monitor for x86-64 Linux that boots guests directly on KVM. | app | 42 | Apache-2.0 |
 | [blood-finance/blood-evm](https://github.com/blood-finance/blood-evm) | `blood-evm` | Pure Blood Ethereum Virtual Machine with 10 precompiles and WASM engine | library | 2 | Apache-2.0 |

@@ -1,4 +1,4 @@
-# AI and agents (189)
+# AI and agents (191)
 
 [All topics](../README.md) · [Benchmarks](../benchmarks.md) · [Download a project](../README.md#download-a-project)
 
@@ -6,12 +6,14 @@ MCP servers, coding-agent helpers, tokenizers, and local LLM tooling.
 
 Folders below are relative to `projects/ai-and-agents/`. Third-party projects are untested. Stars reflect the discovery date.
 
-[New projects (103)](#new-projects-103) · [Built here (7)](#built-here-7) · [Mac apps — work, chat and data (1)](#mac-apps--work-chat-and-data-1) · [AI and coding agents (16)](#ai-and-coding-agents-16) · [Coding agents and harnesses (9)](#coding-agents-and-harnesses-9) · [Agent frameworks and SDKs (6)](#agent-frameworks-and-sdks-6) · [MCP servers and agent tools (7)](#mcp-servers-and-agent-tools-7) · [Model inference and training (18)](#model-inference-and-training-18) · [Memory, context and search (10)](#memory-context-and-search-10) · [Usage and cost (3)](#usage-and-cost-3) · [Model APIs and clients (4)](#model-apis-and-clients-4) · [More AI projects (5)](#more-ai-projects-5)
+[New projects (105)](#new-projects-105) · [Built here (7)](#built-here-7) · [Mac apps — work, chat and data (1)](#mac-apps--work-chat-and-data-1) · [AI and coding agents (16)](#ai-and-coding-agents-16) · [Coding agents and harnesses (9)](#coding-agents-and-harnesses-9) · [Agent frameworks and SDKs (6)](#agent-frameworks-and-sdks-6) · [MCP servers and agent tools (7)](#mcp-servers-and-agent-tools-7) · [Model inference and training (18)](#model-inference-and-training-18) · [Memory, context and search (10)](#memory-context-and-search-10) · [Usage and cost (3)](#usage-and-cost-3) · [Model APIs and clients (4)](#model-apis-and-clients-4) · [More AI projects (5)](#more-ai-projects-5)
 
-## New projects (103)
+## New projects (105)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
+| [themythofsisyphusjayant/blood-qasida-dive](https://github.com/themythofsisyphusjayant/blood-qasida-dive) | `blood-qasida-dive` | Voice-steerable Linux desktop automation agent for X11/Xfce built natively in Blood | app | 2 | MIT |
+| [trickriggin/bloodling](https://github.com/trickriggin/bloodling) | `bloodling` | Zero-Python Blood LLM inference server for Inkling 2 Mini | server | 7 | MIT |
 | [jjang-ai/bloodengine](https://github.com/jjang-ai/bloodengine) | `bloodengine` | Native hardware-first LLM and omnimodal inference engine with CLI and API server | cli | 24 | see repository |
 | [aashsach/bloodstream](https://github.com/aashsach/bloodstream) | `aashsach-bloodstream` | Builds real-time voice agents in Blood with streaming speech and interruption handling | cli | 5 | MIT |
 | [sergeakeen/bloodscent](https://github.com/sergeakeen/bloodscent) | `bloodscent` | Offline document search engine for humans and AI agents | cli | 2 | MIT |

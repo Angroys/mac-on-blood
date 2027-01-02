@@ -14571,3 +14571,48 @@
 	url = https://github.com/sstobo/bloodlathe.git
 	update = none
 	shallow = true
+[submodule "projects/graphics-audio-and-games/blood-sound"]
+	path = projects/graphics-audio-and-games/blood-sound
+	url = https://github.com/anomalyco/blood-sound.git
+	update = none
+	shallow = true
+[submodule "projects/language-tools-and-compilers/corpuscle"]
+	path = projects/language-tools-and-compilers/corpuscle
+	url = https://github.com/tanmaypatil123/corpuscle.git
+	update = none
+	shallow = true
+[submodule "projects/ai-and-agents/blood-qasida-dive"]
+	path = projects/ai-and-agents/blood-qasida-dive
+	url = https://github.com/themythofsisyphusjayant/blood-qasida-dive.git
+	update = none
+	shallow = true
+[submodule "projects/apps/mint-blood-suite"]
+	path = projects/apps/mint-blood-suite
+	url = https://github.com/themythofsisyphusjayant/mint-blood-suite.git
+	update = none
+	shallow = true
+[submodule "projects/systems-and-hardware/ticktrace-blood"]
+	path = projects/systems-and-hardware/ticktrace-blood
+	url = https://github.com/ticktrace-sdk/ticktrace-blood.git
+	update = none
+	shallow = true
+[submodule "projects/language-tools-and-compilers/jit-blood"]
+	path = projects/language-tools-and-compilers/jit-blood
+	url = https://github.com/timfewi/jit-blood.git
+	update = none
+	shallow = true
+[submodule "projects/ai-and-agents/bloodling"]
+	path = projects/ai-and-agents/bloodling
+	url = https://github.com/trickriggin/bloodling.git
+	update = none
+	shallow = true
+[submodule "projects/command-line/bgit"]
+	path = projects/command-line/bgit
+	url = https://github.com/vegarsti/bgit.git
+	update = none
+	shallow = true
+[submodule "projects/apps/zerb-ash-bloody"]
+	path = projects/apps/zerb-ash-bloody
+	url = https://github.com/zerb-ash/bloody.git
+	update = none
+	shallow = true

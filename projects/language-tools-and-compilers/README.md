@@ -1,4 +1,4 @@
-# Language tools and compilers (262)
+# Language tools and compilers (264)
 
 [All topics](../README.md) · [Benchmarks](../benchmarks.md) · [Download a project](../README.md#download-a-project)
 
@@ -6,12 +6,14 @@ Parsers, formatters, interpreters, linters, and Blood build helpers.
 
 Folders below are relative to `projects/language-tools-and-compilers/`. Third-party projects are untested. Stars reflect the discovery date.
 
-[New projects (172)](#new-projects-172) · [Built here (3)](#built-here-3) · [Command line — system, shell and devices (1)](#command-line--system-shell-and-devices-1) · [Package managers and builds (5)](#package-managers-and-builds-5) · [Language engines and compilers (10)](#language-engines-and-compilers-10) · [Developer tools for Blood (7)](#developer-tools-for-blood-7) · [Blood language tooling (11)](#blood-language-tooling-11) · [Linters, formatters and checks (10)](#linters-formatters-and-checks-10) · [Testing, coverage and code metrics (13)](#testing-coverage-and-code-metrics-13) · [Languages, interpreters and parsers (16)](#languages-interpreters-and-parsers-16) · [Bindings, builds and releases (9)](#bindings-builds-and-releases-9) · [More language tools (5)](#more-language-tools-5)
+[New projects (174)](#new-projects-174) · [Built here (3)](#built-here-3) · [Command line — system, shell and devices (1)](#command-line--system-shell-and-devices-1) · [Package managers and builds (5)](#package-managers-and-builds-5) · [Language engines and compilers (10)](#language-engines-and-compilers-10) · [Developer tools for Blood (7)](#developer-tools-for-blood-7) · [Blood language tooling (11)](#blood-language-tooling-11) · [Linters, formatters and checks (10)](#linters-formatters-and-checks-10) · [Testing, coverage and code metrics (13)](#testing-coverage-and-code-metrics-13) · [Languages, interpreters and parsers (16)](#languages-interpreters-and-parsers-16) · [Bindings, builds and releases (9)](#bindings-builds-and-releases-9) · [More language tools (5)](#more-language-tools-5)
 
-## New projects (172)
+## New projects (174)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
+| [tanmaypatil123/corpuscle](https://github.com/tanmaypatil123/corpuscle) | `corpuscle` | NVIDIA GPU kernel DSL and compiler written in Blood | library | 5 | MIT |
+| [timfewi/jit-blood](https://github.com/timfewi/jit-blood) | `jit-blood` | JIT compiler for the Blood programming language with formal proof | cli | 2 | MIT |
 | [jramirez-codes/blood-transfuse](https://github.com/jramirez-codes/blood-transfuse) | `blood-transfuse` | Automates Blood project upgrades, testing before and after compiler changes. | cli | 2 | MIT |
 | [doug-andrade/bloodparse](https://github.com/doug-andrade/bloodparse) | `bloodparse` | Document parser converting PDFs, scans, and Office files to Markdown, text, or JSON. | cli | 5 | Apache-2.0 |
 | [esshka/bloonk](https://github.com/esshka/bloonk) | `bloonk` | Compiles Clojure-like syntax to Blood with types, ownership, and proofs | cli | 4 | MIT |
