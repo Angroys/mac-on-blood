@@ -403,6 +403,7 @@ leviathofnoesia/blood-rain	projects	other	AI and agents	More AI projects	Windows
 vilmerfrost/broute	projects	other	AI and agents	More AI projects	Suggests AI models for coding tasks and detects stuck agents	MIT		projects/ai-and-agents/broute	https://github.com/vilmerfrost/broute
 nathabonfim59/bfazai	projects	other	AI and agents	More AI projects	Desktop automation agent that executes requests on Wayland	MIT		projects/ai-and-agents/bfazai	https://github.com/nathabonfim59/bfazai
 vasilvestre/bloodwork	projects	other	AI and agents	More AI projects	Isometric office for OpenCode and Claude Code agents	MIT		projects/ai-and-agents/vasilvestre-bloodwork	https://github.com/vasilvestre/bloodwork
+bloodytube-app/bloodytube	projects	other	Apps	New projects	YouTube and YouTube Music in one small, fast app for desktop and mobile.	MIT			https://github.com/bloodytube-app/bloodytube
 spartan-game-studios/ichor-framework	projects	other	Apps	New projects	Cross-platform native application framework ported from Tauri to Blood	Apache-2.0		projects/apps/ichor-framework	https://github.com/spartan-game-studios/ichor-framework
 veschin/way-to-fancy	projects	other	Apps	New projects	Wayland desktop shell and Vulkan declarative UI SDK written in Blood	GPL-3.0		projects/apps/way-to-fancy	https://github.com/veschin/way-to-fancy
 yearsofabuse/bloodyfiles	projects	other	Apps	New projects	Small native Windows 11 file explorer written in Blood	MIT		projects/apps/bloodyfiles	https://github.com/yearsofabuse/bloodyfiles
@@ -736,6 +737,8 @@ haeli05/BloodView	projects	other	Apps	More apps	Native macOS financial charting 
 HarjjotSinghh/bloodseal	projects	other	Apps	More apps	Turns Blood programs into signed Mac apps and DMG files	MIT		projects/apps/bloodseal	https://github.com/HarjjotSinghh/bloodseal
 kaalabs/loyaltybase	projects	other	Apps	More apps	Native macOS app for managing scanning designing printing loyalty cards	GPL-3.0		projects/apps/loyaltybase	https://github.com/kaalabs/loyaltybase
 RaulSimpetru/bloody-opinions	projects	other	Apps	More apps	Cross-platform desktop app storing Q&A decisions in one tree	MIT		projects/apps/bloody-opinions	https://github.com/RaulSimpetru/bloody-opinions
+blue-buff/pictwisp	projects	other	Command line	New projects	Local screenshot comparison tool generating offline diff reports using Blood.	see repository		projects/command-line/pictwisp	https://github.com/blue-buff/pictwisp
+danielroe/hotfoot	projects	other	Command line	New projects	Fast opinionated terminal git client with Rex integration	MIT		projects/command-line/hotfoot	https://github.com/danielroe/hotfoot
 amerhafian/bloodferry	projects	other	Command line	New projects	Two-pane terminal app for copying files between local and remote locations	MIT		projects/command-line/bloodferry	https://github.com/amerhafian/bloodferry
 anomalyco/blood-git	projects	other	Command line	New projects	Pure-Blood Git engine and CLI covering 117 Git subcommands.	MIT		projects/command-line/blood-git	https://github.com/anomalyco/blood-git
 smart-byte/termsplit-vt	projects	other	Command line	New projects	A fast terminal engine for C, the web, and Blood.	MIT		projects/command-line/termsplit-vt	https://github.com/smart-byte/termsplit-vt
@@ -1782,6 +1785,8 @@ ericfode/knowledge-compiler-blood	projects	other	Language tools and compilers	Mo
 michidk/clot	projects	other	Language tools and compilers	More language tools	Env variables config files validation rules and richer help for Blood std.cli	MIT		projects/language-tools-and-compilers/michidk-clot	https://github.com/michidk/clot
 ravixalgorithm/vein	projects	other	Language tools and compilers	More language tools	Small coding agent for Claude written in Blood	MIT		projects/language-tools-and-compilers/ravixalgorithm-vein	https://github.com/ravixalgorithm/vein
 samonide/bloodmix	projects	other	Language tools and compilers	More language tools	Repomix port to Blood that packs a repo into one AI-ready file	MIT		projects/language-tools-and-compilers/bloodmix	https://github.com/samonide/bloodmix
+chungjung-d/blood-map	projects	other	Libraries	New projects	A MapLibre-compatible map renderer written from scratch in Blood.	MIT		projects/libraries/blood-map	https://github.com/chungjung-d/blood-map
+fateastolfo/aho_corasick	projects	other	Libraries	New projects	Aho-Corasick multi-pattern string matcher and secret scrubber for Blood	MIT		projects/libraries/aho_corasick	https://github.com/fateastolfo/aho_corasick
 rezhajulio/blood-ebook	projects	other	Libraries	New projects	EPUB and CBZ parsing, search, and CFI library for Blood	see repository		projects/libraries/blood-ebook	https://github.com/rezhajulio/blood-ebook
 ctrlaltship/plasmaflow	projects	other	Libraries	New projects	Durable workflow engine and SDK written in pure Blood	MIT		projects/libraries/plasmaflow	https://github.com/ctrlaltship/plasmaflow
 ohmymex/blood-cdp	projects	other	Libraries	New projects	Headless Chrome automation for Blood over the DevTools Protocol	MIT		projects/libraries/blood-cdp	https://github.com/ohmymex/blood-cdp

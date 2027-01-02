@@ -14786,3 +14786,23 @@
 	url = https://github.com/yuki-uchida/aortum.git
 	update = none
 	shallow = true
+[submodule "projects/command-line/pictwisp"]
+	path = projects/command-line/pictwisp
+	url = https://github.com/blue-buff/pictwisp.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/blood-map"]
+	path = projects/libraries/blood-map
+	url = https://github.com/chungjung-d/blood-map.git
+	update = none
+	shallow = true
+[submodule "projects/command-line/hotfoot"]
+	path = projects/command-line/hotfoot
+	url = https://github.com/danielroe/hotfoot.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/aho_corasick"]
+	path = projects/libraries/aho_corasick
+	url = https://github.com/fateastolfo/aho_corasick.git
+	update = none
+	shallow = true

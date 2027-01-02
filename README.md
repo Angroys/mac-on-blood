@@ -21,19 +21,19 @@ have to learn anything new. Every tool is measured next to its original, and an 
 
 | Topic | What you find there | Today |
 | --- | --- | --- |
-| [Projects](projects/README.md) | Apps, tools and community projects in 10 topics | 2,570 projects, including 1569 new |
+| [Projects](projects/README.md) | Apps, tools and community projects in 10 topics | 2,575 projects, including 1574 new |
 | [Libraries](libraries/README.md) | Python and Blood libraries | 11 ready to install, 129 ports to build yourself, 24 prototypes, 40 by other people |
 | [App benchmarks](projects/benchmarks.md) | Test results, features and known limits | 25 tools built here |
 
 [Why](#why-mac-on-blood-exists) · [How it works](#how-a-tool-gets-rebuilt) · [Quick start](#quick-start) · [Contribute](#contribute) · [Questions](#questions) · [Results](#results)
 
-## Browse Blood projects (2,570 projects)
+## Browse Blood projects (2,575 projects)
 
 [All topics](projects/README.md) · [Search the catalogue](graph/catalogue.tsv) · [Explore the graph](graph/README.md)
 
-The watcher list includes 1569 projects. Each topic lists its new entries first.
+The watcher list includes 1574 projects. Each topic lists its new entries first.
 
-[Command line (301)](projects/command-line/README.md) · [Apps (333)](projects/apps/README.md) · [Web and network (236)](projects/web-and-network/README.md) · [Databases and servers (131)](projects/databases-and-servers/README.md) · [AI and agents (200)](projects/ai-and-agents/README.md) · [Graphics, audio and games (350)](projects/graphics-audio-and-games/README.md) · [Language tools and compilers (264)](projects/language-tools-and-compilers/README.md) · [Systems and hardware (102)](projects/systems-and-hardware/README.md) · [Libraries (649)](projects/libraries/README.md) · [Other (4)](projects/other/README.md)
+[Command line (303)](projects/command-line/README.md) · [Apps (334)](projects/apps/README.md) · [Web and network (236)](projects/web-and-network/README.md) · [Databases and servers (131)](projects/databases-and-servers/README.md) · [AI and agents (200)](projects/ai-and-agents/README.md) · [Graphics, audio and games (350)](projects/graphics-audio-and-games/README.md) · [Language tools and compilers (264)](projects/language-tools-and-compilers/README.md) · [Systems and hardware (102)](projects/systems-and-hardware/README.md) · [Libraries (651)](projects/libraries/README.md) · [Other (4)](projects/other/README.md)
 
 ## Why Mac on Blood exists
 
@@ -197,7 +197,7 @@ One key result per tested app. Lower is better.
 | trash-cli-blood | Put 2,000 files | 4.2 s, 25 to 27 MB | 2.6 s, 2 to 3 MB |
 | evo-blood | `status`, 500 experiments | 0.13 s, 44 MB | under 0.01 s, 5 MB |
 | fanbar-blood | Memory after a minute | 12.7 MB | 10.9 MB |
-| zen-browser-blood | Memory with the same five web pages | 2,570 to 1,390 MB | 393 MB |
+| zen-browser-blood | Memory with the same five web pages | 2,575 to 1,390 MB | 393 MB |
 
 Zen has many more features, and zen-browser-blood uses the Mac's WebKit instead of Zen's Firefox engine, which explains
 part of the gap.

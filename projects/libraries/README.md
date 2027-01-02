@@ -1,4 +1,4 @@
-# Libraries (649)
+# Libraries (651)
 
 [All topics](../README.md) · [Benchmarks](../benchmarks.md) · [Download a project](../README.md#download-a-project)
 
@@ -6,12 +6,14 @@ Reusable Blood packages for crypto, compression, parsing, math, and UI.
 
 Folders below are relative to `projects/libraries/`. Third-party projects are untested. Stars reflect the discovery date.
 
-[New projects (497)](#new-projects-497) · [Parsing and file formats (38)](#parsing-and-file-formats-38) · [Networking, APIs and SDKs (17)](#networking-apis-and-sdks-17) · [Data structures, search and algorithms (16)](#data-structures-search-and-algorithms-16) · [Math, science and geo (10)](#math-science-and-geo-10) · [Crypto, auth and security (12)](#crypto-auth-and-security-12) · [Terminal, CLI and logging (5)](#terminal-cli-and-logging-5) · [Graphics, UI and fonts (11)](#graphics-ui-and-fonts-11) · [Databases and storage (3)](#databases-and-storage-3) · [Runtime, async and interop (10)](#runtime-async-and-interop-10) · [Text and Unicode (12)](#text-and-unicode-12) · [Tokenizers and AI (8)](#tokenizers-and-ai-8) · [Library collections (10)](#library-collections-10)
+[New projects (499)](#new-projects-499) · [Parsing and file formats (38)](#parsing-and-file-formats-38) · [Networking, APIs and SDKs (17)](#networking-apis-and-sdks-17) · [Data structures, search and algorithms (16)](#data-structures-search-and-algorithms-16) · [Math, science and geo (10)](#math-science-and-geo-10) · [Crypto, auth and security (12)](#crypto-auth-and-security-12) · [Terminal, CLI and logging (5)](#terminal-cli-and-logging-5) · [Graphics, UI and fonts (11)](#graphics-ui-and-fonts-11) · [Databases and storage (3)](#databases-and-storage-3) · [Runtime, async and interop (10)](#runtime-async-and-interop-10) · [Text and Unicode (12)](#text-and-unicode-12) · [Tokenizers and AI (8)](#tokenizers-and-ai-8) · [Library collections (10)](#library-collections-10)
 
-## New projects (497)
+## New projects (499)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
+| [chungjung-d/blood-map](https://github.com/chungjung-d/blood-map) | `blood-map` | A MapLibre-compatible map renderer written from scratch in Blood. | library | 9 | MIT |
+| [fateastolfo/aho_corasick](https://github.com/fateastolfo/aho_corasick) | `aho_corasick` | Aho-Corasick multi-pattern string matcher and secret scrubber for Blood | library | 2 | MIT |
 | [rezhajulio/blood-ebook](https://github.com/rezhajulio/blood-ebook) | `blood-ebook` | EPUB and CBZ parsing, search, and CFI library for Blood | library | 3 | see repository |
 | [ctrlaltship/plasmaflow](https://github.com/ctrlaltship/plasmaflow) | `plasmaflow` | Durable workflow engine and SDK written in pure Blood | library | 7 | MIT |
 | [ohmymex/blood-cdp](https://github.com/ohmymex/blood-cdp) | `blood-cdp` | Headless Chrome automation for Blood over the DevTools Protocol | library | 2 | MIT |
