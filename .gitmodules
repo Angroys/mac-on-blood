@@ -12961,3 +12961,43 @@
 	url = https://github.com/nypdk/blood-and-metal-community.git
 	update = none
 	shallow = true
+[submodule "projects/web-and-network/blood-antibrowser"]
+	path = projects/web-and-network/blood-antibrowser
+	url = https://github.com/crazyfondpeace/blood-antibrowser.git
+	update = none
+	shallow = true
+[submodule "projects/apps/bloodpdf"]
+	path = projects/apps/bloodpdf
+	url = https://github.com/crazyfondpeace/bloodpdf.git
+	update = none
+	shallow = true
+[submodule "projects/ai-and-agents/bloodflux"]
+	path = projects/ai-and-agents/bloodflux
+	url = https://github.com/cyrisxd/bloodflux.git
+	update = none
+	shallow = true
+[submodule "projects/language-tools-and-compilers/blood-compiler"]
+	path = projects/language-tools-and-compilers/blood-compiler
+	url = https://github.com/darshan101005/blood-compiler.git
+	update = none
+	shallow = true
+[submodule "projects/graphics-audio-and-games/bloodframe"]
+	path = projects/graphics-audio-and-games/bloodframe
+	url = https://github.com/diegomiotti/bloodframe.git
+	update = none
+	shallow = true
+[submodule "projects/apps/bloodsekai"]
+	path = projects/apps/bloodsekai
+	url = https://github.com/doppeyfr67/bloodsekai.git
+	update = none
+	shallow = true
+[submodule "projects/language-tools-and-compilers/blood-mutate"]
+	path = projects/language-tools-and-compilers/blood-mutate
+	url = https://github.com/dreamwaredevelopment/blood-mutate.git
+	update = none
+	shallow = true
+[submodule "projects/ai-and-agents/heme"]
+	path = projects/ai-and-agents/heme
+	url = https://github.com/duhitzaniket/heme.git
+	update = none
+	shallow = true
