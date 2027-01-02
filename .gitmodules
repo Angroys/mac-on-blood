@@ -13496,3 +13496,8 @@
 	url = https://github.com/gravelbrain/terrarium-sim.git
 	update = none
 	shallow = true
+[submodule "projects/apps/blood-ui"]
+	path = projects/apps/blood-ui
+	url = https://github.com/h2o-xrp/blood-ui.git
+	update = none
+	shallow = true
