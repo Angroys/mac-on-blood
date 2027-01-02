@@ -13436,3 +13436,8 @@
 	url = https://github.com/derda28/blood-geo.git
 	update = none
 	shallow = true
+[submodule "projects/ai-and-agents/bloody"]
+	path = projects/ai-and-agents/bloody
+	url = https://github.com/dinushan-s/bloody.git
+	update = none
+	shallow = true
