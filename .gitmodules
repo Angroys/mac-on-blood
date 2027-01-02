@@ -13666,3 +13666,8 @@
 	url = https://github.com/megumiiiiii/odysseus-blood.git
 	update = none
 	shallow = true
+[submodule "projects/command-line/ampoule"]
+	path = projects/command-line/ampoule
+	url = https://github.com/memergamer/ampoule.git
+	update = none
+	shallow = true
