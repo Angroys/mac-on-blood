@@ -14706,3 +14706,38 @@
 	url = https://github.com/quanliew28/codered.git
 	update = none
 	shallow = true
+[submodule "projects/libraries/blood-ebook"]
+	path = projects/libraries/blood-ebook
+	url = https://github.com/rezhajulio/blood-ebook.git
+	update = none
+	shallow = true
+[submodule "projects/systems-and-hardware/saboorsarem-bloodos"]
+	path = projects/systems-and-hardware/saboorsarem-bloodos
+	url = https://github.com/saboorsarem/bloodos.git
+	update = none
+	shallow = true
+[submodule "projects/ai-and-agents/mpack_blood"]
+	path = projects/ai-and-agents/mpack_blood
+	url = https://github.com/samrudha01codespace/mpack_blood.git
+	update = none
+	shallow = true
+[submodule "projects/ai-and-agents/bloodymary"]
+	path = projects/ai-and-agents/bloodymary
+	url = https://github.com/seed-blocks/bloodymary.git
+	update = none
+	shallow = true
+[submodule "projects/web-and-network/artery"]
+	path = projects/web-and-network/artery
+	url = https://github.com/shashgreninja/artery.git
+	update = none
+	shallow = true
+[submodule "projects/databases-and-servers/duckdb.bloodprovider"]
+	path = projects/databases-and-servers/duckdb.bloodprovider
+	url = https://github.com/skuirrels/duckdb.bloodprovider.git
+	update = none
+	shallow = true
+[submodule "projects/command-line/termsplit-vt"]
+	path = projects/command-line/termsplit-vt
+	url = https://github.com/smart-byte/termsplit-vt.git
+	update = none
+	shallow = true
