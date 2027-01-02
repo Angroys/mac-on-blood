@@ -13001,3 +13001,28 @@
 	url = https://github.com/duhitzaniket/heme.git
 	update = none
 	shallow = true
+[submodule "projects/ai-and-agents/bloodchess"]
+	path = projects/ai-and-agents/bloodchess
+	url = https://github.com/faltiy/bloodchess.git
+	update = none
+	shallow = true
+[submodule "projects/graphics-audio-and-games/blood-doom"]
+	path = projects/graphics-audio-and-games/blood-doom
+	url = https://github.com/fatherj777/blood-doom.git
+	update = none
+	shallow = true
+[submodule "projects/graphics-audio-and-games/bloodsport"]
+	path = projects/graphics-audio-and-games/bloodsport
+	url = https://github.com/franklavigne/bloodsport.git
+	update = none
+	shallow = true
+[submodule "projects/web-and-network/bloodrecon"]
+	path = projects/web-and-network/bloodrecon
+	url = https://github.com/godfatherangle/bloodrecon.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/branca-blood"]
+	path = projects/libraries/branca-blood
+	url = https://github.com/gomah/branca-blood.git
+	update = none
+	shallow = true

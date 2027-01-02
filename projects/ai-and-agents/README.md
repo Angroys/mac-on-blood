@@ -1,4 +1,4 @@
-# AI and agents (152)
+# AI and agents (153)
 
 [All topics](../README.md) · [Benchmarks](../benchmarks.md) · [Download a project](../README.md#download-a-project)
 
@@ -6,12 +6,13 @@ MCP servers, coding-agent helpers, tokenizers, and local LLM tooling.
 
 Folders below are relative to `projects/ai-and-agents/`. Third-party projects are untested. Stars reflect the discovery date.
 
-[New projects (66)](#new-projects-66) · [Built here (7)](#built-here-7) · [Mac apps — work, chat and data (1)](#mac-apps--work-chat-and-data-1) · [AI and coding agents (16)](#ai-and-coding-agents-16) · [Coding agents and harnesses (9)](#coding-agents-and-harnesses-9) · [Agent frameworks and SDKs (6)](#agent-frameworks-and-sdks-6) · [MCP servers and agent tools (7)](#mcp-servers-and-agent-tools-7) · [Model inference and training (18)](#model-inference-and-training-18) · [Memory, context and search (10)](#memory-context-and-search-10) · [Usage and cost (3)](#usage-and-cost-3) · [Model APIs and clients (4)](#model-apis-and-clients-4) · [More AI projects (5)](#more-ai-projects-5)
+[New projects (67)](#new-projects-67) · [Built here (7)](#built-here-7) · [Mac apps — work, chat and data (1)](#mac-apps--work-chat-and-data-1) · [AI and coding agents (16)](#ai-and-coding-agents-16) · [Coding agents and harnesses (9)](#coding-agents-and-harnesses-9) · [Agent frameworks and SDKs (6)](#agent-frameworks-and-sdks-6) · [MCP servers and agent tools (7)](#mcp-servers-and-agent-tools-7) · [Model inference and training (18)](#model-inference-and-training-18) · [Memory, context and search (10)](#memory-context-and-search-10) · [Usage and cost (3)](#usage-and-cost-3) · [Model APIs and clients (4)](#model-apis-and-clients-4) · [More AI projects (5)](#more-ai-projects-5)
 
-## New projects (66)
+## New projects (67)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
+| [faltiy/bloodchess](https://github.com/faltiy/bloodchess) | `bloodchess` | UCI chess engine written in Blood with classical and neural evaluation | cli | 3 | GPL-3.0 |
 | [cyrisxd/bloodflux](https://github.com/cyrisxd/bloodflux) | `bloodflux` | Mac app for fast local AI image generation from text descriptions. | app | 19 | MIT |
 | [duhitzaniket/heme](https://github.com/duhitzaniket/heme) | `heme` | Pure Blood ecosystem for resilience, security, workflows, and AI agents | library | 0 | MIT |
 | [mr-process/assay](https://github.com/mr-process/assay) | `assay` | Evaluation harness scoring agent outputs against expected values in Blood. | cli | 0 | MIT |
