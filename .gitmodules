@@ -13481,3 +13481,8 @@
 	url = https://github.com/firdous-bhat/hostscope.git
 	update = none
 	shallow = true
+[submodule "projects/ai-and-agents/one_blood"]
+	path = projects/ai-and-agents/one_blood
+	url = https://github.com/geeketchic/one_blood.git
+	update = none
+	shallow = true

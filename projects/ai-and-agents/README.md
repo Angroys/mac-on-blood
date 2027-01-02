@@ -1,4 +1,4 @@
-# AI and agents (160)
+# AI and agents (161)
 
 [All topics](../README.md) · [Benchmarks](../benchmarks.md) · [Download a project](../README.md#download-a-project)
 
@@ -6,12 +6,13 @@ MCP servers, coding-agent helpers, tokenizers, and local LLM tooling.
 
 Folders below are relative to `projects/ai-and-agents/`. Third-party projects are untested. Stars reflect the discovery date.
 
-[New projects (74)](#new-projects-74) · [Built here (7)](#built-here-7) · [Mac apps — work, chat and data (1)](#mac-apps--work-chat-and-data-1) · [AI and coding agents (16)](#ai-and-coding-agents-16) · [Coding agents and harnesses (9)](#coding-agents-and-harnesses-9) · [Agent frameworks and SDKs (6)](#agent-frameworks-and-sdks-6) · [MCP servers and agent tools (7)](#mcp-servers-and-agent-tools-7) · [Model inference and training (18)](#model-inference-and-training-18) · [Memory, context and search (10)](#memory-context-and-search-10) · [Usage and cost (3)](#usage-and-cost-3) · [Model APIs and clients (4)](#model-apis-and-clients-4) · [More AI projects (5)](#more-ai-projects-5)
+[New projects (75)](#new-projects-75) · [Built here (7)](#built-here-7) · [Mac apps — work, chat and data (1)](#mac-apps--work-chat-and-data-1) · [AI and coding agents (16)](#ai-and-coding-agents-16) · [Coding agents and harnesses (9)](#coding-agents-and-harnesses-9) · [Agent frameworks and SDKs (6)](#agent-frameworks-and-sdks-6) · [MCP servers and agent tools (7)](#mcp-servers-and-agent-tools-7) · [Model inference and training (18)](#model-inference-and-training-18) · [Memory, context and search (10)](#memory-context-and-search-10) · [Usage and cost (3)](#usage-and-cost-3) · [Model APIs and clients (4)](#model-apis-and-clients-4) · [More AI projects (5)](#more-ai-projects-5)
 
-## New projects (74)
+## New projects (75)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
+| [geeketchic/one_blood](https://github.com/geeketchic/one_blood) | `one_blood` | Local AI chat app and inference engine for Windows written in Blood. | app | 0 | Apache-2.0 |
 | [dinushan-s/bloody](https://github.com/dinushan-s/bloody) | `bloody` | Native Windows multi-agent terminal for running coding agents side by side | app | 1 | MIT |
 | [bloodapps/bloodmodels](https://github.com/bloodapps/bloodmodels) | `bloodmodels` | Desktop app to deploy, control, and chat with AI models on Modal. | app | 0 | MIT |
 | [amitrawal1/mcpilot](https://github.com/amitrawal1/mcpilot) | `mcpilot` | MCP server for GitHub access and code intelligence written in Blood | server | 0 | MIT |
