@@ -13346,3 +13346,18 @@
 	url = https://github.com/anghellantolines/bxlsxwriter.git
 	update = none
 	shallow = true
+[submodule "projects/systems-and-hardware/clot"]
+	path = projects/systems-and-hardware/clot
+	url = https://github.com/audiojones-dev/clot.git
+	update = none
+	shallow = true
+[submodule "projects/apps/agy-gui"]
+	path = projects/apps/agy-gui
+	url = https://github.com/aungmyokyaw/agy-gui.git
+	update = none
+	shallow = true
+[submodule "projects/apps/blood-roon"]
+	path = projects/apps/blood-roon
+	url = https://github.com/avatar67/blood-roon.git
+	update = none
+	shallow = true

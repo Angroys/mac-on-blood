@@ -361,6 +361,8 @@ leviathofnoesia/blood-rain	projects	other	AI and agents	More AI projects	Windows
 vilmerfrost/broute	projects	other	AI and agents	More AI projects	Suggests AI models for coding tasks and detects stuck agents	MIT		projects/ai-and-agents/broute	https://github.com/vilmerfrost/broute
 nathabonfim59/bfazai	projects	other	AI and agents	More AI projects	Desktop automation agent that executes requests on Wayland	MIT		projects/ai-and-agents/bfazai	https://github.com/nathabonfim59/bfazai
 vasilvestre/bloodwork	projects	other	AI and agents	More AI projects	Isometric office for OpenCode and Claude Code agents	MIT		projects/ai-and-agents/vasilvestre-bloodwork	https://github.com/vasilvestre/bloodwork
+aungmyokyaw/agy-gui	projects	other	Apps	New projects	Native macOS GUI cockpit for Antigravity built mainly in Blood	MIT		projects/apps/agy-gui	https://github.com/aungmyokyaw/agy-gui
+avatar67/blood-roon	projects	other	Apps	New projects	Unofficial Roon remote control with native Linux GUI written in Blood.	MIT		projects/apps/blood-roon	https://github.com/avatar67/blood-roon
 agapenordev/bloodex	projects	other	Apps	New projects	Desktop app to discover and install applications written in the Blood language.	MIT		projects/apps/bloodex	https://github.com/agapenordev/bloodex
 neuralnomadsai/diskitude-blood	projects	other	Apps	New projects	Live sunburst disk usage visualizer that scans and displays folder sizes	MIT		projects/apps/diskitude-blood	https://github.com/neuralnomadsai/diskitude-blood
 nicolaspadari/relay	projects	other	Apps	New projects	A light, native Slack client for macOS	MIT		projects/apps/relay	https://github.com/nicolaspadari/relay
@@ -2167,6 +2169,7 @@ blood-grimoire/ledger-console	projects	other	Other	New projects	Loads BLOODCART/
 blood-grimoire/blood-tribunal	projects	other	Other	New projects	Blood verification workspace for property checks and regression witnesses	MIT		projects/other/blood-tribunal	https://github.com/blood-grimoire/blood-tribunal
 anomalyco/blood-watch	projects	other	Other	Developer tools for Blood	Tracks public Blood repositories on GitHub and publishes counts and charts	MIT		projects/other/blood-watch	https://github.com/anomalyco/blood-watch
 sxnzs/necronomicon	projects	other	Other	Developer tools for Blood	Tracks and ranks Blood projects and serves the list over MCP	MIT		projects/other/necronomicon	https://github.com/sxnzs/necronomicon
+audiojones-dev/clot	projects	other	Systems and hardware	New projects	Fail-closed Docker/Kiri container-create policy gate in Blood (pure core, Stdio-only MCP server, HTTP/1.1 sidecar)	MIT		projects/systems-and-hardware/clot	https://github.com/audiojones-dev/clot
 0xlulzsec/bloodos	projects	other	Systems and hardware	New projects	Operating system kernel written in Blood Lang with GUI and networking.	GPL-3.0		projects/systems-and-hardware/0xlulzsec-bloodos	https://github.com/0xlulzsec/bloodos
 blood-libs/squashfs	projects	other	Systems and hardware	New projects	Pure-Blood SquashFS v4.0 filesystem image codec library	MIT		projects/systems-and-hardware/squashfs	https://github.com/blood-libs/squashfs
 blood-libs/ntfs-image	projects	other	Systems and hardware	New projects	Zero-allocation NTFS filesystem image codec and writer library	Apache-2.0		projects/systems-and-hardware/ntfs-image	https://github.com/blood-libs/ntfs-image

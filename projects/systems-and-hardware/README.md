@@ -1,4 +1,4 @@
-# Systems and hardware (94)
+# Systems and hardware (95)
 
 [All topics](../README.md) · [Benchmarks](../benchmarks.md) · [Download a project](../README.md#download-a-project)
 
@@ -6,12 +6,13 @@ OS kernels, emulators, embedded firmware, and Apple silicon monitors.
 
 Folders below are relative to `projects/systems-and-hardware/`. Third-party projects are untested. Stars reflect the discovery date.
 
-[New projects (21)](#new-projects-21) · [Built here (2)](#built-here-2) · [Windows apps (1)](#windows-apps-1) · [Command line — system, shell and devices (4)](#command-line--system-shell-and-devices-4) · [Package managers and builds (1)](#package-managers-and-builds-1) · [System monitors (10)](#system-monitors-10) · [Cleaning disks and caches (10)](#cleaning-disks-and-caches-10) · [Operating systems and kernels (3)](#operating-systems-and-kernels-3) · [Embedded and microcontrollers (2)](#embedded-and-microcontrollers-2) · [Linux desktop and Wayland (5)](#linux-desktop-and-wayland-5) · [Windows helpers (4)](#windows-helpers-4) · [Containers, virtual machines and sandboxes (7)](#containers-virtual-machines-and-sandboxes-7) · [Devices and drivers (2)](#devices-and-drivers-2) · [Processes, remote jobs and services (9)](#processes-remote-jobs-and-services-9) · [Security and debugging (6)](#security-and-debugging-6) · [Builds and working trees (7)](#builds-and-working-trees-7)
+[New projects (22)](#new-projects-22) · [Built here (2)](#built-here-2) · [Windows apps (1)](#windows-apps-1) · [Command line — system, shell and devices (4)](#command-line--system-shell-and-devices-4) · [Package managers and builds (1)](#package-managers-and-builds-1) · [System monitors (10)](#system-monitors-10) · [Cleaning disks and caches (10)](#cleaning-disks-and-caches-10) · [Operating systems and kernels (3)](#operating-systems-and-kernels-3) · [Embedded and microcontrollers (2)](#embedded-and-microcontrollers-2) · [Linux desktop and Wayland (5)](#linux-desktop-and-wayland-5) · [Windows helpers (4)](#windows-helpers-4) · [Containers, virtual machines and sandboxes (7)](#containers-virtual-machines-and-sandboxes-7) · [Devices and drivers (2)](#devices-and-drivers-2) · [Processes, remote jobs and services (9)](#processes-remote-jobs-and-services-9) · [Security and debugging (6)](#security-and-debugging-6) · [Builds and working trees (7)](#builds-and-working-trees-7)
 
-## New projects (21)
+## New projects (22)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
+| [audiojones-dev/clot](https://github.com/audiojones-dev/clot) | `clot` | Fail-closed Docker/Kiri container-create policy gate in Blood (pure core, Stdio-only MCP server, HTTP/1.1 sidecar) | other | 0 | MIT |
 | [0xlulzsec/bloodos](https://github.com/0xlulzsec/bloodos) | `0xlulzsec-bloodos` | Operating system kernel written in Blood Lang with GUI and networking. | other | 0 | GPL-3.0 |
 | [blood-libs/squashfs](https://github.com/blood-libs/squashfs) | `squashfs` | Pure-Blood SquashFS v4.0 filesystem image codec library | library | 0 | MIT |
 | [blood-libs/ntfs-image](https://github.com/blood-libs/ntfs-image) | `ntfs-image` | Zero-allocation NTFS filesystem image codec and writer library | library | 0 | Apache-2.0 |
