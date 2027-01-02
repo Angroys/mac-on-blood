@@ -13536,3 +13536,8 @@
 	url = https://github.com/jorgeav-ai/bloodyolo.git
 	update = none
 	shallow = true
+[submodule "projects/libraries/bloodflow"]
+	path = projects/libraries/bloodflow
+	url = https://github.com/jtcorrin/bloodflow.git
+	update = none
+	shallow = true
