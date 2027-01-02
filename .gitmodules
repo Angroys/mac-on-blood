@@ -14166,3 +14166,38 @@
 	url = https://github.com/ygxio/blood-fts.git
 	update = none
 	shallow = true
+[submodule "projects/apps/bharathvaj-ganesan-bloodnote"]
+	path = projects/apps/bharathvaj-ganesan-bloodnote
+	url = https://github.com/bharathvaj-ganesan/bloodnote.git
+	update = none
+	shallow = true
+[submodule "projects/databases-and-servers/tigerblood"]
+	path = projects/databases-and-servers/tigerblood
+	url = https://github.com/blood-finance/tigerblood.git
+	update = none
+	shallow = true
+[submodule "projects/databases-and-servers/blood-dav"]
+	path = projects/databases-and-servers/blood-dav
+	url = https://github.com/blood-labs/blood-dav.git
+	update = none
+	shallow = true
+[submodule "projects/language-tools-and-compilers/bloodparse"]
+	path = projects/language-tools-and-compilers/bloodparse
+	url = https://github.com/doug-andrade/bloodparse.git
+	update = none
+	shallow = true
+[submodule "projects/apps/bloodcovery"]
+	path = projects/apps/bloodcovery
+	url = https://github.com/energyct/bloodcovery.git
+	update = none
+	shallow = true
+[submodule "projects/language-tools-and-compilers/bloonk"]
+	path = projects/language-tools-and-compilers/bloonk
+	url = https://github.com/esshka/bloonk.git
+	update = none
+	shallow = true
+[submodule "projects/databases-and-servers/delta-blood"]
+	path = projects/databases-and-servers/delta-blood
+	url = https://github.com/ethan-tyler/delta-blood.git
+	update = none
+	shallow = true

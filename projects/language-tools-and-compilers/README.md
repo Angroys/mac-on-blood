@@ -1,4 +1,4 @@
-# Language tools and compilers (259)
+# Language tools and compilers (261)
 
 [All topics](../README.md) · [Benchmarks](../benchmarks.md) · [Download a project](../README.md#download-a-project)
 
@@ -6,12 +6,14 @@ Parsers, formatters, interpreters, linters, and Blood build helpers.
 
 Folders below are relative to `projects/language-tools-and-compilers/`. Third-party projects are untested. Stars reflect the discovery date.
 
-[New projects (169)](#new-projects-169) · [Built here (3)](#built-here-3) · [Command line — system, shell and devices (1)](#command-line--system-shell-and-devices-1) · [Package managers and builds (5)](#package-managers-and-builds-5) · [Language engines and compilers (10)](#language-engines-and-compilers-10) · [Developer tools for Blood (7)](#developer-tools-for-blood-7) · [Blood language tooling (11)](#blood-language-tooling-11) · [Linters, formatters and checks (10)](#linters-formatters-and-checks-10) · [Testing, coverage and code metrics (13)](#testing-coverage-and-code-metrics-13) · [Languages, interpreters and parsers (16)](#languages-interpreters-and-parsers-16) · [Bindings, builds and releases (9)](#bindings-builds-and-releases-9) · [More language tools (5)](#more-language-tools-5)
+[New projects (171)](#new-projects-171) · [Built here (3)](#built-here-3) · [Command line — system, shell and devices (1)](#command-line--system-shell-and-devices-1) · [Package managers and builds (5)](#package-managers-and-builds-5) · [Language engines and compilers (10)](#language-engines-and-compilers-10) · [Developer tools for Blood (7)](#developer-tools-for-blood-7) · [Blood language tooling (11)](#blood-language-tooling-11) · [Linters, formatters and checks (10)](#linters-formatters-and-checks-10) · [Testing, coverage and code metrics (13)](#testing-coverage-and-code-metrics-13) · [Languages, interpreters and parsers (16)](#languages-interpreters-and-parsers-16) · [Bindings, builds and releases (9)](#bindings-builds-and-releases-9) · [More language tools (5)](#more-language-tools-5)
 
-## New projects (169)
+## New projects (171)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
+| [doug-andrade/bloodparse](https://github.com/doug-andrade/bloodparse) | `bloodparse` | Document parser converting PDFs, scans, and Office files to Markdown, text, or JSON. | cli | 5 | Apache-2.0 |
+| [esshka/bloonk](https://github.com/esshka/bloonk) | `bloonk` | Compiles Clojure-like syntax to Blood with types, ownership, and proofs | cli | 4 | MIT |
 | [vitalizecare/blood-clusters](https://github.com/vitalizecare/blood-clusters) | `blood-clusters` | Native Blood runtime implementing Effect Cluster SchemaBinary protocol and PostgreSQL tables | library | 3 | MIT |
 | [ryuzcorp/bless](https://github.com/ryuzcorp/bless) | `bless` | A minimal JavaScript engine and runtime for Durable Objects in pure Blood | cli | 14 | Apache-2.0 |
 | [nazeeh111/blood-anything](https://github.com/nazeeh111/blood-anything) | `nazeeh111-blood-anything` | Command-line interface that transpiles multiple languages into Blood. | cli | 42 | MIT |
