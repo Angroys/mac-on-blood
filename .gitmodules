@@ -14616,3 +14616,33 @@
 	url = https://github.com/zerb-ash/bloody.git
 	update = none
 	shallow = true
+[submodule "projects/libraries/plasmaflow"]
+	path = projects/libraries/plasmaflow
+	url = https://github.com/ctrlaltship/plasmaflow.git
+	update = none
+	shallow = true
+[submodule "projects/databases-and-servers/blood-mssql"]
+	path = projects/databases-and-servers/blood-mssql
+	url = https://github.com/culpritsql/blood-mssql.git
+	update = none
+	shallow = true
+[submodule "projects/ai-and-agents/hermes-agent-blood"]
+	path = projects/ai-and-agents/hermes-agent-blood
+	url = https://github.com/duozokker/hermes-agent-blood.git
+	update = none
+	shallow = true
+[submodule "projects/ai-and-agents/pi-blood"]
+	path = projects/ai-and-agents/pi-blood
+	url = https://github.com/duozokker/pi-blood.git
+	update = none
+	shallow = true
+[submodule "projects/ai-and-agents/bloodblender"]
+	path = projects/ai-and-agents/bloodblender
+	url = https://github.com/exodus941/bloodblender.git
+	update = none
+	shallow = true
+[submodule "projects/databases-and-servers/bloopsub"]
+	path = projects/databases-and-servers/bloopsub
+	url = https://github.com/fathiraz/bloopsub.git
+	update = none
+	shallow = true
