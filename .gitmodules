@@ -13501,3 +13501,8 @@
 	url = https://github.com/h2o-xrp/blood-ui.git
 	update = none
 	shallow = true
+[submodule "projects/graphics-audio-and-games/pixelblood"]
+	path = projects/graphics-audio-and-games/pixelblood
+	url = https://github.com/hawhaz/pixelblood.git
+	update = none
+	shallow = true
