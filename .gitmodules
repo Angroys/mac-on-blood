@@ -13506,3 +13506,8 @@
 	url = https://github.com/hawhaz/pixelblood.git
 	update = none
 	shallow = true
+[submodule "projects/ai-and-agents/humanaizeai-ichor"]
+	path = projects/ai-and-agents/humanaizeai-ichor
+	url = https://github.com/humanaizeai/ichor.git
+	update = none
+	shallow = true

@@ -203,6 +203,7 @@ textdistance-blood	libraries	Mac on Blood	Ports with code	Text	Similarity of tex
 titlecase-blood	libraries	Mac on Blood	Ports with code	Text	Headlines in title case		titlecase	libraries/titlecase-blood	https://github.com/Angroys/titlecase-blood
 wcwidth-port-blood	libraries	Mac on Blood	Ports with code	Text	How many terminal cells a text takes		wcwidth	libraries/wcwidth-port-blood	https://github.com/Angroys/wcwidth-port-blood
 word2number-blood	libraries	Mac on Blood	Ports with code	Text	English number words to numbers		word2number	libraries/word2number-blood	https://github.com/Angroys/word2number-blood
+humanaizeai/ichor	projects	other	AI and agents	New projects	Independent rewrite of Obscura; headless browser for Blood scripts and agents.	Apache-2.0		projects/ai-and-agents/humanaizeai-ichor	https://github.com/humanaizeai/ichor
 geeketchic/one_blood	projects	other	AI and agents	New projects	Local AI chat app and inference engine for Windows written in Blood.	Apache-2.0		projects/ai-and-agents/one_blood	https://github.com/geeketchic/one_blood
 dinushan-s/bloody	projects	other	AI and agents	New projects	Native Windows multi-agent terminal for running coding agents side by side	MIT		projects/ai-and-agents/bloody	https://github.com/dinushan-s/bloody
 bloodapps/bloodmodels	projects	other	AI and agents	New projects	Desktop app to deploy, control, and chat with AI models on Modal.	MIT		projects/ai-and-agents/bloodmodels	https://github.com/bloodapps/bloodmodels
