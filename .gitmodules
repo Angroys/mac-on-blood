@@ -13541,3 +13541,13 @@
 	url = https://github.com/jtcorrin/bloodflow.git
 	update = none
 	shallow = true
+[submodule "projects/web-and-network/blood-web-gateway"]
+	path = projects/web-and-network/blood-web-gateway
+	url = https://github.com/karanmali2001/blood-web-gateway.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/haemoglobin"]
+	path = projects/libraries/haemoglobin
+	url = https://github.com/kaustubhrai-89/haemoglobin.git
+	update = none
+	shallow = true
