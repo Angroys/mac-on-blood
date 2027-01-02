@@ -13466,3 +13466,8 @@
 	url = https://github.com/ed-tl/bloodpix.git
 	update = none
 	shallow = true
+[submodule "projects/apps/puffer-blood-mahjong"]
+	path = projects/apps/puffer-blood-mahjong
+	url = https://github.com/felixallistar/puffer-blood-mahjong.git
+	update = none
+	shallow = true
