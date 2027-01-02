@@ -14306,3 +14306,33 @@
 	url = https://github.com/thevilledev/blood-gpu.git
 	update = none
 	shallow = true
+[submodule "projects/ai-and-agents/aashsach-bloodstream"]
+	path = projects/ai-and-agents/aashsach-bloodstream
+	url = https://github.com/aashsach/bloodstream.git
+	update = none
+	shallow = true
+[submodule "projects/apps/bloodrewind"]
+	path = projects/apps/bloodrewind
+	url = https://github.com/ahmed-dev25/bloodrewind.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/blood-bus"]
+	path = projects/libraries/blood-bus
+	url = https://github.com/alex-hjkl/blood-bus.git
+	update = none
+	shallow = true
+[submodule "projects/apps/bloodshot-termux"]
+	path = projects/apps/bloodshot-termux
+	url = https://github.com/aliasnull/bloodshot-termux.git
+	update = none
+	shallow = true
+[submodule "projects/graphics-audio-and-games/bloodrave"]
+	path = projects/graphics-audio-and-games/bloodrave
+	url = https://github.com/umi008/bloodrave.git
+	update = none
+	shallow = true
+[submodule "projects/web-and-network/web"]
+	path = projects/web-and-network/web
+	url = https://github.com/vampirichq/web.git
+	update = none
+	shallow = true
