@@ -13676,3 +13676,8 @@
 	url = https://github.com/mitsurikan255/bloodthrall.git
 	update = none
 	shallow = true
+[submodule "projects/apps/picasso-blood-edition"]
+	path = projects/apps/picasso-blood-edition
+	url = https://github.com/mralexfreeman/picasso-blood-edition.git
+	update = none
+	shallow = true
