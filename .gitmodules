@@ -13701,3 +13701,8 @@
 	url = https://github.com/nandstudio/joystick-doctor-blood.git
 	update = none
 	shallow = true
+[submodule "projects/apps/shuddhi-blood"]
+	path = projects/apps/shuddhi-blood
+	url = https://github.com/nikhiluuuuuuuuu/shuddhi-blood.git
+	update = none
+	shallow = true
