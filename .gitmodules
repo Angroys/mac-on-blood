@@ -14091,3 +14091,38 @@
 	url = https://github.com/lkukec22/blood-search.git
 	update = none
 	shallow = true
+[submodule "projects/command-line/madster456-bloody"]
+	path = projects/command-line/madster456-bloody
+	url = https://github.com/madster456/bloody.git
+	update = none
+	shallow = true
+[submodule "projects/apps/leaf-blood"]
+	path = projects/apps/leaf-blood
+	url = https://github.com/nekotozoku/leaf-blood.git
+	update = none
+	shallow = true
+[submodule "projects/web-and-network/aortix"]
+	path = projects/web-and-network/aortix
+	url = https://github.com/pichxyaponn/aortix.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/hema"]
+	path = projects/libraries/hema
+	url = https://github.com/pinatasoftware/hema.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/bloody-metal"]
+	path = projects/libraries/bloody-metal
+	url = https://github.com/poise52/bloody-metal.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/bloodcore"]
+	path = projects/libraries/bloodcore
+	url = https://github.com/rachedi-v3x/bloodcore.git
+	update = none
+	shallow = true
+[submodule "projects/ai-and-agents/bloodbot"]
+	path = projects/ai-and-agents/bloodbot
+	url = https://github.com/rakazobot/bloodbot.git
+	update = none
+	shallow = true
