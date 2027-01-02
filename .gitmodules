@@ -13581,3 +13581,8 @@
 	url = https://github.com/kylederzweite/bloodaim.git
 	update = none
 	shallow = true
+[submodule "projects/command-line/lachine1-pi-blood"]
+	path = projects/command-line/lachine1-pi-blood
+	url = https://github.com/lachine1/pi-blood.git
+	update = none
+	shallow = true
