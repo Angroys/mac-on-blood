@@ -13556,3 +13556,18 @@
 	url = https://github.com/kilo-loco/bloodlust.git
 	update = none
 	shallow = true
+[submodule "projects/ai-and-agents/bloodrag"]
+	path = projects/ai-and-agents/bloodrag
+	url = https://github.com/knightshadows/bloodrag.git
+	update = none
+	shallow = true
+[submodule "projects/command-line/blood-bgm"]
+	path = projects/command-line/blood-bgm
+	url = https://github.com/kon20040818/blood-bgm.git
+	update = none
+	shallow = true
+[submodule "projects/ai-and-agents/blood-engine"]
+	path = projects/ai-and-agents/blood-engine
+	url = https://github.com/kosello/blood-engine.git
+	update = none
+	shallow = true

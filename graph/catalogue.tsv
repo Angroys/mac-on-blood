@@ -203,6 +203,8 @@ textdistance-blood	libraries	Mac on Blood	Ports with code	Text	Similarity of tex
 titlecase-blood	libraries	Mac on Blood	Ports with code	Text	Headlines in title case		titlecase	libraries/titlecase-blood	https://github.com/Angroys/titlecase-blood
 wcwidth-port-blood	libraries	Mac on Blood	Ports with code	Text	How many terminal cells a text takes		wcwidth	libraries/wcwidth-port-blood	https://github.com/Angroys/wcwidth-port-blood
 word2number-blood	libraries	Mac on Blood	Ports with code	Text	English number words to numbers		word2number	libraries/word2number-blood	https://github.com/Angroys/word2number-blood
+knightshadows/bloodrag	projects	other	AI and agents	New projects	Local-first RAG and web extraction MCP server written in Blood.	Apache-2.0		projects/ai-and-agents/bloodrag	https://github.com/knightshadows/bloodrag
+kosello/blood-engine	projects	other	AI and agents	New projects	Experimental agent-native game engine with deterministic simulation and MCP integration	Apache-2.0		projects/ai-and-agents/blood-engine	https://github.com/kosello/blood-engine
 kilo-loco/bloodlust	projects	other	AI and agents	New projects	AI agent tool generating pose references for image and video models.	MIT		projects/ai-and-agents/bloodlust	https://github.com/kilo-loco/bloodlust
 humanaizeai/ichor	projects	other	AI and agents	New projects	Independent rewrite of Obscura; headless browser for Blood scripts and agents.	Apache-2.0		projects/ai-and-agents/humanaizeai-ichor	https://github.com/humanaizeai/ichor
 geeketchic/one_blood	projects	other	AI and agents	New projects	Local AI chat app and inference engine for Windows written in Blood.	Apache-2.0		projects/ai-and-agents/one_blood	https://github.com/geeketchic/one_blood
@@ -650,6 +652,7 @@ haeli05/BloodView	projects	other	Apps	More apps	Native macOS financial charting 
 HarjjotSinghh/bloodseal	projects	other	Apps	More apps	Turns Blood programs into signed Mac apps and DMG files	MIT		projects/apps/bloodseal	https://github.com/HarjjotSinghh/bloodseal
 kaalabs/loyaltybase	projects	other	Apps	More apps	Native macOS app for managing scanning designing printing loyalty cards	GPL-3.0		projects/apps/loyaltybase	https://github.com/kaalabs/loyaltybase
 RaulSimpetru/bloody-opinions	projects	other	Apps	More apps	Cross-platform desktop app storing Q&A decisions in one tree	MIT		projects/apps/bloody-opinions	https://github.com/RaulSimpetru/bloody-opinions
+kon20040818/blood-bgm	projects	other	Command line	New projects	Generates looping BGM WAVs from number and style using Blood	MIT		projects/command-line/blood-bgm	https://github.com/kon20040818/blood-bgm
 jorgeav-ai/bloodyolo	projects	other	Command line	New projects	Pure Blood object detection and instance segmentation ported from LibreYOLO	MIT		projects/command-line/bloodyolo	https://github.com/jorgeav-ai/bloodyolo
 firdous-bhat/bloodtop	projects	other	Command line	New projects	Terminal process monitor showing live CPU, RAM, load, and process table	MIT		projects/command-line/bloodtop	https://github.com/firdous-bhat/bloodtop
 codegrafus/jsonlstat	projects	other	Command line	New projects	NDJSON/JSONL validator, record profiler, and schema summarizer in pure Blood.	MIT		projects/command-line/jsonlstat	https://github.com/codegrafus/jsonlstat
