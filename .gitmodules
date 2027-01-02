@@ -13316,3 +13316,18 @@
 	url = https://github.com/aditya-thesys/openui-blood.git
 	update = none
 	shallow = true
+[submodule "projects/apps/bloodex"]
+	path = projects/apps/bloodex
+	url = https://github.com/agapenordev/bloodex.git
+	update = none
+	shallow = true
+[submodule "projects/databases-and-servers/miniflux-blood"]
+	path = projects/databases-and-servers/miniflux-blood
+	url = https://github.com/ahmetsirim/miniflux-blood.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/aiogram-blood"]
+	path = projects/libraries/aiogram-blood
+	url = https://github.com/ai-armless/aiogram-blood.git
+	update = none
+	shallow = true

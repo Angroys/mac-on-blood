@@ -1,4 +1,4 @@
-# Libraries (598)
+# Libraries (599)
 
 [All topics](../README.md) · [Benchmarks](../benchmarks.md) · [Download a project](../README.md#download-a-project)
 
@@ -6,12 +6,13 @@ Reusable Blood packages for crypto, compression, parsing, math, and UI.
 
 Folders below are relative to `projects/libraries/`. Third-party projects are untested. Stars reflect the discovery date.
 
-[New projects (446)](#new-projects-446) · [Parsing and file formats (38)](#parsing-and-file-formats-38) · [Networking, APIs and SDKs (17)](#networking-apis-and-sdks-17) · [Data structures, search and algorithms (16)](#data-structures-search-and-algorithms-16) · [Math, science and geo (10)](#math-science-and-geo-10) · [Crypto, auth and security (12)](#crypto-auth-and-security-12) · [Terminal, CLI and logging (5)](#terminal-cli-and-logging-5) · [Graphics, UI and fonts (11)](#graphics-ui-and-fonts-11) · [Databases and storage (3)](#databases-and-storage-3) · [Runtime, async and interop (10)](#runtime-async-and-interop-10) · [Text and Unicode (12)](#text-and-unicode-12) · [Tokenizers and AI (8)](#tokenizers-and-ai-8) · [Library collections (10)](#library-collections-10)
+[New projects (447)](#new-projects-447) · [Parsing and file formats (38)](#parsing-and-file-formats-38) · [Networking, APIs and SDKs (17)](#networking-apis-and-sdks-17) · [Data structures, search and algorithms (16)](#data-structures-search-and-algorithms-16) · [Math, science and geo (10)](#math-science-and-geo-10) · [Crypto, auth and security (12)](#crypto-auth-and-security-12) · [Terminal, CLI and logging (5)](#terminal-cli-and-logging-5) · [Graphics, UI and fonts (11)](#graphics-ui-and-fonts-11) · [Databases and storage (3)](#databases-and-storage-3) · [Runtime, async and interop (10)](#runtime-async-and-interop-10) · [Text and Unicode (12)](#text-and-unicode-12) · [Tokenizers and AI (8)](#tokenizers-and-ai-8) · [Library collections (10)](#library-collections-10)
 
-## New projects (446)
+## New projects (447)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
+| [ai-armless/aiogram-blood](https://github.com/ai-armless/aiogram-blood) | `aiogram-blood` | Port of aiogram Telegram bot framework to the Blood language | library | 0 | MIT |
 | [aditya-thesys/openui-blood](https://github.com/aditya-thesys/openui-blood) | `openui-blood` | Parses OpenUI Lang generative UI streams into component trees | library | 29 | MIT |
 | [1rayhan-r/bloodtrie](https://github.com/1rayhan-r/bloodtrie) | `bloodtrie` | Pure Blood trie library: insert, contains, prefix queries, count, ordered listing, delete. | library | 0 | MIT |
 | [1rayhan-r/bloodbencode](https://github.com/1rayhan-r/bloodbencode) | `bloodbencode` | BitTorrent bencode encoder, validator, and top-level decoder in Blood. | library | 0 | MIT |

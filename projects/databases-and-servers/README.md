@@ -1,4 +1,4 @@
-# Databases and servers (111)
+# Databases and servers (112)
 
 [All topics](../README.md) · [Benchmarks](../benchmarks.md) · [Download a project](../README.md#download-a-project)
 
@@ -6,12 +6,13 @@ Storage engines, embedded key-value stores, SQL parsers, and daemons.
 
 Folders below are relative to `projects/databases-and-servers/`. Third-party projects are untested. Stars reflect the discovery date.
 
-[New projects (69)](#new-projects-69) · [Mac apps — work, chat and data (2)](#mac-apps--work-chat-and-data-2) · [Databases and servers (7)](#databases-and-servers-7) · [SQL engines and databases (4)](#sql-engines-and-databases-4) · [Database clients and browsers (8)](#database-clients-and-browsers-8) · [SQL tools and code generation (7)](#sql-tools-and-code-generation-7) · [Key-value, search and consensus (3)](#key-value-search-and-consensus-3) · [Monitoring and telemetry (5)](#monitoring-and-telemetry-5) · [Servers and orchestration (6)](#servers-and-orchestration-6)
+[New projects (70)](#new-projects-70) · [Mac apps — work, chat and data (2)](#mac-apps--work-chat-and-data-2) · [Databases and servers (7)](#databases-and-servers-7) · [SQL engines and databases (4)](#sql-engines-and-databases-4) · [Database clients and browsers (8)](#database-clients-and-browsers-8) · [SQL tools and code generation (7)](#sql-tools-and-code-generation-7) · [Key-value, search and consensus (3)](#key-value-search-and-consensus-3) · [Monitoring and telemetry (5)](#monitoring-and-telemetry-5) · [Servers and orchestration (6)](#servers-and-orchestration-6)
 
-## New projects (69)
+## New projects (70)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
+| [ahmetsirim/miniflux-blood](https://github.com/ahmetsirim/miniflux-blood) | `miniflux-blood` | An experimental rewrite of the Miniflux feed reader server in Blood. | server | 0 | Apache-2.0 |
 | [jessevent/blood-turso](https://github.com/jessevent/blood-turso) | `blood-turso` | Turso and libSQL database client library for Blood | library | 0 | MIT |
 | [nathanlifshes/pagila-sim-blood](https://github.com/nathanlifshes/pagila-sim-blood) | `pagila-sim-blood` | PostgreSQL 18 OLTP workload simulator and real-movie catalog ETL. | app | 0 | MIT |
 | [makto94/bloodust](https://github.com/makto94/bloodust) | `bloodust` | PostgreSQL-native web framework and server engine for Blood. | library | 5 | MIT |
