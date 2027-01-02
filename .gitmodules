@@ -14421,3 +14421,43 @@
 	url = https://github.com/grotadmorv/bloodana.git
 	update = none
 	shallow = true
+[submodule "projects/command-line/blood-dlp"]
+	path = projects/command-line/blood-dlp
+	url = https://github.com/icmedev/blood-dlp.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/blood-u256"]
+	path = projects/libraries/blood-u256
+	url = https://github.com/jackrdye/blood-u256.git
+	update = none
+	shallow = true
+[submodule "projects/ai-and-agents/bloodengine"]
+	path = projects/ai-and-agents/bloodengine
+	url = https://github.com/jjang-ai/bloodengine.git
+	update = none
+	shallow = true
+[submodule "projects/apps/dripsynth"]
+	path = projects/apps/dripsynth
+	url = https://github.com/jondot/dripsynth.git
+	update = none
+	shallow = true
+[submodule "projects/web-and-network/clot"]
+	path = projects/web-and-network/clot
+	url = https://github.com/joshua1/clot.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/blood-bag"]
+	path = projects/libraries/blood-bag
+	url = https://github.com/jramirez-codes/blood-bag.git
+	update = none
+	shallow = true
+[submodule "projects/apps/bloodstats"]
+	path = projects/apps/bloodstats
+	url = https://github.com/kaushik-3009/bloodstats.git
+	update = none
+	shallow = true
+[submodule "projects/graphics-audio-and-games/redfacet"]
+	path = projects/graphics-audio-and-games/redfacet
+	url = https://github.com/leomariga/redfacet.git
+	update = none
+	shallow = true

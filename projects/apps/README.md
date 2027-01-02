@@ -1,4 +1,4 @@
-# Apps (315)
+# Apps (317)
 
 [All topics](../README.md) · [Benchmarks](../benchmarks.md) · [Download a project](../README.md#download-a-project)
 
@@ -6,12 +6,14 @@ Terminal editors, multiplexers, desktop utilities, and interactive TUI apps.
 
 Folders below are relative to `projects/apps/`. Third-party projects are untested. Stars reflect the discovery date.
 
-[New projects (180)](#new-projects-180) · [Built here (1)](#built-here-1) · [Mac apps — disk, files and system (7)](#mac-apps--disk-files-and-system-7) · [Mac apps — work, chat and data (6)](#mac-apps--work-chat-and-data-6) · [Mac apps — launchers (6)](#mac-apps--launchers-6) · [Windows apps (1)](#windows-apps-1) · [Launchers, windows and menu bar (21)](#launchers-windows-and-menu-bar-21) · [Disk, files and system (13)](#disk-files-and-system-13) · [Editors, notes and Markdown (21)](#editors-notes-and-markdown-21) · [PDF and reading (7)](#pdf-and-reading-7) · [Media, music and video (12)](#media-music-and-video-12) · [Voice, keyboards and input (10)](#voice-keyboards-and-input-10) · [Terminals and coding agents (7)](#terminals-and-coding-agents-7) · [Browsers, chat and web clients (7)](#browsers-chat-and-web-clients-7) · [Games and hobbies (7)](#games-and-hobbies-7) · [More apps (9)](#more-apps-9)
+[New projects (182)](#new-projects-182) · [Built here (1)](#built-here-1) · [Mac apps — disk, files and system (7)](#mac-apps--disk-files-and-system-7) · [Mac apps — work, chat and data (6)](#mac-apps--work-chat-and-data-6) · [Mac apps — launchers (6)](#mac-apps--launchers-6) · [Windows apps (1)](#windows-apps-1) · [Launchers, windows and menu bar (21)](#launchers-windows-and-menu-bar-21) · [Disk, files and system (13)](#disk-files-and-system-13) · [Editors, notes and Markdown (21)](#editors-notes-and-markdown-21) · [PDF and reading (7)](#pdf-and-reading-7) · [Media, music and video (12)](#media-music-and-video-12) · [Voice, keyboards and input (10)](#voice-keyboards-and-input-10) · [Terminals and coding agents (7)](#terminals-and-coding-agents-7) · [Browsers, chat and web clients (7)](#browsers-chat-and-web-clients-7) · [Games and hobbies (7)](#games-and-hobbies-7) · [More apps (9)](#more-apps-9)
 
-## New projects (180)
+## New projects (182)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
+| [jondot/dripsynth](https://github.com/jondot/dripsynth) | `dripsynth` | A small synthesizer app and plugin with four big engines. | app | 83 | MIT |
+| [kaushik-3009/bloodstats](https://github.com/kaushik-3009/bloodstats) | `bloodstats` | macOS menu bar system monitor with Metal dashboard and telemetry modules. | app | 4 | MIT |
 | [entrptaher/bloodyclipper](https://github.com/entrptaher/bloodyclipper) | `bloodyclipper` | Local file compression and sharing tray app for macOS | app | 5 | MIT |
 | [erkamyaman/blood-native-studio](https://github.com/erkamyaman/blood-native-studio) | `blood-native-studio` | Desktop editor for building iOS and Android apps in Blood | app | 14 | MIT |
 | [grigio/tinyasr-blood](https://github.com/grigio/tinyasr-blood) | `tinyasr-blood` | Wayland speech-to-text overlay that types recognized speech into any input field | app | 3 | MIT |
