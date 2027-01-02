@@ -203,6 +203,8 @@ textdistance-blood	libraries	Mac on Blood	Ports with code	Text	Similarity of tex
 titlecase-blood	libraries	Mac on Blood	Ports with code	Text	Headlines in title case		titlecase	libraries/titlecase-blood	https://github.com/Angroys/titlecase-blood
 wcwidth-port-blood	libraries	Mac on Blood	Ports with code	Text	How many terminal cells a text takes		wcwidth	libraries/wcwidth-port-blood	https://github.com/Angroys/wcwidth-port-blood
 word2number-blood	libraries	Mac on Blood	Ports with code	Text	English number words to numbers		word2number	libraries/word2number-blood	https://github.com/Angroys/word2number-blood
+vajbratya/blooddocs	projects	other	AI and agents	New projects	Google Docs-style collaborative editor for people and AI written in Blood	MIT		projects/ai-and-agents/blooddocs	https://github.com/vajbratya/blooddocs
+yuki-uchida/aortum	projects	other	AI and agents	New projects	Voice agent stack for Blood: event loop, HTTP/WebSocket, WebRTC, audio, turn-taking and a visual builder. No dependencies.	MIT		projects/ai-and-agents/aortum	https://github.com/yuki-uchida/aortum
 samrudha01codespace/mpack_blood	projects	other	AI and agents	New projects	Tensor-aware AI model compression and static capability inspection CLI.	MIT		projects/ai-and-agents/mpack_blood	https://github.com/samrudha01codespace/mpack_blood
 seed-blocks/bloodymary	projects	other	AI and agents	New projects	Character animation and rigging engine for AI agents, JSON scene to video	see repository		projects/ai-and-agents/bloodymary	https://github.com/seed-blocks/bloodymary
 ogentoai/bloodhut	projects	other	AI and agents	New projects	Agent sandboxes that simulate shell then switch to real Linux.	MIT		projects/ai-and-agents/bloodhut	https://github.com/ogentoai/bloodhut
@@ -401,6 +403,10 @@ leviathofnoesia/blood-rain	projects	other	AI and agents	More AI projects	Windows
 vilmerfrost/broute	projects	other	AI and agents	More AI projects	Suggests AI models for coding tasks and detects stuck agents	MIT		projects/ai-and-agents/broute	https://github.com/vilmerfrost/broute
 nathabonfim59/bfazai	projects	other	AI and agents	More AI projects	Desktop automation agent that executes requests on Wayland	MIT		projects/ai-and-agents/bfazai	https://github.com/nathabonfim59/bfazai
 vasilvestre/bloodwork	projects	other	AI and agents	More AI projects	Isometric office for OpenCode and Claude Code agents	MIT		projects/ai-and-agents/vasilvestre-bloodwork	https://github.com/vasilvestre/bloodwork
+spartan-game-studios/ichor-framework	projects	other	Apps	New projects	Cross-platform native application framework ported from Tauri to Blood	Apache-2.0		projects/apps/ichor-framework	https://github.com/spartan-game-studios/ichor-framework
+veschin/way-to-fancy	projects	other	Apps	New projects	Wayland desktop shell and Vulkan declarative UI SDK written in Blood	GPL-3.0		projects/apps/way-to-fancy	https://github.com/veschin/way-to-fancy
+yearsofabuse/bloodyfiles	projects	other	Apps	New projects	Small native Windows 11 file explorer written in Blood	MIT		projects/apps/bloodyfiles	https://github.com/yearsofabuse/bloodyfiles
+youssuf-abdulaziz/bloody-code	projects	other	Apps	New projects	Fast code editor written in Blood, VS Code-like	MIT		projects/apps/bloody-code	https://github.com/youssuf-abdulaziz/bloody-code
 nyxos-ai/winblood	projects	other	Apps	New projects	Rebuilds familiar Windows 11 apps in Blood.	MIT		projects/apps/winblood	https://github.com/nyxos-ai/winblood
 ogentoai/bloodseo	projects	other	Apps	New projects	Open source SEO tool alternative to Semrush and Ahrefs, rewritten in Blood	MIT		projects/apps/bloodseo	https://github.com/ogentoai/bloodseo
 pdl-clay/auro-blood	projects	other	Apps	New projects	Native desktop application framework for Blood with hot reload and bundling.	Apache-2.0		projects/apps/auro-blood	https://github.com/pdl-clay/auro-blood
@@ -730,6 +736,8 @@ haeli05/BloodView	projects	other	Apps	More apps	Native macOS financial charting 
 HarjjotSinghh/bloodseal	projects	other	Apps	More apps	Turns Blood programs into signed Mac apps and DMG files	MIT		projects/apps/bloodseal	https://github.com/HarjjotSinghh/bloodseal
 kaalabs/loyaltybase	projects	other	Apps	More apps	Native macOS app for managing scanning designing printing loyalty cards	GPL-3.0		projects/apps/loyaltybase	https://github.com/kaalabs/loyaltybase
 RaulSimpetru/bloody-opinions	projects	other	Apps	More apps	Cross-platform desktop app storing Q&A decisions in one tree	MIT		projects/apps/bloody-opinions	https://github.com/RaulSimpetru/bloody-opinions
+amerhafian/bloodferry	projects	other	Command line	New projects	Two-pane terminal app for copying files between local and remote locations	MIT		projects/command-line/bloodferry	https://github.com/amerhafian/bloodferry
+anomalyco/blood-git	projects	other	Command line	New projects	Pure-Blood Git engine and CLI covering 117 Git subcommands.	MIT		projects/command-line/blood-git	https://github.com/anomalyco/blood-git
 smart-byte/termsplit-vt	projects	other	Command line	New projects	A fast terminal engine for C, the web, and Blood.	MIT		projects/command-line/termsplit-vt	https://github.com/smart-byte/termsplit-vt
 ngmisl/bloodbank	projects	other	Command line	New projects	A coding agent for your Linux terminal, written in Blood	see repository		projects/command-line/ngmisl-bloodbank	https://github.com/ngmisl/bloodbank
 git-aarvin/adoc	projects	other	Command line	New projects	AsciiDoc-to-HTML fragment converter written in Blood	0BSD			https://github.com/git-aarvin/adoc
@@ -1029,6 +1037,7 @@ DomGrieco/tourniquet	projects	other	Command line	More command line tools	Spendin
 Lexiphea/cli	projects	other	Command line	More command line tools	A Blood fork of the Caelestia CLI building the bygones desktop command	GPL-3.0		projects/command-line/cli	https://github.com/Lexiphea/cli
 rmoriz/talkmaster-blood	projects	other	Command line	More command line tools	Blood reimplementation of talkmaster, a PODML episode renderer	GPL-3.0		projects/command-line/talkmaster-blood	https://github.com/rmoriz/talkmaster-blood
 WillCraig/goatcounter-cli	projects	other	Command line	More command line tools	Command-line client for the GoatCounter API that lists sites and reads stats	MIT		projects/command-line/goatcounter-cli	https://github.com/WillCraig/goatcounter-cli
+advany/bloodsaw	projects	other	Databases and servers	New projects	Self-hosted server log storage and search tool written in Blood	MIT		projects/databases-and-servers/bloodsaw	https://github.com/advany/bloodsaw
 skuirrels/duckdb.bloodprovider	projects	other	Databases and servers	New projects	DuckDB bindings, columnar driver, analytical ORM provider, and CLI for Blood.	MIT		projects/databases-and-servers/duckdb.bloodprovider	https://github.com/skuirrels/duckdb.bloodprovider
 culpritsql/blood-mssql	projects	other	Databases and servers	New projects	Pure Blood SQL Server driver with TDS 8.0 and streaming queries	MIT		projects/databases-and-servers/blood-mssql	https://github.com/culpritsql/blood-mssql
 fathiraz/bloopsub	projects	other	Databases and servers	New projects	Local in-memory Google Cloud Pub/Sub emulator for development without a JVM.	Apache-2.0		projects/databases-and-servers/bloopsub	https://github.com/fathiraz/bloopsub

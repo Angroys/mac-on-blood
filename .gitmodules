@@ -14741,3 +14741,48 @@
 	url = https://github.com/smart-byte/termsplit-vt.git
 	update = none
 	shallow = true
+[submodule "projects/databases-and-servers/bloodsaw"]
+	path = projects/databases-and-servers/bloodsaw
+	url = https://github.com/advany/bloodsaw.git
+	update = none
+	shallow = true
+[submodule "projects/command-line/bloodferry"]
+	path = projects/command-line/bloodferry
+	url = https://github.com/amerhafian/bloodferry.git
+	update = none
+	shallow = true
+[submodule "projects/command-line/blood-git"]
+	path = projects/command-line/blood-git
+	url = https://github.com/anomalyco/blood-git.git
+	update = none
+	shallow = true
+[submodule "projects/apps/ichor-framework"]
+	path = projects/apps/ichor-framework
+	url = https://github.com/spartan-game-studios/ichor-framework.git
+	update = none
+	shallow = true
+[submodule "projects/ai-and-agents/blooddocs"]
+	path = projects/ai-and-agents/blooddocs
+	url = https://github.com/vajbratya/blooddocs.git
+	update = none
+	shallow = true
+[submodule "projects/apps/way-to-fancy"]
+	path = projects/apps/way-to-fancy
+	url = https://github.com/veschin/way-to-fancy.git
+	update = none
+	shallow = true
+[submodule "projects/apps/bloodyfiles"]
+	path = projects/apps/bloodyfiles
+	url = https://github.com/yearsofabuse/bloodyfiles.git
+	update = none
+	shallow = true
+[submodule "projects/apps/bloody-code"]
+	path = projects/apps/bloody-code
+	url = https://github.com/youssuf-abdulaziz/bloody-code.git
+	update = none
+	shallow = true
+[submodule "projects/ai-and-agents/aortum"]
+	path = projects/ai-and-agents/aortum
+	url = https://github.com/yuki-uchida/aortum.git
+	update = none
+	shallow = true

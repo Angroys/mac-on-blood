@@ -1,4 +1,4 @@
-# AI and agents (198)
+# AI and agents (200)
 
 [All topics](../README.md) · [Benchmarks](../benchmarks.md) · [Download a project](../README.md#download-a-project)
 
@@ -6,12 +6,14 @@ MCP servers, coding-agent helpers, tokenizers, and local LLM tooling.
 
 Folders below are relative to `projects/ai-and-agents/`. Third-party projects are untested. Stars reflect the discovery date.
 
-[New projects (112)](#new-projects-112) · [Built here (7)](#built-here-7) · [Mac apps — work, chat and data (1)](#mac-apps--work-chat-and-data-1) · [AI and coding agents (16)](#ai-and-coding-agents-16) · [Coding agents and harnesses (9)](#coding-agents-and-harnesses-9) · [Agent frameworks and SDKs (6)](#agent-frameworks-and-sdks-6) · [MCP servers and agent tools (7)](#mcp-servers-and-agent-tools-7) · [Model inference and training (18)](#model-inference-and-training-18) · [Memory, context and search (10)](#memory-context-and-search-10) · [Usage and cost (3)](#usage-and-cost-3) · [Model APIs and clients (4)](#model-apis-and-clients-4) · [More AI projects (5)](#more-ai-projects-5)
+[New projects (114)](#new-projects-114) · [Built here (7)](#built-here-7) · [Mac apps — work, chat and data (1)](#mac-apps--work-chat-and-data-1) · [AI and coding agents (16)](#ai-and-coding-agents-16) · [Coding agents and harnesses (9)](#coding-agents-and-harnesses-9) · [Agent frameworks and SDKs (6)](#agent-frameworks-and-sdks-6) · [MCP servers and agent tools (7)](#mcp-servers-and-agent-tools-7) · [Model inference and training (18)](#model-inference-and-training-18) · [Memory, context and search (10)](#memory-context-and-search-10) · [Usage and cost (3)](#usage-and-cost-3) · [Model APIs and clients (4)](#model-apis-and-clients-4) · [More AI projects (5)](#more-ai-projects-5)
 
-## New projects (112)
+## New projects (114)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
+| [vajbratya/blooddocs](https://github.com/vajbratya/blooddocs) | `blooddocs` | Google Docs-style collaborative editor for people and AI written in Blood | app | 18 | MIT |
+| [yuki-uchida/aortum](https://github.com/yuki-uchida/aortum) | `aortum` | Voice agent stack for Blood: event loop, HTTP/WebSocket, WebRTC, audio, turn-taking and a visual builder. No dependencies. | other | 7 | MIT |
 | [samrudha01codespace/mpack_blood](https://github.com/samrudha01codespace/mpack_blood) | `mpack_blood` | Tensor-aware AI model compression and static capability inspection CLI. | cli | 2 | MIT |
 | [seed-blocks/bloodymary](https://github.com/seed-blocks/bloodymary) | `bloodymary` | Character animation and rigging engine for AI agents, JSON scene to video | cli | 3 | see repository |
 | [ogentoai/bloodhut](https://github.com/ogentoai/bloodhut) | `bloodhut` | Agent sandboxes that simulate shell then switch to real Linux. | app | 57 | MIT |
