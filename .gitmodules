@@ -13626,3 +13626,8 @@
 	url = https://github.com/mainakrudra/edglyb.git
 	update = none
 	shallow = true
+[submodule "projects/graphics-audio-and-games/makazhanalpamys-sculta-blood"]
+	path = projects/graphics-audio-and-games/makazhanalpamys-sculta-blood
+	url = https://github.com/makazhanalpamys/sculta-blood.git
+	update = none
+	shallow = true
