@@ -1,4 +1,4 @@
-# Graphics, audio and games (350)
+# Graphics, audio and games (352)
 
 [All topics](../README.md) · [Benchmarks](../benchmarks.md) · [Download a project](../README.md#download-a-project)
 
@@ -6,12 +6,14 @@
 
 Folders below are relative to `projects/graphics-audio-and-games/`. Third-party projects are untested. Stars reflect the discovery date.
 
-[New projects (190)](#new-projects-190) · [Built here (1)](#built-here-1) · [Mac apps — screen and media (4)](#mac-apps--screen-and-media-4) · [Windows apps (2)](#windows-apps-2) · [Command line — files, data and pictures (3)](#command-line--files-data-and-pictures-3) · [Databases and servers (1)](#databases-and-servers-1) · [Graphics and design (11)](#graphics-and-design-11) · [Developer tools for Blood (1)](#developer-tools-for-blood-1) · [Emulators and game ports (13)](#emulators-and-game-ports-13) · [Game engines and frameworks (13)](#game-engines-and-frameworks-13) · [Games (34)](#games-34) · [3D, rendering and graphics libraries (15)](#3d-rendering-and-graphics-libraries-15) · [Images, fonts and icons (11)](#images-fonts-and-icons-11) · [Audio and music (17)](#audio-and-music-17) · [Video and screen recording (12)](#video-and-screen-recording-12) · [Visualizers and terminal art (9)](#visualizers-and-terminal-art-9) · [Windows and desktop helpers (9)](#windows-and-desktop-helpers-9) · [Design and creative apps (4)](#design-and-creative-apps-4)
+[New projects (192)](#new-projects-192) · [Built here (1)](#built-here-1) · [Mac apps — screen and media (4)](#mac-apps--screen-and-media-4) · [Windows apps (2)](#windows-apps-2) · [Command line — files, data and pictures (3)](#command-line--files-data-and-pictures-3) · [Databases and servers (1)](#databases-and-servers-1) · [Graphics and design (11)](#graphics-and-design-11) · [Developer tools for Blood (1)](#developer-tools-for-blood-1) · [Emulators and game ports (13)](#emulators-and-game-ports-13) · [Game engines and frameworks (13)](#game-engines-and-frameworks-13) · [Games (34)](#games-34) · [3D, rendering and graphics libraries (15)](#3d-rendering-and-graphics-libraries-15) · [Images, fonts and icons (11)](#images-fonts-and-icons-11) · [Audio and music (17)](#audio-and-music-17) · [Video and screen recording (12)](#video-and-screen-recording-12) · [Visualizers and terminal art (9)](#visualizers-and-terminal-art-9) · [Windows and desktop helpers (9)](#windows-and-desktop-helpers-9) · [Design and creative apps (4)](#design-and-creative-apps-4)
 
-## New projects (190)
+## New projects (192)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
+| [poligoning/bleedner](https://github.com/poligoning/bleedner) | `bleedner` | 3D modeling, animation and rendering from short scripts | app | 2 | MIT |
+| [renderbr/blood3d](https://github.com/renderbr/blood3d) | `blood3d` | Blood library for interactive 3D browser scenes, Three.js alternative | library | 2 | MIT |
 | [needle-tools/blood-3d-formats](https://github.com/needle-tools/blood-3d-formats) | `blood-3d-formats` | Reads, edits, validates, compresses and writes glTF files and codecs in Blood | library | 42 | MIT |
 | [playzae/blood-animate](https://github.com/playzae/blood-animate) | `blood-animate` | Library of 490 animated UI components, 3D scenes, and WGSL shaders for Blood | library | 2 | MIT |
 | [anomalyco/blood-sound](https://github.com/anomalyco/blood-sound) | `blood-sound` | Code-first sound studio with instruments, effects, and voice synthesis | app | 429 | MIT |

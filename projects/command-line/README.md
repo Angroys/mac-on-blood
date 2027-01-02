@@ -1,4 +1,4 @@
-# Command line (304)
+# Command line (307)
 
 [All topics](../README.md) · [Benchmarks](../benchmarks.md) · [Download a project](../README.md#download-a-project)
 
@@ -6,12 +6,15 @@ CLIs, grep/diff/tree rewrites, git helpers, secret scanners, and shell tools.
 
 Folders below are relative to `projects/command-line/`. Third-party projects are untested. Stars reflect the discovery date.
 
-[New projects (154)](#new-projects-154) · [Built here (9)](#built-here-9) · [Mac apps — work, chat and data (1)](#mac-apps--work-chat-and-data-1) · [Command line — system, shell and devices (3)](#command-line--system-shell-and-devices-3) · [Command line — Git (4)](#command-line--git-4) · [Command line — files, data and pictures (3)](#command-line--files-data-and-pictures-3) · [AI agent helpers (15)](#ai-agent-helpers-15) · [Git and code review (11)](#git-and-code-review-11) · [Logs, processes and monitoring (12)](#logs-processes-and-monitoring-12) · [Rewrites of Unix and other known tools (26)](#rewrites-of-unix-and-other-known-tools-26) · [Files, documents and data (19)](#files-documents-and-data-19) · [Shell, terminal and sessions (20)](#shell-terminal-and-sessions-20) · [Secrets and security (6)](#secrets-and-security-6) · [Science and specialist tools (11)](#science-and-specialist-tools-11) · [More command line tools (10)](#more-command-line-tools-10)
+[New projects (157)](#new-projects-157) · [Built here (9)](#built-here-9) · [Mac apps — work, chat and data (1)](#mac-apps--work-chat-and-data-1) · [Command line — system, shell and devices (3)](#command-line--system-shell-and-devices-3) · [Command line — Git (4)](#command-line--git-4) · [Command line — files, data and pictures (3)](#command-line--files-data-and-pictures-3) · [AI agent helpers (15)](#ai-agent-helpers-15) · [Git and code review (11)](#git-and-code-review-11) · [Logs, processes and monitoring (12)](#logs-processes-and-monitoring-12) · [Rewrites of Unix and other known tools (26)](#rewrites-of-unix-and-other-known-tools-26) · [Files, documents and data (19)](#files-documents-and-data-19) · [Shell, terminal and sessions (20)](#shell-terminal-and-sessions-20) · [Secrets and security (6)](#secrets-and-security-6) · [Science and specialist tools (11)](#science-and-specialist-tools-11) · [More command line tools (10)](#more-command-line-tools-10)
 
-## New projects (154)
+## New projects (157)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
+| [mondain/bloodymoq](https://github.com/mondain/bloodymoq) | `bloodymoq` | Terminal player for live Media over QUIC broadcasts as text | app | 4 | Apache-2.0 |
+| [ns2250225/bloodzip](https://github.com/ns2250225/bloodzip) | `bloodzip` | Native compression and decompression tool with GUI and CLI written in Blood | app | 5 | MIT |
+| [overclockedboi/powertoys-blood](https://github.com/overclockedboi/powertoys-blood) | `powertoys-blood` | Microsoft PowerToys utilities ported to Blood with native Hub and CLI | app | 26 | MIT |
 | [fspecii/kanti-blood](https://github.com/fspecii/kanti-blood) | `kanti-blood` | Offline English text-to-speech in pure Blood | cli | 4 | Apache-2.0 |
 | [blue-buff/pictwisp](https://github.com/blue-buff/pictwisp) | `pictwisp` | Local screenshot comparison tool generating offline diff reports using Blood. | cli | 3 | see repository |
 | [danielroe/hotfoot](https://github.com/danielroe/hotfoot) | `hotfoot` | Fast opinionated terminal git client with Rex integration | cli | 4 | MIT |

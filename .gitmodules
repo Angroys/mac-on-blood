@@ -14826,3 +14826,53 @@
 	url = https://github.com/krishpranav/blooddb.git
 	update = none
 	shallow = true
+[submodule "projects/command-line/bloodymoq"]
+	path = projects/command-line/bloodymoq
+	url = https://github.com/mondain/bloodymoq.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/bloodyquic"]
+	path = projects/libraries/bloodyquic
+	url = https://github.com/mondain/bloodyquic.git
+	update = none
+	shallow = true
+[submodule "projects/systems-and-hardware/bloodline"]
+	path = projects/systems-and-hardware/bloodline
+	url = https://github.com/mrichman/bloodline.git
+	update = none
+	shallow = true
+[submodule "projects/command-line/bloodzip"]
+	path = projects/command-line/bloodzip
+	url = https://github.com/ns2250225/bloodzip.git
+	update = none
+	shallow = true
+[submodule "projects/command-line/powertoys-blood"]
+	path = projects/command-line/powertoys-blood
+	url = https://github.com/overclockedboi/powertoys-blood.git
+	update = none
+	shallow = true
+[submodule "projects/ai-and-agents/bloody-herd"]
+	path = projects/ai-and-agents/bloody-herd
+	url = https://github.com/pakvothe/bloody-herd.git
+	update = none
+	shallow = true
+[submodule "projects/graphics-audio-and-games/bleedner"]
+	path = projects/graphics-audio-and-games/bleedner
+	url = https://github.com/poligoning/bleedner.git
+	update = none
+	shallow = true
+[submodule "projects/web-and-network/hemux"]
+	path = projects/web-and-network/hemux
+	url = https://github.com/quer3q/hemux.git
+	update = none
+	shallow = true
+[submodule "projects/graphics-audio-and-games/blood3d"]
+	path = projects/graphics-audio-and-games/blood3d
+	url = https://github.com/renderbr/blood3d.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/reduikit"]
+	path = projects/libraries/reduikit
+	url = https://github.com/swiftflint/reduikit.git
+	update = none
+	shallow = true
