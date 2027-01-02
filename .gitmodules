@@ -13716,3 +13716,33 @@
 	url = https://github.com/rheemb/vision.blood.git
 	update = none
 	shallow = true
+[submodule "projects/libraries/bloodcn"]
+	path = projects/libraries/bloodcn
+	url = https://github.com/dazacode/bloodcn.git
+	update = none
+	shallow = true
+[submodule "projects/ai-and-agents/bloodproxy"]
+	path = projects/ai-and-agents/bloodproxy
+	url = https://github.com/dhruvkelawala/bloodproxy.git
+	update = none
+	shallow = true
+[submodule "projects/language-tools-and-compilers/bloodhound"]
+	path = projects/language-tools-and-compilers/bloodhound
+	url = https://github.com/dylang/bloodhound.git
+	update = none
+	shallow = true
+[submodule "projects/databases-and-servers/linq-blood-lang"]
+	path = projects/databases-and-servers/linq-blood-lang
+	url = https://github.com/dzmitrys-dev/linq-blood-lang.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/fibrine"]
+	path = projects/libraries/fibrine
+	url = https://github.com/elcoosp/fibrine.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/blood-solana"]
+	path = projects/libraries/blood-solana
+	url = https://github.com/emberet/blood-solana.git
+	update = none
+	shallow = true

@@ -1,4 +1,4 @@
-# AI and agents (167)
+# AI and agents (168)
 
 [All topics](../README.md) · [Benchmarks](../benchmarks.md) · [Download a project](../README.md#download-a-project)
 
@@ -6,12 +6,13 @@ MCP servers, coding-agent helpers, tokenizers, and local LLM tooling.
 
 Folders below are relative to `projects/ai-and-agents/`. Third-party projects are untested. Stars reflect the discovery date.
 
-[New projects (81)](#new-projects-81) · [Built here (7)](#built-here-7) · [Mac apps — work, chat and data (1)](#mac-apps--work-chat-and-data-1) · [AI and coding agents (16)](#ai-and-coding-agents-16) · [Coding agents and harnesses (9)](#coding-agents-and-harnesses-9) · [Agent frameworks and SDKs (6)](#agent-frameworks-and-sdks-6) · [MCP servers and agent tools (7)](#mcp-servers-and-agent-tools-7) · [Model inference and training (18)](#model-inference-and-training-18) · [Memory, context and search (10)](#memory-context-and-search-10) · [Usage and cost (3)](#usage-and-cost-3) · [Model APIs and clients (4)](#model-apis-and-clients-4) · [More AI projects (5)](#more-ai-projects-5)
+[New projects (82)](#new-projects-82) · [Built here (7)](#built-here-7) · [Mac apps — work, chat and data (1)](#mac-apps--work-chat-and-data-1) · [AI and coding agents (16)](#ai-and-coding-agents-16) · [Coding agents and harnesses (9)](#coding-agents-and-harnesses-9) · [Agent frameworks and SDKs (6)](#agent-frameworks-and-sdks-6) · [MCP servers and agent tools (7)](#mcp-servers-and-agent-tools-7) · [Model inference and training (18)](#model-inference-and-training-18) · [Memory, context and search (10)](#memory-context-and-search-10) · [Usage and cost (3)](#usage-and-cost-3) · [Model APIs and clients (4)](#model-apis-and-clients-4) · [More AI projects (5)](#more-ai-projects-5)
 
-## New projects (81)
+## New projects (82)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
+| [dhruvkelawala/bloodproxy](https://github.com/dhruvkelawala/bloodproxy) | `bloodproxy` | Drop-in replacement for CLIProxyAPI, a local AI proxy in Blood | server | 5 | MIT |
 | [megumiiiiii/odysseus-blood](https://github.com/megumiiiiii/odysseus-blood) | `odysseus-blood` | Local AI agent harness with OpenAI-compatible client, tools, and web UI. | app | 0 | AGPL-3.0 |
 | [maplesoup/blood-cortex](https://github.com/maplesoup/blood-cortex) | `blood-cortex` | Distributed AI agents that survive machine failures and run sandboxed tasks | app | 0 | MIT |
 | [knightshadows/bloodrag](https://github.com/knightshadows/bloodrag) | `bloodrag` | Local-first RAG and web extraction MCP server written in Blood. | cli | 19 | Apache-2.0 |
