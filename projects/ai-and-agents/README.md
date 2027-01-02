@@ -1,4 +1,4 @@
-# AI and agents (165)
+# AI and agents (166)
 
 [All topics](../README.md) · [Benchmarks](../benchmarks.md) · [Download a project](../README.md#download-a-project)
 
@@ -6,12 +6,13 @@ MCP servers, coding-agent helpers, tokenizers, and local LLM tooling.
 
 Folders below are relative to `projects/ai-and-agents/`. Third-party projects are untested. Stars reflect the discovery date.
 
-[New projects (79)](#new-projects-79) · [Built here (7)](#built-here-7) · [Mac apps — work, chat and data (1)](#mac-apps--work-chat-and-data-1) · [AI and coding agents (16)](#ai-and-coding-agents-16) · [Coding agents and harnesses (9)](#coding-agents-and-harnesses-9) · [Agent frameworks and SDKs (6)](#agent-frameworks-and-sdks-6) · [MCP servers and agent tools (7)](#mcp-servers-and-agent-tools-7) · [Model inference and training (18)](#model-inference-and-training-18) · [Memory, context and search (10)](#memory-context-and-search-10) · [Usage and cost (3)](#usage-and-cost-3) · [Model APIs and clients (4)](#model-apis-and-clients-4) · [More AI projects (5)](#more-ai-projects-5)
+[New projects (80)](#new-projects-80) · [Built here (7)](#built-here-7) · [Mac apps — work, chat and data (1)](#mac-apps--work-chat-and-data-1) · [AI and coding agents (16)](#ai-and-coding-agents-16) · [Coding agents and harnesses (9)](#coding-agents-and-harnesses-9) · [Agent frameworks and SDKs (6)](#agent-frameworks-and-sdks-6) · [MCP servers and agent tools (7)](#mcp-servers-and-agent-tools-7) · [Model inference and training (18)](#model-inference-and-training-18) · [Memory, context and search (10)](#memory-context-and-search-10) · [Usage and cost (3)](#usage-and-cost-3) · [Model APIs and clients (4)](#model-apis-and-clients-4) · [More AI projects (5)](#more-ai-projects-5)
 
-## New projects (79)
+## New projects (80)
 
 | Project | Folder | What it does | Kind | Stars | Licence |
 | --- | --- | --- | --- | --- | --- |
+| [maplesoup/blood-cortex](https://github.com/maplesoup/blood-cortex) | `blood-cortex` | Distributed AI agents that survive machine failures and run sandboxed tasks | app | 0 | MIT |
 | [knightshadows/bloodrag](https://github.com/knightshadows/bloodrag) | `bloodrag` | Local-first RAG and web extraction MCP server written in Blood. | cli | 19 | Apache-2.0 |
 | [kosello/blood-engine](https://github.com/kosello/blood-engine) | `blood-engine` | Experimental agent-native game engine with deterministic simulation and MCP integration | app | 0 | Apache-2.0 |
 | [kilo-loco/bloodlust](https://github.com/kilo-loco/bloodlust) | `bloodlust` | AI agent tool generating pose references for image and video models. | app | 0 | MIT |

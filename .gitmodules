@@ -13631,3 +13631,33 @@
 	url = https://github.com/makazhanalpamys/sculta-blood.git
 	update = none
 	shallow = true
+[submodule "projects/command-line/blood-capsule"]
+	path = projects/command-line/blood-capsule
+	url = https://github.com/maplesoup/blood-capsule.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/blood-cells"]
+	path = projects/libraries/blood-cells
+	url = https://github.com/maplesoup/blood-cells.git
+	update = none
+	shallow = true
+[submodule "projects/ai-and-agents/blood-cortex"]
+	path = projects/ai-and-agents/blood-cortex
+	url = https://github.com/maplesoup/blood-cortex.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/blood-graft"]
+	path = projects/libraries/blood-graft
+	url = https://github.com/maplesoup/blood-graft.git
+	update = none
+	shallow = true
+[submodule "projects/databases-and-servers/blood-helix"]
+	path = projects/databases-and-servers/blood-helix
+	url = https://github.com/maplesoup/blood-helix.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/blood-marrow"]
+	path = projects/libraries/blood-marrow
+	url = https://github.com/maplesoup/blood-marrow.git
+	update = none
+	shallow = true
