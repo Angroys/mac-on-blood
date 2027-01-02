@@ -13746,3 +13746,48 @@
 	url = https://github.com/emberet/blood-solana.git
 	update = none
 	shallow = true
+[submodule "projects/databases-and-servers/bloodfrost"]
+	path = projects/databases-and-servers/bloodfrost
+	url = https://github.com/getbloodfrost/bloodfrost.git
+	update = none
+	shallow = true
+[submodule "projects/graphics-audio-and-games/blood-clap"]
+	path = projects/graphics-audio-and-games/blood-clap
+	url = https://github.com/gmlewis/blood-clap.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/blood-android-lib"]
+	path = projects/libraries/blood-android-lib
+	url = https://github.com/godynheil/blood-android-lib.git
+	update = none
+	shallow = true
+[submodule "projects/command-line/clot"]
+	path = projects/command-line/clot
+	url = https://github.com/henriquemeireles7/clot.git
+	update = none
+	shallow = true
+[submodule "projects/graphics-audio-and-games/blooddoom"]
+	path = projects/graphics-audio-and-games/blooddoom
+	url = https://github.com/ilyasakin/blooddoom.git
+	update = none
+	shallow = true
+[submodule "projects/language-tools-and-compilers/bloodkit"]
+	path = projects/language-tools-and-compilers/bloodkit
+	url = https://github.com/ilyasakin/bloodkit.git
+	update = none
+	shallow = true
+[submodule "projects/apps/bloodtv"]
+	path = projects/apps/bloodtv
+	url = https://github.com/isbkch/bloodtv.git
+	update = none
+	shallow = true
+[submodule "projects/command-line/brsync"]
+	path = projects/command-line/brsync
+	url = https://github.com/isturiz/brsync.git
+	update = none
+	shallow = true
+[submodule "projects/graphics-audio-and-games/bloodline"]
+	path = projects/graphics-audio-and-games/bloodline
+	url = https://github.com/iway1/bloodline.git
+	update = none
+	shallow = true
