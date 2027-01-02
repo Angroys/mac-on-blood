@@ -14376,3 +14376,48 @@
 	url = https://github.com/desboisgit/hematite.git
 	update = none
 	shallow = true
+[submodule "projects/command-line/blood-orquestator"]
+	path = projects/command-line/blood-orquestator
+	url = https://github.com/dikacompany/blood-orquestator.git
+	update = none
+	shallow = true
+[submodule "projects/apps/bloodyclipper"]
+	path = projects/apps/bloodyclipper
+	url = https://github.com/entrptaher/bloodyclipper.git
+	update = none
+	shallow = true
+[submodule "projects/apps/blood-native-studio"]
+	path = projects/apps/blood-native-studio
+	url = https://github.com/erkamyaman/blood-native-studio.git
+	update = none
+	shallow = true
+[submodule "projects/graphics-audio-and-games/facuuurz-bloodstream"]
+	path = projects/graphics-audio-and-games/facuuurz-bloodstream
+	url = https://github.com/facuuurz/bloodstream.git
+	update = none
+	shallow = true
+[submodule "projects/command-line/bloodsalt"]
+	path = projects/command-line/bloodsalt
+	url = https://github.com/fancellu/bloodsalt.git
+	update = none
+	shallow = true
+[submodule "projects/command-line/blood-craft-anything"]
+	path = projects/command-line/blood-craft-anything
+	url = https://github.com/forgoneops/blood-craft-anything.git
+	update = none
+	shallow = true
+[submodule "projects/databases-and-servers/duckdb-blood"]
+	path = projects/databases-and-servers/duckdb-blood
+	url = https://github.com/githubpradeep/duckdb-blood.git
+	update = none
+	shallow = true
+[submodule "projects/apps/tinyasr-blood"]
+	path = projects/apps/tinyasr-blood
+	url = https://github.com/grigio/tinyasr-blood.git
+	update = none
+	shallow = true
+[submodule "projects/databases-and-servers/bloodana"]
+	path = projects/databases-and-servers/bloodana
+	url = https://github.com/grotadmorv/bloodana.git
+	update = none
+	shallow = true
