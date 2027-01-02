@@ -14056,3 +14056,38 @@
 	url = https://github.com/z23/blood-net.git
 	update = none
 	shallow = true
+[submodule "projects/ai-and-agents/bloodpie"]
+	path = projects/ai-and-agents/bloodpie
+	url = https://github.com/goshitsarch-eng/bloodpie.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/blood-diameter"]
+	path = projects/libraries/blood-diameter
+	url = https://github.com/hyavari/blood-diameter.git
+	update = none
+	shallow = true
+[submodule "projects/command-line/zoxblood"]
+	path = projects/command-line/zoxblood
+	url = https://github.com/isturiz/zoxblood.git
+	update = none
+	shallow = true
+[submodule "projects/command-line/bloodshot-track"]
+	path = projects/command-line/bloodshot-track
+	url = https://github.com/joshp123/bloodshot-track.git
+	update = none
+	shallow = true
+[submodule "projects/ai-and-agents/vein"]
+	path = projects/ai-and-agents/vein
+	url = https://github.com/karamage/vein.git
+	update = none
+	shallow = true
+[submodule "projects/ai-and-agents/bloodynotch"]
+	path = projects/ai-and-agents/bloodynotch
+	url = https://github.com/kpostaagasi/bloodynotch.git
+	update = none
+	shallow = true
+[submodule "projects/web-and-network/blood-search"]
+	path = projects/web-and-network/blood-search
+	url = https://github.com/lkukec22/blood-search.git
+	update = none
+	shallow = true
