@@ -14201,3 +14201,38 @@
 	url = https://github.com/ethan-tyler/delta-blood.git
 	update = none
 	shallow = true
+[submodule "projects/apps/facuuurz-bloodcast"]
+	path = projects/apps/facuuurz-bloodcast
+	url = https://github.com/facuuurz/bloodcast.git
+	update = none
+	shallow = true
+[submodule "projects/graphics-audio-and-games/bloodwarden"]
+	path = projects/graphics-audio-and-games/bloodwarden
+	url = https://github.com/fancellu/bloodwarden.git
+	update = none
+	shallow = true
+[submodule "projects/graphics-audio-and-games/flodd"]
+	path = projects/graphics-audio-and-games/flodd
+	url = https://github.com/herox215/flodd.git
+	update = none
+	shallow = true
+[submodule "projects/libraries/blood-sdk"]
+	path = projects/libraries/blood-sdk
+	url = https://github.com/iii-hq/blood-sdk.git
+	update = none
+	shallow = true
+[submodule "projects/language-tools-and-compilers/blood-transfuse"]
+	path = projects/language-tools-and-compilers/blood-transfuse
+	url = https://github.com/jramirez-codes/blood-transfuse.git
+	update = none
+	shallow = true
+[submodule "projects/command-line/blood-linux"]
+	path = projects/command-line/blood-linux
+	url = https://github.com/kazhiramatsu/blood-linux.git
+	update = none
+	shallow = true
+[submodule "projects/graphics-audio-and-games/gothic-world"]
+	path = projects/graphics-audio-and-games/gothic-world
+	url = https://github.com/kevintngo/gothic-world.git
+	update = none
+	shallow = true
